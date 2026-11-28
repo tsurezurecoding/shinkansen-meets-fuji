@@ -1658,9 +1658,70 @@ function renderInitialTimelinePreview() {
   syncCollectionToggleUI();
 }
 
+
+// Coordinates on the railway are independent of the reference for the highlight.
+// A window covers the E-side view; the lake's A-side card retains its point time.
+function timelineViewingRange(spot, trip) {
+  const bounds = spot?.viewingWindow;
+  const trackLayer = window.MADO_TRACK;
+  if (!bounds || !trackLayer) return null;
+  const west = trip.direction === "west";
+  const sign = west ? 1 : -1;
+  const [first, last] = west ? bounds.west : bounds.east || [...bounds.west].reverse();
+  const toRef = point => trackLayer.kmToMin(trackLayer.projectToTrack(point.lat, point.lng).km);
+  const firstRef = toRef(first);
+  const lastRef = toRef(last);
+  const boardRef = REF[trip.boardId];
+  const terminal = trip.stops.at(-1);
+  if (!terminal || !Number.isFinite(boardRef) || sign * (lastRef - boardRef) <= 0 || sign * (firstRef - terminal.ref) >= 0) return null;
+
+  const startsAtBoarding = sign * (firstRef - boardRef) <= 0;
+  const endsAtTerminal = sign * (lastRef - terminal.ref) >= 0;
+  const timeAt = ref => trip.mode === "train" ? interpolateSpot(ref, trip.stops) : trip.depMin + Math.abs(ref - boardRef);
+  const start = startsAtBoarding ? trip.depMin : timeAt(firstRef);
+  const end = endsAtTerminal ? terminal.arr ?? terminal.clock : timeAt(lastRef);
+  if (!Number.isFinite(start) || !Number.isFinite(end) || start > end) return null;
+  const windowLabel = value => value.translations?.[lang] ?? localizedValue(value);
+  return {
+    start,
+    end,
+    startsAtBoarding,
+    seq: sign * (startsAtBoarding ? boardRef : firstRef),
+    from: startsAtBoarding ? stationLabel(trip.boardId) : windowLabel(first.label),
+    to: endsAtTerminal ? stationLabel(terminal.id) : windowLabel(last.label),
+    nameChunks: lang === "ja" ? bounds.name?.ja : undefined,
+    name: bounds.name ? (lang === "ja" ? bounds.name.ja.join("") : windowLabel(bounds.name)) : undefined,
+  };
+}
+
+function timelineRangeText(first, last) {
+  return first === last ? first : first + (lang === "ja" ? "〜" : "–") + last;
+}
+
+function timelineRangeTimeHTML(range) {
+  if (journey.preview) {
+    const elapsed = minutes => Math.max(0, Math.round(minutes - journey.depMin));
+    return escapeHTML(t("elapsedMinutes", timelineRangeText(elapsed(range.start), elapsed(range.end))));
+  }
+  const first = minToClock(range.start);
+  const last = minToClock(range.end);
+  const time = value => '<time datetime="' + value + '">' + value + '</time>';
+  const clocks = timelineRangeText(time(first), time(last));
+  const suffix = lang === "ja" ? "ごろ" : t("timelineTimeSuffix");
+  return escapeHTML(t("timelineTimePrefix")) + clocks + '<span class="tl-time-suffix">' + escapeHTML(suffix) + '</span>';
+}
+
 function renderTimeline() {
   if (!journey) return;
-  renderFujiTrainAnswer();
+  const ranges = new Map();
+  const onlySeatA = activeTimelineFilters.has("seat-a") && !activeTimelineFilters.has("seat-e");
+  if (!onlySeatA) {
+    for (const spot of SPOTS) {
+      const range = timelineViewingRange(spot, journey);
+      if (range) ranges.set(spot.id, range);
+    }
+  }
+  renderFujiTrainAnswer(ranges.get("fuji"));
   const base = t(direction === "west" ? "tlTitleWest" : "tlTitleEast");
   const tag = journey.mode === "train"
     ? timelineTrainTagHTML(journey.train)
@@ -1675,10 +1736,25 @@ function renderTimeline() {
   const dirSign = journey.direction === "west" ? 1 : -1;
   journey.stops.forEach((s) => items.push({ kind: "station", clock: s.clock, seq: s.ref * dirSign, st: s }));
   const candidates = currentTimelineSpotCandidates();
+  // If boarding is within the window, the highlight may have passed already.
+  for (const [id, range] of ranges) {
+    if (!range.startsAtBoarding || candidates.some(item => item.sp.id === id)) continue;
+    const sp = findSpotById(id);
+    if (matchesTimelineFilters(sp)) candidates.push({ sp, clock: range.start, seq: range.seq });
+  }
   const visibleCandidates = recommendedTimelineCandidates(candidates);
   renderTimelineRecommendationSummary(candidates, visibleCandidates);
-  visibleCandidates
-    .forEach((x) => items.push({ kind: "spot", clock: x.clock, seq: x.seq, sp: x.sp }));
+  for (const candidate of visibleCandidates) {
+    const range = ranges.get(candidate.sp.id);
+    items.push({
+      kind: "spot",
+      sp: candidate.sp,
+      clock: range?.start ?? candidate.clock,
+      seq: range?.seq ?? candidate.seq,
+      highlightClock: candidate.clock,
+      range,
+    });
+  }
   // 同時刻は進行方向の位置順（到着前のスポット→駅→発車後のスポット）。位置も同じなら駅を先に置く
   items.sort((a, b) => a.clock - b.clock || a.seq - b.seq || (a.kind === "station" ? -1 : 1));
   const hasSpotItems = items.some((it) => it.kind === "spot");
@@ -1691,14 +1767,14 @@ function renderTimeline() {
     if (it.kind === "station") {
       html.push(`<li class="tl-station"><span class="tl-time">${journey.preview ? escapeHTML(t("elapsedMinutes", Math.max(0, Math.round(it.clock - journey.depMin)))) : minToClock(it.clock)}</span>${translatedStation(it.st)}</li>`);
     } else {
-      html.push(spotItemHTML(it.sp, it.clock));
+      html.push(spotItemHTML(it.sp, it.highlightClock, it.range));
     }
   });
   $("#timeline").innerHTML = html.join("");
   bindSpotEvents($("#timeline"));
 }
 
-function renderFujiTrainAnswer() {
+function renderFujiTrainAnswer(range) {
   if (!isTrainSearchPage()) return;
   const answer = $("#fujiTrainAnswer");
   if (!answer) return;
@@ -1719,19 +1795,20 @@ function renderFujiTrainAnswer() {
   }
   const fuji = journey.spots.find((item) => item.sp.id === "fuji" && Number.isFinite(item.clock));
   const time = fuji ? minToClock(fuji.clock) : null;
+  const windowTime = range ? timelineRangeText(minToClock(range.start), minToClock(range.end)) : time;
   const boarding = `${stationLabel(journey.boardId)} ${minToClock(journey.depMin)} ${t("dep")}`;
   answer.setAttribute("aria-labelledby", "fujiTrainAnswerTitle");
   answer.innerHTML = `
     <p class="fuji-train-answer-kicker">${translateUtility("YOUR TRAIN")}</p>
     <h2 class="fuji-train-answer-title" id="fujiTrainAnswerTitle">${escapeHTML(t("fujiAnswerTitle"))}</h2>
     <p class="fuji-train-answer-train">${escapeHTML(trainName)} · ${escapeHTML(boarding)}</p>
-    ${fuji ? `
-      <p class="fuji-train-answer-time"><time datetime="${time}">${escapeHTML(t("fujiAnswerTime", time).split(" · ")[0])}</time><span>${escapeHTML(t("fujiAnswerTime", time).split(" · ")[1])}</span></p>
+    ${windowTime ? `
+      <p class="fuji-train-answer-time">${range ? `<strong class="fuji-answer-window-time">${timelineRangeTimeHTML(range)}</strong>` : `<time datetime="${time}">${escapeHTML(t("fujiAnswerTime", time).split(" · ")[0])}</time>`}<span>${escapeHTML(t("fujiAnswerTime", windowTime).split(" · ")[1])}</span></p>
       <p class="fuji-train-answer-seat"><strong>${escapeHTML(t("fujiAnswerSeat"))}</strong><span>${escapeHTML(t(journey.direction === "west" ? "fujiAnswerWest" : "fujiAnswerEast"))}</span></p>
       <p class="fuji-train-answer-note">${escapeHTML(t("fujiAnswerNote"))}</p>
     ` : `<p class="fuji-train-answer-note">${escapeHTML(t("fujiAnswerOutside"))}</p>`}`;
   answer.hidden = false;
-  const titleAnswer = time ? (lang === "ja" ? `富士山 ${time}頃` : `${translateUtility("Mt. Fuji")} ~${time}`) : t("fujiAnswerTitle");
+  const titleAnswer = windowTime ? (lang === "ja" ? `富士山 ${windowTime}頃` : `${translateUtility("Mt. Fuji")} ~${windowTime}`) : t("fujiAnswerTitle");
   document.title = `${trainName} — ${titleAnswer} | ${BASE_PAGE_TITLE}`;
 }
 
@@ -1748,14 +1825,20 @@ function timelineTrainTagHTML(train) {
     </span>`;
 }
 
-function spotItemHTML(sp, clock) {
+function spotItemHTML(sp, clock, range) {
   const L = spotCopy(sp);
   const lowLight = journey?.mode !== "estimate" && isClearlyDark(clock);
   const timeMode = activeTimelineTimeOfDayFilter() || (lowLight ? "night" : "day");
   const featuredMedia = preferredSpotMedia(sp, timeMode);
   const hasNightMedia = spotHasTimeOfDay(sp, "night");
   const lowLightLimited = lowLight && !hasNightMedia;
-  const time = clock == null
+  const name = range?.name || L.name;
+  const nameHTML = range?.nameChunks
+    ? range.nameChunks.map(part => `<span class="copy-chunk">${escapeHTML(part)}</span>`).join("")
+    : escapeHTML(name);
+  const time = range
+    ? `<span class="tl-time-big tl-window-time">${timelineRangeTimeHTML(range)}</span>`
+    : clock == null
     ? `<span class="tl-time-big">✦</span>`
     : journey?.preview
     ? `<span class="tl-time-big">${escapeHTML(t("elapsedMinutes", Math.max(0, Math.round(clock - journey.depMin))))}</span>`
@@ -1772,15 +1855,16 @@ function spotItemHTML(sp, clock) {
   const recommendationBadge = hasTimelineRecommendations() && isTimelineRecommended(sp, clock)
     ? `<span class="tl-recommended-badge">${escapeHTML(t("fClassic"))}</span>` : "";
   return `
-      <li class="tl-item${isClassic ? " tl-item-classic" : ""}${lowLightLimited ? " low-light-limited" : ""}" data-spot="${sp.id}" data-gallery-photo-index="${featuredMedia?.index ?? 0}">
-        <div class="tl-card tl-card-button" role="button" tabindex="0" data-more aria-label="${escapeHTML(t("more"))}: ${escapeHTML(L.name)}">
+      <li class="tl-item${isClassic ? " tl-item-classic" : ""}${range ? " tl-viewing-window" : ""}${lowLightLimited ? " low-light-limited" : ""}" data-spot="${sp.id}" data-gallery-photo-index="${featuredMedia?.index ?? 0}">
+        <div class="tl-card tl-card-button" role="button" tabindex="0" data-more aria-label="${escapeHTML(t("more"))}: ${escapeHTML(name)}">
           <div class="tl-card-main">
             <div class="tl-copy">
               <div class="tl-top">
-                <div class="tl-top-left">${time}<span class="tl-icon">${sp.icon}</span><span class="tl-name">${L.name}</span>${hasTimelineRecommendations() ? recommendationBadge : classicBadge}</div>
+                <div class="tl-top-left">${time}<span class="tl-icon">${sp.icon}</span><span class="tl-name">${nameHTML}</span>${hasTimelineRecommendations() ? recommendationBadge : classicBadge}</div>
               </div>
+              ${range ? `<p class="tl-window-route"><span class="copy-chunk">${escapeHTML(range.from)}</span><span class="copy-chunk">→ ${escapeHTML(range.to)}</span></p>` : ""}
               <div class="spot-card-footer">
-                <div class="tl-meta">${seatShortBadge(sp)}${sp.is727Collection ? catBadge(sp) : ""}${sp.is727Collection ? confBadge(sp) : ""}</div>
+                <div class="tl-meta">${seatShortBadge(range && sp.sideLabel ? { ...sp, sideLabel: null } : sp)}${sp.is727Collection ? catBadge(sp) : ""}${sp.is727Collection ? confBadge(sp) : ""}</div>
                 <div class="spot-card-toggles">
                   ${favoriteButtonHTML(sp.id, Boolean(favorites[sp.id]))}
                   ${stampIconButtonHTML(sp.id, Boolean(stamps[sp.id]))}

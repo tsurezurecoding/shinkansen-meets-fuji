@@ -1,5 +1,27 @@
 [
   {
+    "id": "train-viewing-windows",
+    "date": "2026-11-29",
+    "kind": "function",
+    "route": "start.html",
+    "titles": {
+      "ja": [
+        "富士山や浜名湖など、",
+        "見える時間を",
+        "「何時から何時まで」で表示"
+      ],
+      "en": "See when views of Mt. Fuji, Lake Hamana and more begin and end",
+      "zh-Hant": "查看富士山、濱名湖等景色的可見時段",
+      "fr": "Mont Fuji, lac Hamana : de quelle heure à quelle heure les voir ?",
+      "de": "Fuji, Hamana-See und mehr: von wann bis wann sie zu sehen sind",
+      "es": "Monte Fuji, lago Hamana y más: de qué hora a qué hora se ven",
+      "zh-Hans": "查看富士山、滨名湖等景色的可见时段",
+      "ko": "후지산과 하마나호 등 차창 풍경이 보이는 시간 구간을 표시",
+      "it": "Monte Fuji, lago Hamana e altri panorami: da che ora a che ora si vedono",
+      "th": "ดูช่วงเวลาที่มองเห็นฟูจิ ทะเลสาบฮามานะ และวิวอื่น ๆ"
+    }
+  },
+  {
     "id": "eki-stamp-guide",
     "date": "2026-11-26",
     "kind": "feature",

@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "train-viewing-windows",
+      "date": "2026-11-29",
+      "kind": "function",
+      "title": "Fuji, Hamana-See und mehr: von wann bis wann sie zu sehen sind",
+      "path": "/de/start.html"
+    },
+    {
       "id": "eki-stamp-guide",
       "date": "2026-11-26",
       "kind": "feature",
@@ -181,6 +188,7 @@
     }
   ],
   "newsBaseline": [
+    "train-viewing-windows",
     "eki-stamp-guide",
     "nagoya-platform-kishimen",
     "omikuji-goshuin-guide",

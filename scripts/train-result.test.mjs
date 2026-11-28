@@ -158,7 +158,11 @@ test('valid westbound deep link answers using the actual journey time and focuse
   const f = await fixture({ query: '?train=Nozomi-1&board=Tokyo&dir=west&focus=fuji', saved: { ...savedTrain, trainNumber: 3 } });
   try {
     assert.equal(f.answer().hidden, false);
-    const time = f.read('minToClock(journey.spots.find(x => x.sp.id === "fuji").clock)');
+    const times = [...f.answer().querySelectorAll('.fuji-train-answer-time time')].map(el => el.dateTime);
+    assert.equal(times.length, 2);
+    assert.ok(times[0] < times[1]);
+    assert.deepEqual(times, [...f.w.document.querySelectorAll('#timeline [data-spot="fuji"] .tl-window-time time')].map(el => el.dateTime));
+    const time = times.join('〜');
     assert.match(f.answer().textContent, /のぞみ1号/);
     assert.ok(f.answer().querySelector('.fuji-train-answer-time').textContent.includes(time));
     assert.match(f.answer().textContent, /普通車はE席・グリーン車はD席/);
