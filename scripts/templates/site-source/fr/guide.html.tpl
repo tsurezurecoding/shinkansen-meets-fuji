@@ -146,8 +146,7 @@
           <a class="top-nav-menu-compact" href="../fr/guide.html">Voir le Fuji</a>
           <a href="../fr/?intro=1">À propos de l'application</a>
           <a href="../fr/mieru.html">Visibilité β</a>
-          <a href="../en/sumie.html">Fenêtre sumi-e</a>
-          <a href="../en/somato.html">Voyage par la fenêtre</a>
+          <a href="../en/window-artworks.html">Œuvres de la fenêtre</a>
           <a href="../en/references.html">Liens</a>
           <a href="../fr/contact.html">Contact</a>
           <a href="../en/privacy.html">Politique de confidentialité</a>
@@ -417,20 +416,12 @@
           <span>Vérifiez si le mont Fuji a des chances d'apparaître aujourd'hui.</span>
         </span>
       </a>
-      <a class="content-rail-card" href="../en/sumie.html">
+      <a class="content-rail-card" href="../en/window-artworks.html">
         <img src="../images/thumbs/content-sumie.webp" alt="" loading="lazy" decoding="async">
         <span class="content-rail-card-body">
           <small>EXTRA</small>
-          <strong>Fenêtre sumi-e</strong>
-          <span>Parcourez la ligne comme un paisible paysage à l'encre.</span>
-        </span>
-      </a>
-      <a class="content-rail-card" href="../en/somato.html">
-        <img src="../images/thumbs/content-somato.webp" alt="" loading="lazy" decoding="async">
-        <span class="content-rail-card-body">
-          <small>EXTRA</small>
-          <strong>Voyage par la fenêtre</strong>
-          <span>Laissez défiler de vraies photos prises depuis la fenêtre, comme un court voyage.</span>
+          <strong>Œuvres de la fenêtre</strong>
+          <span>Découvrez les paysages de la ligne en images et en animations.</span>
         </span>
       </a>
       <a class="content-rail-card" href="../fr/journal.html">
