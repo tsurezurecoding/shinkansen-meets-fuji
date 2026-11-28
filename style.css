@@ -2431,6 +2431,20 @@ html[lang="en"] .g9-answer .a-line strong { font-size: 1.15em; }
   font-weight: 700;
 }
 .tl-time-suffix { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-soft); }
+.tl-viewing-window .tl-card { border-inline-start: 3px solid #b34526; }
+.tl-viewing-window .tl-top-left { column-gap: 8px; row-gap: 2px; }
+.tl-viewing-window .tl-window-time {
+  display: block; flex-basis: 100%; color: #a64125;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.tl-window-time .tl-time-suffix { margin-inline-start: 3px; }
+.tl-window-route { margin: 3px 0 0; color: var(--ink-soft); font-size: 12px; line-height: 1.55; }
+.tl-window-route .copy-chunk + .copy-chunk { margin-inline-start: 4px; }
+.fuji-train-answer-time .fuji-answer-window-time {
+  display: block; font-size: clamp(24px, 5vw, 38px); font-variant-numeric: tabular-nums;
+}
+.fuji-train-answer-time .fuji-answer-window-time time { display: inline; font-size: inherit; }
+.fuji-answer-window-time .tl-time-suffix { margin-inline-start: 4px; }
 .tl-name { font-weight: 700; font-size: 16px; }
 .tl-icon { font-size: 18px; }
 .stamp-badge {

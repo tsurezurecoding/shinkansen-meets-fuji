@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "train-viewing-windows",
+      "date": "2026-11-29",
+      "kind": "function",
+      "title": "富士山や浜名湖など、見える時間を「何時から何時まで」で表示",
+      "path": "/start.html"
+    },
+    {
       "id": "eki-stamp-guide",
       "date": "2026-11-26",
       "kind": "feature",
@@ -181,6 +188,7 @@
     }
   ],
   "newsBaseline": [
+    "train-viewing-windows",
     "eki-stamp-guide",
     "nagoya-platform-kishimen",
     "omikuji-goshuin-guide",

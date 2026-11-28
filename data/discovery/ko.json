@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "train-viewing-windows",
+      "date": "2026-11-29",
+      "kind": "function",
+      "title": "후지산과 하마나호 등 차창 풍경이 보이는 시간 구간을 표시",
+      "path": "/ko/start.html"
+    },
+    {
       "id": "eki-stamp-guide",
       "date": "2026-11-26",
       "kind": "feature",
@@ -181,6 +188,7 @@
     }
   ],
   "newsBaseline": [
+    "train-viewing-windows",
     "eki-stamp-guide",
     "nagoya-platform-kishimen",
     "omikuji-goshuin-guide",

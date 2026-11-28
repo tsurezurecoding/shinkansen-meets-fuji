@@ -2469,6 +2469,17 @@ const SPOTS = [
   },
   {
     id: "sagami-fuji",
+    // 相模川と小田原は写真で確認した範囲の目安。遮蔽物で見え方は変わる。
+    viewingWindow: {
+      name: { ja: ["相模川〜小田原の", "富士山"], en: "Mt. Fuji from Sagami to Odawara",
+          translations: { "zh-Hant": "從相模川到小田原眺望富士山", "fr": "Le mont Fuji, de la Sagami à Odawara", "de": "Der Fuji vom Sagami-Fluss bis Odawara", "es": "El monte Fuji entre el río Sagami y Odawara", "zh-Hans": "从相模川到小田原远眺富士山", "ko": "사가미강에서 오다와라까지 보이는 후지산", "it": "Il Monte Fuji dal fiume Sagami a Odawara", "th": "ชมภูเขาไฟฟูจิจากแม่น้ำซางามิถึงโอดาวาระ" } },
+      west: [
+        { lat: 35.39253, lng: 139.37675, label: { ja: "相模川付近", en: "Sagami River area",
+          translations: { "zh-Hant": "相模川附近", "fr": "Près de la rivière Sagami", "de": "Am Sagami-Fluss", "es": "Cerca del río Sagami", "zh-Hans": "相模川附近", "ko": "사가미강 부근", "it": "Nei pressi del fiume Sagami", "th": "ใกล้แม่น้ำซางามิ" } } },
+        { lat: 35.26182, lng: 139.16021, label: { ja: "小田原付近", en: "Odawara area",
+          translations: { "zh-Hant": "小田原附近", "fr": "Près d’Odawara", "de": "Bei Odawara", "es": "Cerca de Odawara", "zh-Hans": "小田原附近", "ko": "오다와라 부근", "it": "Nei pressi di Odawara", "th": "ใกล้โอดาวาระ" } } },
+      ],
+    },
     icon: "🗻",
     ja: { name: "相模平野の富士山", area: "新横浜 → 小田原", hook: "丹沢山地の背後に、雄大な富士山。", story: "新横浜から小田原へ向かう途中、相模川が作り上げた広い相模平野の向こうに、丹沢山地の稜線を従えるようにして富士山がそびえます。新富士付近で窓いっぱいに迫る「主役の富士」とは違い、遠くに堂々と構える構図が特徴で、平野・丹沢の緑・箱根外輪山・その奥の富士山と、幾重にも重なる奥行きを一度に見られる区間です。空気の澄んだ冬から早春はもちろん、夏でも早朝や雨上がりなら意外と姿を見せてくれます。" },
     en: { name: "Mt. Fuji over Sagami Plain", area: "Shin-Yokohama → Odawara", hook: "Mt. Fuji rising behind the Tanzawa.", story: "Between Shin-Yokohama and Odawara, Mt. Fuji rises grandly beyond the wide Sagami Plain, framed by the ridges of the Tanzawa mountain range. Unlike the huge main-event Fuji that fills the window near Shin-Fuji, this is a Fuji seen from a distance — with the plain, the greens of Tanzawa, the outer rim of the Hakone caldera, and Mt. Fuji itself layered one behind the other. Dry winter and early-spring days give the sharpest views, but early mornings or after summer rain can also surprise you." },
@@ -3424,6 +3435,15 @@ const SPOTS = [
   },
   {
     id: "fuji",
+    // 新富士周辺の主な眺望。UCC越しの撮影位置と富士川橋梁を目印にする。
+    viewingWindow: {
+      west: [
+        { lat: 35.15549, lng: 138.74610, label: { ja: "UCC富士工場付近", en: "Near the UCC Fuji plant",
+          translations: { "zh-Hant": "UCC富士工廠附近", "fr": "Près de l’usine UCC Fuji", "de": "Beim UCC-Werk Fuji", "es": "Cerca de la fábrica UCC Fuji", "zh-Hans": "UCC富士工厂附近", "ko": "UCC 후지 공장 부근", "it": "Vicino allo stabilimento UCC Fuji", "th": "ใกล้โรงงาน UCC ฟูจิ" } } },
+        { lat: 35.13813, lng: 138.63160, label: { ja: "富士川橋梁", en: "Fuji River bridge",
+          translations: { "zh-Hant": "富士川鐵橋", "fr": "Pont ferroviaire sur la Fuji", "de": "Eisenbahnbrücke über den Fuji", "es": "Puente ferroviario sobre el río Fuji", "zh-Hans": "富士川铁路桥", "ko": "후지강 철교", "it": "Ponte ferroviario sul fiume Fuji", "th": "สะพานรถไฟข้ามแม่น้ำฟูจิ" } } },
+      ],
+    },
     icon: "🗻",
     ja: { name: "富士山", area: "三島 → 新富士", hook: "日本でいちばん有名な3分間。", story: "三島から新富士のあいだ、富士山が車窓いっぱいに迫ります。見えている時間はおよそ3〜4分。トンネルを抜けるたびに大きくなる富士山は、何度乗っても声が出ます。E席側、少し前から窓の外を。" },
     en: { name: "Mt. Fuji", area: "Mishima → Shin-Fuji", hook: "Japan's famous three minutes.", story: "Between Mishima and Shin-Fuji, Mt. Fuji fills the window — for roughly three to four minutes. It grows bigger after each tunnel, and it gets a gasp out of people every single time. Seat E side; be ready a little early." },
@@ -5386,6 +5406,21 @@ const SPOTS = [
   },
   {
     id: "hamanako",
+    // E席側。11/7下り、9/24上りで湖面が広がる辺りを別々に採用。
+    viewingWindow: {
+      west: [
+        { lat: 34.69463, lng: 137.58947, label: { ja: "弁天島付近", en: "Bentenjima area",
+          translations: { "zh-Hant": "弁天島附近", "fr": "Près de Bentenjima", "de": "Bei Bentenjima", "es": "Cerca de Bentenjima", "zh-Hans": "弁天岛附近", "ko": "벤텐지마 부근", "it": "Nei pressi di Bentenjima", "th": "ใกล้เบ็นเท็นจิมะ" } } },
+        { lat: 34.69540, lng: 137.56462, label: { ja: "新居側", en: "Arai side",
+          translations: { "zh-Hant": "新居一側", "fr": "Côté Arai", "de": "Auf der Arai-Seite", "es": "Por el lado de Arai", "zh-Hans": "新居一侧", "ko": "아라이 쪽", "it": "Lato Arai", "th": "ฝั่งอาราอิ" } } },
+      ],
+      east: [
+        { lat: 34.69512, lng: 137.56612, label: { ja: "新居側", en: "Arai side",
+          translations: { "zh-Hant": "新居一側", "fr": "Côté Arai", "de": "Auf der Arai-Seite", "es": "Por el lado de Arai", "zh-Hans": "新居一侧", "ko": "아라이 쪽", "it": "Lato Arai", "th": "ฝั่งอาราอิ" } } },
+        { lat: 34.68801, lng: 137.60929, label: { ja: "舞阪側", en: "Maisaka side",
+          translations: { "zh-Hant": "舞阪一側", "fr": "Côté Maisaka", "de": "Auf der Maisaka-Seite", "es": "Por el lado de Maisaka", "zh-Hans": "舞阪一侧", "ko": "마이사카 쪽", "it": "Lato Maisaka", "th": "ฝั่งไมซากะ" } } },
+      ],
+    },
     icon: "🚤",
     ja: { name: "浜名湖", area: "浜松 → 豊橋", hook: "列車が、湖の上をはしる。", story: "浜松を出て街並みが途切れると、窓の両側が急に水面へ変わります。橋の上では線路脇まで水が迫り、まるで海の上を新幹線で走っているよう。A席側の赤鳥居、E席側のボートレース場や白いサンマリンブリッジ、湖面の養殖棚、条件がそろった日の富士山まで、短い間に見どころが連続します。" },
     en: { name: "Lake Hamana", area: "Hamamatsu → Toyohashi", hook: "The train runs over the water.", story: "After Hamamatsu, the city suddenly gives way to water on both sides of the train. With the lake reaching almost to the tracks, it can feel as if the Shinkansen is running over the sea. In a short sequence, look for Bentenjima's red torii from Seat A, the boat-race course and white Sun Marine Bridge from Seat E, aquaculture structures on the water, and—on exceptionally clear days—distant Mt. Fuji." },
@@ -7446,6 +7481,15 @@ const SPOTS = [
   },
   {
     id: "gifu-castle",
+    // 岐阜羽島の先から長良川を越えた安八付近まで、金華山と天守を探す目安。
+    viewingWindow: {
+      west: [
+        { lat: 35.32094, lng: 136.67975, label: { ja: "岐阜羽島駅西", en: "West of Gifu-Hashima",
+          translations: { "zh-Hant": "岐阜羽島站西側", "fr": "À l’ouest de Gifu-Hashima", "de": "Westlich von Gifu-Hashima", "es": "Al oeste de Gifu-Hashima", "zh-Hans": "岐阜羽岛站西侧", "ko": "기후하시마역 서쪽", "it": "A ovest di Gifu-Hashima", "th": "ทางตะวันตกของสถานีกิฟุฮาชิมะ" } } },
+        { lat: 35.33292, lng: 136.66565, label: { ja: "安八付近", en: "Anpachi area",
+          translations: { "zh-Hant": "安八附近", "fr": "Près d’Anpachi", "de": "Bei Anpachi", "es": "Cerca de Anpachi", "zh-Hans": "安八附近", "ko": "안파치 부근", "it": "Nei pressi di Anpachi", "th": "ใกล้อันปาจิ" } } },
+      ],
+    },
     icon: "🏯",
     ja: { name: "岐阜城", area: "岐阜羽島 → 米原", hook: "山の上に、小さな城。", story: "岐阜羽島の駅にさしかかるあたりで、E席側の遠くに金華山（標高329m）が見えることがあります。大阪方面から来る場合は、岐阜羽島に着く1〜2分前がいちばんよく見え、このとき金華山はほぼ真横に来ます。その山頂に立つのが岐阜城。かつて斎藤道三が居城とし、のちに織田信長がこの城を落として「岐阜」と改名、「天下布武」の朱印を用い始めた地です。線路からは15kmほど離れているため、山頂の小さな天守を車窓で見つけるには晴れた日と少しの集中力が必要。写真では橋の向こう、金華山の頂に小さく見える白い点を探してください。" },
     en: { name: "Gifu Castle", area: "Gifu-Hashima → Maibara", hook: "A tiny castle on a mountain.", story: "As the train approaches Gifu-Hashima, Mt. Kinka (329 m) may be visible far away on the Seat E side. Coming from Osaka, the best moment is one to two minutes before reaching Gifu-Hashima, when the mountain sits almost directly abeam. Gifu Castle sits on its summit. This was once the mountaintop stronghold of Saito Dosan, later captured by Oda Nobunaga — who renamed the town Gifu and began using his famous 'Tenka Fubu' seal from here. The castle lies about 15 km from the Shinkansen line, so spotting the tiny keep takes a clear day and a focused eye. In the Shinkansen photo, look beyond the bridge for the tiny white dot on top of Mt. Kinka." },
@@ -7541,6 +7585,21 @@ const SPOTS = [
   },
   {
     id: "kinshozan",
+    // 9/30下り、8/16上りの映像から、白い採掘面を追いやすい範囲を採用。
+    viewingWindow: {
+      west: [
+        { lat: 35.34857, lng: 136.59114, label: { ja: "大垣付近", en: "Ogaki area",
+          translations: { "zh-Hant": "大垣附近", "fr": "Près d’Ogaki", "de": "Bei Ogaki", "es": "Cerca de Ōgaki", "zh-Hans": "大垣附近", "ko": "오가키 부근", "it": "Nei pressi di Ōgaki", "th": "ใกล้โองากิ" } } },
+        { lat: 35.35259, lng: 136.55045, label: { ja: "垂井寄り", en: "Tarui side",
+          translations: { "zh-Hant": "垂井一側", "fr": "Côté Tarui", "de": "Auf der Tarui-Seite", "es": "Por el lado de Tarui", "zh-Hans": "垂井一侧", "ko": "타루이 쪽", "it": "Lato Tarui", "th": "ฝั่งทารุอิ" } } },
+      ],
+      east: [
+        { lat: 35.36073, lng: 136.53667, label: { ja: "垂井寄り", en: "Tarui side",
+          translations: { "zh-Hant": "垂井一側", "fr": "Côté Tarui", "de": "Auf der Tarui-Seite", "es": "Por el lado de Tarui", "zh-Hans": "垂井一侧", "ko": "타루이 쪽", "it": "Lato Tarui", "th": "ฝั่งทารุอิ" } } },
+        { lat: 35.34883, lng: 136.58425, label: { ja: "大垣付近", en: "Ogaki area",
+          translations: { "zh-Hant": "大垣附近", "fr": "Près d’Ogaki", "de": "Bei Ogaki", "es": "Cerca de Ōgaki", "zh-Hans": "大垣附近", "ko": "오가키 부근", "it": "Nei pressi di Ōgaki", "th": "ใกล้โองากิ" } } },
+      ],
+    },
     icon: "⛏️",
     ja: { name: "金生山", area: "岐阜羽島 → 米原（大垣付近）", hook: "あの切り取られた山は何？", story: "岐阜羽島を過ぎて大垣へ向かうころ、E席側の遠くに、まるでナイフで斜めに切り落としたような山肌がむき出しになった山が見えます。これが金生山（きんしょうざん）。全体が石灰岩でできていて、江戸時代から採掘が続き、大正から昭和の鉄道開通で本格的な鉱山になりました。もともとは複数の峰が連なる丘陵で、最高地点は217mほど。「岐阜のピラミッド」と呼ばれた四角錐は、この山のもとの形ではなく、石灰岩を切り出した採掘の結果として現れた姿です。その頂も今は失われ、白い階段状の岩肌がむき出しの、独特の景観になっています。" },
     en: { name: "Mt. Kinsho", area: "Gifu-Hashima → Maibara, near Ogaki", hook: "What is that carved-away mountain?", story: "After Gifu-Hashima, on the way to Ogaki, a mountain that looks as if it has been sliced diagonally with a knife appears far off on the Seat E side. This is Mt. Kinsho, a hill made almost entirely of limestone, quarried since the Edo period and worked as a full industrial mine once the railways arrived in 1919 and 1928. It was originally a ridge of several summits, the highest about 217 metres. The square pyramid once nicknamed the 'Gifu Pyramid' was never the mountain's natural shape — it was cut out by quarrying. That peak has since gone too, leaving the stepped, chalk-white rock faces that make first-time viewers ask: what am I looking at?" },

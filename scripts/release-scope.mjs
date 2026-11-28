@@ -1426,9 +1426,32 @@ function siteAdsenseScope(changes, { assetVersionOnly }) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]};
 }
 
+function viewingWindowReleaseScope(changes, options) {
+  const files = new Set(changes.map(change => change.path));
+  if (!files.has('app.js') || !files.has('data.js') || !files.has('scripts/content-news.json') ||
+      !options.fileContents) return null;
+  const [before, after] = options.fileContents('app.js');
+  if (before.includes('function timelineViewingRange(') || !after.includes('function timelineViewingRange(')) return null;
+  const timeline = new Set(['app.js', 'style.css', 'data.js', 'data-runtime.js', 'spot-page-runtime.json',
+    'scripts/generate-runtime-data.mjs', 'scripts/train-result.test.mjs']);
+  if (changes.some(change => timeline.has(change.path) && change.status !== 'M')) return null;
+  const news = discoveryScope(changes.filter(change => !timeline.has(change.path)), options);
+  if (!news) return null;
+  return {
+    ...news,
+    scope: 'viewing-windows-and-news',
+    reason: 'Validate the shared train timeline, projected spot data, localized news and distributed asset versions.',
+    commands: [...news.commands, node('--check', 'app.js'), node('--check', 'data.js'),
+      node('scripts/generate-runtime-data.mjs', '--check'), node('scripts/validate-runtime-data.mjs'),
+      node(spotValidator), node('scripts/validate-train-select.mjs'),
+      node('scripts/generate-discovery.mjs', '--check'),
+      node('--test', 'scripts/train-result.test.mjs', 'scripts/timeline-recommendations.test.mjs')],
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
