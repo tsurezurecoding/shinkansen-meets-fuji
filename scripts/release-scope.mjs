@@ -1465,7 +1465,9 @@ function yatsuyamaFollowupScope(changes, options) {
 function viewingWindowColorScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
   if (!files.has('style.css') || !options.fileContents) return null;
-  const [before, after] = options.fileContents('style.css');
+  const pair = options.fileContents('style.css');
+  if (!pair) return null;
+  const [before, after] = pair;
   const standard = before
     .replace('.tl-viewing-window .tl-card { border-inline-start: 3px solid #b34526; }\n', '')
     .replace('  display: block; flex-basis: 100%; color: #a64125;\n  font-variant-numeric: tabular-nums;', '  display: block; flex-basis: 100%;\n  font-variant-numeric: tabular-nums;');
