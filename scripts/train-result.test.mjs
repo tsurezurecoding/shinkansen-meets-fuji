@@ -175,6 +175,24 @@ test('valid westbound deep link answers using the actual journey time and focuse
   } finally { f.close(); }
 });
 
+test('a Fuji window starting at boarding stays in the answer when the Seat A filter hides the card', async () => {
+  const f = await fixture({ query: '?train=Kodama-801&board=Shin-Fuji&dir=west&focus=fuji' });
+  try {
+    const doc = f.w.document;
+    const card = () => doc.querySelector('#timeline [data-spot="fuji"]');
+    const rangeTimes = () => [...f.answer().querySelectorAll('.fuji-answer-window-time time')].map(el => el.dateTime);
+    assert.ok(card());
+    assert.deepEqual(rangeTimes(), ['07:39', '07:40']);
+
+    const seatA = doc.querySelector('[data-timeline-filter="seat-a"]');
+    seatA.click();
+    assert.equal(seatA.getAttribute('aria-pressed'), 'true');
+    assert.equal(card(), null);
+    assert.deepEqual(rangeTimes(), ['07:39', '07:40']);
+    assert.match(f.answer().querySelector('.fuji-train-answer-seat').textContent, /普通車はE席・グリーン車はD席/);
+  } finally { f.close(); }
+});
+
 test('eastbound English Fuji entry gives left side', async () => {
   const f = await fixture({ path: 'en/start.html', query: '?train=Nozomi-2&board=Shin-Osaka&dir=east&focus=fuji' });
   try {
