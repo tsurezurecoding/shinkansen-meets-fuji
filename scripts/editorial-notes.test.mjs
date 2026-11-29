@@ -98,8 +98,8 @@ test('all episode articles have matching routes, menus, reciprocal metadata and 
   }
   dom.window.close();await new Promise(setImmediate);
  }
- // 42 episode articles, including Kyoto Station, Maruko Bridge and omamori, in eight translated editions.
- assert.equal(count,336);
+ // 43 episode articles, including the rivers feature, in eight translated editions.
+ assert.equal(count,344);
 });
 
 test('Fujitec and Pocari have complete ten-language articles and worldwide chapters',()=>{

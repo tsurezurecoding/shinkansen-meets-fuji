@@ -1,5 +1,17 @@
 [
   {
+    "id": "yatsuyama-bridge-added",
+    "date": "2026-11-29",
+    "kind": "spot",
+    "route": "spots/yatsuyama-bridge.html",
+    "titles": {
+      "ja": [
+        "八ツ山橋を追加"
+      ],
+      "en": "New window view: Yatsuyama Bridge"
+    }
+  },
+  {
     "id": "train-viewing-windows",
     "date": "2026-11-29",
     "kind": "function",

@@ -1959,6 +1959,30 @@
     "quality": 72,
     "sha256": "6a926d3d1d7a5c22d1b85e59a0572a6b331cf857790d4c2af0339ee1131569d2"
   },
+  "images/thumbs/gallery/20261010_yatsuyama-bridge_construction_michikusa.webp": {
+    "source": "images/20261010_yatsuyama-bridge_construction_michikusa.jpg",
+    "sourceSha256": "9c604c79365a5c5b640e0ab02524daeaea9210a3a3e679ed2669a4c3e7529abc",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "5d5fa51e02315f7ff3ce244951749343530cb20a5a33a2f2890b7fcf0769e0bf"
+  },
+  "images/thumbs/gallery/20261010_yatsuyama-bridge_new-truss_michikusa.webp": {
+    "source": "images/20261010_yatsuyama-bridge_new-truss_michikusa.jpg",
+    "sourceSha256": "ba377e9094d6589829e651e3dd5c41ed45d7ec3d610ccf3110114b70dff91c52",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "6e33a6635bb6bc209f5a10cf468221927e4ff8c97f0fbbaea8a99c3be09e6c1e"
+  },
+  "images/thumbs/gallery/20261010_yatsuyama-bridge_old-truss_michikusa.webp": {
+    "source": "images/20261010_yatsuyama-bridge_old-truss_michikusa.jpg",
+    "sourceSha256": "e88d6241c2a248b24371b9d7af5222b28e15fadad4e49a7c5186b8aefec5d1f5",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "8714e4bea63d43e87516f94e6f90760a0745946cd4c8c79d452d5a344a60f29c"
+  },
   "images/thumbs/gallery/20261013_kakegawa_castle_morning_michikusa.webp": {
     "source": "images/20261013_kakegawa_castle_morning_michikusa.jpg",
     "sourceSha256": "7ccfbc17a76cd5fde7f0c86075ce8eaebcab7daf12cd570cb8c1c92732db477f",
@@ -2294,5 +2318,13 @@
     "height": 198,
     "quality": 72,
     "sha256": "aa50a86faaf69c8cde657b31dc52503afdf3f0d1538162a24bc107ee5409ce76"
+  },
+  "images/thumbs/gallery/yatsuyama-bridge_new-and-old_michikusa.webp": {
+    "source": "images/yatsuyama-bridge_new-and-old_michikusa.jpg",
+    "sourceSha256": "fd7e2bb24a0977193c32dbf896c898d285a7b122943c805bdacddbf8cb8751c3",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "3ede93c5b01c2c1d63cc9642a7689704ac60a43b6af39a9bce9e3b4860960b0c"
   }
 }
