@@ -1969,7 +1969,7 @@ const SPOTS = [
       "en": "Toward Shin-Osaka, look slightly up from Seat E as soon as the train leaves Shinagawa. Toward Tokyo, use the same seat side just after emerging from Yatsuyama Tunnel, shortly before Shinagawa."
     },
     "minutesFromTokyo": 7.5,
-    "durationSec": null,
+    "durationSec": 3,
     "side": "E",
     "map": {
       "lat": 35.624848,
@@ -2099,7 +2099,7 @@ const SPOTS = [
       }
     ],
     "icon": "🌉",
-    "confidence": "source-backed",
+    "confidence": "verified",
     "scene": "city",
     "visibleWhenCloudy": true,
     "en": {
