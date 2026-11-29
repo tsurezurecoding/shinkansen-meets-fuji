@@ -1326,3 +1326,14 @@ test('rivers feature editions select localized routing, manifest and page checks
   assert.notEqual(chooseReleaseScope([...files.map(change), {path:'th/rivers.html',status:'D'}], packageOptions).scope, 'rivers-feature');
   assert.notEqual(chooseReleaseScope([...files.map(change), change('app.js')], {packageBefore: packageOptions.packageBefore, packageAfter: packageOptions.packageAfter}).scope, 'rivers-feature');
 });
+
+test('artwork navigation scope rejects unrelated edits in the same page', () => {
+  const footer = 'scripts/templates/site-chrome/en.shell/footer-references.html.tpl';
+  const before = '<footer><a href="en/sumie.html">Sumie</a> · <a href="en/somato.html">Journey</a></footer>';
+  const after = '<footer><a href="en/window-artworks.html">Window Artworks</a></footer>';
+  const files = [change(footer), change('en/index.html')];
+  assert.equal(chooseReleaseScope(files, {fileContents: () => [before, after]}).scope, 'artwork-navigation');
+  assert.notEqual(chooseReleaseScope(files, {
+    fileContents: file => [before, file === footer ? after : after + '<aside>Unrelated</aside>'],
+  }).scope, 'artwork-navigation');
+});

@@ -147,8 +147,7 @@
           <a class="top-nav-menu-compact" href="../de/guide.html">Fuji sehen</a>
           <a href="../de/?intro=1">Über die App</a>
           <a href="../de/mieru.html">Sichtbarkeit β</a>
-          <a href="../en/sumie.html">Sumi-e-Fenster</a>
-          <a href="../en/somato.html">Fensterreise</a>
+          <a href="../en/window-artworks.html">Fenster-Kunstwerke</a>
           <a href="../en/references.html">Quellen</a>
           <a href="../de/contact.html">Kontakt</a>
           <a href="../en/privacy.html">Datenschutz</a>
@@ -417,20 +416,12 @@
           <span>Prüfen Sie, wie gut die Chancen auf den Fuji heute stehen.</span>
         </span>
       </a>
-      <a class="content-rail-card" href="../en/sumie.html">
+      <a class="content-rail-card" href="../en/window-artworks.html">
         <img src="../images/thumbs/content-sumie.webp" alt="" loading="lazy" decoding="async">
         <span class="content-rail-card-body">
           <small>EXTRA</small>
-          <strong>Sumi-e-Fenster</strong>
-          <span>Erkunden Sie die Strecke als ruhige Tuschelandschaft.</span>
-        </span>
-      </a>
-      <a class="content-rail-card" href="../en/somato.html">
-        <img src="../images/thumbs/content-somato.webp" alt="" loading="lazy" decoding="async">
-        <span class="content-rail-card-body">
-          <small>EXTRA</small>
-          <strong>Fensterreise</strong>
-          <span>Lassen Sie echte Fensterfotos wie eine kurze Reise vorbeiziehen.</span>
+          <strong>Fenster-Kunstwerke</strong>
+          <span>Entdecke die Landschaft entlang der Strecke in Bildern und Animationen.</span>
         </span>
       </a>
       <a class="content-rail-card" href="../de/journal.html">

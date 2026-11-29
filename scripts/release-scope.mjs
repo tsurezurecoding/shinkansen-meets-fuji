@@ -1524,9 +1524,56 @@ function viewingWindowReleaseScope(changes, options) {
   };
 }
 
+function artworkNavigationScope(changes, { fileContents }) {
+  const support = new Set(['content-manifest.json', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs', 'scripts/window-artworks-page.test.mjs']);
+  const pages = /^(?:scripts\/templates\/site-source\/)?(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?(?:index|start|guide|references|besides-fuji)\.html(?:\.tpl)?$/;
+  const footer = 'scripts/templates/site-chrome/en.shell/footer-references.html.tpl';
+  const shell = 'shared-ui/en.shell.js';
+  if (!fileContents || !changes.some(change => change.path === footer)) return null;
+
+  const anchor = route => `<a\\b[^>]*\\bhref="[^"]*?${route}\\.html"[^>]*>[\\s\\S]*?<\\/a>`;
+  const oldPair = new RegExp(`${anchor('sumie')}\\s*(?:·\\s*)?${anchor('somato')}`, 'g');
+  const collection = new RegExp(anchor('window-artworks'), 'g');
+  const normalize = text => text.replace(oldPair, '<artwork-navigation>').replace(collection, '<artwork-navigation>');
+  const onlyNavigation = (before, after) => before !== after &&
+    /href="[^"]*(?:sumie|somato)\.html"/.test(before) &&
+    !/href="[^"]*(?:sumie|somato)\.html"/.test(after) && normalize(before) === normalize(after);
+  const onlySharedFooter = (before, after) => {
+    const component = /("footer-references":)("(?:[^"\\]|\\.)*")/;
+    const oldFooter = before.match(component)?.[2], newFooter = after.match(component)?.[2];
+    return oldFooter && newFooter && onlyNavigation(JSON.parse(oldFooter), JSON.parse(newFooter)) &&
+      before.replace(component, '$1FOOTER') === after.replace(component, '$1FOOTER');
+  };
+  if (!changes.every(({ path, status }) => {
+    if (status !== 'M') return false;
+    if (support.has(path)) return true;
+    if (path === 'site-runtime.json') {
+      const [before, after] = fileContents(path).map(text => JSON.parse(text));
+      before.assets[shell] = after.assets[shell];
+      return isDeepStrictEqual(before, after);
+    }
+    if (!(pages.test(path) || path === footer || path === shell)) return false;
+    const [before, after] = fileContents(path);
+    return path === shell ? onlySharedFooter(before, after) : onlyNavigation(before, after);
+  })) return null;
+
+  return {
+    scope: 'artwork-navigation', needsDependencies: true, pagesCandidate: true,
+    reason: 'Verify the shared footer, authored and generated entry links, and the artwork collection destinations.',
+    commands: [
+      node('--check', shell),
+      node('scripts/generate-site-runtime.mjs', '--check'),
+      node('--test', 'scripts/release-scope.test.mjs', 'scripts/generate-site-chrome.test.mjs', 'scripts/window-artworks-page.test.mjs'),
+      node('scripts/generate-spot-pages.mjs', '--check'),
+      node('scripts/generate-window-artworks-page.mjs', '--check'),
+      node('scripts/check-content-manifest.mjs'),
+    ],
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };

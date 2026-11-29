@@ -146,8 +146,7 @@
           <a class="top-nav-menu-compact" href="../es/guide.html">Ver el Fuji</a>
           <a href="../es/?intro=1">Acerca de la aplicación</a>
           <a href="../es/mieru.html">Visibilidad β</a>
-          <a href="../en/sumie.html">Ventana sumi-e</a>
-          <a href="../en/somato.html">Viaje desde la ventana</a>
+          <a href="../en/window-artworks.html">Obras de la ventanilla</a>
           <a href="../en/references.html">Enlaces</a>
           <a href="../es/contact.html">Contacto</a>
           <a href="../en/privacy.html">Política de privacidad</a>
@@ -416,20 +415,12 @@
           <span>Comprueba si hay posibilidades de ver el monte Fuji hoy.</span>
         </span>
       </a>
-      <a class="content-rail-card" href="../en/sumie.html">
+      <a class="content-rail-card" href="../en/window-artworks.html">
         <img src="../images/thumbs/content-sumie.webp" alt="" loading="lazy" decoding="async">
         <span class="content-rail-card-body">
           <small>EXTRA</small>
-          <strong>Ventana sumi-e</strong>
-          <span>Recorre la línea como si fuera un tranquilo paisaje a tinta.</span>
-        </span>
-      </a>
-      <a class="content-rail-card" href="../en/somato.html">
-        <img src="../images/thumbs/content-somato.webp" alt="" loading="lazy" decoding="async">
-        <span class="content-rail-card-body">
-          <small>EXTRA</small>
-          <strong>Viaje desde la ventana</strong>
-          <span>Contempla fotos reales tomadas desde la ventana como si hicieras un breve viaje.</span>
+          <strong>Obras de la ventanilla</strong>
+          <span>Explora el paisaje de la ruta en imágenes y animaciones.</span>
         </span>
       </a>
       <a class="content-rail-card" href="../es/journal.html">
