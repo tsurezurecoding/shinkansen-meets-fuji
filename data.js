@@ -1969,7 +1969,7 @@ const SPOTS = [
       "en": "Toward Shin-Osaka, look slightly up from Seat E as soon as the train leaves Shinagawa. Toward Tokyo, use the same seat side just after emerging from Yatsuyama Tunnel, shortly before Shinagawa."
     },
     "minutesFromTokyo": 7.5,
-    "durationSec": null,
+    "durationSec": 3,
     "side": "E",
     "map": {
       "lat": 35.624848,
@@ -2002,21 +2002,6 @@ const SPOTS = [
     },
     "photos": [
       {
-        "src": "images/20261010_yatsuyama-bridge_old-truss_michikusa.jpg",
-        "alt": {
-          "ja": "青空を背景に架かる1933年の緑色の京急旧鉄橋",
-          "en": "The green Keikyu railway truss that opened in 1933"
-        },
-        "note": {
-          "ja": "1933年に開通した緑色の京急旧鉄橋",
-          "en": "The old green Keikyu railway bridge"
-        },
-        "credit": {
-          "ja": "michikusa",
-          "en": "michikusa"
-        }
-      },
-      {
         "src": "images/20261010_yatsuyama-bridge_new-truss_michikusa.jpg",
         "alt": {
           "ja": "白い新トラス橋と送り出し工事の仮設トラス",
@@ -2025,6 +2010,21 @@ const SPOTS = [
         "note": {
           "ja": "白い新トラス橋と工事用の仮設トラス",
           "en": "The white truss with temporary launching steelwork"
+        },
+        "credit": {
+          "ja": "michikusa",
+          "en": "michikusa"
+        }
+      },
+      {
+        "src": "images/20261010_yatsuyama-bridge_old-truss_michikusa.jpg",
+        "alt": {
+          "ja": "青空を背景に架かる1933年の緑色の京急旧鉄橋",
+          "en": "The green Keikyu railway truss that opened in 1933"
+        },
+        "note": {
+          "ja": "1933年に開通した緑色の京急旧鉄橋",
+          "en": "The old green Keikyu railway bridge"
         },
         "credit": {
           "ja": "michikusa",
@@ -2099,7 +2099,7 @@ const SPOTS = [
       }
     ],
     "icon": "🌉",
-    "confidence": "source-backed",
+    "confidence": "verified",
     "scene": "city",
     "visibleWhenCloudy": true,
     "en": {
