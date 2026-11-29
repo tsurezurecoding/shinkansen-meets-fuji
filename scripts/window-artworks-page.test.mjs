@@ -53,3 +53,41 @@ test('native bundles retain the online-only film contract without requesting exc
     }}finally{dom.window.close();}
   }
 });
+
+test('current navigation routes artwork links through the collection', async () => {
+  const { expandSiteChrome } = await import('./shared/site-chrome.mjs');
+  const legacy = /^\/(?:en\/)?(?:sumie|somato)\.html$/;
+  const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+  function checkLinks(html, file, selector, target) {
+    const dom = new JSDOM(html, {url: new URL(file, origin)});
+    try {
+      const links = [...dom.window.document.querySelectorAll(selector)].map(a => new URL(a.href));
+      assert.ok(links.every(url => url.origin !== new URL(origin).origin || !legacy.test(url.pathname)), file);
+      assert.equal(links.filter(url => url.href === new URL(target, origin).href).length, 1, file);
+    } finally {
+      dom.window.close();
+    }
+  }
+  for (const locale of ['', 'en/', 'de/', 'es/', 'fr/', 'it/', 'ko/', 'th/', 'zh-Hans/', 'zh-Hant/']) {
+    for (const entry of ['index.html', 'start.html']) {
+      const file = locale + entry;
+      checkLinks(expandSiteChrome(read(file), file, root), file, 'footer a[href]', locale ? 'en/window-artworks.html' : 'window-artworks.html');
+    }
+  }
+  for (const locale of ['de', 'es', 'fr', 'ko', 'zh-Hans', 'zh-Hant']) {
+    const file = locale + '/guide.html';
+    const html = expandSiteChrome(read(file), file, root);
+    checkLinks(html, file, '.top-nav-menu a[href]', 'en/window-artworks.html');
+    checkLinks(html, file, '.content-rail-card[href]', 'en/window-artworks.html');
+  }
+  const footer = 'scripts/templates/site-chrome/en.shell/footer-references.html.tpl';
+  const shell = new JSDOM('', {runScripts: 'outside-only'});
+  try {
+    shell.window.eval(read('shared-ui/en.shell.js'));
+    const component = shell.window.MADO_SHARED_UI.components['footer-references'];
+    assert.equal(component.trim(), read(footer).trim());
+    checkLinks(component.replaceAll('__MADO_ROOT__', '/'), 'en/references.html', 'footer a[href]', 'en/window-artworks.html');
+  } finally {
+    shell.window.close();
+  }
+});
