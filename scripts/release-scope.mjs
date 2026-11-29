@@ -1426,6 +1426,42 @@ function siteAdsenseScope(changes, { assetVersionOnly }) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]};
 }
 
+function yatsuyamaFollowupScope(changes, options) {
+  const files = new Set(changes.map(change => change.path));
+  if (!files.has('data.js') || !files.has('spots/yatsuyama-bridge.html') ||
+      !files.has('scripts/shared/story-window.mjs')) return null;
+  const allowed = new Set([
+    'data.js', 'data-runtime.js', 'content-manifest.json',
+    'data/spot-pages/yatsuyama-bridge.ja.js', 'data/spot-pages/yatsuyama-bridge.en.js',
+    'spots/yatsuyama-bridge.html', 'en/spots/yatsuyama-bridge.html',
+    'data/story-window/en/godzilla.html',
+    'scripts/content-metadata.json', 'scripts/shared/story-window.mjs',
+    'scripts/release-scope.mjs',
+  ]);
+  if (!changes.every(({ path, status }) => status === 'M' && (allowed.has(path) ||
+      (path.endsWith('.html') && options.assetVersionOnly?.(path))))) return null;
+  return {
+    scope: 'yatsuyama-bridge-followup', needsDependencies: true, pagesCandidate: true,
+    reason: 'Validate Yatsuyama Bridge spot metadata, share image, Godzilla connection copy, runtime projection and synced asset versions.',
+    commands: [
+      node('--check', 'data.js'),
+      node('--check', 'data-runtime.js'),
+      node('--check', 'scripts/shared/story-window.mjs'),
+      node('scripts/validate-spot-schema.mjs'),
+      node('scripts/validate-spot-page-shared.mjs'),
+      node('scripts/generate-spot-pages.mjs', '--check'),
+      node('scripts/generate-runtime-data.mjs', '--check'),
+      node('scripts/validate-runtime-data.mjs'),
+      node('scripts/generate-story-window-pages.mjs', '--check'),
+      node('scripts/validate-story-window.mjs'),
+      node('scripts/validate-content.mjs'),
+      node('scripts/sync-asset-versions.mjs', '--check'),
+      node('scripts/check-content-manifest.mjs'),
+      node('--test', 'scripts/release-scope.test.mjs'),
+    ],
+  };
+}
+
 function viewingWindowColorScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
   if (!files.has('style.css') || !options.fileContents) return null;
@@ -1470,7 +1506,7 @@ function viewingWindowReleaseScope(changes, options) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
