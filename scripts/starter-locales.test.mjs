@@ -133,7 +133,7 @@ async function timelineFixture(language) {
   const context = dom.getInternalVMContext();
   const files = ['locales.js', 'data/timetable.js', 'data-runtime.js'];
   if (!['ja', 'en'].includes(language)) files.push(`${language}/utility-data.js`, 'utility-locale-runtime.js');
-  files.push('track.js', 'train-select.js', 'app.js');
+  files.push('track.js', 'train-select.js', 'data/stamp-store.js', 'app.js');
   for (const file of files) vm.runInContext(read(file), context, { filename: file });
   const run = code => vm.runInContext(code, context);
   run('bindTimelineControls(); renderInitialTimelinePreview(); updateTimelineFilterButtons()');

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "bf06929795e01759",
+  "contentVersion": "dcaeb9a6a35a1925",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -2287,8 +2287,8 @@
     {
       "path": "en/spots/yatsuyama-bridge.html",
       "url": "https://www.michikusa-travel.com/en/spots/yatsuyama-bridge.html",
-      "bytes": 12916,
-      "sha256": "7273acb2ec794fd6a4ed73079aaa9a301b69d015d64d543463e82d443d3fcbdd"
+      "bytes": 12913,
+      "sha256": "7df60d763c0aa40f4ada03ce80c3814c60dc947c8aa1a67d759f141832561785"
     },
     {
       "path": "en/start.html",
@@ -8365,8 +8365,8 @@
     {
       "path": "spots/yatsuyama-bridge.html",
       "url": "https://www.michikusa-travel.com/spots/yatsuyama-bridge.html",
-      "bytes": 13199,
-      "sha256": "a26c590e903d85354e7e74059b77fdf5a2439816f6851c1c14a8be8c25323ad8"
+      "bytes": 13236,
+      "sha256": "77614dc95fdd2bebe5b07172c9f701022ebb78ad357d74b559cf4b8903262f29"
     },
     {
       "path": "start.html",

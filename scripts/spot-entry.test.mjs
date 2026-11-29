@@ -23,7 +23,7 @@ async function fixture({ lang = 'ja', hash = '' } = {}) {
   const context = dom.getInternalVMContext();
   const runtime = ['locales.js', 'data/timetable.js', 'data-runtime.js'];
   if (!['ja', 'en'].includes(lang)) runtime.push(`${lang}/utility-data.js`, 'utility-locale-runtime.js');
-  runtime.push('track.js', 'train-select.js', 'app.js');
+  runtime.push('track.js', 'train-select.js', 'data/stamp-store.js', 'app.js');
   for (const file of runtime) vm.runInContext(read(file), context, { filename: file });
   const run = expression => vm.runInContext(expression, context);
   run('renderGallery()');
