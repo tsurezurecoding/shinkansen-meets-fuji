@@ -1721,7 +1721,7 @@ function renderTimeline() {
       if (range) ranges.set(spot.id, range);
     }
   }
-  renderFujiTrainAnswer(ranges.get("fuji"));
+  renderFujiTrainAnswer();
   const base = t(direction === "west" ? "tlTitleWest" : "tlTitleEast");
   const tag = journey.mode === "train"
     ? timelineTrainTagHTML(journey.train)
@@ -1774,7 +1774,7 @@ function renderTimeline() {
   bindSpotEvents($("#timeline"));
 }
 
-function renderFujiTrainAnswer(range) {
+function renderFujiTrainAnswer() {
   if (!isTrainSearchPage()) return;
   const answer = $("#fujiTrainAnswer");
   if (!answer) return;
@@ -1793,6 +1793,7 @@ function renderFujiTrainAnswer(range) {
     document.title = `${trainName} | ${BASE_PAGE_TITLE}`;
     return;
   }
+  const range = timelineViewingRange(findSpotById("fuji"), journey);
   const fuji = journey.spots.find((item) => item.sp.id === "fuji" && Number.isFinite(item.clock));
   const time = fuji ? minToClock(fuji.clock) : null;
   const windowTime = range ? timelineRangeText(minToClock(range.start), minToClock(range.end)) : time;

@@ -218,7 +218,8 @@ test('timetable changes check schedule consumers and reject unrelated edits', ()
 });
 
 test('ride runtime plans verify only their consumers and reject unrelated app, page and package edits', () => {
-  const app = 'function nowMin() { return 10; }\nfunction otherFeature() { return 7; }\n';
+  const app = 'function nowMin() { return 10; }\nfunction renderTimeline() { renderFujiTrainAnswer(range); }\n' +
+    'function renderFujiTrainAnswer(range) { showAnswer(range); }\nfunction otherFeature() { return 7; }\n';
   const page = '<p>A</p>\n  <script src="app.js?v=abcdef01"></script>\n';
   const wired = page.replace('  <script', '  <script src="data/stamp-store.js?v=abcdef02"></script>\n  <script')
     .replace('app.js?v=abcdef01', 'app.js?v=abcdef02');
@@ -228,7 +229,9 @@ test('ride runtime plans verify only their consumers and reject unrelated app, p
   const files = ['app.js', 'train-picker.js', '727-collection.js', 'scripts/validate-spot-page-shared.mjs',
     'scripts/generate-spot-pages.test.mjs', 'scripts/release-scope.test.mjs', 'package.json', 'en/start.html'].map(change);
   files.push({ path: 'data/stamp-store.js', status: 'A' }, { path: 'scripts/stamp-store.test.mjs', status: 'A' });
-  const appEdit = app.replace('return 10;', 'return 11;');
+  const appEdit = app.replace('return 10;', 'return 11;')
+    .replaceAll('renderFujiTrainAnswer(range)', 'renderFujiTrainAnswer()')
+    .replace('showAnswer(range)', 'showAnswer(timelineViewingRange(fuji, journey))');
   const plan = (currentApp = appEdit, currentPage = wired, extra = [], pkg = packageAfter) =>
     chooseReleaseScope([...files, ...extra], { packageBefore: JSON.stringify(packageBefore), packageAfter: JSON.stringify(pkg),
       fileContents: file => file === 'app.js' ? [app, currentApp] : [page, currentPage] });

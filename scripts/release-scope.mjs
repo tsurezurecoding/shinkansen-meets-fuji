@@ -905,7 +905,7 @@ function onlyRuntimeReferencesChanged(before, after) {
 
 function onlyRideAppChanged(before, after) {
   // app.js also owns unrelated home, gallery and analytics behavior. Scope only its ride and stamp functions.
-  const body = /^function (?:loadStamps|fmtClock|nowMin|timelinePoint|computeJourney|collectionTimelineSpots|updateLive|toggleStamp|refreshStampDisplay|bindJournalControls)\([^\n]*?\) \{(?:[^\n]*\}$|[\s\S]*?^\})\n?/gm;
+  const body = /^function (?:loadStamps|fmtClock|nowMin|timelinePoint|computeJourney|collectionTimelineSpots|renderTimeline|renderFujiTrainAnswer|updateLive|toggleStamp|refreshStampDisplay|bindJournalControls)\([^\n]*?\) \{(?:[^\n]*\}$|[\s\S]*?^\})\n?/gm;
   const normalize = code => code.replace(body, '')
     .replace(/^let stamps = (?:loadStamps\(\)|window\.MadoStamps\.read\(\));\n/m, '')
     .replace(/^window\.MadoStamps\.onChange\(\(updated\) => \{\n  stamps = updated;\n  refreshStampDisplay\(\);\n\}\);\n/m, '');
