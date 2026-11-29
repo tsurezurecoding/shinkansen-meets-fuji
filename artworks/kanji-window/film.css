@@ -1,0 +1,7 @@
+.kanji-film { max-width: 1040px; }
+.kanji-film > p:first-child { margin: 0 0 24px; }
+.kanji-film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101c2c; border-radius: 12px; }
+.kanji-film details { max-width: 680px; margin: 24px auto 0; line-height: 1.8; }
+.kanji-film summary { cursor: pointer; font-weight: 700; }
+body > .skip-link { position: fixed; top: 8px; left: 8px; z-index: 1000; padding: 10px 16px; background: var(--surface, #fff); transform: translateY(-160%); }
+body > .skip-link:focus { transform: none; }

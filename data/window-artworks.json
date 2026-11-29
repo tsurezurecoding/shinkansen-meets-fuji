@@ -16,6 +16,22 @@
       }
     },
     {
+      "id": "kanji-window",
+      "status": "published",
+      "languages": [
+        "ja"
+      ],
+      "webOnly": true,
+      "route": "artworks/kanji-window/index.html",
+      "image": "artworks/kanji-window/poster.jpg",
+      "ja": {
+        "title": "文字の車窓",
+        "medium": "33秒の短編映像",
+        "description": "流れる漢字が、富士山や茶畑の車窓へ。文字と実写でたどる東海道新幹線の旅。",
+        "open": "映像を見る"
+      }
+    },
+    {
       "id": "window-film",
       "status": "published",
       "route": "artworks/window-film/index.html",

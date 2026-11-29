@@ -42,6 +42,7 @@ const contentFiles = [
   "memory-express.html",
   ...await walkFiles("artworks", p => /\.(?:html|js|css|txt|png)$/.test(p)),
   ...await walkFiles("artworks/727-hunt/media", p => /\.(?:jpg|mp4)$/.test(p)),
+  "artworks/kanji-window/poster.jpg", "artworks/kanji-window/kanji-window.mp4",
   ...await walkFiles("en/artworks", p => /\.html$/.test(p)),
   "images/fuji-guide-hero.webp",
   "journey-light-model.js", "journey-light-events.js", "journey-light-events.css",

@@ -850,6 +850,21 @@ function selectExistingScope(changes, options = {}) {
       node('scripts/generate-castle-locales.mjs', '--route', 'spots/fuji-paper-mills.html', '--check'),
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
   };
+  const kanjiWindowFiles = new Set([
+    'artworks/kanji-window/index.html', 'artworks/kanji-window/film.css',
+    'artworks/kanji-window/kanji-window.mp4', 'artworks/kanji-window/poster.jpg',
+    'data/window-artworks.json', 'window-artworks.html', 'sitemap.xml', 'content-manifest.json',
+    'scripts/generate-content-manifest.mjs', 'scripts/generate-spot-pages.mjs',
+    'scripts/window-artworks-page.test.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
+  ]);
+  if (files.some(file => file.startsWith('artworks/kanji-window/'))
+    && changes.every(({path, status}) => status !== 'D' && kanjiWindowFiles.has(path))) return {
+    scope: 'kanji-window', needsDependencies: true, pagesCandidate: true,
+    reason: 'Japanese artwork page and collection entry, local film assets, and sitemap and manifest registration',
+    commands: [...syntax, node('--test', 'scripts/release-scope.test.mjs', 'scripts/window-artworks-page.test.mjs'),
+      node('scripts/generate-window-artworks-page.mjs', '--check'),
+      node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
   const gameFiles = new Set(['scripts/validate-727-game.mjs', 'scripts/generate-content-manifest.mjs',
     'scripts/generate-window-artworks-page.mjs', 'scripts/window-artworks-page.test.mjs',
     'data/window-artworks.json', 'window-artworks.html', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
