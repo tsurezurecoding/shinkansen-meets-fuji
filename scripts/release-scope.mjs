@@ -1426,6 +1426,25 @@ function siteAdsenseScope(changes, { assetVersionOnly }) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]};
 }
 
+function viewingWindowColorScope(changes, options) {
+  const files = new Set(changes.map(change => change.path));
+  if (!files.has('style.css') || !options.fileContents) return null;
+  const [before, after] = options.fileContents('style.css');
+  const standard = before
+    .replace('.tl-viewing-window .tl-card { border-inline-start: 3px solid #b34526; }\n', '')
+    .replace('  display: block; flex-basis: 100%; color: #a64125;\n  font-variant-numeric: tabular-nums;', '  display: block; flex-basis: 100%;\n  font-variant-numeric: tabular-nums;');
+  if (before === after || standard !== after) return null;
+  const generated = new Set(['style.css', 'content-manifest.json', 'site-runtime.json', 'spot-page-runtime.json',
+    'scripts/release-scope.mjs']);
+  if (!changes.every(({ path, status }) => status === 'M' && (generated.has(path) ||
+    path.endsWith('.html') && options.assetVersionOnly?.(path)))) return null;
+  return {
+    scope: 'viewing-window-card-colors', needsDependencies: true, pagesCandidate: true,
+    reason: 'Only viewing-window colors and generated stylesheet references changed.',
+    commands: [node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
+}
+
 function viewingWindowReleaseScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
   if (!files.has('app.js') || !files.has('data.js') || !files.has('scripts/content-news.json') ||
@@ -1451,7 +1470,7 @@ function viewingWindowReleaseScope(changes, options) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
