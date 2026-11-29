@@ -12,6 +12,24 @@ import { chooseReleaseScope, onlyArtworkSitemapChanged, onlyCatalogManifestVersi
 
 const change = path => ({ path, status: 'M' });
 
+test('Yatsuyama metadata update is restricted to the Japanese description and spot page', () => {
+  const files = ['data.js', 'spots/yatsuyama-bridge.html', 'content-manifest.json',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);
+  const source = 'const SPOTS = [{ id: "yatsuyama-bridge", metaDescription: { ja: "品川の京急鉄橋", en: "Keikyu bridges at Shinagawa" } }];';
+  const updated = source.replace('品川の京急鉄橋', '新八ツ山橋と品川の京急鉄橋');
+  const choose = (changes, next = updated) => chooseReleaseScope(changes, {
+    fileContents: file => file === 'data.js' ? [source, next] : undefined,
+    assetVersionOnly: () => true,
+  });
+  const plan = choose(files);
+  assert.equal(plan.scope, 'yatsuyama-bridge-followup');
+  assert.ok(needsPagesCandidate(plan));
+  assert.ok(plan.commands.some(command => command.includes('scripts/generate-spot-pages.mjs') && command.includes('--check')));
+  assert.equal(choose([...files, change('en/spots/yatsuyama-bridge.html')]).scope, 'unmapped');
+  assert.equal(choose(files, updated.replace('Keikyu bridges at Shinagawa', 'Yatsuyama Bridge')).scope, 'unmapped');
+  assert.equal(choose(files, updated.replace('yatsuyama-bridge', 'another-spot')).scope, 'unmapped');
+});
+
 test('shared site AdSense scope accepts only runtime dependencies and version-only HTML changes', () => {
   const files = [
     { path: 'site-adsense.js', status: 'A' },
