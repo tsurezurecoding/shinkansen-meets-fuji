@@ -126,8 +126,6 @@ assertIncludes(read("app.js"), 'spot?.is727Collection) return "727-collection.ht
 
 assertIncludes(shared, "727看板コレクション", "detail card title missing");
 assertIncludes(script, 'point.siteStatus === "removed"', "removed collection points must be excluded from the count");
-assertIncludes(shared, '"東京〜新大阪の沿線、全" + count + "地点を集める"', "rail card copy must build its count from the shared data");
-assertIncludes(shared, '設置場所の全" + escapeHTML(count) + "地点を見る', "detail card copy must build its count from the shared data");
 assert.equal(sharedData.collection727Count, collection.length, "generated shared data must carry the live collection count");
 assert.ok(!shared.includes("代表地点から始めて、沿線の27地点"), "old verbose detail card must be removed");
 for (const relative of ['spots/727-board.html', 'spots/putiputi-sign.html']) {
@@ -136,6 +134,9 @@ for (const relative of ['spots/727-board.html', 'spots/putiputi-sign.html']) {
   const rendered = renderSiteRuntimeForValidation({ appDir, html, relative });
   try {
     assert.equal(rendered.dom.window.MADO_SPOT_PAGE_RENDERED, true, `${relative}: shared CTA renderer must complete`);
+    const collectionLink = rendered.document.querySelector(".spot-page-727-collection-link");
+    assert.equal(collectionLink?.getAttribute("href"), "../727-collection.html", `${relative}: detail card must link to the collection`);
+    assertIncludes(collectionLink.textContent, `設置場所の全${collection.length}地点を見る`, `${relative}: detail card must show the live collection count`);
     for (const cta of ['spot_next_train', 'spot_next_live']) assert.ok(rendered.document.querySelector(`.spot-compact-guide [data-cta-id="${cta}"]`), `${relative}: rendered shared CTA is missing: ${cta}`);
   } finally { rendered.dom.window.close(); }
 }
