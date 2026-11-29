@@ -2113,7 +2113,7 @@ const SPOTS = [
       "en": "Yatsuyama Bridge from the Shinkansen | Shinagawa and Godzilla"
     },
     "metaDescription": {
-      "ja": "品川発車直後のE席側に重なる京急の新旧鉄橋。初代『ゴジラ』ゆかりの八ツ山橋、三つの橋の違い、トラス橋の送り出し工事を車窓写真と地図で紹介。",
+      "ja": "品川発車直後、E席側に重なる京急の新旧鉄橋。初代『ゴジラ』ゆかりの八ツ山橋、国道15号の新八ツ山橋、京急の鉄橋の違いと、送り出し工事を写真と地図で紹介します。",
       "en": "See the old green and new white Keikyu bridges from Seat E just after Shinagawa. Find the original Godzilla landmark, a map and the story behind the new truss."
     }
   },

@@ -1426,23 +1426,41 @@ function siteAdsenseScope(changes, { assetVersionOnly }) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]};
 }
 
+function onlyYatsuyamaJapaneseDescriptionChanged(before, after) {
+  const description = source => vm.runInNewContext(
+    `${source}\n;SPOTS.find(spot => spot.id === 'yatsuyama-bridge')?.metaDescription?.ja`, {}, { timeout: 5000 });
+  try {
+    const previous = description(before), next = description(after);
+    return typeof previous === 'string' && typeof next === 'string' && previous !== next &&
+      before.replace(JSON.stringify(previous), () => JSON.stringify(next)) === after;
+  } catch { return false; }
+}
+
 function yatsuyamaFollowupScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
-  if (!files.has('data.js') || !files.has('spots/yatsuyama-bridge.html') ||
-      !files.has('scripts/shared/story-window.mjs')) return null;
+  if (!files.has('data.js') || !files.has('spots/yatsuyama-bridge.html')) return null;
+  const storyChanged = files.has('scripts/shared/story-window.mjs');
+  if (!storyChanged) {
+    const source = options.fileContents?.('data.js');
+    if (!source || !onlyYatsuyamaJapaneseDescriptionChanged(...source)) return null;
+  }
   const allowed = new Set([
-    'data.js', 'data-runtime.js', 'content-manifest.json',
-    'data/spot-pages/yatsuyama-bridge.ja.js', 'data/spot-pages/yatsuyama-bridge.en.js',
-    'spots/yatsuyama-bridge.html', 'en/spots/yatsuyama-bridge.html',
-    'data/story-window/en/godzilla.html',
-    'scripts/content-metadata.json', 'scripts/shared/story-window.mjs',
-    'scripts/release-scope.mjs',
+    'data.js', 'content-manifest.json', 'spots/yatsuyama-bridge.html',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
   ]);
-  if (!changes.every(({ path, status }) => status === 'M' && (allowed.has(path) ||
-      (path.endsWith('.html') && options.assetVersionOnly?.(path))))) return null;
+  if (storyChanged) for (const file of [
+    'data-runtime.js',
+    'data/spot-pages/yatsuyama-bridge.ja.js', 'data/spot-pages/yatsuyama-bridge.en.js',
+    'en/spots/yatsuyama-bridge.html', 'data/story-window/en/godzilla.html',
+    'scripts/content-metadata.json', 'scripts/shared/story-window.mjs',
+  ]) allowed.add(file);
+  if (!changes.every(({ path, status }) => status === 'M' &&
+      (allowed.has(path) || (storyChanged && path.endsWith('.html') && options.assetVersionOnly?.(path))))) return null;
   return {
     scope: 'yatsuyama-bridge-followup', needsDependencies: true, pagesCandidate: true,
-    reason: 'Validate Yatsuyama Bridge spot metadata, share image, Godzilla connection copy, runtime projection and synced asset versions.',
+    reason: storyChanged
+      ? 'Validate Yatsuyama Bridge spot metadata, share image, Godzilla connection copy, runtime projection and synced asset versions.'
+      : 'Validate the Japanese Yatsuyama Bridge search description and the generated spot pages.',
     commands: [
       node('--check', 'data.js'),
       node('--check', 'data-runtime.js'),

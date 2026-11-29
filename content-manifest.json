@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0913b9f65f4ef498",
+  "contentVersion": "b0ad2fa8449ab277",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1423,8 +1423,8 @@
     {
       "path": "data.js",
       "url": "https://www.michikusa-travel.com/data.js",
-      "bytes": 861831,
-      "sha256": "8de3c6ecc782dbe106955a8f457f895aeb6c19e2d4f36dfa60fe3f8f2b064f82"
+      "bytes": 861857,
+      "sha256": "f3ad27dc8ebf3af5a64c7f82be101067143239c8d6551540ae618fcf8fa314fb"
     },
     {
       "path": "data/beer-photo-sources.json",
@@ -8365,8 +8365,8 @@
     {
       "path": "spots/yatsuyama-bridge.html",
       "url": "https://www.michikusa-travel.com/spots/yatsuyama-bridge.html",
-      "bytes": 13395,
-      "sha256": "b2d65e7958247240f7ce1b5fab34b2456e4b6adc902644e72b592f9e67566b78"
+      "bytes": 13551,
+      "sha256": "890d27f97dcdb740172b6d8c93e430c3a1257e1a256bc27e8425fce37fd91ec2"
     },
     {
       "path": "start.html",
