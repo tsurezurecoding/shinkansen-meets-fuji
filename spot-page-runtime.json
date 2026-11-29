@@ -2,7 +2,7 @@
   "schema": "mado-spot-page-runtime",
   "version": 1,
   "assets": {
-    "style.css": "6ac35d40cca008723edcb629308875e199a383759051090597fce334182fc2f4",
+    "style.css": "790b732f71705a8218fd0082ec2b2db4a4fa3fba523fd0a6415f9a6fa8cbf202",
     "spot-media-gallery.css": "f4338e6b75013a10e1c32b3cf15a8daa690e622e307086c8fd538c80099bd192",
     "spot-page-shared-data.js": "5a29165c37e6ed5cbb0332abf0dc857c278b7384c738f7f2c2f6bd947416ef9e",
     "spot-page-shared.js": "e9e78a47f0a9f388b521596377d5c29a6857168837d675d3d4f38a664a99cbef",
