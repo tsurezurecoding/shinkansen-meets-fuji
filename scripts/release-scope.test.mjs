@@ -1340,3 +1340,18 @@ test('artwork navigation scope rejects unrelated edits in the same page', () => 
     fileContents: file => [before, file === footer ? after : after + '<aside>Unrelated</aside>'],
   }).scope, 'artwork-navigation');
 });
+
+test('Kanji Window selects its artwork and distribution checks only', () => {
+  const changes = [
+    ...['index.html', 'film.css', 'kanji-window.mp4', 'poster.jpg']
+      .map(file => ({path: 'artworks/kanji-window/' + file, status: 'A'})),
+    ...['window-artworks.html', 'data/window-artworks.json', 'sitemap.xml', 'content-manifest.json',
+      'scripts/generate-content-manifest.mjs', 'scripts/generate-spot-pages.mjs'].map(change),
+  ];
+  const plan = chooseReleaseScope(changes);
+  assert.equal(plan.scope, 'kanji-window');
+  assert.ok(plan.pagesCandidate);
+  assert.ok(plan.commands.some(command => command.includes('scripts/window-artworks-page.test.mjs')));
+  assert.equal(chooseReleaseScope([...changes, change('en/window-artworks.html')]).scope, 'unmapped');
+  assert.equal(chooseReleaseScope([...changes, change('data.js')]).scope, 'unmapped');
+});

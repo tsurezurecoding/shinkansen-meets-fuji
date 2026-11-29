@@ -1937,6 +1937,7 @@ function sitemapXML() {
     { loc: `${siteRoot}/mieru.html`, priority: "0.8", changefreq: "daily", lastmod: "2026-10-12" },
     { loc: `${siteRoot}/en/mieru.html`, priority: "0.8", changefreq: "daily", lastmod: "2026-10-12" },
     { loc: `${siteRoot}/artworks/window-trip/index.html`, priority: "0.5", changefreq: "monthly", lastmod: "2026-10-12" },
+    { loc: `${siteRoot}/artworks/kanji-window/index.html`, priority: "0.5", changefreq: "monthly", lastmod: "2026-11-29" },
     { loc: `${siteRoot}/artworks/window-film/index.html`, priority: "0.5", changefreq: "monthly", lastmod: "2026-10-12" },
     { loc: `${siteRoot}/en/artworks/window-film/index.html`, priority: "0.5", changefreq: "monthly", lastmod: "2026-10-12" },
     { loc: `${siteRoot}/window-artworks.html`, priority: "0.5", changefreq: "monthly", lastmod: "2026-10-04" },

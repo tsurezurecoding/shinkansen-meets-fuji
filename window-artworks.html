@@ -112,6 +112,20 @@
  open.firstChild.textContent="遊んでみる →";
 })();
 </script>
+<article class="artwork-card" data-artwork="kanji-window"><a hidden href="https://www.michikusa-travel.com/artworks/kanji-window/index.html" tabindex="-1" aria-hidden="true"><img data-film-image="artworks/kanji-window/poster.jpg" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">33秒の短編映像</p><h2>文字の車窓</h2><p>流れる漢字が、富士山や茶畑の車窓へ。文字と実写でたどる東海道新幹線の旅。</p><a class="artwork-open" href="https://www.michikusa-travel.com/artworks/kanji-window/index.html">オンラインで鑑賞（通信が必要です）<span class="sr-only"> — 文字の車窓</span></a></div></article><script>
+(function () {
+ var card=document.currentScript.previousElementSibling;
+ var native=!!(window.Capacitor && ((typeof window.Capacitor.isNativePlatform==='function' && window.Capacitor.isNativePlatform()) || (typeof window.Capacitor.getPlatform==='function' && window.Capacitor.getPlatform()!=='web')));
+ // A local browser preview also uses file: or localhost; only native bundle
+ // signals justify suppressing an image that is absent from the Android bundle.
+ var bundled=native || location.protocol==='capacitor:' || (location.protocol==='file:' && /^\/android_asset(?:\/|$)/.test(location.pathname));
+ if(bundled) { card.querySelector('a[hidden]').remove(); return; }
+ var image=card.querySelector('img'); image.src=image.dataset.filmImage;
+ var cover=image.parentElement; cover.hidden=false; cover.setAttribute('href',"artworks/kanji-window/index.html");
+ var open=card.querySelector('.artwork-open'); open.setAttribute('href',"artworks/kanji-window/index.html");
+ open.firstChild.textContent="映像を見る →";
+})();
+</script>
 <article class="artwork-card" data-artwork="window-film"><a hidden href="https://www.michikusa-travel.com/artworks/window-film/index.html" tabindex="-1" aria-hidden="true"><img data-film-image="images/og-window-film.jpg" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">80秒の紹介映像</p><h2>車窓の映画『147分』</h2><p>車窓は、一時停止も巻き戻しもできない147分の映画。だから、ネタバレしよう。入場券から全59景のエンドロールまで、新幹線の窓を映画の文法で紹介します。</p><a class="artwork-open" href="https://www.michikusa-travel.com/artworks/window-film/index.html">オンラインで鑑賞（通信が必要です）<span class="sr-only"> — 車窓の映画『147分』</span></a></div></article><script>
 (function () {
  var card=document.currentScript.previousElementSibling;

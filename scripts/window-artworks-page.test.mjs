@@ -91,3 +91,44 @@ test('current navigation routes artwork links through the collection', async () 
     shell.window.close();
   }
 });
+
+test('Kanji Window is an on-demand Japanese artwork with local media and a sitemap entry', async () => {
+  const work = catalog.works.find(entry => entry.id === 'kanji-window');
+  assert.deepEqual(work.languages, ['ja']);
+  assert.equal(work.webOnly, true);
+  const japanese = page('ja', new URL('window-artworks.html', origin).href);
+  try {
+    const cards = [...japanese.window.document.querySelectorAll('[data-artwork]')];
+    assert.deepEqual(cards.slice(0, 2).map(card => card.dataset.artwork), ['727-hunt', 'kanji-window']);
+  } finally {
+    japanese.window.close();
+  }
+  const english = page('en', new URL('en/window-artworks.html', origin).href);
+  try {
+    assert.equal(english.window.document.querySelector('[data-artwork="kanji-window"]'), null);
+  } finally {
+    english.window.close();
+  }
+  const file = path.join(root, work.route);
+  const dom = new JSDOM(fs.readFileSync(file, 'utf8'), {url: pathToFileURL(file).href});
+  try {
+    const {document} = dom.window;
+    const video = document.querySelector('video');
+    assert.equal(document.documentElement.lang, 'ja');
+    assert.ok(video.controls && video.hasAttribute('playsinline'));
+    assert.equal(video.autoplay, false);
+    assert.equal(video.preload, 'none');
+    assert.ok(fs.existsSync(fileURLToPath(video.poster)));
+    const source = video.querySelector('source');
+    assert.equal(source.type, 'video/mp4');
+    assert.ok(fs.statSync(fileURLToPath(source.src)).size > 0);
+    assert.equal(document.querySelector('main a').href, pathToFileURL(path.join(root, 'window-artworks.html')).href);
+  } finally {
+    dom.window.close();
+  }
+  const {sitemapXML} = await import('./generate-spot-pages.mjs');
+  const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+  assert.equal(sitemap, sitemapXML());
+  assert.ok(sitemap.includes('<loc>' + origin + work.route + '</loc>'));
+  assert.ok(!sitemap.includes('<loc>' + origin + 'en/' + work.route + '</loc>'));
+});
