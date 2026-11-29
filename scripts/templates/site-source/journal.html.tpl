@@ -253,6 +253,6 @@
   <script src="data/stamp-store.js?v=source"></script>
   <script src="app.js?v=6415fc4a"></script>
 <script id="mado-shared-ui-config" type="application/json">{"assets":["shared-ui/ja.shell.js"],"root":"","lang":"ja","route":"journal.html","mounts":[{"host":"chrome-0","component":"header-start","kind":"header","currentAnchors":[{"index":4,"value":"page"}],"menu":"header-start-menu-2","menuRoute":"journal.html"},{"host":"chrome-1","component":"content-zukan","kind":"content"}]}</script>
-<script src="site-runtime-loader.js?v=292f7587" defer></script>
+<script src="site-runtime-loader.js?v=8d8768f3" defer></script>
 </body>
 </html>

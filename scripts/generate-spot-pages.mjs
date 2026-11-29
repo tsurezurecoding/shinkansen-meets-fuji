@@ -560,6 +560,13 @@ const kyotoTowerRailNames = {
 for (const [lang, name] of Object.entries(kyotoTowerRailNames)) {
   if (GUIDE_RAIL_LOCALIZATION[lang]) GUIDE_RAIL_LOCALIZATION[lang].spots['kyoto-tower'] = name;
 }
+for (const [lang, name] of Object.entries({
+  "zh-Hant": "八山橋", "zh-Hans": "八山桥", ko: "야쓰야마 다리",
+  fr: "Pont Yatsuyama", de: "Yatsuyama-Brücke", es: "Puente Yatsuyama",
+  it: "Ponte Yatsuyama", th: "สะพานยัตสึยามะ",
+})) {
+  if (GUIDE_RAIL_LOCALIZATION[lang]) GUIDE_RAIL_LOCALIZATION[lang].spots["yatsuyama-bridge"] = name;
+}
 
 
 const GUIDE_MOBILE_SPOTS = [

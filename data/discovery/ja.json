@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "yatsuyama-bridge-added",
+      "date": "2026-11-29",
+      "kind": "spot",
+      "title": "八ツ山橋を追加",
+      "path": "/spots/yatsuyama-bridge.html"
+    },
+    {
       "id": "train-viewing-windows",
       "date": "2026-11-29",
       "kind": "function",
@@ -188,6 +195,7 @@
     }
   ],
   "newsBaseline": [
+    "yatsuyama-bridge-added",
     "train-viewing-windows",
     "eki-stamp-guide",
     "nagoya-platform-kishimen",

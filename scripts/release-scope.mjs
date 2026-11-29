@@ -265,7 +265,7 @@ function onlyRiversPackageChange(beforeValue, afterValue) {
     const expected = structuredClone(before);
     expected.scripts['build:pages'] = expected.scripts['build:pages'].replace(
       'node scripts/generate-spot-pages.mjs --defer-manifest',
-      'node scripts/generate-rivers-page.mjs && node scripts/generate-spot-pages.mjs --defer-manifest'
+      'node scripts/generate-spot-pages.mjs --defer-manifest && node scripts/generate-rivers-page.mjs'
     );
     expected.scripts['preflight:spots'] += ' && node scripts/generate-rivers-page.mjs --check';
     return isDeepStrictEqual(expected, after);

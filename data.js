@@ -1877,6 +1877,247 @@ const SPOTS = [
     viewpoint: { lat: 35.600575, lng: 139.734265 },
   },
   {
+    "id": "yatsuyama-bridge",
+    "category": "curious",
+    "ja": {
+      "name": "八ツ山橋",
+      "area": "品川 → 新横浜",
+      "hook": "白い新橋と緑の旧鉄橋。",
+      "story": "品川発車直後、E席側の頭上に京急の新旧鉄橋。初代ゴジラが現れた八ツ山橋のすぐそばです。"
+    },
+    "pageHeading": {
+      "ja": "品川を出てすぐ、ゴジラゆかりの八ツ山橋",
+      "en": "Yatsuyama Bridge, just beyond Shinagawa"
+    },
+    "pageHeadingChunks": {
+      "ja": [
+        "品川を出てすぐ、",
+        "ゴジラゆかりの八ツ山橋"
+      ],
+      "en": [
+        "Yatsuyama Bridge,",
+        "just beyond Shinagawa"
+      ]
+    },
+    "sectionHeading": {
+      "ja": "初代ゴジラが東京に現れた場所",
+      "en": "Where the original Godzilla came ashore"
+    },
+    "pageStory": {
+      "ja": "初代『ゴジラ』（1954）で、東京湾から現れたゴジラが東京の陸に初めて姿を見せたのが、品川の八ツ山橋東詰付近です。この一帯は、ゴジラが列車を襲う場面へとつながります。いまも道路橋の上から、品川駅へ続く何本もの線路を見下ろせます。\n\n『シン・ゴジラ』（2016）でも、八ツ山橋の向こうにゴジラが姿を現します。品川を出た新幹線は映画ゆかりの橋のそばを通り、その数分後には、同作で戦いの舞台となった多摩川の丸子橋が見えてきます。",
+      "en": "In Godzilla (1954), the monster emerges from Tokyo Bay and first appears on Japan’s mainland near the east end of the Yatsuyama road bridge. The scene leads into the attack on a train. From the road bridge today, you can look down over the tracks approaching Shinagawa Station.\n\nGodzilla appears beyond the bridge again in Shin Godzilla (2016). A few minutes after the Shinkansen passes Yatsuyama, look for Maruko Bridge on the Tama River, another setting in the film."
+    },
+    "pageStoryAnchor": "godzilla",
+    "explainer": {
+      "heading": {
+        "ja": "頭上に重なる、新旧二つの鉄橋",
+        "en": "Two generations of railway bridges overhead"
+      },
+      "ja": [
+        "下り新幹線が品川駅を出て最初に入る八ツ山トンネル。その直前に、E席側の頭上を白いトラス橋が斜めに横切ります。この白い橋は、京急本線の新しい八ツ山跨線々路橋（八ツ山橋りょう）です。",
+        "白い新トラスのすぐ奥に並ぶ緑色の鉄橋は1933年に開通し、現在の京急線が通る橋です。線路が新しい橋へ切り替わるまで、新旧二世代の鉄橋が重なる姿を見られます。"
+      ],
+      "en": [
+        "Just before the train enters Yatsuyama Tunnel after leaving Shinagawa toward Shin-Osaka, a white truss crosses overhead at an angle on the Seat E side. It is the new Keikyu railway bridge at Yatsuyama.",
+        "The green railway bridge beyond it opened in 1933 and still carries Keikyu trains. Until the tracks switch to the new bridge, both generations of trusses are visible together."
+      ]
+    },
+    "pageChapters": [
+      {
+        "id": "bridges",
+        "kind": "background",
+        "heading": {
+          "ja": "名前の似た｜三つの橋",
+          "en": "Three bridges with similar names"
+        },
+        "paragraphs": {
+          "ja": [
+            "八ツ山橋は、1872年の鉄道開業時に、東海道と線路を立体交差させるために架けられた道路橋です。日本で最初期の跨線橋の一つで、現在の萌黄色の橋は1985年に架け替えられた4代目。JR品川駅から徒歩約9分、京急の北品川駅から約4分です。",
+            "新八ツ山橋も道路橋で、八ツ山橋のすぐ南側に並びます。第一京浜（国道15号）が通り、箱根駅伝の選手もここを走ります。",
+            "写真の主役は、京急本線の八ツ山跨線々路橋です。京急の線路がJR在来線や東海道新幹線を斜めにまたぎます。品川駅周辺の連続立体交差事業で、緑色の旧橋のそばに白い新しい橋が架けられました。"
+          ],
+          "en": [
+            "The Yatsuyama road bridge carried the old Tokaido across the railway when it opened in 1872, making it one of Japan’s earliest railway overpasses. The pale green bridge today is the fourth, built in 1985. It is about nine minutes on foot from JR Shinagawa Station and four minutes from Keikyu Kita-shinagawa Station.",
+            "Shin-Yatsuyama Bridge is a road bridge just to its south. It carries National Route 15, the Daiichi Keihin road, and is on the Hakone Ekiden relay route.",
+            "The photos show the Keikyu railway bridge, which crosses the JR tracks and the Tokaido Shinkansen at an angle. The white truss was built beside the green one as part of the project to separate road and rail traffic around Shinagawa."
+          ]
+        }
+      },
+      {
+        "id": "construction",
+        "kind": "background",
+        "heading": {
+          "ja": "約3,300トンを｜曲線に沿って送り出す",
+          "en": "Launching 3,300 tonnes around a curve"
+        },
+        "paragraphs": {
+          "ja": [
+            "本設トラスの支間は99.5m。前後の仮設トラスなどを合わせた送り出し時の構造物は、全長約233m、総重量約3,300トンに達しました。",
+            "営業中のJR線の上で、大型クレーンの設置場所を確保しにくいため、品川駅側で組み立てた桁を曲線に沿って少しずつ先へ進める「送り出し工法」が使われました。仮設トラスが先に線路の上へ伸び、その後に列車が通る本設トラスが続きます。",
+            "最初の送り出しは2026年2月23日の未明。9月に11回目が完了しました。送り出しの後は仮設トラスを取り外し、本設トラスを回して位置を合わせ、降ろして据え付ける工程です。"
+          ],
+          "en": [
+            "The span between the supports of the permanent truss is 99.5 metres. With temporary trusses and other equipment at both ends, the structure moved during installation was about 233 metres long and weighed around 3,300 tonnes.",
+            "There was little room for a large crane over the busy JR lines. The bridge was assembled on the Shinagawa side and launched in stages along a curved path. Temporary trusses reached across the tracks first, followed by the permanent span.",
+            "The first launch took place before dawn on February 23, 2026. The eleventh was completed in September. After launching, the temporary trusses are removed and the permanent span is rotated into position, lowered and set on its supports."
+          ]
+        }
+      }
+    ],
+    "routeNote": {
+      "ja": "下りは品川を動き出したら、E席側の窓を少し見上げて待ちましょう。上りは品川駅に着く少し前、八ツ山トンネルを出た直後が目印です。",
+      "en": "Toward Shin-Osaka, look slightly up from Seat E as soon as the train leaves Shinagawa. Toward Tokyo, use the same seat side just after emerging from Yatsuyama Tunnel, shortly before Shinagawa."
+    },
+    "minutesFromTokyo": 7.5,
+    "durationSec": null,
+    "side": "E",
+    "map": {
+      "lat": 35.624848,
+      "lng": 139.738711,
+      "ja": "京急 八ツ山跨線々路橋",
+      "en": "Keikyu railway bridge at Yatsuyama"
+    },
+    "viewpoint": {
+      "lat": 35.624783,
+      "lng": 139.739063
+    },
+    "pageFacts": {
+      "timing": {
+        "ja": "下りは品川発車直後（東京発のぞみで約7分半が目安）",
+        "en": "Just after Shinagawa toward Shin-Osaka (around 7½ minutes from Tokyo)"
+      },
+      "visibilityNote": {
+        "ja": "下りは八ツ山トンネルに入る直前",
+        "en": "Just before Yatsuyama Tunnel toward Shin-Osaka"
+      }
+    },
+    "image": "images/yatsuyama-bridge_new-and-old_michikusa.jpg",
+    "photoCredit": {
+      "ja": "michikusa",
+      "note": {
+        "ja": "白い新トラスの奥に、緑色の旧鉄橋が重なる",
+        "en": "The old green truss behind the new white span."
+      },
+      "en": "michikusa"
+    },
+    "photos": [
+      {
+        "src": "images/20261010_yatsuyama-bridge_old-truss_michikusa.jpg",
+        "alt": {
+          "ja": "青空を背景に架かる1933年の緑色の京急旧鉄橋",
+          "en": "The green Keikyu railway truss that opened in 1933"
+        },
+        "note": {
+          "ja": "1933年に開通した緑色の京急旧鉄橋",
+          "en": "The old green Keikyu railway bridge"
+        },
+        "credit": {
+          "ja": "michikusa",
+          "en": "michikusa"
+        }
+      },
+      {
+        "src": "images/20261010_yatsuyama-bridge_new-truss_michikusa.jpg",
+        "alt": {
+          "ja": "白い新トラス橋と送り出し工事の仮設トラス",
+          "en": "The white permanent span beside a temporary launching truss"
+        },
+        "note": {
+          "ja": "白い新トラス橋と工事用の仮設トラス",
+          "en": "The white truss with temporary launching steelwork"
+        },
+        "credit": {
+          "ja": "michikusa",
+          "en": "michikusa"
+        }
+      },
+      {
+        "src": "images/20261010_yatsuyama-bridge_construction_michikusa.jpg",
+        "alt": {
+          "ja": "品川駅側の送り出し用仮設トラスとクレーン",
+          "en": "Launching steelwork and a crane on the Shinagawa side"
+        },
+        "note": {
+          "ja": "品川駅側に組まれた仮設トラスとクレーン",
+          "en": "Temporary launching truss and crane on the Shinagawa side"
+        },
+        "credit": {
+          "ja": "michikusa",
+          "en": "michikusa"
+        }
+      }
+    ],
+    "references": [
+      {
+        "label": {
+          "ja": "品川区フィルムコミッション：初代ゴジラの上陸地点",
+          "en": "Shinagawa Film Commission: the original Godzilla landing site (Japanese)"
+        },
+        "url": "https://shinagawa-kanko.or.jp/location/contents/2018_0627_52/"
+      },
+      {
+        "label": {
+          "ja": "しながわ観光協会：八ツ山橋の歴史とアクセス",
+          "en": "Shinagawa Tourism Association: Yatsuyama Bridge (Japanese)"
+        },
+        "url": "https://shinagawa-kanko.or.jp/spot/yatsuyamabashi/"
+      },
+      {
+        "label": {
+          "ja": "しながわ観光協会：『シン・ゴジラ』と八ツ山橋",
+          "en": "Shinagawa Tourism Association: Yatsuyama Bridge and Shin Godzilla (Japanese)"
+        },
+        "url": "https://shinagawa-kanko.or.jp/location/contents/sanpo_funadamari/"
+      },
+      {
+        "label": {
+          "ja": "土木学会：1933年開通の八ツ山跨線線路橋",
+          "en": "Japan Society of Civil Engineers: the 1933 Keikyu railway bridge (Japanese)"
+        },
+        "url": "https://www.library-jsce.jp/archives/jscelib/committee/2003/bridge/T5-134.htm"
+      },
+      {
+        "label": {
+          "ja": "京急電鉄：八ツ山工区の工事進捗",
+          "en": "Keikyu: construction progress at Yatsuyama (Japanese)"
+        },
+        "url": "https://www.keikyu.co.jp/shinagawarittaikousa/progress.html"
+      },
+      {
+        "label": {
+          "ja": "京急電鉄：送り出しから据え付けまで（PDF）",
+          "en": "Keikyu: how the bridge was launched and installed (Japanese PDF)"
+        },
+        "url": "https://www.keikyu.co.jp/visit/magazine/pdf/nagisa657.pdf"
+      },
+      {
+        "label": {
+          "ja": "東京都：八ツ山跨線々路橋の架設",
+          "en": "Tokyo Metropolitan Government: installation of the Keikyu railway bridge (Japanese)"
+        },
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026022506"
+      }
+    ],
+    "icon": "🌉",
+    "confidence": "source-backed",
+    "scene": "city",
+    "visibleWhenCloudy": true,
+    "en": {
+      "name": "Yatsuyama Bridge",
+      "area": "Shinagawa to Shin-Yokohama",
+      "hook": "Two railway bridges overhead.",
+      "story": "Look up from Seat E after Shinagawa for two Keikyu bridges near Godzilla’s original landing site."
+    },
+    "pageTitle": {
+      "ja": "八ツ山橋は新幹線から見える？品川・ゴジラゆかりの車窓 | 新幹線の窓",
+      "en": "Yatsuyama Bridge from the Shinkansen | Shinagawa and Godzilla"
+    },
+    "metaDescription": {
+      "ja": "品川発車直後のE席側に重なる京急の新旧鉄橋。初代『ゴジラ』ゆかりの八ツ山橋、三つの橋の違い、トラス橋の送り出し工事を車窓写真と地図で紹介。",
+      "en": "See the old green and new white Keikyu bridges from Seat E just after Shinagawa. Find the original Godzilla landmark, a map and the story behind the new truss."
+    }
+  },
+  {
     "id": "maruko-bridge",
     "icon": "🌉",
     "ja": {

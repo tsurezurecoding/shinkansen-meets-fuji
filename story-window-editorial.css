@@ -965,3 +965,13 @@ dialog.is-map .story-map-visual { display: block; width: max(620px, 100%); max-w
 @media(max-width:520px){.series-page .index-story-grid{grid-template-columns:minmax(0,1fr)}}
 
 .series-page .series-hero :is(h1,.story-kicker,.story-hook,.series-lead){margin-inline:0;text-align:start}
+
+#yatsuyama .feature-label, #yatsuyama-title { text-align: center; }
+#yatsuyama .pair-label, #yatsuyama .window-seat { color: var(--feature-accent); }
+#yatsuyama .window-note { border-block-start-color: var(--line); }
+#yatsuyama .window-note .feature-action { background: var(--night); color: #fff; }
+#yatsuyama .window-note .feature-action:hover { background: var(--night-2); }
+#yatsuyama .window-note + .feature-prose { margin-block-start: 24px; }
+@media (min-width: 761px) {
+  #yatsuyama .bridge-pair { grid-template-columns: minmax(0, 1.389fr) minmax(0, 1.781fr); }
+}

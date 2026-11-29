@@ -46,6 +46,12 @@
       "reason": "今回の旅は自前の実車窓写真を使っています。この地点の自前写真は未収録。"
     },
     {
+      "id": "yatsuyama-bridge",
+      "state": "excluded",
+      "representativeIds": [],
+      "reason": "新旧の京急鉄橋が重なる工事中の写真は、八ツ山橋の記事で紹介しています。"
+    },
+    {
       "id": "maruko-bridge",
       "state": "included",
       "representativeIds": [
@@ -1768,7 +1774,7 @@
   ],
   "mapCredit": "地理院タイル（淡色地図を加工）",
   "sourceHashes": {
-    "data.js": "969b21b3a149811650d1bbdf8c0c0ee78453a14d196b86482e6e96d445133a1f",
+    "data.js": "c29d88b7b1bdf748ef4a4462b77b88267245167bb15e965cd835232ef9580147",
     "track.js": "fa004fe2dbd9edb935d6128b6338f34ca19869ccaf070ae6f74a2200423a0a79"
   }
 }

@@ -21,7 +21,7 @@ export const STORY_MEDIA = {
   shinkalion:{image:'20260712_n700a_michikusa.jpg'},
   dragonball:{image:'db-bird-studio-2025.jpg',creditUrl:'https://commons.wikimedia.org/wiki/File:BIRD_STUDIO_2025-11_ac.jpg',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 };
-export const STORY_SPOTS={'kiyosu':'dragonball','sekigahara-battlefield':'shogun','hamanako':'yurucamp','maruko-bridge':'godzilla'};
+export const STORY_SPOTS={'kiyosu':'dragonball','sekigahara-battlefield':'shogun','hamanako':'yurucamp','maruko-bridge':'godzilla','yatsuyama-bridge':'godzilla'};
 export const storyFile=(lang,slug='index')=>`${lang==='ja'?'':lang+'/'}stories/${slug}.html`;
 export const storyAsset=name=>name.startsWith('20261103_sekigahara-')?`images/${name}`:`images/story-window/${name}`;
 export const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,7 +49,7 @@ export function withStoryWindowLinks(html,file,root){
   }
   if(!html.includes('story-window-links.css'))html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}story-window-links.css?v=${assetVersion('story-window-links.css')}"></head>`);
   const item=copy.stories[slug];
-  const card=`<!-- STORY-WINDOW:START --><section class="spot-page-section story-window-connection" aria-label="${e(copy.series.name)}"><p class="eyebrow">${e(copy.series.name)}</p><h2>${e(item.title.replaceAll('|',''))}</h2><p>${e(item.deck)}</p><p><a class="btn btn-ghost" href="${prefix}${storyFile(lang,slug)}" data-cta-track="story_window_spot_click" data-cta-id="${slug}">${e(item.spotLink)} →</a></p></section><!-- STORY-WINDOW:END -->`;
+  const card=`<!-- STORY-WINDOW:START --><section class="spot-page-section story-window-connection" aria-label="${e(copy.series.name)}"><p class="eyebrow">${e(copy.series.name)}</p><h2>${e(item.title.replaceAll('|',''))}</h2><p>${e(item.deck)}</p><p><a class="btn btn-ghost" href="${prefix}${storyFile(lang,slug)}${route==='spots/yatsuyama-bridge.html'?'#yatsuyama':''}" data-cta-track="story_window_spot_click" data-cta-id="${slug}">${e(item.spotLink)} →</a></p></section><!-- STORY-WINDOW:END -->`;
   if(html.includes('<!-- STORY_WINDOW_CARD -->'))return html.replace('<!-- STORY_WINDOW_CARD -->',card);
   if(html.includes('data-spot-page-shared-module="page"'))return html.replace('<div data-spot-page-shared-module="content-rail">',card+'<div data-spot-page-shared-module="content-rail">');
   // Shared-body hosts are mounted by the existing runtime. Keep the new link
