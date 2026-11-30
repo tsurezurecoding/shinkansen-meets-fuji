@@ -1849,14 +1849,10 @@ const SPOTS = [
       en: "After Shinagawa, let your eyes drift toward the far distance on Seat E. Look beyond the near buildings, along the ridge of rooftops, for a small triangular silhouette. Watching the foreground (skyscrapers, train depots, low neighborhoods) at the same time makes the sense of crossing central Tokyo much stronger.",
     },
     minutesFromTokyo: 10, side: "E", category: "notable", confidence: "verified", durationSec: 15, spotting: "moderate", scene: "fuji",
-    image: "images/20260509_ota_fuji_t_yangyang.jpg",
-    photoCredit: {
-      ja: "@T_Yangyang",
-      en: "@T_Yangyang",
-      url: "https://x.com/T_Yangyang/status/2056673343630426163",
-      note: { ja: "大田区付近から見える富士山", en: "Mt. Fuji seen from around Ota." },
-    },
+    image: "images/20261130_ota-fuji_michikusa.jpg",
+    photoCredit: {"ja": "michikusa", "en": "michikusa", "date": "2026-11-30", "note": {"ja": "大田区の住宅街の向こうに見える雪化粧の富士山", "en": "Snow-capped Mt. Fuji above the rooftops of Ota"}},
     photos: [
+      {"src": "images/20260509_ota_fuji_t_yangyang.jpg", "alt": {"ja": "大田区付近から見える富士山", "en": "Mt. Fuji seen from around Ota."}, "credit": {"ja": "@T_Yangyang", "en": "@T_Yangyang"}, "sourceUrl": "https://x.com/T_Yangyang/status/2056673343630426163"},
       {
         src: "images/20240709_ota_fuji_asami_k920.jpg",
         alt: { ja: "新幹線のE席側から見える都内の街並みと、黒い円で示された遠くの富士山", en: "Tokyo rooftops from Seat E, with a black circle marking distant Mt. Fuji" },
@@ -1872,6 +1868,7 @@ const SPOTS = [
         note: { ja: "街並みの奥に、淡い富士山の輪郭が見える", en: "A faint outline of Mt. Fuji beyond the city" },
       },
     ],
+    media: {"heading": {"ja": "動画で見る都内からの富士山", "en": "Mt. Fuji from Ota in motion"}, "videos": [{"kind": "youtube", "id": "hsvnwjJ7oAc", "url": "https://www.youtube.com/watch?v=hsvnwjJ7oAc", "title": {"ja": "東京の街並み越しの富士山", "en": "Mt. Fuji above the Tokyo rooftops"}, "date": "2026-11-30"}]},
     references: [REFERENCES.weatherFuji, REFERENCES.otaFujiEarlyMorning],
     map: { lat: 35.360625, lng: 138.727363, ja: "富士山（大田区付近からの遠望対象）", en: "Mt. Fuji, viewed from around Ota" },
     viewpoint: { lat: 35.600575, lng: 139.734265 },
@@ -4439,14 +4436,10 @@ const SPOTS = [
       en: "Be at the Seat E window as you leave Shin-Fuji. The moment the train reaches the bridge the riverbed opens up and the white arches line up upstream, with Mt. Fuji beyond them. A tunnel follows straight after the crossing, so starting to look once you are on the bridge is already too late.",
     },
     minutesFromTokyo: 45.75, side: "E", category: "notable", confidence: "verified", durationSec: 20, spotting: "easy", visibleWhenCloudy: true, scene: "bay",
-    image: "images/20260530_fujikawa_bridge_2_michikusa.jpg",
-    photoCredit: {
-      ja: "michikusa",
-      en: "michikusa",
-      date: "2026-05-30",
-      note: { ja: "初夏の河原と白いアーチの向こうに富士山", en: "Early-summer riverbed, white arches and Mt. Fuji beyond" },
-    },
+    image: "images/20261130_fujikawa-bridge_michikusa.jpg",
+    photoCredit: {"ja": "michikusa", "en": "michikusa", "date": "2026-11-30", "note": {"ja": "富士川の水面、白い水管橋と雪化粧の富士山", "en": "The Fuji River, the white water pipe bridge and snow-capped Mt. Fuji"}},
     photos: [
+      {"src": "images/20260530_fujikawa_bridge_2_michikusa.jpg", "alt": {"ja": "初夏の河原と白いアーチの向こうに富士山", "en": "Early-summer riverbed, white arches and Mt. Fuji beyond"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-05-30"},
       {
         "src": "images/20261018_fuji-sky-view_night_0_michikusa.jpg",
         "alt": {
@@ -7365,8 +7358,8 @@ const SPOTS = [
   {
     id: "solar-ark",
     icon: "☀️",
-    ja: { name: "ソーラーアーク", area: "岐阜羽島 → 米原", hook: "もうすぐ見納め、太陽の船。", story: "岐阜羽島付近のE席側に見えるソーラーアークは、旧三洋電機が2001年に建設した、全長315m・最高部37mの太陽光発電モニュメントです。約5,046枚の太陽電池パネルをまとった船形が車窓の目印でした。解体が進み、2026年11月3日の撮影ではパネルの一部が取り外された状態を記録しました。姿は工事の進行で変わるため、次の乗車時に同じ景色が見られるとは限りません。" },
-    en: { name: "Solar Ark", area: "Gifu-Hashima → Maibara", hook: "A solar ship, soon to disappear.", story: "Solar Ark is a ship-shaped solar-power monument near Gifu-Hashima, on the Seat E side. Built by Sanyo in 2001, it is 315 metres long and up to 37 metres tall, originally clad in about 5,046 solar panels. Dismantling is under way: our footage from 3 November 2026 records some panels already removed. Its appearance will change as work progresses, so a future ride may bring a different view." },
+    ja: { name: "ソーラーアーク", area: "岐阜羽島 → 米原", hook: "もうすぐ見納め、太陽の船。", story: "岐阜羽島付近のE席側に見えるソーラーアークは、旧三洋電機が2001年に建設した、全長315m・最高部37mの太陽光発電モニュメントです。約5,046枚の太陽電池パネルをまとった船形が車窓の目印でした。2026年11月30日の車窓では、パネルが外され、船形の骨組みが広い範囲で見えました。工事の進行とともに姿は変わります。" },
+    en: { name: "Solar Ark", area: "Gifu-Hashima → Maibara", hook: "A solar ship, soon to disappear.", story: "Solar Ark is a ship-shaped solar-power monument near Gifu-Hashima, on the Seat E side. Built by Sanyo in 2001, it is 315 metres long and up to 37 metres tall, originally clad in about 5,046 solar panels. By 30 November 2026, panel removal had exposed much of the ship-shaped framework. The view will change as work progresses." },
     routeNote: {
       ja: "新大阪方面は岐阜羽島を過ぎたら、東京方面は岐阜羽島に着く前に、E席側の窓を見てください。",
       en: "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo.",
@@ -7376,8 +7369,8 @@ const SPOTS = [
       en: "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo. Use Audio Guide while riding, or the map on this page before you board.",
     },
     pageTitle: {
-      ja: "解体中のソーラーアーク｜11月3日・7日の車窓動画と見える場所 | 新幹線の窓",
-      en: "Solar Ark Dismantling: Train-Window Videos from 3 and 7 November 2026",
+      ja: "解体中のソーラーアーク｜11月30日の車窓動画と見える場所 | 新幹線の窓",
+      en: "Solar Ark Dismantling: The View from the Shinkansen on 30 November 2026",
     },
     pageHeading: {
       ja: "解体中のソーラーアーク——パネルが外れゆく太陽の船",
@@ -7388,8 +7381,8 @@ const SPOTS = [
       en: ["Solar Ark is being dismantled —","a changing train-window landmark"],
     },
     metaDescription: {
-      ja: "2026年11月3日・7日の車窓動画で、解体が進むソーラーアークを見比べます。骨組みが露出した11月7日の写真と、新幹線E席側の見える場所を紹介。",
-      en: "Compare train-window videos from 3 and 7 November 2026 as Solar Ark is dismantled. See the framework exposed on 7 November and find the Seat E viewing spot.",
+      ja: "2026年11月30日、朝焼けの中にソーラーアークの骨組みが見えました。11月3日・7日との車窓動画の比較と、新幹線E席側から見える場所を紹介します。",
+      en: "See Solar Ark’s exposed framework at dawn on 30 November 2026, compare footage from 3 and 7 November, and find where to look from Seat E.",
     },
     sectionHeading: {
       ja: "ソーラーアークとは？ なぜ解体される？",
@@ -7402,43 +7395,29 @@ const SPOTS = [
     explainer: {
       heading: { ja: "まだ見られる？ いつまで見られる？", en: "Can you still see it, and for how long?" },
       ja: [
-        "11月3日にはパネルの一部が外れていました。11月7日の撮影では船形の片端で骨組みが広く露出し、同じ車窓から解体の進み具合が分かります。下の参考動画で両日の姿を見比べられます。",
+        "2026年11月30日の朝、船形の端から中央にかけて格子状の骨組みが見え、すき間から朝の空が透けていました。11月3日にはパネルの一部が外れ、7日には片端の骨組みが広く見えるようになりました。3日分の車窓動画で、船の輪郭を残しながら姿が変わっていく様子を見比べられます。",
         "2011年、三洋電機はパナソニックの完全子会社となり、その後太陽電池・二次電池事業の再編が進みました。ソーラーアークにも長らく大きな「Panasonic」ロゴが掲げられていましたが、事業体制の変化にともなって外され、いまはロゴのない状態で立っています。ページ内の掲載写真には、2017年撮影の「Panasonicロゴがあった頃」の姿も参考として残しています。",
         "所有会社が安八町へ解体の意向を伝え、2026年9月にも着手すると報じられた計画は、11月3日の撮影時にはパネルの取り外しが見られる段階へ進んでいました。正確な着工日や完了日、車窓から姿が消える日は確認できていません。",
         "新大阪方面では岐阜羽島を過ぎてから、東京方面では岐阜羽島に着く前のE席側です。速度が出ているので数秒〜十数秒。掲載写真・動画は撮影当時の姿です。解体の進み方によっては同じ姿を見られない場合があります。",
       ],
       en: [
-        "Some panels had been removed by 3 November. On 7 November, much of the framework was exposed at one end of the ship-shaped structure. Compare the views from both dates in the videos below.",
+        "At dawn on 30 November 2026, the sky showed through the steel lattice from the ends toward the centre. Some panels were already off on 3 November, and much of the framework at one end was visible on 7 November. The three videos show how the structure changed while keeping its ship-like outline.",
         "In 2011, Sanyo became a wholly owned subsidiary of Panasonic, and its solar and battery businesses were reorganized in the following years. Solar Ark carried a large 'Panasonic' logo for a long time, but as business structures shifted it was removed, and the monument now stands without branding. The photos on this page include a 2017 reference image from when the Panasonic logo was still in place.",
         "Earlier reports said the owner had informed Anpachi Town of demolition plans, with work potentially starting in September 2026. By the time of our 3 November filming, panel removal was visible. We have not confirmed the exact start date, completion date or the day the structure will disappear from the train window.",
         "Look on the Seat E side after Gifu-Hashima toward Shin-Osaka, or before Gifu-Hashima toward Tokyo. At speed, the glimpse lasts only a few seconds. The photos and videos show its appearance when recorded; demolition may change what can be seen.",
       ],
     },
-    explainerFigure: {
-      "src": "images/20261107_solar-ark_dismantling_4129_michikusa.jpg",
-      "alt": {
-        "ja": "解体が進み、片端の骨組みが広く見えるソーラーアーク",
-        "en": "Solar Ark during dismantling, with much of the framework exposed at one end"
-      },
-      "caption": {
-        "ja": "船形の片端で骨組みが広く露出しています。2026年11月7日撮影。",
-        "en": "Much of the framework is exposed at one end. Photographed on 7 November 2026."
-      },
-      "credit": {
-        "ja": "michikusa",
-        "en": "michikusa"
-      },
-      "date": "2026-11-07",
-      "afterParagraph": 0
-    },
+    explainerFigure: {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "caption": {"ja": "11月30日、格子状の骨組みのすき間から朝の空が透けて見えます。", "en": "On 30 November, the dawn sky shows through the steel lattice."}, "afterParagraph": 0},
     guideHighlight: {
       ja: "新大阪方面は岐阜羽島を過ぎてから、東京方面は岐阜羽島に着く前に、E席側の田園の先を探してください。船底のように反り上がる長い構造物が目印です。解体中のため、パネルの覆い方や見える輪郭は撮影時から変わることがあります。",
       en: "Look across the fields on the Seat E side just after Gifu-Hashima when heading toward Shin-Osaka, or before the station when heading toward Tokyo. Find the long, upswept ship-like structure. During dismantling, the panel covering and visible outline may change from the footage shown here.",
     },
     minutesFromTokyo: 103, side: "E", category: "notable", confidence: "verified", durationSec: 5, spotting: "easy", visibleWhenCloudy: true, scene: "solar",
-    image: "images/20261103_solar-ark_dismantling_9859_michikusa.jpg",
-    photoCredit: {"ja":"michikusa","en":"michikusa","date":"2026-11-03","note":{"ja":"解体中の全景","en":"During dismantling"}},
+    image: "images/20261130_solar-ark_dawn_michikusa.jpg",
+    photoCredit: {"ja": "michikusa", "en": "michikusa", "date": "2026-11-30", "note": {"ja": "朝焼けに浮かぶ解体中のソーラーアーク", "en": "Solar Ark during dismantling, silhouetted against the dawn sky"}},
     photos: [
+      {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "note": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}},
+      {"src": "images/20261103_solar-ark_dismantling_9859_michikusa.jpg", "alt": {"ja": "11月3日、パネルの一部が外れたソーラーアーク全景", "en": "The full Solar Ark on 3 November with some panels removed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-03"},
       {
         "src": "images/20261107_solar-ark_dismantling_4129_michikusa.jpg",
         "alt": {
@@ -7554,10 +7533,11 @@ const SPOTS = [
     media: {
       heading: { ja: "動画で見るソーラーアーク", en: "Solar Ark in motion" },
       description: {
-        ja: "2026年11月3日と7日の車窓動画で、解体が進む姿を見比べられます。8月20日と9月24日の映像も掲載しています。",
-        en: "Compare the train-window videos from 3 and 7 November 2026 to see how dismantling progressed. Earlier footage from 20 August and 24 September is also included.",
+        ja: "11月3日・7日・30日の車窓動画で解体の経過を見比べられます。8月20日と9月24日の映像には、解体が進む前の姿も残っています。",
+        en: "Compare train-window footage from 3, 7 and 30 November 2026 to follow the dismantling. Footage from 20 August and 24 September shows how Solar Ark looked earlier.",
       },
       videos: [
+        {"kind": "youtube", "id": "vNODGx5enLo", "url": "https://www.youtube.com/watch?v=vNODGx5enLo", "title": {"ja": "解体中のソーラーアーク（2026年11月30日）", "en": "Solar Ark during dismantling (30 November 2026)"}, "date": "2026-11-30"},
         {
           "kind": "youtube",
           "id": "DQqRHjNkQPI",

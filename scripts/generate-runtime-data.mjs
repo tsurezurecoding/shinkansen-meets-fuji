@@ -69,7 +69,8 @@ export const BUILD_ONLY_SPOT_FIELDS = [
 // The five-chapter articles are separate page payloads and stay out of this file.
 // November 15: the limited KOUEN night view adds one localized gallery photograph.
 // November 28: localized timeline endpoints for 5 existing views.
-export const RUNTIME_DATA_BYTE_BUDGET = 376 * 1024;
+// November 30: four ride photographs and two videos, including the retained comparison photos.
+export const RUNTIME_DATA_BYTE_BUDGET = 378 * 1024;
 
 // 観覧車コレクションのうち、ferris-wheels.html の本文・出典リンクだけが読むフィールド。
 // タイムラインは ja / en の name・area・hook・story しか使わない。
