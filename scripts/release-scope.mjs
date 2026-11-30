@@ -1603,9 +1603,63 @@ function artworkNavigationScope(changes, { fileContents }) {
   };
 }
 
+function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
+  const spots = ['solar-ark', 'ota-fuji', 'fujikawa-bridge'];
+  const pair = fileContents?.('data.js');
+  if (!changes.some(change => change.path === 'data.js') || !pair ||
+      !pair[1].includes('20261130_solar-ark_dawn_michikusa.jpg') ||
+      !pair[1].includes('hsvnwjJ7oAc') || !pair[1].includes('vNODGx5enLo')) return null;
+  const normalize = code => {
+    const result = vm.runInNewContext(code + '\n;({SPOTS, ROUTE, BOARD_COLLECTION, WHEEL_COLLECTION})', {}, { timeout: 5000 });
+    for (const spot of result.SPOTS) {
+      if (!spots.includes(spot.id)) continue;
+      for (const key of ['image', 'photoCredit', 'photos']) delete spot[key];
+      if (spot.id !== 'fujikawa-bridge') delete spot.media;
+      if (spot.id === 'solar-ark') {
+        for (const key of ['pageTitle', 'metaDescription', 'explainer', 'explainerFigure']) delete spot[key];
+        for (const lang of ['ja', 'en']) delete spot[lang].story;
+      }
+    }
+    return JSON.stringify(result);
+  };
+  if (normalize(pair[0]) !== normalize(pair[1])) return null;
+  const exact = new Set([
+    'data.js', 'data-runtime.js', 'spot-page-shared-data.js', 'site-runtime.json',
+    'spot-page-runtime.json', 'content-manifest.json', 'scripts/generate-runtime-data.mjs',
+    'scripts/release-scope.mjs', 'data/window-trip-photo-sources.json',
+    'images/thumbs/gallery/index.json', 'images/thumbs/display/index.json',
+    'fr/spots/gamagori-greenhouses.html',
+  ]);
+  const locale = '(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)';
+  const pages = new RegExp(`^(?:(?:en|${locale})/)?spots/(?:${spots.join('|')})\\.html$`);
+  const guide = new RegExp(`^(?:(?:ar|en|${locale})/)?guide\\.html$`);
+  const localeData = new RegExp(`^(?:scripts/locales/(?:expansion|scenery|utility)-${locale}\\.json|${locale}/utility-data\\.js)$`);
+  const image = /^images\/(?:thumbs\/(?:display\/|gallery\/)?)?20261130_(?:fujikawa-bridge|ota-fuji|solar-ark_(?:dawn|framework))_michikusa(?:-[a-f0-9]{8}-(?:640|960|1920))?\.(?:jpg|webp)$/;
+  if (!changes.every(({path, status}) => status === 'A' ? image.test(path) :
+    status === 'M' && (exact.has(path) || pages.test(path) || guide.test(path) || localeData.test(path) ||
+      path.startsWith('scripts/templates/site-source/') && guide.test(path.slice('scripts/templates/site-source/'.length, -4)) ||
+      /^data\/spot-pages\/[\w-]+\.(?:ja|en)\.js$/.test(path) ||
+      /^shared-ui\/[\w-]+\.(?:cards|rail-[\w-]+)\.js$/.test(path) ||
+      path.endsWith('.html') && assetVersionOnly?.(path)))) return null;
+  return {
+    scope: 'morning-ride-media', needsDependencies: true, pagesCandidate: true,
+    reason: 'Validate three existing spots, localized media, shared photo references, runtime projections and distribution.',
+    commands: [
+      node('--check', 'data.js'),
+      node('--test', 'scripts/release-scope.test.mjs', 'scripts/responsive-photos.test.mjs'),
+      ...['validate-content', 'validate-spot-schema', 'validate-runtime-data', 'validate-spot-page-shared', 'check-content-manifest']
+        .map(name => node(`scripts/${name}.mjs`)),
+      ...['audit-photo-credits', 'generate-spot-page-shared-data', 'generate-gallery-thumbnails', 'generate-runtime-data',
+        'generate-window-trip-data', 'generate-window-trip-page', 'generate-spot-pages', 'generate-site-chrome', 'sync-asset-versions']
+        .map(name => node(`scripts/${name}.mjs`, '--check')),
+      ...spots.map(spot => node('scripts/generate-castle-locales.mjs', '--route', `spots/${spot}.html`, '--check')),
+    ],
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
