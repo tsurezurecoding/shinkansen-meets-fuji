@@ -12,6 +12,33 @@ import { chooseReleaseScope, onlyArtworkSitemapChanged, onlyCatalogManifestVersi
 
 const change = path => ({ path, status: 'M' });
 
+test('Yatsuyama story follow-up verifies the scope of the shared spot source diff', () => {
+  const files = ['data.js', 'data-runtime.js', 'spots/yatsuyama-bridge.html',
+    'scripts/shared/story-window.mjs'].map(change);
+  const bridge = {
+    id: 'yatsuyama-bridge',
+    side: 'E',
+    confidence: 'source-backed',
+    durationSec: null,
+    photos: [{ src: 'images/old.jpg' }, { src: 'images/new.jpg' }],
+  };
+  const tower = { id: 'tokyo-tower', side: 'E' };
+  const source = (spots, minutes = 136) =>
+    `const ROUTE = { minutes: ${minutes} };\nconst SPOTS = ${JSON.stringify(spots, null, 2)};\n`;
+  const before = source([bridge, tower]);
+  const updated = { ...bridge, confidence: 'verified', durationSec: 3, photos: [...bridge.photos].reverse() };
+  const choose = after => chooseReleaseScope(files, {
+    fileContents: path => path === 'data.js' ? [before, after] : undefined,
+  });
+
+  assert.equal(choose(source([updated, tower])).scope, 'yatsuyama-bridge-followup');
+  assert.equal(choose(source([updated, { ...tower, side: 'A' }])).scope, 'unmapped');
+  assert.equal(choose(source([updated, tower], 140)).scope, 'unmapped');
+  assert.equal(choose(source([{ ...updated, side: 'A' }, tower])).scope, 'unmapped');
+  assert.equal(choose(source([{ ...updated, photos: [{ src: 'images/other.jpg' }] }, tower])).scope, 'unmapped');
+  assert.equal(chooseReleaseScope(files).scope, 'unmapped');
+});
+
 test('Yatsuyama metadata update is restricted to the Japanese description and spot page', () => {
   const files = ['data.js', 'spots/yatsuyama-bridge.html', 'content-manifest.json',
     'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);

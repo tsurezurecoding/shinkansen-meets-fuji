@@ -1441,6 +1441,23 @@ function siteAdsenseScope(changes, { assetVersionOnly }) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]};
 }
 
+function onlyYatsuyamaViewingAndPhotoOrderChanged(before, after) {
+  const normalize = source => {
+    // This spot is a JSON object inside SPOTS. Keep all surrounding source intact.
+    const block = source.match(/^  \{\r?\n    "id": "yatsuyama-bridge",\r?\n[\s\S]*?^  \}(?=,?\r?$)/m)?.[0];
+    if (!block) return null;
+    const spot = JSON.parse(block);
+    delete spot.confidence;
+    delete spot.durationSec;
+    spot.photos.sort((a, b) => a.src.localeCompare(b.src));
+    return { source: source.replace(block, ''), spot };
+  };
+  try {
+    const previous = normalize(before);
+    return before !== after && previous !== null && isDeepStrictEqual(previous, normalize(after));
+  } catch { return false; }
+}
+
 function onlyYatsuyamaJapaneseDescriptionChanged(before, after) {
   const description = source => vm.runInNewContext(
     `${source}\n;SPOTS.find(spot => spot.id === 'yatsuyama-bridge')?.metaDescription?.ja`, {}, { timeout: 5000 });
@@ -1455,10 +1472,10 @@ function yatsuyamaFollowupScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
   if (!files.has('data.js') || !files.has('spots/yatsuyama-bridge.html')) return null;
   const storyChanged = files.has('scripts/shared/story-window.mjs');
-  if (!storyChanged) {
-    const source = options.fileContents?.('data.js');
-    if (!source || !onlyYatsuyamaJapaneseDescriptionChanged(...source)) return null;
-  }
+  const source = options.fileContents?.('data.js');
+  const onlyExpectedDataChanged = storyChanged
+    ? onlyYatsuyamaViewingAndPhotoOrderChanged : onlyYatsuyamaJapaneseDescriptionChanged;
+  if (!source || !onlyExpectedDataChanged(...source)) return null;
   const allowed = new Set([
     'data.js', 'content-manifest.json', 'spots/yatsuyama-bridge.html',
     'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
