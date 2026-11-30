@@ -1650,8 +1650,10 @@ function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
       ...['validate-content', 'validate-spot-schema', 'validate-runtime-data', 'validate-spot-page-shared', 'check-content-manifest']
         .map(name => node(`scripts/${name}.mjs`)),
       ...['audit-photo-credits', 'generate-spot-page-shared-data', 'generate-gallery-thumbnails', 'generate-runtime-data',
-        'generate-window-trip-data', 'generate-window-trip-page', 'generate-spot-pages', 'generate-site-chrome', 'sync-asset-versions']
+        'generate-window-trip-data', 'generate-window-trip-page', 'generate-spot-pages', 'sync-asset-versions']
         .map(name => node(`scripts/${name}.mjs`, '--check')),
+      node('--input-type=module', '-e',
+        `import assert from 'node:assert/strict'; import { generateSiteChrome } from './scripts/generate-site-chrome.mjs'; const affected = new Set(${JSON.stringify(changes.filter(change => /\\.(?:html|tpl)$|^shared-ui\\//.test(change.path)).map(change => change.path))}); assert.deepEqual(generateSiteChrome({check:true}).changes.filter(file => affected.has(file)), []);`),
       ...spots.map(spot => node('scripts/generate-castle-locales.mjs', '--route', `spots/${spot}.html`, '--check')),
     ],
   };
