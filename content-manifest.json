@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "884b75c342447852",
+  "contentVersion": "440bf718f0460140",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -14,7 +14,7 @@
       "path": "727-collection.html",
       "url": "https://www.michikusa-travel.com/727-collection.html",
       "bytes": 29472,
-      "sha256": "4ef303bceb95491095f370858de24fcd1474a870856f4ae20fad089266fb33f0"
+      "sha256": "c7678b9d785d49749a1b7df01d36cc8d4dec8847c949ae3fcd2406f3d7050f63"
     },
     {
       "path": "727-collection.js",
@@ -56,7 +56,7 @@
       "path": "arenani.html",
       "url": "https://www.michikusa-travel.com/arenani.html",
       "bytes": 36664,
-      "sha256": "c556b1aeb06ebb608ce67c0158335e55d55fec7dcb263485960562287b29c284"
+      "sha256": "5a43d920b9e0a9ded047ff9a4373a1e7445590e192bfa999e9271fd9f966b324"
     },
     {
       "path": "article-locales.css",
@@ -326,7 +326,7 @@
       "path": "artworks/somato/index.html",
       "url": "https://www.michikusa-travel.com/artworks/somato/index.html",
       "bytes": 26953,
-      "sha256": "3d7b90c018e6d82ecf6093a71bf21831b47d08ae3255ad58a2850b5be774a938"
+      "sha256": "ae18b13ca7763d153a6ebf3c584b6a89dbc39e0310505be094d774e1cd3bfafd"
     },
     {
       "path": "artworks/sumie/index.html",
@@ -1352,7 +1352,7 @@
       "path": "artworks/window-trip/index.html",
       "url": "https://www.michikusa-travel.com/artworks/window-trip/index.html",
       "bytes": 18162,
-      "sha256": "73ceefb43899105757d88934c89ad8b8d2864e8b440db3c6a215083712ce026d"
+      "sha256": "b8a2684dc211af9aad1e0a3e387299856f297f7b9f3fd40051ef49e3397c22e5"
     },
     {
       "path": "artworks/window-trip/window-trip-base.css",
@@ -1412,7 +1412,7 @@
       "path": "castles.html",
       "url": "https://www.michikusa-travel.com/castles.html",
       "bytes": 31867,
-      "sha256": "431e02620e6becddcbcb4681268dbea22a6591bf92e9515cb26d20ad84f1ae4c"
+      "sha256": "51ee0d53015da1c97f8e23c2e545286dc90bfa71b77e8043992d125a132ac202"
     },
     {
       "path": "chrome.css",
@@ -1441,14 +1441,14 @@
     {
       "path": "data-runtime.js",
       "url": "https://www.michikusa-travel.com/data-runtime.js",
-      "bytes": 384974,
-      "sha256": "c9c935cfb6f7174a911728cb804ab38a84deb683f3d1af21fbeb74c4c7e22c11"
+      "bytes": 386819,
+      "sha256": "98eeb3475a472de8c41f765b5652e72a36945f338dff424a514bb972c64bf519"
     },
     {
       "path": "data.js",
       "url": "https://www.michikusa-travel.com/data.js",
-      "bytes": 861857,
-      "sha256": "f3ad27dc8ebf3af5a64c7f82be101067143239c8d6551540ae618fcf8fa314fb"
+      "bytes": 863920,
+      "sha256": "6266b17312e85c034844498a277c35ea2d5f35a3b265458bb068bbc23415a2f8"
     },
     {
       "path": "data/beer-photo-sources.json",
@@ -1598,13 +1598,13 @@
       "path": "data/window-trip-photo-sources.json",
       "url": "https://www.michikusa-travel.com/data/window-trip-photo-sources.json",
       "bytes": 62787,
-      "sha256": "35ef96c2e02470af641a1a1bdd1beaba9d57161965d6122d0b0092d30eccb262"
+      "sha256": "2d5a06dd302cf568efff58dc065768cf0b6cb172a361eef5dd2cc5506c9f00f5"
     },
     {
       "path": "de/727-collection.html",
       "url": "https://www.michikusa-travel.com/de/727-collection.html",
       "bytes": 28621,
-      "sha256": "ec2b503e876bd76d533e5a994f30ea3d83cb237b30791543d72c4bc581838edb"
+      "sha256": "9c24e3c1bf301fe8144d553f7c08e8707756689b5f55b63007f00a2a51bc8479"
     },
     {
       "path": "de/arenani.html",
@@ -1628,7 +1628,7 @@
       "path": "de/contact.html",
       "url": "https://www.michikusa-travel.com/de/contact.html",
       "bytes": 10305,
-      "sha256": "510aed3eed5b26a11155a31ee9f09fa7578328eb1ac10fba6c305ea03abdfb7b"
+      "sha256": "54cd238cbdca5d62ff832f0ef5c5612b07fd5a3b41b6a2db49e8771e9a24dad8"
     },
     {
       "path": "de/countryside.html",
@@ -1675,8 +1675,8 @@
     {
       "path": "de/guide.html",
       "url": "https://www.michikusa-travel.com/de/guide.html",
-      "bytes": 83657,
-      "sha256": "53382151981409deef67aae6057cf8499e7301c5acae2de6a7abd12b8e9ad2ae"
+      "bytes": 83615,
+      "sha256": "b76bdcfa70fbe76a0c73d5558a3efe8e253c49dcb42371239c83a7111e902c76"
     },
     {
       "path": "de/hanabi.html",
@@ -1688,13 +1688,13 @@
       "path": "de/index.html",
       "url": "https://www.michikusa-travel.com/de/index.html",
       "bytes": 61290,
-      "sha256": "45db03dc796aaee23253ad032831a1cadae8a0ec23cb57033297dbe2f71f80b3"
+      "sha256": "e79c74bb63ee0769a813cd23bb7b0c302111637c55da57c9dc5feb11e7386a2e"
     },
     {
       "path": "de/journal.html",
       "url": "https://www.michikusa-travel.com/de/journal.html",
       "bytes": 23334,
-      "sha256": "551bdb86b03156acc77241c834e4b1b967addf0734b3c74a9413499ccac75ddf"
+      "sha256": "84088aeee2089aebc14375da9034cf084fa281516b73953bb360b61092cb0e66"
     },
     {
       "path": "de/jr-pass-fuji.html",
@@ -1712,13 +1712,13 @@
       "path": "de/live/index.html",
       "url": "https://www.michikusa-travel.com/de/live/index.html",
       "bytes": 19908,
-      "sha256": "eb739ed579dc7855bd1e030e8f59ffe1b221687b85773b91859d28db0fe6cc5b"
+      "sha256": "028e1feb4ae92dfce8aa112f011f1f5c348f8295d5bdc0498bf447d81d9d5a23"
     },
     {
       "path": "de/mieru.html",
       "url": "https://www.michikusa-travel.com/de/mieru.html",
       "bytes": 23692,
-      "sha256": "1755ce347d68dc574d1b8efdbc1483b26c9a3c1943f7e6a4e8385547f4ba7246"
+      "sha256": "770280836150e26fac70bf03c02a9548607a3a0d66787bc103f981fcd32476cc"
     },
     {
       "path": "de/omamori.html",
@@ -1736,7 +1736,7 @@
       "path": "de/reflections.html",
       "url": "https://www.michikusa-travel.com/de/reflections.html",
       "bytes": 42206,
-      "sha256": "7f2c5d8c071f4d71c48116fa653ea1df5d2ec550128e7630dd679da579279a45"
+      "sha256": "cee4a74299577d1e0fececb71e11c41caeef3822b64912f449e6d49417adbf1d"
     },
     {
       "path": "de/rivers.html",
@@ -1754,7 +1754,7 @@
       "path": "de/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/de/sparkling-dreams.html",
       "bytes": 43032,
-      "sha256": "327717349281a70de0815932983286f2beef133277abf2c81be00afcd4edf7c2"
+      "sha256": "475f2f9f28e26e58da2d74d333e6c481265c535145625b14d0d70718e9cdd649"
     },
     {
       "path": "de/spots/727-board.html",
@@ -1783,8 +1783,8 @@
     {
       "path": "de/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/de/spots/fujikawa-bridge.html",
-      "bytes": 36428,
-      "sha256": "e9e2ab3d4eb13b8a7b3825c96ff23734f876fdd0b346154c28b30f13589014a2"
+      "bytes": 37911,
+      "sha256": "092cf8042c58068db9039b551ee28ba4bbc0ad9db1666078a510e35c443edadc"
     },
     {
       "path": "de/spots/fujitec-big-wing.html",
@@ -1939,8 +1939,8 @@
     {
       "path": "de/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/de/spots/ota-fuji.html",
-      "bytes": 24830,
-      "sha256": "c6b76718904366dd482fce81b5503221cc3ba02efe4c8a0f712d8f97f28af3fc"
+      "bytes": 27439,
+      "sha256": "f1b3b2a06d610897a47a72ac023beea42a21a9fdd2d2845f4a908ab962151bbf"
     },
     {
       "path": "de/spots/pocari-fukuroi.html",
@@ -1993,8 +1993,8 @@
     {
       "path": "de/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/de/spots/solar-ark.html",
-      "bytes": 37766,
-      "sha256": "a794292b14f275eb84fa5cec069f1c46733071baf17bd32f52e9dd3b2a63b6e5"
+      "bytes": 41867,
+      "sha256": "ff635b6bff1ceae28b03b3ee5861a88bf4eded50f054c84b02ad03e20b3a41e3"
     },
     {
       "path": "de/spots/toji.html",
@@ -2024,7 +2024,7 @@
       "path": "de/start.html",
       "url": "https://www.michikusa-travel.com/de/start.html",
       "bytes": 20318,
-      "sha256": "53a941ae2f43a01f53df1a01a32918992b118801253a4b2cd98f4d57515420d2"
+      "sha256": "ab81e309abcac2703f9f7ed5b80a65680da1f906e47f09d394050470282fc5b2"
     },
     {
       "path": "de/stories/dragonball.html",
@@ -2071,26 +2071,26 @@
     {
       "path": "de/utility-data.js",
       "url": "https://www.michikusa-travel.com/de/utility-data.js",
-      "bytes": 514343,
-      "sha256": "d3c02dd16ff2d607363f015f944b48072fe166790c66958109594350fbf6e62e"
+      "bytes": 514340,
+      "sha256": "104e91a3a856fdf929fafae42bb29cdaf72b7db8e6be877ffdeb8ccd548a6c7b"
     },
     {
       "path": "de/window-moments.html",
       "url": "https://www.michikusa-travel.com/de/window-moments.html",
       "bytes": 41454,
-      "sha256": "58e660c5677b31da0057d93458e57725e483c7ee55a48d827aa82552083eee2e"
+      "sha256": "6613f99096d00c71f9ea18a7f052a79a9f0fadbbf40d22534cd2430cef5790b8"
     },
     {
       "path": "de/yakei.html",
       "url": "https://www.michikusa-travel.com/de/yakei.html",
       "bytes": 46069,
-      "sha256": "6c6b53a6f79e6f5b08596f05132905de6f324c2a5a31a3dc6eba9d63c5f437ea"
+      "sha256": "3e02e836946fc06ed9da0539b0cf7bb313e779d9a9d4a51c609760b4c4916135"
     },
     {
       "path": "de/zukan.html",
       "url": "https://www.michikusa-travel.com/de/zukan.html",
       "bytes": 27817,
-      "sha256": "c80bb8f78a83ea64454daf3451321d272de9da5c7aa6342f18f95bb15b978dde"
+      "sha256": "ca3ae1d549bae68e4e892d6eeb5592d64c90b65d18526aa0a39c3277fa6aad85"
     },
     {
       "path": "donburi.css",
@@ -2126,19 +2126,19 @@
       "path": "en/727-collection.html",
       "url": "https://www.michikusa-travel.com/en/727-collection.html",
       "bytes": 18088,
-      "sha256": "13d69251c8d6c2ae019bbef312b92b96724cc06ff156f3aa05e54c569105901d"
+      "sha256": "ebe7a03cdacd9857293ab20f02e24d6568be73d38ca86c6e51f9aa6b6cd7581c"
     },
     {
       "path": "en/arenani.html",
       "url": "https://www.michikusa-travel.com/en/arenani.html",
       "bytes": 26638,
-      "sha256": "48c12a185c75070fae1342ec9ffe0ad343f573ddc527df4ef3b8ca51e1441663"
+      "sha256": "d2cd554736484999533df7ea658f9c8003e6900e25549b07939ecbec5629c1b6"
     },
     {
       "path": "en/artworks/somato/index.html",
       "url": "https://www.michikusa-travel.com/en/artworks/somato/index.html",
       "bytes": 27960,
-      "sha256": "2b6a1782ef7c45c9f4d1d0813e04f0b0ee8d3bf96a07d9a5a12b86848b397c7b"
+      "sha256": "9d32e91f0068373b3515b2f37461e214aa9eeb69a173f59bd3837854c6d6c192"
     },
     {
       "path": "en/artworks/sumie/index.html",
@@ -2156,19 +2156,19 @@
       "path": "en/beer-on-shinkansen.html",
       "url": "https://www.michikusa-travel.com/en/beer-on-shinkansen.html",
       "bytes": 38250,
-      "sha256": "72b4efbd7198c3fe424b082e692b6d0fc7a49c8260f74f7ecc97984ca9e4d136"
+      "sha256": "18aa37b59593deb0cf0a9eb14fdbc1a66643ca10cdc18e07964ea9dd2ebc251c"
     },
     {
       "path": "en/castles.html",
       "url": "https://www.michikusa-travel.com/en/castles.html",
       "bytes": 31505,
-      "sha256": "684949011f38c8f398f97114d8f52000d726123a5527bb5aa3daefdff4e5f46f"
+      "sha256": "96a813b86bdf43182e726652af344d4ddd10192b5be0d6fcf94808b260640ce0"
     },
     {
       "path": "en/countryside.html",
       "url": "https://www.michikusa-travel.com/en/countryside.html",
       "bytes": 24085,
-      "sha256": "190d334a383c7cbfd19202268974183684e170b59339624252dcf0f6a8a83c2b"
+      "sha256": "ec0e0771b2dd7850a241a60b8ffffa0c4500c70cbc9c44155391b148ae747eca"
     },
     {
       "path": "en/donburi.html",
@@ -2180,13 +2180,13 @@
       "path": "en/drinks.html",
       "url": "https://www.michikusa-travel.com/en/drinks.html",
       "bytes": 47233,
-      "sha256": "662e6aed0d6661a77e91380f61ec83cff532845eb9479e8128bf6926d20476ac"
+      "sha256": "5195c5fc1aa5d0775d8e96a2d03ecdef31a8d7f94ca5b17ca93f5e22de5c34f3"
     },
     {
       "path": "en/everyday-japan.html",
       "url": "https://www.michikusa-travel.com/en/everyday-japan.html",
       "bytes": 17104,
-      "sha256": "b7f31a6c79209f3078aa5d3feb5ad75cb84e9d81f69a0ea89620046a430fc449"
+      "sha256": "3099f175764c0d5e804fc91eeeb5c62c48a00e27523267b8653cfdbaff197943"
     },
     {
       "path": "en/factories.html",
@@ -2198,25 +2198,25 @@
       "path": "en/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/en/ferris-wheels.html",
       "bytes": 31613,
-      "sha256": "b2473e67f23b1013eff77eca21c4d9b7a02a72a6e66702d2a4693309d3947f32"
+      "sha256": "c2c69913bb6206145659b28439fe29bec9023855fb8f3eebc5545ec861859b56"
     },
     {
       "path": "en/foods.html",
       "url": "https://www.michikusa-travel.com/en/foods.html",
       "bytes": 33276,
-      "sha256": "c6ca0e3109bf396dc3c5ac52f7ab0c7f293227e290ad1395807cda5281342312"
+      "sha256": "2fdd310f6cd46d7210b89955e358073cc86d749c4ec6d63871f33550cef19dc2"
     },
     {
       "path": "en/guide.html",
       "url": "https://www.michikusa-travel.com/en/guide.html",
-      "bytes": 88118,
-      "sha256": "43e3ec857778377be7668b8a574c476bace025c9a820dab41886f155df7d667e"
+      "bytes": 88092,
+      "sha256": "a4982ef930bba0035109262a61b5a3d787f1a66f27262fed57d327ba4496e007"
     },
     {
       "path": "en/hanabi.html",
       "url": "https://www.michikusa-travel.com/en/hanabi.html",
       "bytes": 52625,
-      "sha256": "07ae8a557863778fa74b0621be647b236e3703651cfe4d54f634be79ceb63382"
+      "sha256": "12e57ce867a0ac719fba2a91e7f911bf0869856093891c8e622c2bf681cc6f6d"
     },
     {
       "path": "en/index.html",
@@ -2228,25 +2228,25 @@
       "path": "en/journal.html",
       "url": "https://www.michikusa-travel.com/en/journal.html",
       "bytes": 22334,
-      "sha256": "6e8c286aabb64ec289bebec690df5ad4d7de45583b6a42cb75a3edc52dba6e09"
+      "sha256": "c788443c5a6158dfaddfcfb9032a8657adb158ea76860f13b800d1bbdf79bbfa"
     },
     {
       "path": "en/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/en/kyoto-station-views.html",
       "bytes": 35544,
-      "sha256": "ed8f6e003bb6af18cead0741df3b23382ac47da17bef9993c447254ffc2b7b70"
+      "sha256": "b9af40a941ef615e27d6d13a479c6e9ade0f0c1b6e96206638b125523a01237f"
     },
     {
       "path": "en/mieru.html",
       "url": "https://www.michikusa-travel.com/en/mieru.html",
       "bytes": 22428,
-      "sha256": "1ebd6cedf3cb411b067007ed4ab3e3960999b7055c0aea854761cac90ff336f5"
+      "sha256": "1989ad16c8322a98624963a5aeb5ba2c8e293a6ff948dd4f401016856530f18d"
     },
     {
       "path": "en/omamori.html",
       "url": "https://www.michikusa-travel.com/en/omamori.html",
       "bytes": 33805,
-      "sha256": "3d170e66e8d9ebfe12d847b8e9275a1f333fa37f7754d1f3621582adaa902f8e"
+      "sha256": "ffd198db124fdba62ce6c19e5e833e67110362b38bd7e8f6f3171966c2fe2414"
     },
     {
       "path": "en/ramen.html",
@@ -2258,7 +2258,7 @@
       "path": "en/reflections.html",
       "url": "https://www.michikusa-travel.com/en/reflections.html",
       "bytes": 40041,
-      "sha256": "448c55e0f773a5ee6e439dce29a67fcc338d004fba0a251e99ef94a57fb55bd9"
+      "sha256": "3c558cb836de1bfbbabee9d925e93657849b3497f3ce4d03f6aa676eea835562"
     },
     {
       "path": "en/rivers.html",
@@ -2270,19 +2270,19 @@
       "path": "en/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/en/sparkling-dreams.html",
       "bytes": 40455,
-      "sha256": "8832fac5a13a5ff70b869c28d0158266965ebe8133f272136784446d6c7aa4d5"
+      "sha256": "4eec22b32ce55b84f600804a36334f1b265c2630a3edd759c2d46ec2dfa68fb4"
     },
     {
       "path": "en/spots/fukuyama-castle.html",
       "url": "https://www.michikusa-travel.com/en/spots/fukuyama-castle.html",
       "bytes": 21096,
-      "sha256": "07a12f84a43c5dcf8777db68213e5e08f55642146c1734053f37d59c50f5f3f9"
+      "sha256": "1b0514cf39c1bf201d04ec5c503af466184ab8f9255090cdf9b2a63e9133e9cb"
     },
     {
       "path": "en/spots/himeji-castle.html",
       "url": "https://www.michikusa-travel.com/en/spots/himeji-castle.html",
       "bytes": 21761,
-      "sha256": "ae718f9c1ac121d9d4f7d33f50489bbf7e31bb6238743e885e93799a337b1aa3"
+      "sha256": "6e8f5a1ff7df08ecb3d39d160073320558743c2d9d28bdbf2cb171572e337a38"
     },
     {
       "path": "en/spots/kizakura-otsukaresama-sign.html",
@@ -2294,13 +2294,13 @@
       "path": "en/spots/okayama-castle.html",
       "url": "https://www.michikusa-travel.com/en/spots/okayama-castle.html",
       "bytes": 19775,
-      "sha256": "5df60c5d60eb4f4a5b28bab4328ea6eef5f84be1d0c774f67958112d3b86d8d6"
+      "sha256": "32c0695f1555eba9faf41d31acc093f33c966054a8356497195d4d10a6e3e861"
     },
     {
       "path": "en/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/en/spots/solar-ark.html",
-      "bytes": 11746,
-      "sha256": "b0587e7e300eea4fde8a3e38e0a181d4ee7a73c7e4b0928480e774ffc147e334"
+      "bytes": 11607,
+      "sha256": "4914c4361d22bc12af8f858f5301817fc49ade0ec6f56e724b1b792a72417045"
     },
     {
       "path": "en/spots/tamaruya-wasabi-sign.html",
@@ -2318,7 +2318,7 @@
       "path": "en/start.html",
       "url": "https://www.michikusa-travel.com/en/start.html",
       "bytes": 24772,
-      "sha256": "c928b99dec3ae5c6b43dfdbb57b86cdc8651f441afe9d9120a7d414a85f6c1b2"
+      "sha256": "f6e6af8d604ce9ad59f9f15b9bfdbfb0b615003c03ff5fd21fbe61daa07ba474"
     },
     {
       "path": "en/stories/dragonball.html",
@@ -2360,37 +2360,37 @@
       "path": "en/tokyo-kyoto-stations.html",
       "url": "https://www.michikusa-travel.com/en/tokyo-kyoto-stations.html",
       "bytes": 30038,
-      "sha256": "b658e2b02c2c9bec1e20db99733a9a0a8274ed07c16a6f0c2ec247da188f8571"
+      "sha256": "976995d21e4739b85adbe5aaab5573cd3de1409477fc46d567f3c91e58779642"
     },
     {
       "path": "en/window-artworks.html",
       "url": "https://www.michikusa-travel.com/en/window-artworks.html",
       "bytes": 11454,
-      "sha256": "d59b152df14ae787ff7492783631738a027f019af9d37e5711b06ec59ecd7537"
+      "sha256": "cb34ab3b7585645d255ca4cc209ea796c22f67f21b10f521e2d5e8ee1bc4c94c"
     },
     {
       "path": "en/window-moments.html",
       "url": "https://www.michikusa-travel.com/en/window-moments.html",
       "bytes": 39176,
-      "sha256": "a0c1d365f816bc58763bce823a48b6438ffd4c0845bc588d78deea9fd48cfa40"
+      "sha256": "ee5124cf81fd97f3238d34897e1e7399df33a352ba6e472c63c76a2406fade55"
     },
     {
       "path": "en/yakei.html",
       "url": "https://www.michikusa-travel.com/en/yakei.html",
       "bytes": 42432,
-      "sha256": "337e1bee65a595e1c2c760d566db3188856c2f7721182a4d23604e7ec3fd518a"
+      "sha256": "24f217277bd6301eb68ca3de640fe53cbea9191fa2d7b97ee8e1c73114cf249f"
     },
     {
       "path": "en/zukan.html",
       "url": "https://www.michikusa-travel.com/en/zukan.html",
       "bytes": 26975,
-      "sha256": "9d31da0963fe58f8bb7cec912cda5a5959b5164cf5ee2d4277c9109bc1ab03d2"
+      "sha256": "9554f7bbb96e9a60cf88b2869a4a025def6ba1f1c8945523adcfb929928ae9b9"
     },
     {
       "path": "es/727-collection.html",
       "url": "https://www.michikusa-travel.com/es/727-collection.html",
       "bytes": 28654,
-      "sha256": "4daf8a2da7876f29b0a6e62d7ae5dc6bdb517bef642159b8dc963fe8dc929b6c"
+      "sha256": "8ca2401f3d3b273dddd03ba7f01fd44062ebaef2dfe8f8101605069daaddd24e"
     },
     {
       "path": "es/arenani.html",
@@ -2414,7 +2414,7 @@
       "path": "es/contact.html",
       "url": "https://www.michikusa-travel.com/es/contact.html",
       "bytes": 10266,
-      "sha256": "c90eec188e11ab966cc7daf3119d05ee32a89012577daec25e694c0026c4fcb4"
+      "sha256": "f61dc4b9f8b2e12a8f57ca65b4320f372b6164a233d0ebcc5c418f7b01fe755b"
     },
     {
       "path": "es/countryside.html",
@@ -2461,8 +2461,8 @@
     {
       "path": "es/guide.html",
       "url": "https://www.michikusa-travel.com/es/guide.html",
-      "bytes": 83855,
-      "sha256": "5775fe8e14754b1e2fb75e748fa17b6e619469450561cacea7f6ce783126de46"
+      "bytes": 83813,
+      "sha256": "81127a677cc4cab65d02fa4db97dfc181b28a1c11eca2f07486d96d6e23d56db"
     },
     {
       "path": "es/hanabi.html",
@@ -2474,13 +2474,13 @@
       "path": "es/index.html",
       "url": "https://www.michikusa-travel.com/es/index.html",
       "bytes": 61196,
-      "sha256": "22f47ba75620d50d1677f5f735f5d3a88f6e3ddfb3bdf519ef52ecbb59477aed"
+      "sha256": "59e97504f304a8de40f0ca951dc28409345f6613aa38cad470563f78639276af"
     },
     {
       "path": "es/journal.html",
       "url": "https://www.michikusa-travel.com/es/journal.html",
       "bytes": 23177,
-      "sha256": "38ee77436fbf80a99e3bb807adad292d5a9a14dea62522c881b03af870a4f208"
+      "sha256": "a0bacb5975f61d9a3dd09f29e1d56f21eb4fd9e32fe1c8edbd45e9f300e84e8d"
     },
     {
       "path": "es/jr-pass-fuji.html",
@@ -2498,13 +2498,13 @@
       "path": "es/live/index.html",
       "url": "https://www.michikusa-travel.com/es/live/index.html",
       "bytes": 19896,
-      "sha256": "47e53e447176532e439925c3a72daaaac5f99ca40352a5f25f867676f7138846"
+      "sha256": "06568dc0825c527d1a13d9d577ab2630491ba7f32d00c1e1ac665206bfd81006"
     },
     {
       "path": "es/mieru.html",
       "url": "https://www.michikusa-travel.com/es/mieru.html",
       "bytes": 24461,
-      "sha256": "029e3cded368e8bcd3453b036d690aa27322eb888216a6cc140046374dd1321d"
+      "sha256": "34de02862891ac553d8476d4ab6ee0d9fa8e12fbf1c26dd6e8798eed5cff0ac1"
     },
     {
       "path": "es/omamori.html",
@@ -2522,7 +2522,7 @@
       "path": "es/reflections.html",
       "url": "https://www.michikusa-travel.com/es/reflections.html",
       "bytes": 42973,
-      "sha256": "b4a91fb29763b371b3d37c7b49fd88e58f1b00412615575bce8553cddcb6b4d2"
+      "sha256": "14ead485077eeb7a1bb49aa2333276806e709fada1ece63358ec76f78a18302d"
     },
     {
       "path": "es/rivers.html",
@@ -2540,7 +2540,7 @@
       "path": "es/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/es/sparkling-dreams.html",
       "bytes": 43217,
-      "sha256": "8e99d434110ef83e078ea20c91b8fb70a087132faed168d884d36fdaf9c2c2b7"
+      "sha256": "5b59b2e5511818a224ecc0bb586b74812b70fa9a8b631361219aac3d22915bc9"
     },
     {
       "path": "es/spots/727-board.html",
@@ -2569,8 +2569,8 @@
     {
       "path": "es/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/es/spots/fujikawa-bridge.html",
-      "bytes": 36564,
-      "sha256": "2b84d11ad4435322cea561fac10e18f1ebca788a719edf16bf889c49a52555d7"
+      "bytes": 38023,
+      "sha256": "4ec3545d894f0e96373c07aada25c41e2d6e4f47006b8311915557efb48b6772"
     },
     {
       "path": "es/spots/fujitec-big-wing.html",
@@ -2725,8 +2725,8 @@
     {
       "path": "es/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/es/spots/ota-fuji.html",
-      "bytes": 25077,
-      "sha256": "1b2b2f4438253bb08b9ef8780b96933ad9b8f85c19a8f308574234a47ca01686"
+      "bytes": 27728,
+      "sha256": "e7d8a2d92be1bb38d05c27550048b0a64882ac0074eca54531249dc39b806fc1"
     },
     {
       "path": "es/spots/pocari-fukuroi.html",
@@ -2779,8 +2779,8 @@
     {
       "path": "es/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/es/spots/solar-ark.html",
-      "bytes": 38078,
-      "sha256": "42558e7866dc17cff173ae78441a67eb74ba064399a640faf320c16b714c7adb"
+      "bytes": 42157,
+      "sha256": "b0b8c1dfd363b27b32bb4d6c5a5af4d687b874964cad5118e5ceb0e2a0b4188d"
     },
     {
       "path": "es/spots/toji.html",
@@ -2810,7 +2810,7 @@
       "path": "es/start.html",
       "url": "https://www.michikusa-travel.com/es/start.html",
       "bytes": 20312,
-      "sha256": "080c2b28c4945338f40d74b8384094a883d0aeef0e576dd22ff26e792a0cc3ef"
+      "sha256": "b25f82dd8ce997a0302cf6322e97a879c3c5846528506aebbe857ef649dbba89"
     },
     {
       "path": "es/stories/dragonball.html",
@@ -2857,26 +2857,26 @@
     {
       "path": "es/utility-data.js",
       "url": "https://www.michikusa-travel.com/es/utility-data.js",
-      "bytes": 522866,
-      "sha256": "11372f9d6c388e0a5ed6a1b0545c38665fe2c74bf3d6877360c9d7dfc6868381"
+      "bytes": 522905,
+      "sha256": "e076e9bb36d93d9eadeff89c456c982f7e2df034ea27e91cdc6c994e851dbbbc"
     },
     {
       "path": "es/window-moments.html",
       "url": "https://www.michikusa-travel.com/es/window-moments.html",
       "bytes": 41517,
-      "sha256": "a18b5da5cbf2bf99046d4d33eda53230a86d38ae4468b61c6bffd40c16cf10c7"
+      "sha256": "ed03c57b42e9c0f7de34fcc1591c655bd82702df36fdda1634ff1b89bc39c508"
     },
     {
       "path": "es/yakei.html",
       "url": "https://www.michikusa-travel.com/es/yakei.html",
       "bytes": 46118,
-      "sha256": "8623c0840867969ac8f99cb3045a0a0c9e7b32464023e55c580f60314132988e"
+      "sha256": "9de9e40d792432cf267cdde7ae76995a2cc07cfdb2d51a040ba5d5ba7a714e50"
     },
     {
       "path": "es/zukan.html",
       "url": "https://www.michikusa-travel.com/es/zukan.html",
       "bytes": 27513,
-      "sha256": "4ad336efb3629c73dcbecc3b0df6b0179136bac40eabe542f8dea97aa1fae402"
+      "sha256": "748f0b04183ae4a6cb455aff1a45864aa081629ba301ad2dc730a1611060972a"
     },
     {
       "path": "everyday-related.css",
@@ -2930,7 +2930,7 @@
       "path": "ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/ferris-wheels.html",
       "bytes": 33670,
-      "sha256": "f5921e14447648a678067df469c0dda4e070d67eec1a68be65479dfb226d090a"
+      "sha256": "7381b5a64b64b2483fce8b18707767af0d4ad76b01cd55ab45ebc9e3b28c9afb"
     },
     {
       "path": "ferris-wheels.js",
@@ -2954,7 +2954,7 @@
       "path": "fr/727-collection.html",
       "url": "https://www.michikusa-travel.com/fr/727-collection.html",
       "bytes": 29263,
-      "sha256": "68e42538bab052b60ecd01dc21aae32411827470175b179cb24d8036bd98cd6b"
+      "sha256": "6ba7c09f6797d44976bb1a7ed2a2e81cf5719af5489dd445652d342c934db3d9"
     },
     {
       "path": "fr/arenani.html",
@@ -2978,7 +2978,7 @@
       "path": "fr/contact.html",
       "url": "https://www.michikusa-travel.com/fr/contact.html",
       "bytes": 10369,
-      "sha256": "87d7837c37d2597f91571f8397e4f0d3edfb04fdf4ff942e79e8cd07ff9d8fd7"
+      "sha256": "9f5949d06c338e6563c1b70235b3b203d2bf7d5a686715d535c92a7ff32e80dd"
     },
     {
       "path": "fr/countryside.html",
@@ -3025,8 +3025,8 @@
     {
       "path": "fr/guide.html",
       "url": "https://www.michikusa-travel.com/fr/guide.html",
-      "bytes": 84699,
-      "sha256": "8621be844eb328c8121c6ed9a5198e7028471c7deea47cd7d298851128549472"
+      "bytes": 84657,
+      "sha256": "67a075611050d69632e79bb258eca4278d86c85821832d595d8f6719aa48ef0f"
     },
     {
       "path": "fr/hanabi.html",
@@ -3038,13 +3038,13 @@
       "path": "fr/index.html",
       "url": "https://www.michikusa-travel.com/fr/index.html",
       "bytes": 61766,
-      "sha256": "c2372e4efff9618ab16b0da9c1d6255645d510d9b42b93f2ed4a6653985a3e83"
+      "sha256": "1103649dc39277b6ff50eefd73c6f108c88337bf7f949fa795cd7fb132205494"
     },
     {
       "path": "fr/journal.html",
       "url": "https://www.michikusa-travel.com/fr/journal.html",
       "bytes": 23584,
-      "sha256": "8f63023e5a5168f87cd82aa59d4a001c37b69a43679c72b45fd09ef57b392bba"
+      "sha256": "302730b694875a1caab8935ca9d1d4b39350396bc29d60f30e3f607e5fa33f7f"
     },
     {
       "path": "fr/jr-pass-fuji.html",
@@ -3062,13 +3062,13 @@
       "path": "fr/live/index.html",
       "url": "https://www.michikusa-travel.com/fr/live/index.html",
       "bytes": 19917,
-      "sha256": "814921f825e89f614e5f4579e9b34a5f4c09ddad50342035a8f699c4b8ea4a6c"
+      "sha256": "439ed912e7017200bb8458691cd371be14658b6b76e017c28deb9162686f6e85"
     },
     {
       "path": "fr/mieru.html",
       "url": "https://www.michikusa-travel.com/fr/mieru.html",
       "bytes": 24203,
-      "sha256": "255922b975ee9fd9dc27e5e96aabe5fc936acda30c0f59e979c918bb70a43420"
+      "sha256": "1cb9c67069a11075fdbd6c3daea91ce5a8e018fdd52d10ece48cec79e69cb137"
     },
     {
       "path": "fr/omamori.html",
@@ -3086,7 +3086,7 @@
       "path": "fr/reflections.html",
       "url": "https://www.michikusa-travel.com/fr/reflections.html",
       "bytes": 43319,
-      "sha256": "7f5e575d51dd7f14d9734a42eeb37b23634cfd08c2b697ade7eae05ce1fd1a88"
+      "sha256": "04946710a83c41b8b4492a3043e0a35a3d071ffc3255c7c810c58930bbe51d9e"
     },
     {
       "path": "fr/rivers.html",
@@ -3104,7 +3104,7 @@
       "path": "fr/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/fr/sparkling-dreams.html",
       "bytes": 43016,
-      "sha256": "fe243aa70830d95dcf4f94ae31d0361a274a92d7a0c814b96e12f6cf5ecf8cd2"
+      "sha256": "034cfaac0d3d0a9f5523829c4aaa795132b766d19a0c8c591751cbf547d7e820"
     },
     {
       "path": "fr/spots/727-board.html",
@@ -3133,8 +3133,8 @@
     {
       "path": "fr/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/fr/spots/fujikawa-bridge.html",
-      "bytes": 36908,
-      "sha256": "331866ad7cbc935bd3b188d6be41072abefc440171a33be1afd6db26ef654417"
+      "bytes": 38361,
+      "sha256": "e362154dfdbd1367bbbb45ef63018c0ba6f279fa5bb3613f58960bc0c897535f"
     },
     {
       "path": "fr/spots/fujitec-big-wing.html",
@@ -3151,8 +3151,8 @@
     {
       "path": "fr/spots/gamagori-greenhouses.html",
       "url": "https://www.michikusa-travel.com/fr/spots/gamagori-greenhouses.html",
-      "bytes": 115831,
-      "sha256": "461a64461985b7aab4215fbbb596d20ea653d8084dd25b5007e45b86b2fbe09c"
+      "bytes": 115801,
+      "sha256": "b630bcd52516089ac58f6103bd045a783bd8fdb5a387530144c39b9d2334d9bb"
     },
     {
       "path": "fr/spots/gifu-castle.html",
@@ -3289,8 +3289,8 @@
     {
       "path": "fr/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/fr/spots/ota-fuji.html",
-      "bytes": 25183,
-      "sha256": "06360032d1e0d752443c4dc29e6a41209036729033e4b9420beef3b18168744c"
+      "bytes": 27833,
+      "sha256": "c25726e6ae8d2ceb9697936c36191bfbd31136aa4016aac7b61d56d151cf387a"
     },
     {
       "path": "fr/spots/pocari-fukuroi.html",
@@ -3343,8 +3343,8 @@
     {
       "path": "fr/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/fr/spots/solar-ark.html",
-      "bytes": 38095,
-      "sha256": "6db61f6ffed9f97248b60bb6aab286772a602ddb1748adec48902309e68eba33"
+      "bytes": 42423,
+      "sha256": "b36c902f39342c068af54025ff0e3b823baf5bb878b7f1376ac4b3e787bbc21f"
     },
     {
       "path": "fr/spots/toji.html",
@@ -3374,7 +3374,7 @@
       "path": "fr/start.html",
       "url": "https://www.michikusa-travel.com/fr/start.html",
       "bytes": 20425,
-      "sha256": "5a216dbef0723adab4d07a9b32eaa1d1b8092d24ba17cdb199bb120de6505d26"
+      "sha256": "585754a5258c636094b4c8593c13e3d7c7712c18e37f94abe2d498c73c51d21a"
     },
     {
       "path": "fr/stories/dragonball.html",
@@ -3421,26 +3421,26 @@
     {
       "path": "fr/utility-data.js",
       "url": "https://www.michikusa-travel.com/fr/utility-data.js",
-      "bytes": 494339,
-      "sha256": "4e94d6294e056ca63fa345b86b50b0030fd7b6bf4259c88e0e9c1d886418f3ed"
+      "bytes": 494298,
+      "sha256": "543ef8b8daad9fb92e4a095873e2df156ac3c5105fbcd5bdcdce834c5c2b1884"
     },
     {
       "path": "fr/window-moments.html",
       "url": "https://www.michikusa-travel.com/fr/window-moments.html",
       "bytes": 42257,
-      "sha256": "81f6e2706324de111d49572655910a2f725a9f2608d85329a41f7fde78c67709"
+      "sha256": "bf9d8cd6def63e23925c7f4d6a8a871210795addc9acaa03e0c07b0fb596ad56"
     },
     {
       "path": "fr/yakei.html",
       "url": "https://www.michikusa-travel.com/fr/yakei.html",
       "bytes": 46737,
-      "sha256": "f124341911d0cbf65604faee205d671b57ee166d0c30d9d6130fc1eaf82fb3ba"
+      "sha256": "c186a42bbf1b6440654a31696d9229952770fe72f4add49687a3589e8a919da4"
     },
     {
       "path": "fr/zukan.html",
       "url": "https://www.michikusa-travel.com/fr/zukan.html",
       "bytes": 27698,
-      "sha256": "987e224bf49f8e9c5ae07c80bd8758845378485d6747ee78518eb73554219436"
+      "sha256": "8c917ba60f430364ca2e50775b3935aa88b07d0917455db56e966e862707513c"
     },
     {
       "path": "fujikawa-frequency.css",
@@ -3469,8 +3469,8 @@
     {
       "path": "guide.html",
       "url": "https://www.michikusa-travel.com/guide.html",
-      "bytes": 87402,
-      "sha256": "b27bc7df12fec747df8200b6f09376e7e80ae81738db637d846bfe72e17114be"
+      "bytes": 87360,
+      "sha256": "9adec5746da33770c10dc551ba562635b6181f46f8f9c2558a078e34f14c0de0"
     },
     {
       "path": "hanabi.css",
@@ -3482,7 +3482,7 @@
       "path": "hanabi.html",
       "url": "https://www.michikusa-travel.com/hanabi.html",
       "bytes": 53203,
-      "sha256": "85361c999eac932cb22ae038072e0085f420856433ab87831c3560b9c54880b0"
+      "sha256": "8fe162bde7592d0b88b52b8b32ea5666963a6da1233c93d2844877f1010604cd"
     },
     {
       "path": "hanabi.js",
@@ -5972,7 +5972,7 @@
       "path": "it/727-collection.html",
       "url": "https://www.michikusa-travel.com/it/727-collection.html",
       "bytes": 28964,
-      "sha256": "683be424b933324c8c93cf0aad098481b3c138c8bcee703f753389ae1fffd2de"
+      "sha256": "4fc2205dccea41b9a081e2f17a80b81e4aa48b0499149a604028904ad01bd674"
     },
     {
       "path": "it/arenani.html",
@@ -5996,7 +5996,7 @@
       "path": "it/contact.html",
       "url": "https://www.michikusa-travel.com/it/contact.html",
       "bytes": 10216,
-      "sha256": "9f6516dc178f7e326fd105e6c0143ee690f0f4da96447b74e3b04a5232b450b9"
+      "sha256": "0284cd763492f934d0679a3c36946ff16d625181b3589f1332e13efca4105092"
     },
     {
       "path": "it/countryside.html",
@@ -6044,7 +6044,7 @@
       "path": "it/guide.html",
       "url": "https://www.michikusa-travel.com/it/guide.html",
       "bytes": 89550,
-      "sha256": "567ca557676e1f0d22baef1b6d72d52e6fe0fae6cc74bd9ed6d8b7fb99866803"
+      "sha256": "f8aacd1103029f6fc644abafb35475a6d537d0ca7a6dcb49a3a125288ae207b5"
     },
     {
       "path": "it/hanabi.html",
@@ -6056,13 +6056,13 @@
       "path": "it/index.html",
       "url": "https://www.michikusa-travel.com/it/index.html",
       "bytes": 61320,
-      "sha256": "c782b1f0e46171ca5b77a69c71eaa43e0cde1f2b6aeb43400dee9b222cb7d4ab"
+      "sha256": "c9b6a04a3c2f29e2b41f7e520f6113c5cb354bd61d55ffaa239e8a6e033c39ee"
     },
     {
       "path": "it/journal.html",
       "url": "https://www.michikusa-travel.com/it/journal.html",
       "bytes": 23351,
-      "sha256": "f0817e4d9a19894f1615a4eaa37d2db55ff8a58bf2dbca1a48a06982ace29205"
+      "sha256": "d74e2b889f05bf8749d660e3b8416614dfb426df3d58f6f6718e8610e06abf8e"
     },
     {
       "path": "it/jr-pass-fuji.html",
@@ -6080,13 +6080,13 @@
       "path": "it/live/index.html",
       "url": "https://www.michikusa-travel.com/it/live/index.html",
       "bytes": 19803,
-      "sha256": "3b9f5e4b060dbb5f52bb5ef42664a176aa861bb2051f32ece95649e271f2c92c"
+      "sha256": "c7eee6cba0277caad88436f3e872e6a7dc395fa13328675522b4215a8744a9a7"
     },
     {
       "path": "it/mieru.html",
       "url": "https://www.michikusa-travel.com/it/mieru.html",
       "bytes": 23804,
-      "sha256": "499b7c7b207e138f121163be2be69fd85d5a9598d2b08fba68735ee7b4ac47b1"
+      "sha256": "7480bd6c6ac08226efc2b74901313fcb66718926972d15e16d880c671a053d1c"
     },
     {
       "path": "it/omamori.html",
@@ -6104,7 +6104,7 @@
       "path": "it/reflections.html",
       "url": "https://www.michikusa-travel.com/it/reflections.html",
       "bytes": 42054,
-      "sha256": "296027a4f1ac401fa2f658d98e381e5fbd036738a0b53c90f32483255e683d61"
+      "sha256": "edef3b04849b5f0135071cbbaae21e43dd1355f45afe27a887f4d6cb0d4665b4"
     },
     {
       "path": "it/rivers.html",
@@ -6122,7 +6122,7 @@
       "path": "it/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/it/sparkling-dreams.html",
       "bytes": 42498,
-      "sha256": "f0aefd7c477408239efb41a75687d826c710b1eeef70151be5c0c43a53538169"
+      "sha256": "c539d9a0e4e2dad4d17fd4792217ccbb1a9a6ed67794fd028063679badd396bd"
     },
     {
       "path": "it/spots/727-board.html",
@@ -6151,8 +6151,8 @@
     {
       "path": "it/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/it/spots/fujikawa-bridge.html",
-      "bytes": 36775,
-      "sha256": "eb1e9eae3ece2f302fae699d66fea0ce22373246fbac77a11aa24da158c9083a"
+      "bytes": 38220,
+      "sha256": "55e22cf81c68f9ca6e56d036a300c0f8fba30f1b572cade5ee228d63fd54b876"
     },
     {
       "path": "it/spots/fujitec-big-wing.html",
@@ -6307,8 +6307,8 @@
     {
       "path": "it/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/it/spots/ota-fuji.html",
-      "bytes": 24701,
-      "sha256": "bc5a8d58f4dfbaf695197c4b236f37ea32b7e6a29a8f8c0e46a6bd471d0c8061"
+      "bytes": 27338,
+      "sha256": "0ceaf5950b1e3b8dec69ea48cc97f266622f2b126d7fe1dc807779490d3f916a"
     },
     {
       "path": "it/spots/pocari-fukuroi.html",
@@ -6361,8 +6361,8 @@
     {
       "path": "it/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/it/spots/solar-ark.html",
-      "bytes": 37508,
-      "sha256": "0c13dc087bd5845ead8ed345f1f8b0797922b573c8c8cdfb49a2935d260cb7dc"
+      "bytes": 41744,
+      "sha256": "e5670ca13db125323bf461d0ebdb4239fc74524858b9c13cc8db3bdc4693d1da"
     },
     {
       "path": "it/spots/toji.html",
@@ -6392,7 +6392,7 @@
       "path": "it/start.html",
       "url": "https://www.michikusa-travel.com/it/start.html",
       "bytes": 20445,
-      "sha256": "c2a2ff91d0f668ef43bc5ecfed1ae0aca25f46e49f21e01f7014a7b7b0cde9e1"
+      "sha256": "8f478b90fbf7a2f749e9fc9a2f89f85881d7995cee3f15b2a8eb7d52c4ab3032"
     },
     {
       "path": "it/stories/dragonball.html",
@@ -6439,32 +6439,32 @@
     {
       "path": "it/utility-data.js",
       "url": "https://www.michikusa-travel.com/it/utility-data.js",
-      "bytes": 501636,
-      "sha256": "0cb4a5ba16175ad23773aa26f1b62f711923de4a50403a8104143a2ef887b6c2"
+      "bytes": 501635,
+      "sha256": "f6534480467e233726e5e19794bf6a17d4133603f9170bf8685c95aa80f95fa8"
     },
     {
       "path": "it/window-moments.html",
       "url": "https://www.michikusa-travel.com/it/window-moments.html",
       "bytes": 41154,
-      "sha256": "b6d37e526eb851dbfc4a9a80b6f304d63ebddd40f7d99a26c62a449b8bbb75b1"
+      "sha256": "f2963b421dfb96a53fa159e7fd210cd32b64b3fe80dbea9eb4c2ef064717be59"
     },
     {
       "path": "it/yakei.html",
       "url": "https://www.michikusa-travel.com/it/yakei.html",
       "bytes": 44659,
-      "sha256": "928dd2feab0b79300591a0821e613b4512e52840be64449e84991047d0ad3078"
+      "sha256": "1bba2618d363ec23c46ed314fd4b1fe96fe0c36013dacf62c65e04d491c15e75"
     },
     {
       "path": "it/zukan.html",
       "url": "https://www.michikusa-travel.com/it/zukan.html",
       "bytes": 27447,
-      "sha256": "997b6b3b694f00ac9966da7c831b8678303ebe997487b5f155e106f7b62566a5"
+      "sha256": "edb593498243b8ccbc7b164db58258952bd72e0543152cd753d08b5ee2172d2f"
     },
     {
       "path": "journal.html",
       "url": "https://www.michikusa-travel.com/journal.html",
       "bytes": 21000,
-      "sha256": "fe01b950efb273dfa29a1a9563d0b778768b3030a19c655b043e9dc45f300fb3"
+      "sha256": "b5c5ff90b3dba94553fb15cf87e9c2b66c6d082863170e3292ff5112ed991b64"
     },
     {
       "path": "journey-light-events.css",
@@ -6488,7 +6488,7 @@
       "path": "ko/727-collection.html",
       "url": "https://www.michikusa-travel.com/ko/727-collection.html",
       "bytes": 29067,
-      "sha256": "a7e1c8ead28fdcbf1ded15048e8eb5d82747f4ccc32c8d287f143f35252bcecb"
+      "sha256": "43ebe7986a677c18146120bb628826e389494bb5c646d7ebbd63ce691910fb62"
     },
     {
       "path": "ko/arenani.html",
@@ -6512,7 +6512,7 @@
       "path": "ko/contact.html",
       "url": "https://www.michikusa-travel.com/ko/contact.html",
       "bytes": 10307,
-      "sha256": "abcd44011163e50a21c34dea053e590c0d9a2b71667f8fece74eb42fc8b446cb"
+      "sha256": "9b9e27948b9170d8e43f75c75d99b2d1f6df8880ad6d2dd71902eab66ac5ef0a"
     },
     {
       "path": "ko/countryside.html",
@@ -6559,8 +6559,8 @@
     {
       "path": "ko/guide.html",
       "url": "https://www.michikusa-travel.com/ko/guide.html",
-      "bytes": 83288,
-      "sha256": "2d5d02d5a416c67821ba99d1e64f5c3a485d6246a5b01892963082cec22e5caf"
+      "bytes": 83246,
+      "sha256": "0ac4b7e362ca303adb246a4b4f815a62277c383fbac13decd6113c9ed3033bf2"
     },
     {
       "path": "ko/hanabi.html",
@@ -6572,13 +6572,13 @@
       "path": "ko/index.html",
       "url": "https://www.michikusa-travel.com/ko/index.html",
       "bytes": 61583,
-      "sha256": "39b3c80b3559b0a9f1a8bb79c0e29662f47862b7fc10dd6ff90798ec1daa9b4b"
+      "sha256": "909123ed8e919c961aa978e4a68d13391318de16a526d133d418934313e024e0"
     },
     {
       "path": "ko/journal.html",
       "url": "https://www.michikusa-travel.com/ko/journal.html",
       "bytes": 23653,
-      "sha256": "529109ff3798f85d5df7644ab8e77505094444777a2e6a7c348cf6fdc7a29e95"
+      "sha256": "670f8667fe58ba49983ca7008f5d72032adbfc537cc73b3861f8d6a37917a414"
     },
     {
       "path": "ko/jr-pass-fuji.html",
@@ -6596,13 +6596,13 @@
       "path": "ko/live/index.html",
       "url": "https://www.michikusa-travel.com/ko/live/index.html",
       "bytes": 20102,
-      "sha256": "779ce3177053ff5cd23f1654c999b1d1ffa161a8182c75046af088468e3b561a"
+      "sha256": "3002c4cbef80945d0a15148ed61c9c69b0099ac3dfdf88993c613a7aca102caa"
     },
     {
       "path": "ko/mieru.html",
       "url": "https://www.michikusa-travel.com/ko/mieru.html",
       "bytes": 23717,
-      "sha256": "8ac4e345b129c542d3d815e3ab0731f62ac47c3e639c876a11704d8098ede969"
+      "sha256": "4e2a764382a926fcb964c8e7beb91767c4a270a5c5be753a4858af4154925cbb"
     },
     {
       "path": "ko/omamori.html",
@@ -6620,7 +6620,7 @@
       "path": "ko/reflections.html",
       "url": "https://www.michikusa-travel.com/ko/reflections.html",
       "bytes": 42375,
-      "sha256": "49a7fc9344398e232fe67cabaf78865619aed57f7d24036d4338270649887e49"
+      "sha256": "903b97de157d164246cfbe672f730e351fb1a11d35fbbebeadeb799381478491"
     },
     {
       "path": "ko/rivers.html",
@@ -6638,7 +6638,7 @@
       "path": "ko/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/ko/sparkling-dreams.html",
       "bytes": 42809,
-      "sha256": "2e34a7418556b98d7f368ca1cd6dc3398d5df1b5218067a7dec84bd82d4ac4d4"
+      "sha256": "d2647a50d1dd9f5c6691890df57a937cbbcc87fd024c545e2c1a9fa1bfff7689"
     },
     {
       "path": "ko/spots/727-board.html",
@@ -6667,8 +6667,8 @@
     {
       "path": "ko/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/ko/spots/fujikawa-bridge.html",
-      "bytes": 36578,
-      "sha256": "5bca386c2b62543ac22da2a161627bd098b431adf0a1133203153ac3d15f7fc0"
+      "bytes": 37988,
+      "sha256": "fc2619e22459da6e6e734965899a27ec41e15142fb71c9165589c2bd4d2cf2f0"
     },
     {
       "path": "ko/spots/fujitec-big-wing.html",
@@ -6823,8 +6823,8 @@
     {
       "path": "ko/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/ko/spots/ota-fuji.html",
-      "bytes": 25215,
-      "sha256": "ac5f1bb44e4c340bfe2eec03e98f9242c529ddaec47e273c568732a86ca46f5d"
+      "bytes": 27973,
+      "sha256": "14be8e9d75c202fd1d0fa56f2928e311e805a0b4731741764e7edcfc512ef072"
     },
     {
       "path": "ko/spots/pocari-fukuroi.html",
@@ -6877,8 +6877,8 @@
     {
       "path": "ko/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/ko/spots/solar-ark.html",
-      "bytes": 37812,
-      "sha256": "2c1fea7ead63af809386b87052c26cf45e30bc790237a6c7a485864524d8af00"
+      "bytes": 41948,
+      "sha256": "d3bbf6969fd3cb630085156a30f45eb6352d19e1e89170cb686df7db4a7c43a7"
     },
     {
       "path": "ko/spots/toji.html",
@@ -6908,7 +6908,7 @@
       "path": "ko/start.html",
       "url": "https://www.michikusa-travel.com/ko/start.html",
       "bytes": 20462,
-      "sha256": "9c21e077aaf96c831f9a03a1df0e479771d1c586645666fd6ec1330968a286b8"
+      "sha256": "6f061c27baaabcbb17ec7c79648bce67d97231b86a84c6974735c3bb403099eb"
     },
     {
       "path": "ko/stories/dragonball.html",
@@ -6955,32 +6955,32 @@
     {
       "path": "ko/utility-data.js",
       "url": "https://www.michikusa-travel.com/ko/utility-data.js",
-      "bytes": 516665,
-      "sha256": "9bc7ff5ae680a0325a2d80f8b4f7b24d37f59d2a3f75d3831bb9445edbd33c47"
+      "bytes": 516588,
+      "sha256": "bab132ec1d258d360f5d80384c69606a4639641e603669f896a30ace4d2999e8"
     },
     {
       "path": "ko/window-moments.html",
       "url": "https://www.michikusa-travel.com/ko/window-moments.html",
       "bytes": 41960,
-      "sha256": "8086c9b709ff05aff6be9232b21de56c2e5521ed56d8dee111a669497786bd0a"
+      "sha256": "3394f859cf9241591b4c71896059bb1573dcab4af6a75ab9b24598d33bbe4708"
     },
     {
       "path": "ko/yakei.html",
       "url": "https://www.michikusa-travel.com/ko/yakei.html",
       "bytes": 45832,
-      "sha256": "2aad89d2bdf7e43197e26a10d806a3f32602845e04c2379151df160f17aa2717"
+      "sha256": "32817c3b18db4162b32f07e290e5d0563fe048d5d013e7668a4823e4902545e9"
     },
     {
       "path": "ko/zukan.html",
       "url": "https://www.michikusa-travel.com/ko/zukan.html",
       "bytes": 27620,
-      "sha256": "e526179e3f6adad5bf01e8379d13717833462ed48c464ae3f9434bc536ffca77"
+      "sha256": "133b33e41e2e40ba3ade0ed559bfdd1a59df2c2f2a5af20fa9e5c9cea5c63ad9"
     },
     {
       "path": "kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/kyoto-station-views.html",
       "bytes": 37451,
-      "sha256": "e92f044be84ccf4c30631d6a6f52698ba9990c09e0a284d6a5e453c63aa62d86"
+      "sha256": "d7fa72e3b82ce402312a8c78df74f034313ef9f33229a53d63e5bb79fc0366fa"
     },
     {
       "path": "live/narration.js",
@@ -7022,7 +7022,7 @@
       "path": "mieru.html",
       "url": "https://www.michikusa-travel.com/mieru.html",
       "bytes": 23032,
-      "sha256": "332ff504bc95c06e1fcb7ed2ebf2f8b76bac0dafbcfaadcf19d06e2c8637f0e4"
+      "sha256": "b4b30c9590086d6469192323c4f2b64606cc2750f928d65932a1efc405b5e6b1"
     },
     {
       "path": "mieru.js",
@@ -7040,7 +7040,7 @@
       "path": "omamori.html",
       "url": "https://www.michikusa-travel.com/omamori.html",
       "bytes": 34871,
-      "sha256": "6209029f11b0e2f7f1861a01ef1ec2aba81db5d260d0414f4903e234b00d6dfb"
+      "sha256": "44872729363ad8bf1f91b604733b5186305d1e7b4cb337304adebee7e3ade477"
     },
     {
       "path": "omamori.js",
@@ -7766,7 +7766,7 @@
       "path": "reflections.html",
       "url": "https://www.michikusa-travel.com/reflections.html",
       "bytes": 42127,
-      "sha256": "3acf4724038d29aa0fc60374da88fb979973b4e3c46eb66234d5b5b94ddf7fee"
+      "sha256": "d58edee8bee4372b9d48b119d81fbaba0bf917a2cb688d161456bf092c93f509"
     },
     {
       "path": "rivers.css",
@@ -7795,50 +7795,50 @@
     {
       "path": "shared-ui/de.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.cards.js",
-      "bytes": 18145,
-      "sha256": "4f2009791293f5b4ad6032bb46aab3deb198494ee1eb4dbaabe6f7845972fae9"
+      "bytes": 18121,
+      "sha256": "f1e81be388ccf04cbc89943121ea1bc48a261273d2eba1e178cbfde441eebb23"
     },
     {
       "path": "shared-ui/de.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-castles.js",
-      "bytes": 92786,
-      "sha256": "a1dd68ad8e1806e2cdc1b6c0f3a956880bc2f61b8113850c60f38bcbd39574a0"
+      "bytes": 92756,
+      "sha256": "ee16d4b3fb96ae5bde391a0e10ceba9f9699f84aa12ce9173c255ee004843244"
     },
     {
       "path": "shared-ui/de.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-drinks.js",
-      "bytes": 94143,
-      "sha256": "9df0bb270e7cd8e378b23dba434ea8493dae2df748f4f2da39a4d2a1b4a01ac7"
+      "bytes": 94113,
+      "sha256": "56a12a566f6682e367ac9af320929e9df5f38aa9037169af96eab473516d391c"
     },
     {
       "path": "shared-ui/de.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-everyday-japan.js",
-      "bytes": 92785,
-      "sha256": "d8f758300e8966846c743c42de902791bab5aedbbe2b5b86376986d4f6178145"
+      "bytes": 92755,
+      "sha256": "d92867d4c281a5e5ed20cca73591170d89032efbcc9dda956bb8d84efe7c8fcf"
     },
     {
       "path": "shared-ui/de.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-mieru.js",
-      "bytes": 92460,
-      "sha256": "8d73f47890a8d6f6edc93abe7b04256e28374e5f4bec1f6d5f17fbcdbef31d2e"
+      "bytes": 92430,
+      "sha256": "88e2f71a9dce33e04544bf2104f4970204f4cd2775948d3b3196ad25e57f63c5"
     },
     {
       "path": "shared-ui/de.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-spots-727-board.js",
-      "bytes": 92819,
-      "sha256": "c0b1659d00d4fac88dbad3a39179bba103c49dc32adaf97835869a2c713fc734"
+      "bytes": 92789,
+      "sha256": "705118608c44d6b13fbdbb3ab865e0787032570a04a9bbd77ee5cb25a1b362f0"
     },
     {
       "path": "shared-ui/de.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-spots-fuji.js",
-      "bytes": 92826,
-      "sha256": "48b143e49bdfeb940c3fd9b4fdc51db6686014e654568a54dac1a8466cb97154"
+      "bytes": 92796,
+      "sha256": "328ca6962e2f0d151387118f18573636764fb5d9357ab6ba73c3191010ebd52b"
     },
     {
       "path": "shared-ui/de.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/de.rail-spots-fukuyama-castle.js",
-      "bytes": 92715,
-      "sha256": "4d8cbb8fa9833cbab716913d3364cd99405056833ea4685f40e572a670c2687d"
+      "bytes": 92685,
+      "sha256": "f3b0398ee1564b339e774db85815cd484b206a6b84105b9969dfb9a4d06238ef"
     },
     {
       "path": "shared-ui/de.shell.js",
@@ -7855,8 +7855,8 @@
     {
       "path": "shared-ui/en.rail-donburi.js",
       "url": "https://www.michikusa-travel.com/shared-ui/en.rail-donburi.js",
-      "bytes": 92893,
-      "sha256": "bda2b23f76953377f7fd221946c782141229b7877a72e47cd459fbf81e78dffa"
+      "bytes": 92863,
+      "sha256": "6b4699252f647186b1a2b448ac34ff1747ee9457038a4fb5e6ba66c0da3b1f74"
     },
     {
       "path": "shared-ui/en.shell.js",
@@ -7867,50 +7867,50 @@
     {
       "path": "shared-ui/es.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.cards.js",
-      "bytes": 11751,
-      "sha256": "ac545e3a8a1929ea7b7e1e85b68572a849d1322600f9b87ec35ac3fc9ceff8c2"
+      "bytes": 11739,
+      "sha256": "57744bdbc53834c6bd5f1d6ff0d7ff04d628fa2400e750cbab6f257047ae5682"
     },
     {
       "path": "shared-ui/es.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-castles.js",
-      "bytes": 93578,
-      "sha256": "4c76a6d61d8e79f45c19468456a6c9388d290ba676c0a6cf95be1286c25d027e"
+      "bytes": 93548,
+      "sha256": "45107481778bf1f89c182214101e9d3265953b2fa0b6488b6d35396042825a91"
     },
     {
       "path": "shared-ui/es.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-drinks.js",
-      "bytes": 94915,
-      "sha256": "fc189b6435f0718996034da841849f22ab6c2dae03387ba7551abab01a27794e"
+      "bytes": 94885,
+      "sha256": "fcea4f0799cd3368696f7cde324ad8f1fd55e0c5c516127901de20b274e4c5af"
     },
     {
       "path": "shared-ui/es.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-everyday-japan.js",
-      "bytes": 93577,
-      "sha256": "c93a0b9d543d3c714e36bd6e9bb2a0164021de28b1a9f3ed53f7247b440e426d"
+      "bytes": 93547,
+      "sha256": "1e13c070ae989f1bc281911e23fe6dcccee98207967d0576f08ba04086f10989"
     },
     {
       "path": "shared-ui/es.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-mieru.js",
-      "bytes": 93252,
-      "sha256": "7499fcdba18a1c6ed7d099f0bbf9346ca36383983bb6db02bf40c02e86000227"
+      "bytes": 93222,
+      "sha256": "3dca9d68c0e70d7bbe51163195db82f5ecd8b04ced718f731f29f348e7223904"
     },
     {
       "path": "shared-ui/es.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-spots-727-board.js",
-      "bytes": 93611,
-      "sha256": "8d1f6eccd13f2812e6bac3c30203df955ae31fa295e19ccd2961c69da55fc11a"
+      "bytes": 93581,
+      "sha256": "0051b023f9d57ebb9e0ae4131a7dd64c910863d9b65758e4a952a271f150d248"
     },
     {
       "path": "shared-ui/es.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-spots-fuji.js",
-      "bytes": 93618,
-      "sha256": "848a925b3b88213a1f1454558e62873d14ed0cc9daf0e883609047d593086e62"
+      "bytes": 93588,
+      "sha256": "505e869c2666bf6e2f37c8938b640be311d7ebc0e9fb43976ae039f6dbbe7607"
     },
     {
       "path": "shared-ui/es.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/es.rail-spots-fukuyama-castle.js",
-      "bytes": 93515,
-      "sha256": "1b85db835efdefbb55065a4f6dcf63c7c5dba585a29d93199f5dc85f75bf2f79"
+      "bytes": 93485,
+      "sha256": "6a7f6a6cd2b87ff0fab19f1ddda3cc900669fd886652e31b5ebb625674df4009"
     },
     {
       "path": "shared-ui/es.shell.js",
@@ -7921,56 +7921,56 @@
     {
       "path": "shared-ui/fr.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.cards.js",
-      "bytes": 18412,
-      "sha256": "47552320fce5539587087b12dfc121ada90390d7c6e4b39a106e1756625dcf6b"
+      "bytes": 18388,
+      "sha256": "4993fca67a4c6e7146dad14ce1edc4c2c44a0b5b1624060f510e91a14cf70077"
     },
     {
       "path": "shared-ui/fr.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-castles.js",
-      "bytes": 93952,
-      "sha256": "32e9580074fa85d38cb523d4ef96b50e8fde1608e8b1d5bfdf1776d7d1912664"
+      "bytes": 93922,
+      "sha256": "799d8995a31884eff7da7bfb28fd4ee160067cad73b88b7954042e79cf315ef9"
     },
     {
       "path": "shared-ui/fr.rail-countryside.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-countryside.js",
-      "bytes": 93964,
-      "sha256": "dc3a410b8eefea8fcf833ac73cc99077e1fa4e2f4c72c21e8875ac0b0bb2603f"
+      "bytes": 93934,
+      "sha256": "49d9f147c615982cc32fb823d95b403b17e8414dd0ffc64da5d045edc0d6a60c"
     },
     {
       "path": "shared-ui/fr.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-drinks.js",
-      "bytes": 95293,
-      "sha256": "300359d16a693c3db1bf72072d4109c58febad5dfa177d7d0804204267c74c85"
+      "bytes": 95263,
+      "sha256": "5e9a7f9733e8c6b83e902d6f7fef5a07c81c829b65ccf18b00db944d54805181"
     },
     {
       "path": "shared-ui/fr.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-everyday-japan.js",
-      "bytes": 93957,
-      "sha256": "52f8c4a6a458744d564630dfc7f6925e689cd5125222419c0d3675568b4b32f5"
+      "bytes": 93927,
+      "sha256": "b06a3cad2c7918ef23a85a7764a67a01f1bbc2aa5b4358ceffd193b6d53088ae"
     },
     {
       "path": "shared-ui/fr.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-mieru.js",
-      "bytes": 93630,
-      "sha256": "03b9b6805556fd9c648851437d790f8f15fb6811c5c8b22f92c43b4e16fc0a92"
+      "bytes": 93600,
+      "sha256": "086a4e7f0a524597f530b1ea6b1dc328f86651145a4bd99b9d9ce575ac8f5369"
     },
     {
       "path": "shared-ui/fr.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-spots-727-board.js",
-      "bytes": 93991,
-      "sha256": "1384fd5c3537f231465f9fa1892a60d61ec11698e84e549ce86a3ef895772695"
+      "bytes": 93961,
+      "sha256": "431b79dcec7312c2a671ddec78e369126d5bbe95b2246a210fe1d9949e8f505f"
     },
     {
       "path": "shared-ui/fr.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-spots-fuji.js",
-      "bytes": 93992,
-      "sha256": "6b7c0606d7b0295745c7483f28aae7d53fc1944273e07a79ad3e62ea309a5ab5"
+      "bytes": 93962,
+      "sha256": "5dcdd34a35ae622bbd8c3edb17cc9aead2516c7e4f60db000a4a3770eec8625e"
     },
     {
       "path": "shared-ui/fr.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/fr.rail-spots-fukuyama-castle.js",
-      "bytes": 93886,
-      "sha256": "e43cc5b14db9845623ffbcc06a7954147132e27afb9186e0271300274a5775a4"
+      "bytes": 93856,
+      "sha256": "8cedd3dbaca5a8e08668e947539f09a7e0d21ab90c2adbfce098a91127797db4"
     },
     {
       "path": "shared-ui/fr.shell.js",
@@ -7981,50 +7981,50 @@
     {
       "path": "shared-ui/it.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.cards.js",
-      "bytes": 18472,
-      "sha256": "4f2aac151c143c1542d316ba0ca28edd1e612c9539b7d19d498c98f01b59b2d6"
+      "bytes": 18448,
+      "sha256": "13fd278b13728b81fa05001f38e27b6d1d91c605f92ce0b28d6691a6be3d8d82"
     },
     {
       "path": "shared-ui/it.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-castles.js",
-      "bytes": 94312,
-      "sha256": "fd1341e1e5fb08d82cff69b928f0968d1b0e63475000a413e914e0b0c2afa51a"
+      "bytes": 94282,
+      "sha256": "ebc1d5536304c538f0b862166a6a501a22f43ef9267d0f97abad9a1c6ebd1b19"
     },
     {
       "path": "shared-ui/it.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-drinks.js",
-      "bytes": 95649,
-      "sha256": "78bf7d4afca003c010ba5ebfa56ebae5328b6e197b24a6f530ac1f331a49987e"
+      "bytes": 95619,
+      "sha256": "8bb3ccaab76bd3cf4ad90e90d6cb92837f4b0d7068ff83961e6c0223e4e79563"
     },
     {
       "path": "shared-ui/it.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-everyday-japan.js",
-      "bytes": 94313,
-      "sha256": "6796f23442633ac2e2a935f6fc1f20258c3d27e7b9f5236bbf819e4ff5906c6e"
+      "bytes": 94283,
+      "sha256": "1f3793a90231778492e71c80c227545ec0b5e9c62aaebc520369db8bf6078dac"
     },
     {
       "path": "shared-ui/it.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-mieru.js",
-      "bytes": 93986,
-      "sha256": "798d14b52cd14acfe0360a2ef7e1c6842a30bfbfd780683ce1d8f15c9f63103e"
+      "bytes": 93956,
+      "sha256": "60f5879fa72e70d183419a3887d647fc2cf0b0821a32e73b1b3b707ccae53cf9"
     },
     {
       "path": "shared-ui/it.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-spots-727-board.js",
-      "bytes": 94347,
-      "sha256": "3c195806b763c399fbcaea925ebbce43017719bcbece933ebb72751716caf235"
+      "bytes": 94317,
+      "sha256": "7a66aedaccf51a70200f7151e49f2b7eb4baf2da9e072f7d623cb008236a81d3"
     },
     {
       "path": "shared-ui/it.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-spots-fuji.js",
-      "bytes": 94352,
-      "sha256": "8603ded04e77c789f338051e8ea4964e18454001fdd2411527fb59749acc40d4"
+      "bytes": 94322,
+      "sha256": "10c84f6085acd763f3fc39bb6d31879bfee946afb29c1b8e55c06514eb2948d4"
     },
     {
       "path": "shared-ui/it.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/it.rail-spots-fukuyama-castle.js",
-      "bytes": 94238,
-      "sha256": "579104abb9e03dc93ca145196d20596b787d1611fb416af3eb2d68a12d154421"
+      "bytes": 94208,
+      "sha256": "8f952f7bffe4cb04143068ce7f3d772762c7b15d12e01d1fcc378a51151eadc5"
     },
     {
       "path": "shared-ui/it.shell.js",
@@ -8041,8 +8041,8 @@
     {
       "path": "shared-ui/ja.rail-countryside.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ja.rail-countryside.js",
-      "bytes": 85747,
-      "sha256": "213b4e59900508d84155c0e09586cb31425821ee6825f4b9c4f4e5bb94f25865"
+      "bytes": 85717,
+      "sha256": "ab0ec4232a67f1d0a3bad30cc8343a6ccc89dc64d41de1eb79e6587101a31cd9"
     },
     {
       "path": "shared-ui/ja.shell.js",
@@ -8053,50 +8053,50 @@
     {
       "path": "shared-ui/ko.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.cards.js",
-      "bytes": 18317,
-      "sha256": "02fe9a938d785c004125fdc667efa6e89078e1fa9b8649b3b5d2b5db508ca14c"
+      "bytes": 18293,
+      "sha256": "1b1268122163d17050b9f943376db13908975b4d5a34a11d26a5b84782e64716"
     },
     {
       "path": "shared-ui/ko.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-castles.js",
-      "bytes": 93278,
-      "sha256": "2c1ed66ab5088a6afd47b634123e9ac6314fdba5830295171767b8592317f8c7"
+      "bytes": 93248,
+      "sha256": "c6a5a28b6dabbacf7527bb30d5401f15863c92c0f5746baff0543763f49dd971"
     },
     {
       "path": "shared-ui/ko.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-drinks.js",
-      "bytes": 94595,
-      "sha256": "826a37dfbbbb7917280c410ce1b0e85994f907c6d5852f1397f9c1665546a894"
+      "bytes": 94565,
+      "sha256": "666d2a28bac56fed1cfdb417a4fb4a3b2a06a21659ebaf25f5a186f8b9e96882"
     },
     {
       "path": "shared-ui/ko.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-everyday-japan.js",
-      "bytes": 93273,
-      "sha256": "40d43d43a3c85c32520f8a52f81bfada6c4b8918b8d41b7995ba09d63867de23"
+      "bytes": 93243,
+      "sha256": "644beb55245b12d67a967a4acb4d7dcbc53b86acc192ee9b336893eb28fe7b43"
     },
     {
       "path": "shared-ui/ko.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-mieru.js",
-      "bytes": 92952,
-      "sha256": "5c8a94b81dc91e4483758f473b73737cd396e7f67a2d2cbdacb077eaf0939259"
+      "bytes": 92922,
+      "sha256": "4049656865d106b9341d0825bf35cbfe63f38e57ab4d9e0d92576de8c98a59de"
     },
     {
       "path": "shared-ui/ko.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-spots-727-board.js",
-      "bytes": 93307,
-      "sha256": "082627f92776f7b4488a7a75d6b9020a05041cd0c6daae23855f92530d28255e"
+      "bytes": 93277,
+      "sha256": "5ba5d2f512cfab43bf799583864a21f7e7f3ccfa8593746e54601c4fd8b5e1ee"
     },
     {
       "path": "shared-ui/ko.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-spots-fuji.js",
-      "bytes": 93318,
-      "sha256": "6913407da631bf26c6cf4c15b0aca7c4b31cc04a4ee98cb4d5c7c84b13d8ab27"
+      "bytes": 93288,
+      "sha256": "d1127dbd3b389a8950b0dfba9dffab6861df916fe7c5a76011f032558ef728da"
     },
     {
       "path": "shared-ui/ko.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/ko.rail-spots-fukuyama-castle.js",
-      "bytes": 93208,
-      "sha256": "bc462729925621d8e8df4978d474c00fa4d3c6a707577a2294f996eace9d827c"
+      "bytes": 93178,
+      "sha256": "1b0aa5379c3f4dcd563a6ee8325e9c3a817b422bd238bbc43f897890b33489f8"
     },
     {
       "path": "shared-ui/ko.shell.js",
@@ -8107,50 +8107,50 @@
     {
       "path": "shared-ui/th.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.cards.js",
-      "bytes": 14642,
-      "sha256": "1dcdd42bd78396326f5fac7e9a6eeb147e8a4698423e59f1e25946d7de58a0a4"
+      "bytes": 14630,
+      "sha256": "40e6e4bcf2f1a58999d7fc63e133823b64e2c64c909082313f0a32145e27007e"
     },
     {
       "path": "shared-ui/th.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-castles.js",
-      "bytes": 116091,
-      "sha256": "a7f80100ed775772a7da72e15841e3203ab66d55325acc95f61283a095b0c700"
+      "bytes": 116061,
+      "sha256": "ea62fcccff2bd723e03f19f8524db2a5aa99ff98c632cb0899b3d1dc8eb85ccc"
     },
     {
       "path": "shared-ui/th.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-drinks.js",
-      "bytes": 117888,
-      "sha256": "af2844d9e6c479667017b84dde7a890f87fa63c676adbc6f9509a65601083ae4"
+      "bytes": 117858,
+      "sha256": "2ded2cb9f7b480f148641479c10b7a76950c655d66d7a3053e789d3fcf6575d1"
     },
     {
       "path": "shared-ui/th.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-everyday-japan.js",
-      "bytes": 116046,
-      "sha256": "7b3d6a3ac6c544fed9f78ff3da0d42590cd14109319c991106374470c9169b91"
+      "bytes": 116016,
+      "sha256": "b9760c9f1723b1ba38da78ad0b25af74835f6ba831e8f62859eb65764bac11c0"
     },
     {
       "path": "shared-ui/th.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-mieru.js",
-      "bytes": 115765,
-      "sha256": "d00b88b4222d8f9413854a7a387c081d4a64ea90cfd1461100f936470b267164"
+      "bytes": 115735,
+      "sha256": "29b99a39ffc8d60f848d88478e4daf15acaf765637a776c17841d3c64b8169d1"
     },
     {
       "path": "shared-ui/th.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-spots-727-board.js",
-      "bytes": 116080,
-      "sha256": "6a7444a803c5c9531e704d90485d24e1bfa88275e68570663c018852cc1eed20"
+      "bytes": 116050,
+      "sha256": "90eeaadfb10ff781fddaf0f41a69990c6f4695bf087758b30bb712ca24620b18"
     },
     {
       "path": "shared-ui/th.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-spots-fuji.js",
-      "bytes": 116131,
-      "sha256": "a42d96b3e6451e91d12caf8a82a6692273239b361136e663831a70352934f33a"
+      "bytes": 116101,
+      "sha256": "5ee3b0eab5385743337c1e4875cd3533beb8204c630396c5ed6b5e2786cc4495"
     },
     {
       "path": "shared-ui/th.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/th.rail-spots-fukuyama-castle.js",
-      "bytes": 115973,
-      "sha256": "160c48a238bf6aca205496e89c3b0f9b1bb74e188738c143df6811a8ab07f659"
+      "bytes": 115943,
+      "sha256": "dd8ed7dd8174fb761e953278b32e7a65abdefcd237e72efce0f8d5672cb5a823"
     },
     {
       "path": "shared-ui/th.shell.js",
@@ -8161,50 +8161,50 @@
     {
       "path": "shared-ui/zh-hans.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.cards.js",
-      "bytes": 17782,
-      "sha256": "6a7eb3cc8b51169e38560233e0f53647d15b8a1028660cdae2c099157732bb0d"
+      "bytes": 17758,
+      "sha256": "d86d69553f0eb5ede62d08ecfb8b4eb2173d8c89eeae7b563d648f19b274831e"
     },
     {
       "path": "shared-ui/zh-hans.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-castles.js",
-      "bytes": 92645,
-      "sha256": "efd9b2d5ba9c7c24dee2700ba339df664452c846bd0d6b9fabd438ababc1532a"
+      "bytes": 92615,
+      "sha256": "16cf16a5868aaf6a0dcf3ada5f97f9ef141989ae9006c5ffc48d905bb48b2e4b"
     },
     {
       "path": "shared-ui/zh-hans.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-drinks.js",
-      "bytes": 93962,
-      "sha256": "1277fdb5f50fcb00c848fbaf46615703653e3f63c6501aeaa60507f637b9ed5b"
+      "bytes": 93932,
+      "sha256": "442570c525ba02ef2b907ffcedcb4c133212a2e19691d09292235e8b50911512"
     },
     {
       "path": "shared-ui/zh-hans.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-everyday-japan.js",
-      "bytes": 92654,
-      "sha256": "adb6b2d2eacf87315e76bd174e2c00c6e9a975552453a067f1aeda8ca4ed5330"
+      "bytes": 92624,
+      "sha256": "1461540117947f2e1eaab66696fb7a2d82b6310cbf1c16c7a8708b2c682a4981"
     },
     {
       "path": "shared-ui/zh-hans.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-mieru.js",
-      "bytes": 92319,
-      "sha256": "f7350a9742aa677e6f24f3e44dd7d6c4c305526f73abfdce224286e16c04bcce"
+      "bytes": 92289,
+      "sha256": "c5504e8547619821287c66a5f7e3186aeb3fe897a76095be6c56f6729b65fc36"
     },
     {
       "path": "shared-ui/zh-hans.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-spots-727-board.js",
-      "bytes": 92688,
-      "sha256": "398082564fa36453241949e08b4fe31c68028b8132381d0de9f035d98d2b3cd6"
+      "bytes": 92658,
+      "sha256": "39a693351130e422b279d179784ec246b59660f3a85b5c91406e4c8a9cb2703e"
     },
     {
       "path": "shared-ui/zh-hans.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-spots-fuji.js",
-      "bytes": 92685,
-      "sha256": "9295c402d5015c533ca1f47eef37072a8a7508a3bf774cbac17acae9eb02adb0"
+      "bytes": 92655,
+      "sha256": "2f0a95adb18c5a69821e86886a2bb85b7ec915d4f6254aa603b7f991368c226e"
     },
     {
       "path": "shared-ui/zh-hans.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hans.rail-spots-fukuyama-castle.js",
-      "bytes": 92573,
-      "sha256": "e62b82eb4ae65eda67cd77d90af9322e1ea48d56d6eb65dec6ef930ca2e75bb4"
+      "bytes": 92543,
+      "sha256": "e08095ddf7fc731736b66be5a0d282105751b701603cae1c46606387c476d291"
     },
     {
       "path": "shared-ui/zh-hans.shell.js",
@@ -8215,50 +8215,50 @@
     {
       "path": "shared-ui/zh-hant.cards.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.cards.js",
-      "bytes": 17785,
-      "sha256": "249aeb115787824b25519c7fcf749f082ac58ee0f7ad880b6fea700341f2d7fe"
+      "bytes": 17761,
+      "sha256": "cd65e36cda370d404842e82d5a686aa7fe9e3f9efb7de1b90fef444630db2cdb"
     },
     {
       "path": "shared-ui/zh-hant.rail-castles.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-castles.js",
-      "bytes": 92639,
-      "sha256": "cec1e35459dc90d3fa24647b59004023c7c566998d3311d37e9e0b054993320a"
+      "bytes": 92609,
+      "sha256": "ebdb6273f2ea4620dd5aa8ea57ed0252270647de6b21f8f98218089087f08017"
     },
     {
       "path": "shared-ui/zh-hant.rail-drinks.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-drinks.js",
-      "bytes": 93956,
-      "sha256": "982d1b5905b61a7c1847c77ca2d91bd0adffe68fa59d7a0e37e118b62ba21ddd"
+      "bytes": 93926,
+      "sha256": "8df6a3fd9532a32f842bfd2ebb7b9f2defa696022a670959d70de29caf7ae2d9"
     },
     {
       "path": "shared-ui/zh-hant.rail-everyday-japan.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-everyday-japan.js",
-      "bytes": 92648,
-      "sha256": "8653812dd8cb10907f5a0e35fc4ba9e38a235d19c8c8c31577ebf92e4703e684"
+      "bytes": 92618,
+      "sha256": "9a5af3b46ea50b0b95464ff989645bd0e27c583065d58cd6ba8d27b85f66318a"
     },
     {
       "path": "shared-ui/zh-hant.rail-mieru.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-mieru.js",
-      "bytes": 92313,
-      "sha256": "abb2b8fe002044d13170a487a72651a7a2ce2d748d04c58a9344f8a9f4076e41"
+      "bytes": 92283,
+      "sha256": "b8bd98a4a4387cc280ecfc780b12b72558cb30c755e48e57ec66d8861c95ff85"
     },
     {
       "path": "shared-ui/zh-hant.rail-spots-727-board.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-spots-727-board.js",
-      "bytes": 92682,
-      "sha256": "aa3ec0a21c7efede3cf9ed21dac4118ee6bf7bb7e4d8115e1dd1dd15f1f00013"
+      "bytes": 92652,
+      "sha256": "b365d6c81ec65443752cb0f6322db628e94fc606f30e83939db6087177daa4ad"
     },
     {
       "path": "shared-ui/zh-hant.rail-spots-fuji.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-spots-fuji.js",
-      "bytes": 92679,
-      "sha256": "5f6abbb6f85448e2794c2275000f2739f17d60094d27e3e043676bd82570d4ee"
+      "bytes": 92649,
+      "sha256": "7c9bbeb7b0e06c5447bfaf1836b9b277ddc82b8c7fd032d617b21ba8e4a77c3d"
     },
     {
       "path": "shared-ui/zh-hant.rail-spots-fukuyama-castle.js",
       "url": "https://www.michikusa-travel.com/shared-ui/zh-hant.rail-spots-fukuyama-castle.js",
-      "bytes": 92567,
-      "sha256": "14d6b1b930cad7de1897355e347e49fda3736faac78b542ab210b195be6bec99"
+      "bytes": 92537,
+      "sha256": "16844a9d3470070b53f4bb341adabb8124b202e757951ce77f9eb033f833f7c8"
     },
     {
       "path": "shared-ui/zh-hant.shell.js",
@@ -8288,13 +8288,13 @@
       "path": "site-runtime.json",
       "url": "https://www.michikusa-travel.com/site-runtime.json",
       "bytes": 4459,
-      "sha256": "09ea9066293257d59fa85e1191f0140231709490db9df8d29e4bf1b8edca0faf"
+      "sha256": "cef4a83abf41b42a63e6d2132800d2fd946f3f8fac429737a5cf35b91191096a"
     },
     {
       "path": "sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/sparkling-dreams.html",
       "bytes": 43309,
-      "sha256": "99b35d8700babb9edfc7ecb8231adac51d12cc2a19a36e7cb69e28d1a0ee6ee4"
+      "sha256": "6ea3ebbfead23dd7d81f606463d7eb74dc1bb91c40c0521c6876bfd58651f677"
     },
     {
       "path": "sparkling-dreams.js",
@@ -8342,7 +8342,7 @@
       "path": "spot-page-runtime.json",
       "url": "https://www.michikusa-travel.com/spot-page-runtime.json",
       "bytes": 637,
-      "sha256": "7277cdfcaadb4707d7c1d2e9984f1d2c419a0cfd680197a4b9ff0784691dc70e"
+      "sha256": "4f77af5d4fa5c96b3d5dec6516035ba40a04becb63c09765a489093141e39302"
     },
     {
       "path": "spot-page-shared.js",
@@ -8354,13 +8354,13 @@
       "path": "spots/fukuyama-castle.html",
       "url": "https://www.michikusa-travel.com/spots/fukuyama-castle.html",
       "bytes": 21731,
-      "sha256": "4e97bff5a9cec3733cbaa0a4c0feaaf55ba7f96b6980feb23bbe8cfb77103675"
+      "sha256": "ec05a9d56ff9ae60ecf38fc4d0926951dcf2ca0bd1b0552404c246665d7ba61d"
     },
     {
       "path": "spots/himeji-castle.html",
       "url": "https://www.michikusa-travel.com/spots/himeji-castle.html",
       "bytes": 22935,
-      "sha256": "2fc2b88437184043829acfe228899e48d2617530e01fa3f21cb1e8674918a430"
+      "sha256": "b10e195c54a2080f56f70e60c906c6e875b12844cc7642b90caa36987449ff88"
     },
     {
       "path": "spots/kizakura-otsukaresama-sign.html",
@@ -8372,13 +8372,13 @@
       "path": "spots/okayama-castle.html",
       "url": "https://www.michikusa-travel.com/spots/okayama-castle.html",
       "bytes": 20216,
-      "sha256": "c007ee9f7e5a8efdd8ca1bc3843c007c236e7b9534354ec5c1def36256e0e748"
+      "sha256": "f51434323227edf5cbb66ad7bf49eac345198097fd544b8e34905f5bddfc9e54"
     },
     {
       "path": "spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/spots/solar-ark.html",
-      "bytes": 12343,
-      "sha256": "ccc6b2e142a2dae7ffe788e2db72dbbb7e0fd0cdd4b1032a7d416ad8895fd0ba"
+      "bytes": 12285,
+      "sha256": "885e7131d5aca83dc2785deffcf0f0cb960e4e1eb8f2413e29d791a8bfd6414c"
     },
     {
       "path": "spots/tamaruya-wasabi-sign.html",
@@ -8396,7 +8396,7 @@
       "path": "start.html",
       "url": "https://www.michikusa-travel.com/start.html",
       "bytes": 26940,
-      "sha256": "507d909ea9b1290b64647402d77c48968d2a57cd137483292f5fa2b727ff8a75"
+      "sha256": "0231953b114d677701e52a44580da8051a08c739955268040bf1b0004e1e9958"
     },
     {
       "path": "stations.css",
@@ -8594,7 +8594,7 @@
       "path": "th/727-collection.html",
       "url": "https://www.michikusa-travel.com/th/727-collection.html",
       "bytes": 38321,
-      "sha256": "248d7a01eb72d719d9b8fe3cfda595636f39c89af91d2da8ff286f33930d69c2"
+      "sha256": "7f98badc9588471eb3730b6af10dfd4629b7c4460d74651bf48b894596006b13"
     },
     {
       "path": "th/arenani.html",
@@ -8618,7 +8618,7 @@
       "path": "th/contact.html",
       "url": "https://www.michikusa-travel.com/th/contact.html",
       "bytes": 12248,
-      "sha256": "cbb1d943549aded015bafa442be4c3d8e5c176b1e7bfed6ae3f1fe45794e971d"
+      "sha256": "a68e48f7e64d83bfeabced203640198e777ac2fbfe5631e29224fcfcc214b547"
     },
     {
       "path": "th/countryside.html",
@@ -8666,7 +8666,7 @@
       "path": "th/guide.html",
       "url": "https://www.michikusa-travel.com/th/guide.html",
       "bytes": 108487,
-      "sha256": "884aaf9ea64e9ae9c6445106642838c2ecd7181848dbec1abc9b002c4dd5b958"
+      "sha256": "4a5fe3fa76a43a682cbf360b51773b9a94abec24ba0be650a0b99546b2c0c51d"
     },
     {
       "path": "th/hanabi.html",
@@ -8678,13 +8678,13 @@
       "path": "th/index.html",
       "url": "https://www.michikusa-travel.com/th/index.html",
       "bytes": 70344,
-      "sha256": "172a3a5c5f85a38a33c16f9a3e890746fe17438f60e20e9ddf3e85b90cae20c3"
+      "sha256": "edde5519f2562e4238312229c1b5d574d963551b9da9aab07d37db547aabd961"
     },
     {
       "path": "th/journal.html",
       "url": "https://www.michikusa-travel.com/th/journal.html",
       "bytes": 30803,
-      "sha256": "4972646a132213f2f6ae95554a4ee628bb1a81bf8428969d0c948b768fd6766d"
+      "sha256": "2a8e3d5fd2eaf289eec43556c67d9558c80be3923c0e30081d449d7baddd773b"
     },
     {
       "path": "th/jr-pass-fuji.html",
@@ -8702,13 +8702,13 @@
       "path": "th/live/index.html",
       "url": "https://www.michikusa-travel.com/th/live/index.html",
       "bytes": 24148,
-      "sha256": "c247a9d57b8a8faee00b0c46fc152f9b3f568e6982274bc056c0dd195b345aa6"
+      "sha256": "635c477f507814f28480a638c56bf8e7179c16b34658ea89f5ee5302cc88a924"
     },
     {
       "path": "th/mieru.html",
       "url": "https://www.michikusa-travel.com/th/mieru.html",
       "bytes": 31039,
-      "sha256": "9b84ab23e80e18f6b5031e94e677180e9bd91085cbea4a4c957a0271eb59d759"
+      "sha256": "3d02f2e605e56a8953061271c0d2cd9ff27b514601478bdcb90f9796582f1da3"
     },
     {
       "path": "th/omamori.html",
@@ -8726,7 +8726,7 @@
       "path": "th/reflections.html",
       "url": "https://www.michikusa-travel.com/th/reflections.html",
       "bytes": 56725,
-      "sha256": "d7b5c3c7421db58a0d04863f766c19f16e262582fa9282f976c0b865581baea3"
+      "sha256": "748f6304964b0d8b0586770e93b02d1a7d32e49c84e4ac557a4b1133d4694285"
     },
     {
       "path": "th/rivers.html",
@@ -8744,7 +8744,7 @@
       "path": "th/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/th/sparkling-dreams.html",
       "bytes": 47995,
-      "sha256": "30159615af2c6a55a4dfb7e0781bd3e682fff7cc95b7ef8e740bfa0b44a1b7d1"
+      "sha256": "da2bed671be1ded61bba703acb04bdc565d27c9f4c46464e658b1949de822f4e"
     },
     {
       "path": "th/spots/727-board.html",
@@ -8773,8 +8773,8 @@
     {
       "path": "th/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/th/spots/fujikawa-bridge.html",
-      "bytes": 46570,
-      "sha256": "dce9f2232b3676901b24fa53bf276a6a8f40c1dbad33698d19e047e1a9ad7e28"
+      "bytes": 48307,
+      "sha256": "ee61712c2212f66d487fe58ef148881f8cb62cb1613857c2ea678504e19aef5d"
     },
     {
       "path": "th/spots/fujitec-big-wing.html",
@@ -8929,8 +8929,8 @@
     {
       "path": "th/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/th/spots/ota-fuji.html",
-      "bytes": 31556,
-      "sha256": "14c451bbd7104d11eeb63cfdf615c71c7c34bcfb0c5e0d5d6e9963c42c93b500"
+      "bytes": 34965,
+      "sha256": "c0989eed0527887060f36814503735a0c6d907d497c66cebe098b9dba5f3accd"
     },
     {
       "path": "th/spots/pocari-fukuroi.html",
@@ -8983,8 +8983,8 @@
     {
       "path": "th/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/th/spots/solar-ark.html",
-      "bytes": 46997,
-      "sha256": "a47866d03851eacabed787215e67f836e75dec7363273173d0c167b421ee015d"
+      "bytes": 51578,
+      "sha256": "cfeca6e27e07c13a821f140058549d0864d356b9df3348949733ca83970089df"
     },
     {
       "path": "th/spots/toji.html",
@@ -9014,7 +9014,7 @@
       "path": "th/start.html",
       "url": "https://www.michikusa-travel.com/th/start.html",
       "bytes": 23197,
-      "sha256": "c7545c9aa2d717f8a0b8697818205471891d3660208d6db5f98ffbb253ceebfa"
+      "sha256": "cb742ed0fce1f50a90ed2a7b275ed0e8a08f180db82a00a1d351383348433edd"
     },
     {
       "path": "th/stories/dragonball.html",
@@ -9061,26 +9061,26 @@
     {
       "path": "th/utility-data.js",
       "url": "https://www.michikusa-travel.com/th/utility-data.js",
-      "bytes": 824595,
-      "sha256": "a5bb7f2e2526ed4c80a736da43902cdb7a6ff0254a6de6333e835791fba2ba14"
+      "bytes": 824488,
+      "sha256": "d65e2d26c8ca6f6dc8ac72d42e1289e3cc6bfb05b8cb235770c66350367add13"
     },
     {
       "path": "th/window-moments.html",
       "url": "https://www.michikusa-travel.com/th/window-moments.html",
       "bytes": 51112,
-      "sha256": "8b00d91dfa0a29d4fa4f7774f71a8d15aa0855917d65fb7fb18773e7c52f626e"
+      "sha256": "b6a862508a9efc864ae121150e099ff75cd64128f529be743c054f66290e6598"
     },
     {
       "path": "th/yakei.html",
       "url": "https://www.michikusa-travel.com/th/yakei.html",
       "bytes": 60183,
-      "sha256": "16f60ffc8a0ba2b2ee4bcd50416a27d3d887c0629829ca08201c45eab74b7a50"
+      "sha256": "a0f39b81e077d409d42c77170edcbbc957da444544f7b478f34443fa50df8a89"
     },
     {
       "path": "th/zukan.html",
       "url": "https://www.michikusa-travel.com/th/zukan.html",
       "bytes": 33574,
-      "sha256": "3b9a0481ece768e08e1d3bd065d32ab9214fcf3cfe4f730d7e7051e8d1860d2b"
+      "sha256": "77a6167d3005fcfb9f569f9f5460736c842c00f05808a1c8450f153ed12ffe91"
     },
     {
       "path": "tokyo-sightline-stage.js",
@@ -9230,7 +9230,7 @@
       "path": "window-artworks.html",
       "url": "https://www.michikusa-travel.com/window-artworks.html",
       "bytes": 17585,
-      "sha256": "82707c77fcc2f951dcd313d4716493a11964ae88b02af27d750686020fab126e"
+      "sha256": "d0069d20f56017788eb0071e08a03b7c515b404cdd08b3298f0200452b5f46fa"
     },
     {
       "path": "window-guesser.html",
@@ -9248,7 +9248,7 @@
       "path": "window-moments.html",
       "url": "https://www.michikusa-travel.com/window-moments.html",
       "bytes": 41642,
-      "sha256": "045af68b54b4dc67a666606c6431a003093aa0de52473d6081da7a57d32e2f55"
+      "sha256": "4d8959f54e5ced8151725c120afbf3cfb04c4b6cacdaa1131deeb390201e12df"
     },
     {
       "path": "window-moments.js",
@@ -9278,7 +9278,7 @@
       "path": "yakei.html",
       "url": "https://www.michikusa-travel.com/yakei.html",
       "bytes": 45036,
-      "sha256": "4e1872bde6e1b67013ddd3d551c83fe4a5ca8e405ba644b119970ed51a1b3d9d"
+      "sha256": "8460e33955da7b34aa6da23ecdfd9ed0fe7606c6a09e10aa179e9bea2ac309ec"
     },
     {
       "path": "yakei.js",
@@ -9290,7 +9290,7 @@
       "path": "zh-Hans/727-collection.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/727-collection.html",
       "bytes": 27171,
-      "sha256": "916798bb96814fcad8f6d09ca251a98bc199e2b200542d21c3fd652936b049a1"
+      "sha256": "bdd857e8b62db6c64e196cb4fa80d968c6235da14dff6a1fbc57a08d76cbaaf3"
     },
     {
       "path": "zh-Hans/arenani.html",
@@ -9314,7 +9314,7 @@
       "path": "zh-Hans/contact.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/contact.html",
       "bytes": 10112,
-      "sha256": "c9f6a44886e158f952d06cf2a211cec654af3f1854ff8ca240f9bd84117311f6"
+      "sha256": "8c7dbd571a99d5c89a86a053ba5896768161c87efca43222fbafe7451820bdcb"
     },
     {
       "path": "zh-Hans/countryside.html",
@@ -9361,8 +9361,8 @@
     {
       "path": "zh-Hans/guide.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/guide.html",
-      "bytes": 81785,
-      "sha256": "6258e9820aac09447971b8fba64599b1f7da20460cc647a3df455769616268df"
+      "bytes": 81743,
+      "sha256": "ac8b60d049615d64ab698e2c8d3c81d174cf659804724731db13044fb21c99ac"
     },
     {
       "path": "zh-Hans/hanabi.html",
@@ -9374,13 +9374,13 @@
       "path": "zh-Hans/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/index.html",
       "bytes": 60460,
-      "sha256": "2191976018b38e6d83bc5ea29290ff98108e620a5a52c15996a8d6a860b1eabb"
+      "sha256": "a12efd46e378654e7ff973fec4128080d58b34c66053e772713cc1f15940ff11"
     },
     {
       "path": "zh-Hans/journal.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/journal.html",
       "bytes": 22299,
-      "sha256": "0c05ed215797800ff9000673dd81bb088ea86950982f91e4ae962e776ce404a0"
+      "sha256": "ef5de387c4f4b303b9bb171b356d9b9636c42f07569a79af4fdd91aba0c0128d"
     },
     {
       "path": "zh-Hans/jr-pass-fuji.html",
@@ -9398,13 +9398,13 @@
       "path": "zh-Hans/live/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/live/index.html",
       "bytes": 19417,
-      "sha256": "7b2d9ef3caa7099cef60af523aec3f76a0e7c1098d586bab644edfc3f6385be5"
+      "sha256": "603633c77191beb8c1d8ab72e6f38f4cdda2466106d40f72c79bcae9e9920ea6"
     },
     {
       "path": "zh-Hans/mieru.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/mieru.html",
       "bytes": 22486,
-      "sha256": "4b443cf13f99ba71bd8d37797dda2592fa196b1ee8865c3ead6e83525d5fc89c"
+      "sha256": "177b13d4026dad4c41c0c8c4802e30de62943538d07abf4be5676cc5f3e5013b"
     },
     {
       "path": "zh-Hans/omamori.html",
@@ -9422,7 +9422,7 @@
       "path": "zh-Hans/reflections.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/reflections.html",
       "bytes": 39971,
-      "sha256": "2f1269467a8741f2c3d7e3decebf9782dda47e5a7830b97bf71b2753753f05c7"
+      "sha256": "c18cb26a3fbaa89dfbbe8aa61cf89db4918a5456b9f51f0b5d767aec84040e6b"
     },
     {
       "path": "zh-Hans/rivers.html",
@@ -9440,7 +9440,7 @@
       "path": "zh-Hans/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/sparkling-dreams.html",
       "bytes": 114077,
-      "sha256": "4ef865347e0c8735603d12de3fa459484f22bed53af97f23f4877c53d2aa8a84"
+      "sha256": "1e0d3b5c5d7285e4b9174ca2a6a39043995360ef2152b50698a30eca1d4f2b6f"
     },
     {
       "path": "zh-Hans/spots/727-board.html",
@@ -9469,8 +9469,8 @@
     {
       "path": "zh-Hans/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/spots/fujikawa-bridge.html",
-      "bytes": 34617,
-      "sha256": "fdc51f2f03b7c79f947acb36631c0b70d1ef0cf755e00c43b126be7156512752"
+      "bytes": 36043,
+      "sha256": "e00d8eb953e215e6c14b28029b77659418fd859b9d7c43af73e5e5ef46ee3104"
     },
     {
       "path": "zh-Hans/spots/fujitec-big-wing.html",
@@ -9625,8 +9625,8 @@
     {
       "path": "zh-Hans/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/spots/ota-fuji.html",
-      "bytes": 24017,
-      "sha256": "d8d6229af7d3a60b599ec0ee1836c64491ad7f0e46f226eb82a3f81fc767b4e3"
+      "bytes": 26678,
+      "sha256": "22b7ca519a78949a7e2141f65a045faeeb27b60db59b1947c8db4eb6ce21d1cb"
     },
     {
       "path": "zh-Hans/spots/pocari-fukuroi.html",
@@ -9679,8 +9679,8 @@
     {
       "path": "zh-Hans/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/spots/solar-ark.html",
-      "bytes": 36517,
-      "sha256": "6f63cb1cffbfa436c517ed6b8e1882e582b36eb1b7c3c6a08e6cf878cdbac4f0"
+      "bytes": 40569,
+      "sha256": "a83f31c1255980f9f8b4364951d081777ec1c244bdaadbbd2ef8d79df646602f"
     },
     {
       "path": "zh-Hans/spots/toji.html",
@@ -9710,7 +9710,7 @@
       "path": "zh-Hans/start.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/start.html",
       "bytes": 19893,
-      "sha256": "24166c6349b3375fe0924cff0b7d18fa424cf07abac31545fb0df87bf39f1d8c"
+      "sha256": "b9535858987a259dd9c866ea64f21f5adb1c3bb37bb6631a55eaa48363ce9795"
     },
     {
       "path": "zh-Hans/stories/dragonball.html",
@@ -9757,32 +9757,32 @@
     {
       "path": "zh-Hans/utility-data.js",
       "url": "https://www.michikusa-travel.com/zh-Hans/utility-data.js",
-      "bytes": 445264,
-      "sha256": "c18252729cf1597d2d663a57aa5896720d1c29565ea7c7c4459ddfc679c16695"
+      "bytes": 445207,
+      "sha256": "eb864967dbf714ef8f349059a44d910bbe8f2f2597af1da76ef1c17dcf2cb493"
     },
     {
       "path": "zh-Hans/window-moments.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/window-moments.html",
       "bytes": 40007,
-      "sha256": "9a09d9f198e48785f30de6241286c232ea2f016d566b0a7a87aab0e01aac01ad"
+      "sha256": "8238af0284f800ae82a9d8a4e0ddfe80a562b20283c406d094aac1f7a7273d11"
     },
     {
       "path": "zh-Hans/yakei.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/yakei.html",
       "bytes": 42829,
-      "sha256": "c41f79dd3eba8c9c4fbc3ee8eee9336dfbb22b862134a68fba9059e57e6eccd5"
+      "sha256": "813e471d5ce37ddfd6afc5910d22371525b1f0baa7a3a7b725b0d83593503f9d"
     },
     {
       "path": "zh-Hans/zukan.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/zukan.html",
       "bytes": 26999,
-      "sha256": "0c7d63dffd05f62dc2a6778221f15ba05a7b9eaa5d221c0eea35c7e8b3d73daa"
+      "sha256": "baae5b2a674bff9329635fa5d2fc6f7ff7e818481c42b0d27369e3974d42c384"
     },
     {
       "path": "zh-Hant/727-collection.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/727-collection.html",
       "bytes": 27171,
-      "sha256": "47b7f8690d3cbf95ed48850f553a1b013a5fb59dade8842c59367ba028563243"
+      "sha256": "a99cc785e38429e3c8ae4211457dbb27d6ba3bcc40d7fe1ed1b44437183cb94d"
     },
     {
       "path": "zh-Hant/arenani.html",
@@ -9806,7 +9806,7 @@
       "path": "zh-Hant/contact.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/contact.html",
       "bytes": 10112,
-      "sha256": "1349d244bce68b58a9642be014c9f041f5b13e27847ef7752eb3a708d330f083"
+      "sha256": "822b70af48ec82db1fcba7de9db28c7dd76f595aeb3b8027f91954e2f1fcd823"
     },
     {
       "path": "zh-Hant/countryside.html",
@@ -9853,8 +9853,8 @@
     {
       "path": "zh-Hant/guide.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/guide.html",
-      "bytes": 81517,
-      "sha256": "eab9097187be7d2e8bb74e0a8d631cba53edc5d6587f5985d731e790f0c8a4c8"
+      "bytes": 81475,
+      "sha256": "444d46f28838c5e519bb1aacb2f2050d8e89485d392ba6fb7e085d6d6e4eb2e6"
     },
     {
       "path": "zh-Hant/hanabi.html",
@@ -9866,13 +9866,13 @@
       "path": "zh-Hant/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/index.html",
       "bytes": 60445,
-      "sha256": "07285c9eda1df04400e56bbef3625e0d556e4683443fee4a53bbf857febacdb9"
+      "sha256": "3d62f953130f55e6a0fa2f0145013466401840feb75ce0ce015761e809d3a757"
     },
     {
       "path": "zh-Hant/journal.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/journal.html",
       "bytes": 22329,
-      "sha256": "69505fd2c4a415211de5541c4a3bb7af56a37c348725306d753562de2da83c73"
+      "sha256": "57f68a07e866bc4c0b0d8c5d2e4964f7b4054507a1a47450f7e1d35c82cc5cd6"
     },
     {
       "path": "zh-Hant/jr-pass-fuji.html",
@@ -9890,13 +9890,13 @@
       "path": "zh-Hant/live/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/live/index.html",
       "bytes": 19417,
-      "sha256": "05d38edb567a83b9be9fc01af5ac39590b8ebfde18a47eefbe50094b3b546ed0"
+      "sha256": "7b7a0350c7bfacd6570f8d8c1513b3524397204d9a1e925695097e8361cb42c9"
     },
     {
       "path": "zh-Hant/mieru.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/mieru.html",
       "bytes": 22480,
-      "sha256": "b9805136bd007aa618d0976b5f949bd49dffe03eb5b9e2b32b5232dddcd08ba4"
+      "sha256": "07fb36724c41ff8e690d45cc3769ff9bfe1905a2007823ac9a87cf2d7c718f54"
     },
     {
       "path": "zh-Hant/omamori.html",
@@ -9914,7 +9914,7 @@
       "path": "zh-Hant/reflections.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/reflections.html",
       "bytes": 39974,
-      "sha256": "7cfdd15d95a280ee4c31db38b1ab32c60dbfda8e380632ebdc9234af476f87bb"
+      "sha256": "9dec82168a6aedef15f94d8713b51d1b7aa1ba647d522f2115d55b5a26983425"
     },
     {
       "path": "zh-Hant/rivers.html",
@@ -9932,7 +9932,7 @@
       "path": "zh-Hant/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/sparkling-dreams.html",
       "bytes": 114074,
-      "sha256": "65e51a26b20d69312f23f0ceae2606254e38874e5bb188b25db8566ad3d23f67"
+      "sha256": "d9f4c8c44bb1b035c7ab31631c0c0b9655ee5909850667467e59ddd7c99c8ea5"
     },
     {
       "path": "zh-Hant/spots/727-board.html",
@@ -9961,8 +9961,8 @@
     {
       "path": "zh-Hant/spots/fujikawa-bridge.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/spots/fujikawa-bridge.html",
-      "bytes": 34617,
-      "sha256": "e17046e5b3e7e0073ff3ad2496be139df15e37dd33fe16447b7f86ac3c79eed9"
+      "bytes": 36043,
+      "sha256": "19cf64c09172d10dbc2bd16bba2918b9642380eef36d1a25d5273aa1f1dbfccf"
     },
     {
       "path": "zh-Hant/spots/fujitec-big-wing.html",
@@ -10117,8 +10117,8 @@
     {
       "path": "zh-Hant/spots/ota-fuji.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/spots/ota-fuji.html",
-      "bytes": 24017,
-      "sha256": "200e613a494b073b3ea7956822c8829d1cd85b63584a333b1dbe29487df75fc4"
+      "bytes": 26678,
+      "sha256": "cb437847c7c3bce6873008d51556481dd7b902e75ef35f221ea0440441acc0e3"
     },
     {
       "path": "zh-Hant/spots/pocari-fukuroi.html",
@@ -10171,8 +10171,8 @@
     {
       "path": "zh-Hant/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html",
-      "bytes": 36524,
-      "sha256": "44b36aae01b20c982a64fed1ce7470cdb1b7d32200e733f34e30f643fd859bf2"
+      "bytes": 40585,
+      "sha256": "e62e91d043f2225000fc6326feec78fd61793ffab115638945e1b58a0bab0bdc"
     },
     {
       "path": "zh-Hant/spots/toji.html",
@@ -10202,7 +10202,7 @@
       "path": "zh-Hant/start.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/start.html",
       "bytes": 19896,
-      "sha256": "6d5643287ad7d7877c0323b2b217162341a61afc0a38649bbb50f7fd3bb23d8e"
+      "sha256": "f8e57b3be322149831a775cb3d1dde736f57c0680684035015d5e2571ee9b522"
     },
     {
       "path": "zh-Hant/stories/dragonball.html",
@@ -10249,26 +10249,26 @@
     {
       "path": "zh-Hant/utility-data.js",
       "url": "https://www.michikusa-travel.com/zh-Hant/utility-data.js",
-      "bytes": 445519,
-      "sha256": "91de865dcacb6361cf4c355ed365d292e8abe78ea1351bf358af6eb8346f181c"
+      "bytes": 445444,
+      "sha256": "eeb3d60a186299a7dc60350f070654ce84f2dddda1658b8c6f080c61caece33e"
     },
     {
       "path": "zh-Hant/window-moments.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/window-moments.html",
       "bytes": 40042,
-      "sha256": "a7dcdaadcfb8c007be35c0c2b1eca87b7b5a05ba6decf5e0d3753d3feed5c830"
+      "sha256": "299476b7827aa1a6237a31d240cf3aaded19aff70a80bda1bf78eafdb92abe6c"
     },
     {
       "path": "zh-Hant/yakei.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/yakei.html",
       "bytes": 42829,
-      "sha256": "79913997d0ada92b10ec3f6768ecf2b475f8a104e0a11059825fd2afacf51468"
+      "sha256": "60f18382915bb4bc47710bbd64d7df61971ed04aefe8b7d0b1c06930d996ddd0"
     },
     {
       "path": "zh-Hant/zukan.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/zukan.html",
       "bytes": 27002,
-      "sha256": "9455113482a0ffe28063ae87a94dd5bc8fe8d91e37ecaddd030aaa9849bb2853"
+      "sha256": "0dad29ba7974e2d5530a343f80021874dbd45c45c4c7495ec1329f0eb5733bd6"
     },
     {
       "path": "zukan-hero.css",
@@ -10280,7 +10280,7 @@
       "path": "zukan.html",
       "url": "https://www.michikusa-travel.com/zukan.html",
       "bytes": 26946,
-      "sha256": "b8f9ea249ff8790d872b23d7f8a979aafa0174605daca063862ee15ec5f36676"
+      "sha256": "e7f917d9e22c0b34dd49714042a6a16314d76a3af81c10b6fb7d8801eae8a7ac"
     }
   ],
   "audioPacks": [
@@ -11206,8 +11206,8 @@
     }
   ],
   "thumbnails": {
-    "itemCount": 1226,
-    "bytes": 69671118,
+    "itemCount": 1246,
+    "bytes": 70561394,
     "items": [
       {
         "path": "images/thumbs/190103_hamanako_fuji_sentokia.webp",
@@ -13338,6 +13338,30 @@
         "url": "https://www.michikusa-travel.com/images/thumbs/20261115_pocari-fukuroi_night_15876_michikusa.webp",
         "bytes": 22044,
         "sha256": "4a95cad57d6df0399a77d66434b40c9fefb3e725c2a7518deebc25f815573a52"
+      },
+      {
+        "path": "images/thumbs/20261130_fujikawa-bridge_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/20261130_fujikawa-bridge_michikusa.webp",
+        "bytes": 14924,
+        "sha256": "c5d5303cabe50dc670d807d903708aa310597543e95e81f6f23b16b146ffa213"
+      },
+      {
+        "path": "images/thumbs/20261130_ota-fuji_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/20261130_ota-fuji_michikusa.webp",
+        "bytes": 15000,
+        "sha256": "cd6424575386004f4c5552a848791e459e42470c90994f712a517768ec489a97"
+      },
+      {
+        "path": "images/thumbs/20261130_solar-ark_dawn_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/20261130_solar-ark_dawn_michikusa.webp",
+        "bytes": 8920,
+        "sha256": "76c7e1a049aee5a44910d3f69b6c4b5be295e8b01e622c8ce0ce90169bad0110"
+      },
+      {
+        "path": "images/thumbs/20261130_solar-ark_framework_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/20261130_solar-ark_framework_michikusa.webp",
+        "bytes": 9366,
+        "sha256": "77222f4f809cba8e7e3b9acf8e78f89d0b890ac9a6962bd166d8d48636fc38ee"
       },
       {
         "path": "images/thumbs/250111_hamanako_fuji_proboffin.webp",
@@ -16628,6 +16652,78 @@
         "sha256": "1eb5d53b12aa9c6976a2f1a2adcdc4700a21ad3a3588a2d1a2bed769b6f2cb2c"
       },
       {
+        "path": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-1920.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-1920.webp",
+        "bytes": 191602,
+        "sha256": "d74e062c832a80909b85125b30e0f1187238748fba11dc706b474640766c0e15"
+      },
+      {
+        "path": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-640.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-640.webp",
+        "bytes": 32966,
+        "sha256": "2f12405b821ceb406719f36e55f3fe29ac110a226aa07fc5e58f05e88274494a"
+      },
+      {
+        "path": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-960.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-960.webp",
+        "bytes": 66854,
+        "sha256": "c7dd46100b26c1ebcdf02edd8a829d5023d45247c0580b1320a413ac2a2c32ae"
+      },
+      {
+        "path": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-1920.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-1920.webp",
+        "bytes": 126010,
+        "sha256": "38f0eea8261fa871e2c2fbbe575af9cbb91aa2c5eecfd7dec89b5cfb1c15ecda"
+      },
+      {
+        "path": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-640.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-640.webp",
+        "bytes": 30028,
+        "sha256": "0474c23301adb7cc47856cf7d9fc163d68e0506190ba1e0c91037d276c52323f"
+      },
+      {
+        "path": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-960.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-960.webp",
+        "bytes": 53394,
+        "sha256": "e1d12727462a8765e8dad194c474fd8fc2032f1962a7b9609d92bd8abcc40e9b"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-1920.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-1920.webp",
+        "bytes": 108068,
+        "sha256": "531b4f6f19603c7845e9c1d675f018581a690481565abcd002cb2cec2a2aa8bb"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-640.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-640.webp",
+        "bytes": 19864,
+        "sha256": "c7659110bf6a3f2fb0fb13dcab0724492e73d25c19b44ed3d55876d9a563edb8"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-960.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-960.webp",
+        "bytes": 39248,
+        "sha256": "78d43df3531756c217e9daa92dc6223e793ab9ebfad6e1ed55c3cdef6a38a783"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-1920.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-1920.webp",
+        "bytes": 99030,
+        "sha256": "024d6d288cac79a42de6e95f25609ecf109439227ec1c9d05aa9879693f69204"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-640.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-640.webp",
+        "bytes": 19800,
+        "sha256": "cddfa4d25fd3cd139b3e22906d0f0c0ac235a726def4d8565d3b175915200b08"
+      },
+      {
+        "path": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-960.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-960.webp",
+        "bytes": 37442,
+        "sha256": "7f8fd4f500eea44159a1dc2914d5b2f7e6561eef709209ff8bd27d9e18411bb2"
+      },
+      {
         "path": "images/thumbs/display/250111_hamanako_fuji_proboffin-7d23bf3e-640.webp",
         "url": "https://www.michikusa-travel.com/images/thumbs/display/250111_hamanako_fuji_proboffin-7d23bf3e-640.webp",
         "bytes": 51576,
@@ -18408,6 +18504,30 @@
         "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261115_pocari-fukuroi_night_15876_michikusa.webp",
         "bytes": 1104,
         "sha256": "7917ff76aafb97834ad901c59c821cab5e30c615544419fe5623b7f3344b8e92"
+      },
+      {
+        "path": "images/thumbs/gallery/20261130_fujikawa-bridge_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261130_fujikawa-bridge_michikusa.webp",
+        "bytes": 5142,
+        "sha256": "0bdf6068d0a0b48ae8680b3ac7356bbc1bc02bde1e7e7368775f716ee0c8d02b"
+      },
+      {
+        "path": "images/thumbs/gallery/20261130_ota-fuji_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261130_ota-fuji_michikusa.webp",
+        "bytes": 5662,
+        "sha256": "807222756d50d23042a15dfbf352b16e112dd78c73517b022d0a963f0a3e915b"
+      },
+      {
+        "path": "images/thumbs/gallery/20261130_solar-ark_dawn_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261130_solar-ark_dawn_michikusa.webp",
+        "bytes": 3540,
+        "sha256": "ff327cc96f57f9e32876dbffc3353ade135fa34e2ed24b95d14d8bcb4cc69768"
+      },
+      {
+        "path": "images/thumbs/gallery/20261130_solar-ark_framework_michikusa.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261130_solar-ark_framework_michikusa.webp",
+        "bytes": 3416,
+        "sha256": "19ce5ce2abdba64dc7ffc11f3ad2335f7c044426eb253c2e52137c39bad717d4"
       },
       {
         "path": "images/thumbs/gallery/250111_hamanako_fuji_proboffin.webp",

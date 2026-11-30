@@ -2303,6 +2303,38 @@
     "quality": 72,
     "sha256": "7917ff76aafb97834ad901c59c821cab5e30c615544419fe5623b7f3344b8e92"
   },
+  "images/thumbs/gallery/20261130_fujikawa-bridge_michikusa.webp": {
+    "source": "images/20261130_fujikawa-bridge_michikusa.jpg",
+    "sourceSha256": "2a03bd19ec4fc3e3bd832e09711ca43d9090869db914e1eb764b1a57a4881635",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "0bdf6068d0a0b48ae8680b3ac7356bbc1bc02bde1e7e7368775f716ee0c8d02b"
+  },
+  "images/thumbs/gallery/20261130_ota-fuji_michikusa.webp": {
+    "source": "images/20261130_ota-fuji_michikusa.jpg",
+    "sourceSha256": "8b431c3057cbd54298296a58710e4c89cfd0431b94557ab4576b46349de98b73",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "807222756d50d23042a15dfbf352b16e112dd78c73517b022d0a963f0a3e915b"
+  },
+  "images/thumbs/gallery/20261130_solar-ark_dawn_michikusa.webp": {
+    "source": "images/20261130_solar-ark_dawn_michikusa.jpg",
+    "sourceSha256": "ef68058bd92686186870b63ad2f7fe0f9f58b28ea6cd268c4288dfca0bf29cf7",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "ff327cc96f57f9e32876dbffc3353ade135fa34e2ed24b95d14d8bcb4cc69768"
+  },
+  "images/thumbs/gallery/20261130_solar-ark_framework_michikusa.webp": {
+    "source": "images/20261130_solar-ark_framework_michikusa.jpg",
+    "sourceSha256": "683a2a32c8e9c266a4454f35902700d97731c5cf926ff7bcdf15316adb522de3",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "19ce5ce2abdba64dc7ffc11f3ad2335f7c044426eb253c2e52137c39bad717d4"
+  },
   "images/thumbs/gallery/250111_hamanako_fuji_proboffin.webp": {
     "source": "images/250111_hamanako_fuji_proboffin.jpg",
     "sourceSha256": "7d23bf3eb22a0bb2c1b297d9df15fe5e1d0def0a497fbecc496c76f5eeb7ba58",

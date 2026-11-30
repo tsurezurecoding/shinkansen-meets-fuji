@@ -2602,6 +2602,42 @@
       "thumbWidth": 960,
       "thumbHeight": 540
     },
+    "images/20261130_fujikawa-bridge_michikusa.jpg": {
+      "sha256": "2a03bd19ec4fc3e3bd832e09711ca43d9090869db914e1eb764b1a57a4881635",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20261130_fujikawa-bridge_michikusa.webp",
+      "thumbSha256": "c5d5303cabe50dc670d807d903708aa310597543e95e81f6f23b16b146ffa213",
+      "thumbWidth": 480,
+      "thumbHeight": 270
+    },
+    "images/20261130_ota-fuji_michikusa.jpg": {
+      "sha256": "8b431c3057cbd54298296a58710e4c89cfd0431b94557ab4576b46349de98b73",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20261130_ota-fuji_michikusa.webp",
+      "thumbSha256": "cd6424575386004f4c5552a848791e459e42470c90994f712a517768ec489a97",
+      "thumbWidth": 480,
+      "thumbHeight": 270
+    },
+    "images/20261130_solar-ark_dawn_michikusa.jpg": {
+      "sha256": "ef68058bd92686186870b63ad2f7fe0f9f58b28ea6cd268c4288dfca0bf29cf7",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20261130_solar-ark_dawn_michikusa.webp",
+      "thumbSha256": "76c7e1a049aee5a44910d3f69b6c4b5be295e8b01e622c8ce0ce90169bad0110",
+      "thumbWidth": 480,
+      "thumbHeight": 270
+    },
+    "images/20261130_solar-ark_framework_michikusa.jpg": {
+      "sha256": "683a2a32c8e9c266a4454f35902700d97731c5cf926ff7bcdf15316adb522de3",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20261130_solar-ark_framework_michikusa.webp",
+      "thumbSha256": "77222f4f809cba8e7e3b9acf8e78f89d0b890ac9a6962bd166d8d48636fc38ee",
+      "thumbWidth": 480,
+      "thumbHeight": 270
+    },
     "images/250111_hamanako_fuji_proboffin.jpg": {
       "sha256": "7d23bf3eb22a0bb2c1b297d9df15fe5e1d0def0a497fbecc496c76f5eeb7ba58",
       "width": 768,
@@ -7508,6 +7544,114 @@
       "height": 360,
       "quality": 86,
       "sha256": "1eb5d53b12aa9c6976a2f1a2adcdc4700a21ad3a3588a2d1a2bed769b6f2cb2c"
+    },
+    "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-1920.webp": {
+      "source": "images/20261130_fujikawa-bridge_michikusa.jpg",
+      "sourceSha256": "2a03bd19ec4fc3e3bd832e09711ca43d9090869db914e1eb764b1a57a4881635",
+      "target": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "d74e062c832a80909b85125b30e0f1187238748fba11dc706b474640766c0e15"
+    },
+    "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-640.webp": {
+      "source": "images/20261130_fujikawa-bridge_michikusa.jpg",
+      "sourceSha256": "2a03bd19ec4fc3e3bd832e09711ca43d9090869db914e1eb764b1a57a4881635",
+      "target": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "2f12405b821ceb406719f36e55f3fe29ac110a226aa07fc5e58f05e88274494a"
+    },
+    "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-960.webp": {
+      "source": "images/20261130_fujikawa-bridge_michikusa.jpg",
+      "sourceSha256": "2a03bd19ec4fc3e3bd832e09711ca43d9090869db914e1eb764b1a57a4881635",
+      "target": "images/thumbs/display/20261130_fujikawa-bridge_michikusa-2a03bd19-960.webp",
+      "width": 960,
+      "height": 540,
+      "quality": 86,
+      "sha256": "c7dd46100b26c1ebcdf02edd8a829d5023d45247c0580b1320a413ac2a2c32ae"
+    },
+    "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-1920.webp": {
+      "source": "images/20261130_ota-fuji_michikusa.jpg",
+      "sourceSha256": "8b431c3057cbd54298296a58710e4c89cfd0431b94557ab4576b46349de98b73",
+      "target": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "38f0eea8261fa871e2c2fbbe575af9cbb91aa2c5eecfd7dec89b5cfb1c15ecda"
+    },
+    "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-640.webp": {
+      "source": "images/20261130_ota-fuji_michikusa.jpg",
+      "sourceSha256": "8b431c3057cbd54298296a58710e4c89cfd0431b94557ab4576b46349de98b73",
+      "target": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "0474c23301adb7cc47856cf7d9fc163d68e0506190ba1e0c91037d276c52323f"
+    },
+    "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-960.webp": {
+      "source": "images/20261130_ota-fuji_michikusa.jpg",
+      "sourceSha256": "8b431c3057cbd54298296a58710e4c89cfd0431b94557ab4576b46349de98b73",
+      "target": "images/thumbs/display/20261130_ota-fuji_michikusa-8b431c30-960.webp",
+      "width": 960,
+      "height": 540,
+      "quality": 86,
+      "sha256": "e1d12727462a8765e8dad194c474fd8fc2032f1962a7b9609d92bd8abcc40e9b"
+    },
+    "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-1920.webp": {
+      "source": "images/20261130_solar-ark_dawn_michikusa.jpg",
+      "sourceSha256": "ef68058bd92686186870b63ad2f7fe0f9f58b28ea6cd268c4288dfca0bf29cf7",
+      "target": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "531b4f6f19603c7845e9c1d675f018581a690481565abcd002cb2cec2a2aa8bb"
+    },
+    "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-640.webp": {
+      "source": "images/20261130_solar-ark_dawn_michikusa.jpg",
+      "sourceSha256": "ef68058bd92686186870b63ad2f7fe0f9f58b28ea6cd268c4288dfca0bf29cf7",
+      "target": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "c7659110bf6a3f2fb0fb13dcab0724492e73d25c19b44ed3d55876d9a563edb8"
+    },
+    "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-960.webp": {
+      "source": "images/20261130_solar-ark_dawn_michikusa.jpg",
+      "sourceSha256": "ef68058bd92686186870b63ad2f7fe0f9f58b28ea6cd268c4288dfca0bf29cf7",
+      "target": "images/thumbs/display/20261130_solar-ark_dawn_michikusa-ef68058b-960.webp",
+      "width": 960,
+      "height": 540,
+      "quality": 86,
+      "sha256": "78d43df3531756c217e9daa92dc6223e793ab9ebfad6e1ed55c3cdef6a38a783"
+    },
+    "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-1920.webp": {
+      "source": "images/20261130_solar-ark_framework_michikusa.jpg",
+      "sourceSha256": "683a2a32c8e9c266a4454f35902700d97731c5cf926ff7bcdf15316adb522de3",
+      "target": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "024d6d288cac79a42de6e95f25609ecf109439227ec1c9d05aa9879693f69204"
+    },
+    "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-640.webp": {
+      "source": "images/20261130_solar-ark_framework_michikusa.jpg",
+      "sourceSha256": "683a2a32c8e9c266a4454f35902700d97731c5cf926ff7bcdf15316adb522de3",
+      "target": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "cddfa4d25fd3cd139b3e22906d0f0c0ac235a726def4d8565d3b175915200b08"
+    },
+    "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-960.webp": {
+      "source": "images/20261130_solar-ark_framework_michikusa.jpg",
+      "sourceSha256": "683a2a32c8e9c266a4454f35902700d97731c5cf926ff7bcdf15316adb522de3",
+      "target": "images/thumbs/display/20261130_solar-ark_framework_michikusa-683a2a32-960.webp",
+      "width": 960,
+      "height": 540,
+      "quality": 86,
+      "sha256": "7f8fd4f500eea44159a1dc2914d5b2f7e6561eef709209ff8bd27d9e18411bb2"
     },
     "images/thumbs/display/250111_hamanako_fuji_proboffin-7d23bf3e-640.webp": {
       "source": "images/250111_hamanako_fuji_proboffin.jpg",
