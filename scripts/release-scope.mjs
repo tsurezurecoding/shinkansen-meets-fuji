@@ -1641,6 +1641,8 @@ function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
       /^data\/spot-pages\/[\w-]+\.(?:ja|en)\.js$/.test(path) ||
       /^shared-ui\/[\w-]+\.(?:cards|rail-[\w-]+)\.js$/.test(path) ||
       path.endsWith('.html') && assetVersionOnly?.(path)))) return null;
+  const chromePaths = changes.map(change => change.path).filter(path =>
+    path.startsWith('shared-ui/') || path.endsWith('.html') || path.endsWith('.tpl'));
   return {
     scope: 'morning-ride-media', needsDependencies: true, pagesCandidate: true,
     reason: 'Validate three existing spots, localized media, shared photo references, runtime projections and distribution.',
@@ -1653,7 +1655,7 @@ function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
         'generate-window-trip-data', 'generate-window-trip-page', 'generate-spot-pages', 'sync-asset-versions']
         .map(name => node(`scripts/${name}.mjs`, '--check')),
       node('--input-type=module', '-e',
-        `import assert from 'node:assert/strict'; import { generateSiteChrome } from './scripts/generate-site-chrome.mjs'; const affected = new Set(${JSON.stringify(changes.filter(change => /\\.(?:html|tpl)$|^shared-ui\\//.test(change.path)).map(change => change.path))}); assert.deepEqual(generateSiteChrome({check:true}).changes.filter(file => affected.has(file)), []);`),
+        `import assert from 'node:assert/strict'; import { generateSiteChrome } from './scripts/generate-site-chrome.mjs'; const affected = new Set(${JSON.stringify(chromePaths)}); assert.deepEqual(generateSiteChrome({check:true}).changes.filter(file => affected.has(file)), []);`),
       ...spots.map(spot => node('scripts/generate-castle-locales.mjs', '--route', `spots/${spot}.html`, '--check')),
     ],
   };
