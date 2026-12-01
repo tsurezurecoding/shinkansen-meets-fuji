@@ -21,6 +21,27 @@
     }
   },
   {
+    "id": "solar-ark-dismantling-1130",
+    "date": "2026-12-01",
+    "kind": "spot-update",
+    "route": "spots/solar-ark.html",
+    "titles": {
+      "ja": [
+        "解体中のソーラーアークの",
+        "写真と動画を追加"
+      ],
+      "en": "New photos and video of the Solar Ark being dismantled",
+      "zh-Hant": "新增太陽方舟拆除中的照片與影片",
+      "fr": "Nouvelles photos et vidéo du démantèlement du Solar Ark",
+      "de": "Neue Fotos und ein Video vom Rückbau der Solar Ark",
+      "es": "Nuevas fotos y un vídeo del desmantelamiento del Solar Ark",
+      "zh-Hans": "新增太阳方舟拆除中的照片和视频",
+      "ko": "철거 중인 솔라 아크의 사진과 영상 추가",
+      "it": "Aggiunti foto e un video dello smantellamento della Solar Ark",
+      "th": "เพิ่มภาพถ่ายและวิดีโอการรื้อถอนโซลาร์อาร์ก"
+    }
+  },
+  {
     "id": "yatsuyama-bridge-added",
     "date": "2026-11-29",
     "kind": "spot",

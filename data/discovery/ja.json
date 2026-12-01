@@ -124,6 +124,13 @@
       "path": "/iga-ueno.html"
     },
     {
+      "id": "solar-ark-dismantling-1130",
+      "date": "2026-12-01",
+      "kind": "spot-update",
+      "title": "解体中のソーラーアークの写真と動画を追加",
+      "path": "/spots/solar-ark.html"
+    },
+    {
       "id": "yatsuyama-bridge-added",
       "date": "2026-11-29",
       "kind": "spot",
@@ -203,6 +210,7 @@
   ],
   "newsBaseline": [
     "iga-ueno-ninja-train",
+    "solar-ark-dismantling-1130",
     "yatsuyama-bridge-added",
     "train-viewing-windows",
     "eki-stamp-guide",
