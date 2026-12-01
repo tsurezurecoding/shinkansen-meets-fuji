@@ -33,12 +33,13 @@ for (const language of languages) {
     assert.ok(!feed.newsBaseline.includes('spot-video-selection'));
     assert.ok(!feed.newsBaseline.includes('solar-ark-section-correction'));
     const latest = language === 'ja'
-      ? ['iga-ueno-ninja-train', 'yatsuyama-bridge-added', 'train-viewing-windows', 'eki-stamp-guide']
+      ? ['iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'yatsuyama-bridge-added', 'train-viewing-windows']
       : language === 'en'
-        ? ['iga-ueno-ninja-train', 'yatsuyama-bridge-added', 'train-viewing-windows', 'eki-stamp-guide']
-        : ['iga-ueno-ninja-train', 'train-viewing-windows', 'eki-stamp-guide', 'nagoya-platform-kishimen'];
+        ? ['iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'yatsuyama-bridge-added', 'train-viewing-windows']
+        : ['iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'train-viewing-windows', 'eki-stamp-guide'];
     assert.deepEqual(feed.news.slice(0, 4).map(item => item.id), latest);
     assert.equal(feed.news[0].path, '/' + prefix + 'iga-ueno.html');
+    assert.equal(feed.news[1].path, '/' + prefix + 'spots/solar-ark.html');
     assert.equal(feed.news.some(item => item.id === 'donburi-guide'), language !== 'ja');
     assert.deepEqual(feed.news.map(item => item.date), feed.news.map(item => item.date).sort().reverse());
     for (const route of ['zukan.html', 'index.html']) {
@@ -129,8 +130,8 @@ test('the header shows a dated, categorized inbox and only opening an item chang
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-01', '2026-11-29', '2026-11-26', '2026-11-21']);
-    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','新スポット','機能','特集','機能']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-01', '2026-11-29', '2026-11-26']);
+    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','スポット更新','新スポット','機能','特集']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
     assert.equal(badge.textContent, '1');

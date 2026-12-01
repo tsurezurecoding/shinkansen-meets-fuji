@@ -124,6 +124,13 @@
       "path": "/zh-Hant/iga-ueno.html"
     },
     {
+      "id": "solar-ark-dismantling-1130",
+      "date": "2026-12-01",
+      "kind": "spot-update",
+      "title": "新增太陽方舟拆除中的照片與影片",
+      "path": "/zh-Hant/spots/solar-ark.html"
+    },
+    {
       "id": "train-viewing-windows",
       "date": "2026-11-29",
       "kind": "function",
@@ -196,6 +203,7 @@
   ],
   "newsBaseline": [
     "iga-ueno-ninja-train",
+    "solar-ark-dismantling-1130",
     "yatsuyama-bridge-added",
     "train-viewing-windows",
     "eki-stamp-guide",
