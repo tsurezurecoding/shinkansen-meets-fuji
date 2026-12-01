@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "iga-ueno-ninja-train",
+      "date": "2026-12-01",
+      "kind": "feature",
+      "title": "伊賀上野を歩く｜忍者列車と城下町",
+      "path": "/iga-ueno.html"
+    },
+    {
       "id": "yatsuyama-bridge-added",
       "date": "2026-11-29",
       "kind": "spot",
@@ -195,6 +202,7 @@
     }
   ],
   "newsBaseline": [
+    "iga-ueno-ninja-train",
     "yatsuyama-bridge-added",
     "train-viewing-windows",
     "eki-stamp-guide",

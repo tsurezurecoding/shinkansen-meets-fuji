@@ -10,6 +10,7 @@
     "/donburi.html": "en/donburi.html",
     "/ramen.html": "en/ramen.html",
     "/factories.html": "en/factories.html",
+    "/iga-ueno.html": "en/iga-ueno.html",
     "/stories/index.html": "../en/stories/index.html",
     "/stories/godzilla.html": "../en/stories/godzilla.html",
     "/stories/shogun.html": "../en/stories/shogun.html",

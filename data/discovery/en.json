@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "iga-ueno-ninja-train",
+      "date": "2026-12-01",
+      "kind": "feature",
+      "title": "Explore Iga Ueno: the ninja train and its castle town",
+      "path": "/en/iga-ueno.html"
+    },
+    {
       "id": "yatsuyama-bridge-added",
       "date": "2026-11-29",
       "kind": "spot",
@@ -209,6 +216,7 @@
     }
   ],
   "newsBaseline": [
+    "iga-ueno-ninja-train",
     "yatsuyama-bridge-added",
     "train-viewing-windows",
     "eki-stamp-guide",

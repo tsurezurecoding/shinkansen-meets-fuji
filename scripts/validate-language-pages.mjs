@@ -35,6 +35,7 @@ const pairs = [
   ["/donburi.html", "/en/donburi.html"],
   ["/ramen.html", "/en/ramen.html"],
   ["/factories.html", "/en/factories.html"],
+  ["/iga-ueno.html", "/en/iga-ueno.html"],
   ["/countryside.html", "/en/countryside.html"],
   ...SANYO_DETAIL_CASTLES.map(castle => [`/spots/${castle.id}.html`, `/en/spots/${castle.id}.html`]),
   ["/ferris-wheels.html", "/en/ferris-wheels.html"],

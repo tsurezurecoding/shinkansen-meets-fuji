@@ -1,5 +1,26 @@
 [
   {
+    "id": "iga-ueno-ninja-train",
+    "date": "2026-12-01",
+    "kind": "feature",
+    "route": "iga-ueno.html",
+    "titles": {
+      "ja": [
+        "伊賀上野を歩く",
+        "｜忍者列車と城下町"
+      ],
+      "en": "Explore Iga Ueno: the ninja train and its castle town",
+      "zh-Hant": "漫步伊賀上野：忍者列車與城下町",
+      "fr": "Balade à Iga Ueno : le train ninja et la ville du château",
+      "de": "Iga Ueno entdecken: Ninja-Zug und Burgstadt",
+      "es": "Un paseo por Iga Ueno: el tren ninja y la ciudad del castillo",
+      "zh-Hans": "漫步伊贺上野：忍者列车与城下町",
+      "ko": "이가 우에노 산책: 닌자 열차와 성곽 마을",
+      "it": "A spasso per Iga Ueno: il treno ninja e la città del castello",
+      "th": "เดินเที่ยวอิงะอุเอโนะ: รถไฟนินจาและเมืองปราสาท"
+    }
+  },
+  {
     "id": "yatsuyama-bridge-added",
     "date": "2026-11-29",
     "kind": "spot",

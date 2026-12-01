@@ -11,6 +11,8 @@ export function englishSnapshot(root, route) {
   const source = stripStoryWindowLinks(readSiteSource(root, 'en/' + route));
   const dom = new JSDOM(source, { url: `https://www.michikusa-travel.com/en/${route}`, runScripts: 'outside-only' });
   const { window } = dom;
+  // This entry is rendered with the article's own translations.
+  if (route === 'arenani.html') window.document.querySelector('#iga-ninja-card')?.remove();
   // New stories appear only in their available editions, not in untranslated mirrors.
   window.document.querySelectorAll('[data-edition-only]').forEach(node=>node.remove());
   // Some additions are commissioned for the English edition only.
