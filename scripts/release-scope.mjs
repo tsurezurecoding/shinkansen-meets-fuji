@@ -1661,9 +1661,42 @@ function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
   };
 }
 
+function igaUenoScope(changes, {factoryAssetVersionOnly = () => false} = {}) {
+  const files = new Set(changes.map(change => change.path));
+  if (!files.has('scripts/generate-iga-ueno-page.mjs')) return null;
+  const sources = new Set([
+    'arenani.css', 'iga-ueno.css', 'locales.js', 'language-router.js', 'package.json', 'sitemap.xml',
+    'content-manifest.json', 'data/discovery/local-news.js', 'scripts/content-news.json',
+    'scripts/generate-arenani-page.mjs', 'scripts/generate-castle-locales.mjs', 'scripts/generate-content-manifest.mjs',
+    'scripts/generate-iga-ueno-page.mjs', 'scripts/generate-spot-pages.mjs', 'scripts/release-scope.mjs',
+    'scripts/shared/castle-localization.mjs', 'scripts/shared/iga-ueno.mjs', 'scripts/validate-language-pages.mjs',
+    'scripts/content-news.test.mjs', 'scripts/locales-contract.test.mjs'
+  ]);
+  const locale = '(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)';
+  const landing = new RegExp('^(?:' + locale + '/)?(?:iga-ueno|arenani|index)\\.html$');
+  const copy = new RegExp('^scripts/locales/(?:iga-ueno/(?:ja|' + locale + ')|expansion-' + locale + ')\\.json$');
+  if (!changes.every(({path: file, status}) => ['A', 'M'].includes(status) &&
+      (sources.has(file) || landing.test(file) || copy.test(file) || discoveryFeed.test(file) ||
+      /^images\/iga-ueno\/[a-z-]+\.(?:jpg|png|webp)$/.test(file) ||
+      status === 'M' && /\.html(?:\.tpl)?$/.test(file) && factoryAssetVersionOnly(file)))) return null;
+  const syntax = [...files].filter(file => /\.(?:mjs|js)$/.test(file)).map(file => node('--check',file));
+  return {
+    scope:'iga-ueno', needsDependencies:true, pagesCandidate:true,
+    reason:'Iga Ueno article and credited photos, localized Kintetsu entry cards and site news, locale routing, sitemap and Web distribution.',
+    commands:[...syntax,
+      node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs','scripts/content-news.test.mjs'),
+      node('scripts/generate-iga-ueno-page.mjs','--check'), node('scripts/generate-arenani-page.mjs','--check'),
+      node('scripts/generate-castle-locales.mjs','--route','arenani.html','--check'),
+      node('scripts/validate-language-pages.mjs'),
+      node('scripts/validate-site-navigation.mjs','--route','iga-ueno.html','--route','arenani.html'),
+      node('--input-type=module','-e',"import fs from 'node:fs'; import assert from 'node:assert/strict'; import {sitemapXML} from './scripts/generate-spot-pages.mjs'; assert.equal(fs.readFileSync('sitemap.xml','utf8'),sitemapXML());"),
+      node('scripts/sync-asset-versions.mjs','--check'), node('scripts/check-content-manifest.mjs')]
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = igaUenoScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };

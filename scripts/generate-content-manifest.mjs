@@ -78,6 +78,8 @@ const contentFiles = [
   ...await walkFiles("images/ramen", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}factories.html`), "factories.css", "factories.js",
   ...await walkFiles("images/factories", p => /\.webp$/.test(p)),
+  ...locales.supported("iga-ueno.html").map(lang => `${lang === "ja" ? "" : lang + "/"}iga-ueno.html`), "iga-ueno.css",
+  ...await walkFiles("images/iga-ueno", p => /\.(?:webp|jpe?g|png)$/.test(p)),
   ...await walkFiles("images/foods", p => /\.webp$/.test(p)),
   "kyoto-station-views.html", "en/kyoto-station-views.html", "window-articles.css", "window-articles.js",
   "images/20260704_kyoto-station-building_michikusa_11000.jpg",

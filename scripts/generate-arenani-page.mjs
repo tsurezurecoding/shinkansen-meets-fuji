@@ -1,5 +1,6 @@
 import { withFeatureMedia } from './shared/feature-media.mjs';
 import { readSiteSource } from './shared/site-chrome.mjs';
+import { renderIgaEntry } from './shared/iga-ueno.mjs';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import path from 'node:path';
@@ -329,9 +330,10 @@ ${otherLines.filter(c => !c.heading).map(otherLineCard).join('\n')}
     <div class="cs-section-head">
       <p class="eyebrow">03 / KINTETSU</p>
       <h2 id="anKintetsuTitle">${chunk(['近鉄の車窓で', '「あれ、何？」'])}</h2>
-      <p class="cs-section-lead">${chunk(['近鉄奈良線では、', '平城宮跡の朱雀門と大極殿。', '大阪線の榊原温泉口では、', '金色の観音と', 'ルーブル彫刻美術館。'])}${chunk(['窓に現れる景色を、', '投稿の映像と公式案内で', 'たどります。'])}</p>
+      <p class="cs-section-lead">${chunk(['近鉄奈良線では、', '平城宮跡の朱雀門と大極殿。', '大阪線の伊賀神戸では忍者列車。', '榊原温泉口では、金色の観音と', 'ルーブル彫刻美術館。'])}${chunk(['窓に現れる景色を、', '投稿の映像と公式案内で', 'たどります。'])}</p>
     </div>
-${otherLines.filter(c => c.heading).map(otherLineCard).join('\n')}
+${otherLines.filter(c => c.heading).map(c => otherLineCard(c)).join('\n')}
+${renderIgaEntry('ja')}
   </section>
 
   <section class="cs-next" aria-labelledby="anNextTitle">
@@ -346,7 +348,7 @@ ${otherLines.filter(c => c.heading).map(otherLineCard).join('\n')}
     <div class="cs-note-card">
       <h2 id="anAboutTitle">掲載について</h2>
       <p>東海道新幹線の写真は、すべて新幹線の車窓から撮影したものです。</p>
-      <p>ほかの路線は、画像を転載せず、投稿者の元の投稿を公式の埋め込みで表示しています。再生すると、Xから読み込みます。左右の説明は進行方向に対する目安です。座席番号や通過時刻の案内はありません。</p>
+      <p>忍者列車の写真は道草の撮影です。ほかの路線の動画は、投稿者による元の投稿を公式の埋め込みで表示しています。再生すると、Xから読み込みます。左右の説明は進行方向に対する目安です。座席番号や通過時刻の案内はありません。</p>
     </div>
   </section>
 
@@ -459,10 +461,11 @@ ${cards}
   <section class="cs-section" id="kintetsu" aria-labelledby="anKintetsuTitle">
     <div class="cs-section-head">
       <p class="eyebrow">02 / KINTETSU · NARA &amp; MIE</p>
-      <h2 id="anKintetsuTitle">Palace grounds and giant statues on Kintetsu</h2>
-      <p class="cs-section-lead">These two views are on Kintetsu's conventional railway lines, not the Tokaido Shinkansen. Check the line and location below; the Shinkansen train times and seat guidance on this site do not apply here.</p>
+      <h2 id="anKintetsuTitle">Palace grounds, giant statues and a ninja train on Kintetsu</h2>
+      <p class="cs-section-lead">Ride the Kintetsu Nara and Osaka lines to spot palace gates, giant statues and a train with a ninja face. Check the line and station for each view.</p>
     </div>
 ${englishKintetsu.map(c => otherLineCard(c, 'en')).join('\n')}
+${renderIgaEntry('en')}
   </section>
 
   <section class="cs-next" aria-labelledby="anNextTitle">
@@ -478,7 +481,7 @@ ${englishKintetsu.map(c => otherLineCard(c, 'en')).join('\n')}
   <section class="cs-about" aria-labelledby="anAboutTitle">
     <div class="cs-note-card">
       <h2 id="anAboutTitle">About these views</h2>
-      <p>Our photos show views from the Tokaido Shinkansen. Its times are Nozomi-based estimates; start watching a little early. The separate Kintetsu section uses the original X videos credited to their creators. Loading a video connects to X; you can also open the original post. Kintetsu views are not included in the Shinkansen timeline.</p>
+      <p>The Tokaido Shinkansen viewing times are Nozomi-based estimates; start watching a little early. In the Kintetsu section, the ninja train was photographed by Shinkansen Window. The videos are the original X posts, credited to their creators. Play one to load it from X, or open the original post.</p>
     </div>
   </section>
 
