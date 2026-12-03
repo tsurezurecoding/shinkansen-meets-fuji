@@ -163,7 +163,8 @@ test('Japanese konamono is not promoted by Japanese discovery pages or article c
     const dom = documentFor(file);
     try {
       const entries = [...dom.window.document.querySelectorAll('a[href]')].filter(link => pathname(link) === '/konamono.html');
-      for (const link of entries) assert.ok(link.closest('.lang-switch,.article-lang-menu,.guide-lang-menu'), `${file}: Japanese konamono is reached only by language selection`);
+      const allowed = file === 'index.html' ? '.lang-switch,.article-lang-menu,.guide-lang-menu,#content-news' : '.lang-switch,.article-lang-menu,.guide-lang-menu';
+      for (const link of entries) assert.ok(link.closest(allowed), `${file}: Japanese konamono is reached only by language selection or home news`);
     } finally {
       dom.window.close();
     }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "konamono-guide",
+    "date": "2026-12-04",
+    "kind": "feature",
+    "route": "konamono.html",
+    "titles": {
+      "ja": [
+        "日本の粉ものガイド",
+        "｜お好み焼き・もんじゃ・たこ焼き"
+      ],
+      "en": "A guide to Japan’s konamono: okonomiyaki, monjayaki & takoyaki",
+      "zh-Hant": "日本粉物指南：大阪燒、文字燒與章魚燒",
+      "fr": "Guide du konamono japonais : okonomiyaki, monjayaki et takoyaki",
+      "de": "Guide zu Japans Konamono: Okonomiyaki, Monjayaki & Takoyaki",
+      "es": "Guía del konamono japonés: okonomiyaki, monjayaki y takoyaki",
+      "zh-Hans": "日本粉物指南：大阪烧、文字烧与章鱼烧",
+      "ko": "일본 고나모노 가이드: 오코노미야키·몬자야키·타코야키",
+      "it": "Guida al konamono giapponese: okonomiyaki, monjayaki e takoyaki",
+      "th": "คู่มือโคนาโมโนะของญี่ปุ่น: โอโคโนมิยากิ มอนจายากิ และทาโกะยากิ"
+    }
+  },
+  {
     "id": "iga-ueno-ninja-train",
     "date": "2026-12-01",
     "kind": "feature",

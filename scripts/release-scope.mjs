@@ -1340,7 +1340,7 @@ function discoveryScope(changes, options) {
   const bridge = files.has('app-embedded.js');
   const header = files.has('site-runtime-loader.js') || files.has('site-runtime.json');
   const owned = new Set([...sources, 'data/discovery/local-news.js', 'ARCHITECTURE.md', 'scripts/shared/utility-locales.mjs', 'scripts/shared/utility-localization.mjs',
-    'scripts/generate-content-manifest.mjs', 'content-manifest.json', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
+    'scripts/generate-content-manifest.mjs', 'content-manifest.json', 'scripts/konamono-page.test.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
   if (header) for (const file of ['site-runtime-loader.js', 'site-runtime.json', 'scripts/generate-site-runtime.mjs',
     'scripts/generate-site-runtime.test.mjs']) owned.add(file);
   if (files.has('scripts/shared/story-window.mjs') && options.fileContents) {
@@ -1362,6 +1362,7 @@ function discoveryScope(changes, options) {
     status === 'M' && (discoveryPage.test(file) || bridge && discoveryArticle.test(file) ||
       (bridge || header) && file.endsWith('.html') && options.assetVersionOnly?.(file))))) return null;
   const tests = ['scripts/content-news.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.test.mjs'];
+  if (files.has('scripts/konamono-page.test.mjs')) tests.push('scripts/konamono-page.test.mjs');
   const routes = ['index.html', 'zukan.html'];
   const articles = [];
   if (header) {

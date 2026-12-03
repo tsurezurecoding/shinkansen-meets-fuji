@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "konamono-guide",
+      "date": "2026-12-04",
+      "kind": "feature",
+      "title": "일본 고나모노 가이드: 오코노미야키·몬자야키·타코야키",
+      "path": "/ko/konamono.html"
+    },
+    {
       "id": "iga-ueno-ninja-train",
       "date": "2026-12-01",
       "kind": "feature",
@@ -202,6 +209,7 @@
     }
   ],
   "newsBaseline": [
+    "konamono-guide",
     "iga-ueno-ninja-train",
     "solar-ark-dismantling-1130",
     "yatsuyama-bridge-added",
