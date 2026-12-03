@@ -76,6 +76,8 @@ const contentFiles = [
   ...await walkFiles("images/donburi", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}ramen.html`), "ramen.css", "data/ramen-photo-sources.json",
   ...await walkFiles("images/ramen", p => /\.webp$/.test(p)),
+  ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}konamono.html`), "konamono.css", "data/konamono-photo-sources.json",
+  ...await walkFiles("images/konamono", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}factories.html`), "factories.css", "factories.js",
   ...await walkFiles("images/factories", p => /\.webp$/.test(p)),
   ...locales.supported("iga-ueno.html").map(lang => `${lang === "ja" ? "" : lang + "/"}iga-ueno.html`), "iga-ueno.css",

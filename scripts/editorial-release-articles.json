@@ -12,5 +12,11 @@
     "previousLocaleRoutes": ["guide", "omamori", "donburi"],
     "companionArticles": ["donburi"],
     "photos": ["jiro", "bannai", "shio", "miso", "ikkousha", "tsukemen", "aburasoba", "vegesoba", "jiro-detail", "edomondo", "bario", "kishimen-shop", "kishimen-bowl"]
+  },
+  "konamono": {
+    "sitemapDate": "2026-12-03",
+    "previousLocaleRoutes": ["guide", "omamori", "donburi", "ramen", "factories", "iga-ueno"],
+    "companionArticles": ["donburi", "ramen"],
+    "photos": ["hero-okonomiyaki", "osaka-okonomiyaki", "hiroshima-okonomiyaki", "monja-bowl", "monja-teppan", "tsukishima-street", "negiyaki", "akashiyaki"]
   }
 }
