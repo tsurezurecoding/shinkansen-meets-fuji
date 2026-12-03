@@ -2772,5 +2772,175 @@
     "imageEvidence": "scripts/factory-windows.json: kirin, photograph by michikusa",
     "imageAlt": "ถังสีเงินและสีทองเรียงกัน พร้อมป้าย KIRIN สีแดงที่โรงงานนาโกย่า",
     "imageCredit": "michikusa"
+  },
+  "konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "黒い鉄板の上に焼きたてのお好み焼きとモダン焼きが並び、奥にコテと取り皿が置かれている。",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "Freshly cooked okonomiyaki and noodle-topped modanyaki on a dark iron griddle in Osaka, with a metal spatula and small plate behind.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "大阪的黑色鐵板上並排著剛煎好的大阪燒與加入炒麵的摩登燒，後方擺放著金屬鏟與小盤。",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "Un okonomiyaki fraîchement cuit et un modanyaki garni de nouilles sur une plaque de fer sombre à Osaka, avec une spatule en métal et une petite assiette à l’arrière.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "Frisch gebratenes Okonomiyaki und mit Nudeln belegtes Modanyaki auf einer dunklen Eisenplatte in Osaka, dahinter ein Metallspachtel und ein kleiner Teller.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "Okonomiyaki recién hecho y modanyaki cubierto de fideos sobre una plancha de hierro oscura en Osaka, con una espátula metálica y un platillo detrás.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "大阪的黑色铁板上并排着刚煎好的大阪烧与加入炒面的摩登烧，后方摆放着金属铲和小盘。",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "오사카의 검은 철판 위에 갓 구운 오코노미야키와 면을 올린 모단야키가 나란히 놓여 있고, 뒤쪽에 금속 뒤집개와 작은 접시가 보입니다.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "Okonomiyaki appena cotto e modanyaki con noodles su una piastra in ferro scura a Osaka, con una spatola di metallo e un piattino sullo sfondo.",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/konamono.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-03",
+    "modifiedEvidence": "2026-12-03: owner-approved multilingual Everyday Japan konamono article integration and release",
+    "image": "images/konamono/hero-okonomiyaki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/konamono-photo-sources.json hero / CP-0364 / Wikimedia Commons CC BY 4.0",
+    "imageAlt": "โอโคโนมิยากิที่เพิ่งย่างเสร็จคู่กับโมดันยากิที่มีเส้นยากิโซบะบนกระทะเหล็กสีเข้มในโอซาก้า ด้านหลังมีตะหลิวเหล็กและจานแบ่ง",
+    "imageCredit": "Lianguanlun / CC BY 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/4.0",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }

@@ -1,0 +1,87 @@
+/* Article-only additions for Konamono. Shared tokens, chrome and food layout are inherited unchanged. */
+.konamono-page .food-hero h1 { line-height:1.45; }
+.konamono-page .food-hero figure { min-width:0; }
+.konamono-page .food-hero figure img { aspect-ratio:4/3; object-fit:cover; object-position:50% 55%; }
+.konamono-page .don-intro { margin-bottom:25px; }
+.konamono-page .don-article a { color:#81543e; }
+.konamono-page .don-article a:hover { color:var(--ink); }
+.konamono-page .don-article > .don-section { padding-top:58px; }
+.konamono-page .don-section-heading,
+.konamono-page #order > .don-eyebrow,
+.konamono-page #order > h2,
+.konamono-page .don-ending > h2 { text-align:center; }
+.konamono-page .don-prose h3 { margin:30px 0 15px; font:700 23px/1.6 var(--font-serif); }
+.konamono-page .food-chapters { grid-template-columns:repeat(5,minmax(0,1fr)); }
+
+.kona-trio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:28px; }
+.kona-trio > section { min-width:0; padding-top:22px; border-top:1px solid var(--line); }
+.kona-trio h3 { font-size:23px; margin:0 0 12px; }
+.kona-trio h3 span { display:block; font:500 13px/1.7 var(--font-sans); color:var(--ink-soft); margin-top:4px; }
+.kona-trio figure { margin:0 0 16px; }
+.kona-trio .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.kona-trio p:not(.don-romaji) { font-size:14px; line-height:1.95; margin:0 0 12px; }
+.kona-meta { font-size:12px !important; color:var(--ink-soft); padding-top:10px; border-top:1px solid var(--line); }
+.kona-meta strong { color:var(--ink); }
+
+.kona-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin-top:28px; }
+.kona-grid-2 > section,
+.kona-grid-2 > figure { min-width:0; }
+.kona-grid-2 .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.kona-cards > section { background:var(--paper-deep); border-radius:var(--radius); padding:26px; }
+.kona-cards h3 { font-size:23px; margin:0 0 12px; }
+.kona-cards figure { margin:0 0 20px; }
+.kona-cards .don-photo img { aspect-ratio:16/10; object-fit:cover; }
+.kona-cards p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+.kona-card-lead { font-weight:700; font-size:15px !important; }
+.kona-mini { padding-top:15px; border-top:1px solid #d9d0c0; font-size:12px !important; color:var(--ink-soft); }
+.kona-mini strong { color:var(--ink); }
+
+.kona-steps { max-width:720px; margin:28px auto 0; padding:0; list-style:none; counter-reset:monja; }
+.kona-steps li { counter-increment:monja; display:grid; grid-template-columns:42px minmax(0,1fr); gap:16px; align-items:start; padding:16px 0; border-top:1px solid var(--line); font-size:14px; line-height:1.95; }
+.kona-steps li:last-child { border-bottom:1px solid var(--line); }
+.kona-steps li::before { content:"0" counter(monja); font:700 13px/1 var(--font-sans); color:#995039; letter-spacing:.08em; padding-top:5px; }
+.kona-steps strong { display:block; font-size:15px; color:var(--ink); margin-bottom:4px; }
+.kona-steps p { margin:0; font-size:14px; line-height:1.95; }
+
+.kona-split { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; margin:36px 0 12px; }
+.kona-split figure { min-width:0; margin:0; }
+.kona-split .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.kona-split h3 { font:700 23px/1.6 var(--font-serif); margin:0 0 14px; }
+.kona-split p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+
+.kona-table-wrap { max-width:900px; margin:30px auto 0; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.kona-table { width:100%; border-collapse:collapse; font-size:13px; line-height:1.8; min-width:540px; }
+.kona-table caption { font-size:12px; color:var(--ink-soft); text-align:left; margin-bottom:10px; }
+.kona-table th, .kona-table td { text-align:left; padding:13px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+.kona-table thead th { font-size:12px; color:#995039; border-top:1px solid var(--line); background:var(--paper-deep); font-weight:700; white-space:nowrap; }
+.kona-table tbody th { font:700 14px/1.6 var(--font-serif); white-space:nowrap; color:var(--ink); }
+
+.kona-glossary { max-width:680px; margin:30px auto 0; }
+.kona-glossary h3 { font:700 23px/1.65 var(--font-serif); margin:0 0 14px; }
+.kona-glossary > p { font-size:14px; line-height:2; margin:0 0 16px; }
+.kona-glossary dl { margin:18px 0; }
+.kona-glossary dl > div { display:grid; grid-template-columns:145px minmax(0,1fr); gap:18px; padding:15px 0; border-top:1px solid var(--line); }
+.kona-glossary dl > div:last-child { border-bottom:1px solid var(--line); }
+.kona-glossary dt { font-weight:700; font-size:15px; }
+.kona-glossary dt small { display:block; font-size:11px; font-weight:500; color:#995039; letter-spacing:.04em; margin-top:2px; }
+.kona-glossary dd { margin:0; font-size:14px; line-height:1.9; }
+
+.konamono-page .don-aside p + p { margin-top:14px; }
+.konamono-page .don-ending p { font-size:15px; line-height:2.1; margin-bottom:18px; }
+.konamono-page .don-sources { overflow-wrap:anywhere; }
+.konamono-page .spot-page-rail .active { color:inherit; }
+
+@media(max-width:900px) {
+  .kona-trio { grid-template-columns:1fr; gap:28px; }
+}
+@media(max-width:680px) {
+  .konamono-page .food-hero h1 { font-size:30px; }
+  .konamono-page .food-chapters a { padding:10px 2px; word-break:keep-all; overflow-wrap:anywhere; }
+  .konamono-page .don-article > .don-section { padding-top:43px; }
+  .kona-grid-2, .kona-split { grid-template-columns:1fr; gap:22px; }
+  .kona-cards > section { padding:22px 20px; }
+  .kona-split figure { order:-1; }
+  .kona-steps li { grid-template-columns:34px minmax(0,1fr); gap:12px; }
+  .kona-glossary dl > div { grid-template-columns:1fr; gap:6px; }
+  .kona-glossary dt small { display:inline-block; margin-left:8px; }
+}
