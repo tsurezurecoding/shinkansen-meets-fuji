@@ -33,13 +33,13 @@ for (const language of languages) {
     assert.ok(!feed.newsBaseline.includes('spot-video-selection'));
     assert.ok(!feed.newsBaseline.includes('solar-ark-section-correction'));
     const latest = language === 'ja'
-      ? ['konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'yatsuyama-bridge-added']
+      ? ['anko-guide', 'konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130']
       : language === 'en'
-        ? ['konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'yatsuyama-bridge-added']
-        : ['konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130', 'train-viewing-windows'];
+        ? ['anko-guide', 'konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130']
+        : ['anko-guide', 'konamono-guide', 'iga-ueno-ninja-train', 'solar-ark-dismantling-1130'];
     assert.deepEqual(feed.news.slice(0, 4).map(item => item.id), latest);
-    assert.equal(feed.news[0].path, '/' + prefix + 'konamono.html');
-    assert.equal(feed.news[1].path, '/' + prefix + 'iga-ueno.html');
+    assert.equal(feed.news[0].path, '/' + prefix + 'anko.html');
+    assert.equal(feed.news[1].path, '/' + prefix + 'konamono.html');
     assert.equal(feed.news.some(item => item.id === 'donburi-guide'), language !== 'ja');
     assert.deepEqual(feed.news.map(item => item.date), feed.news.map(item => item.date).sort().reverse());
     for (const route of ['zukan.html', 'index.html']) {
@@ -120,7 +120,7 @@ test('the header shows a dated, categorized inbox and only opening an item chang
     const prototype = window.HTMLDialogElement.prototype;
     prototype.showModal = function () { this.open = true; };
     prototype.close = function () { this.open = false; this.dispatchEvent(new window.Event('close')); };
-    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'konamono-guide' && id !== 'iga-ueno-ninja-train')));
+    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'anko-guide' && id !== 'konamono-guide')));
     window.eval(script);
     await new Promise(resolve => setTimeout(resolve, 0));
     const bell = document.querySelector('.news-bell');
@@ -130,8 +130,8 @@ test('the header shows a dated, categorized inbox and only opening an item chang
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-04', '2026-12-01', '2026-11-29']);
-    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','特集','スポット更新','新スポット','機能']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-05', '2026-12-04', '2026-12-01', '2026-11-29']);
+    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','特集','特集','スポット更新','新スポット']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
     assert.equal(badge.textContent, '1');

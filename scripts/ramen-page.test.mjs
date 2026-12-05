@@ -18,7 +18,7 @@ const photos = JSON.parse(read('data/ramen-photo-sources.json'));
 const photoPaths = photos.map(photo => photo.filename).sort();
 const chapterIds = ['styles', 'noodles', 'jiro', 'inspired', 'order', 'kishimen'];
 const tocIds = ['styles', 'noodles', 'jiro', 'order', 'kishimen'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'konamono.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'konamono.html', 'anko.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 const saburo = /さぶ(?:郎|ろう)|サブ(?:郎|ロウ)|sabur[oō]/iu;
 const price = /(?:[¥￥$€£₩฿]\s*\p{N})|(?:\p{N}[\p{N}.,\s]*\s*(?:円|圓|日元|日圓|엔|เยน))|(?:\p{N}[\p{N}.,\s]*\s*(?:yen|jpy|euros?|dollars?|usd|eur|krw|thb)\b)/iu;

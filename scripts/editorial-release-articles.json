@@ -1,22 +1,113 @@
 {
   "donburi": {
     "sitemapDate": "2026-11-15",
-    "previousLocaleRoutes": ["guide", "omamori"],
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori"
+    ],
     "companionArticles": [],
-    "photos": ["gyudon-basic", "gyudon-cheese", "gyudon-takana", "kaisendon", "katsudon", "magurodon", "oyakodon", "storefront-matsuya", "storefront-sukiya", "storefront-yoshinoya", "unaju"],
+    "photos": [
+      "gyudon-basic",
+      "gyudon-cheese",
+      "gyudon-takana",
+      "kaisendon",
+      "katsudon",
+      "magurodon",
+      "oyakodon",
+      "storefront-matsuya",
+      "storefront-sukiya",
+      "storefront-yoshinoya",
+      "unaju"
+    ],
     "clientScript": true,
     "sourceReadme": true
   },
   "ramen": {
     "sitemapDate": "2026-11-17",
-    "previousLocaleRoutes": ["guide", "omamori", "donburi"],
-    "companionArticles": ["donburi"],
-    "photos": ["jiro", "bannai", "shio", "miso", "ikkousha", "tsukemen", "aburasoba", "vegesoba", "jiro-detail", "edomondo", "bario", "kishimen-shop", "kishimen-bowl"]
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi"
+    ],
+    "companionArticles": [
+      "donburi"
+    ],
+    "photos": [
+      "jiro",
+      "bannai",
+      "shio",
+      "miso",
+      "ikkousha",
+      "tsukemen",
+      "aburasoba",
+      "vegesoba",
+      "jiro-detail",
+      "edomondo",
+      "bario",
+      "kishimen-shop",
+      "kishimen-bowl"
+    ]
   },
   "konamono": {
     "sitemapDate": "2026-12-03",
-    "previousLocaleRoutes": ["guide", "omamori", "donburi", "ramen", "factories", "iga-ueno"],
-    "companionArticles": ["donburi", "ramen"],
-    "photos": ["hero-okonomiyaki", "osaka-okonomiyaki", "hiroshima-okonomiyaki", "monja-bowl", "monja-teppan", "tsukishima-street", "negiyaki", "akashiyaki"]
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen"
+    ],
+    "photos": [
+      "hero-okonomiyaki",
+      "osaka-okonomiyaki",
+      "hiroshima-okonomiyaki",
+      "monja-bowl",
+      "monja-teppan",
+      "tsukishima-street",
+      "negiyaki",
+      "akashiyaki"
+    ]
+  },
+  "anko": {
+    "sitemapDate": "2026-12-05",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen",
+      "konamono"
+    ],
+    "photos": [
+      "hero-akafuku-tea",
+      "koshian",
+      "manju",
+      "monaka",
+      "ohagi",
+      "ichigo-daifuku",
+      "dorayaki",
+      "yokan",
+      "taiyaki",
+      "imagawayaki",
+      "imagawayaki-stall",
+      "oshiruko",
+      "anmitsu",
+      "anpan",
+      "an-doughnut",
+      "ogura-toast",
+      "momiji-manju"
+    ],
+    "clientScript": true
   }
 }

@@ -117,6 +117,13 @@
   ],
   "news": [
     {
+      "id": "anko-guide",
+      "date": "2026-12-05",
+      "kind": "feature",
+      "title": "Guide des douceurs à l’anko : manju, taiyaki et anmitsu",
+      "path": "/fr/anko.html"
+    },
+    {
       "id": "konamono-guide",
       "date": "2026-12-04",
       "kind": "feature",
@@ -209,6 +216,7 @@
     }
   ],
   "newsBaseline": [
+    "anko-guide",
     "konamono-guide",
     "iga-ueno-ninja-train",
     "solar-ark-dismantling-1130",

@@ -2942,5 +2942,175 @@
       "og",
       "article"
     ]
+  },
+  "anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木製のお盆の上に、温かいほうじ茶の湯呑みと、波のような筋をつけたなめらかなこしあんの餅菓子が3つ盛られている。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "A wooden tray holding a cup of warm roasted green tea beside three smooth red-bean-coated Akafuku mochi shaped with wave-like ridges.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木質托盤上放著一杯溫熱焙茶與三顆表面帶有波紋的細紅豆泥赤福餅。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Plateau en bois avec une tasse de thé vert grillé hojicha et trois Akafuku mochi nappés de koshian strié en vagues.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Holztablett mit einer Tasse warmem Hojicha-Tee neben drei Akafuku Mochi mit feinem Koshian-Wellenmuster.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Bandeja de madera con una taza de té hojicha caliente y tres Akafuku mochi cubiertos de koshian con ondas.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木质托盘上放着一杯温热焙茶与三颗表面带有波纹的细豆沙赤福饼。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "나무 쟁반 위에 따뜻한 호지차 한 잔과 물결 무늬가 들어간 고운 팥소 아카후쿠 모찌 세 개가 놓여 있다.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Vassoio di legno con una tazza di tè hojicha caldo e tre Akafuku mochi ricoperti di koshian a onde.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/anko.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "2026-12-05: owner-approved multilingual Everyday Japan anko sweets article integration and release",
+    "image": "images/anko/hero-akafuku-tea.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/anko-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "ถาดไม้วางถ้วยชาโฮจิฉะอุ่นๆ คู่กับอาคาฟุกุโมจิหุ้มถั่วแดงกวนเนียนลายคลื่นสามชิ้น",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Akafuku-mochi_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }
