@@ -1,5 +1,15 @@
 [
   {
+    "id": "trackside-billboards",
+    "date": "2026-12-05",
+    "kind": "feature",
+    "route": "billboards.html",
+    "titles": {
+      "ja": ["新幹線から見える", "野立て看板の特集"],
+      "en": "New feature: Trackside billboards from the Shinkansen"
+    }
+  },
+  {
     "id": "konamono-guide",
     "date": "2026-12-04",
     "kind": "feature",

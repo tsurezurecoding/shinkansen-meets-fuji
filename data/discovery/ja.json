@@ -43,6 +43,14 @@
       "label": "TRACKSIDE SIGNS"
     },
     {
+      "id": "billboards",
+      "title": "新幹線から見える野立て看板",
+      "description": "248やプチプチの看板を、写真で東京から順に。",
+      "path": "/billboards.html",
+      "image": "/images/billboards/kuzuhara.webp",
+      "label": "TRACKSIDE BILLBOARDS"
+    },
+    {
       "id": "yakei",
       "title": "新幹線の夜景",
       "description": "暗くなる区間を、出発時刻から。",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "trackside-billboards",
+      "date": "2026-12-05",
+      "kind": "feature",
+      "title": "新幹線から見える野立て看板の特集",
+      "path": "/billboards.html"
+    },
     {
       "id": "konamono-guide",
       "date": "2026-12-04",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "trackside-billboards",
     "konamono-guide",
     "iga-ueno-ninja-train",
     "solar-ark-dismantling-1130",
