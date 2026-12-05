@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "49667481042c75f2",
+  "contentVersion": "6f3b51de025423c4",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1411,8 +1411,8 @@
     {
       "path": "billboards.html",
       "url": "https://www.michikusa-travel.com/billboards.html",
-      "bytes": 28086,
-      "sha256": "44dde1adab8f0de200d3af8fab0efee594a32365c615ffd94b1156001c064eb4"
+      "bytes": 28144,
+      "sha256": "1c0637afc13a95b75dc4c9d781290c055677566c029eef379d7e470367b22249"
     },
     {
       "path": "castles.css",
@@ -2191,8 +2191,8 @@
     {
       "path": "en/billboards.html",
       "url": "https://www.michikusa-travel.com/en/billboards.html",
-      "bytes": 26848,
-      "sha256": "cb87421e5aa55fb79ed901fce8d4e648c363f998964484de5d8b867d21ac54a8"
+      "bytes": 26906,
+      "sha256": "95e0d2adeba180adfd3d242a3b2c304715bcaecc565320b4e33c5610c74c06dc"
     },
     {
       "path": "en/castles.html",
