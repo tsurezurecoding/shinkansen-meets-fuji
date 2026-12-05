@@ -1,0 +1,117 @@
+{
+  "cover": "images/billboards/kuzuhara.webp",
+  "ordinances": [
+    "https://www.pref.shizuoka.jp/machizukuri/keikan/okugaikokoku/1029818.html",
+    "https://www.city.kikugawa.shizuoka.jp/toshikeikaku/okugaikoukokubutu/rule.html",
+    "https://www.city.shizuoka.lg.jp/s4751/s008088.html"
+  ],
+  "entries": [
+    {
+      "id": "kinuta-248",
+      "image": "images/thumbs/20261010_727-board_20182_michikusa.webp",
+      "full": "images/20261010_727-board_20182_michikusa.jpg",
+      "date": "2026-10",
+      "seat": "E",
+      "spot": "spots/727-board.html",
+      "links": [
+        "images/20260820_727_board_yoda_kinuta_michikusa.jpg"
+      ]
+    },
+    {
+      "id": "minna",
+      "image": "images/billboards/minna.webp",
+      "full": "images/billboards/minna.webp",
+      "date": "2026-10",
+      "seat": "E",
+      "links": [
+        "https://www.courier.jpn.com/products/"
+      ]
+    },
+    {
+      "id": "oiso",
+      "image": "images/thumbs/20260704_putiputi_sign_1_michikusa.webp",
+      "full": "images/20260704_putiputi_sign_1_michikusa.jpg",
+      "date": "2026-07",
+      "seat": "A",
+      "spot": "spots/putiputi-sign.html",
+      "links": [
+        "https://newheart.jp/introduction/institution.php"
+      ]
+    },
+    {
+      "id": "iwata",
+      "image": "images/thumbs/20260712_genki_sign_michikusa.webp",
+      "full": "images/20260712_genki_sign_michikusa.jpg",
+      "date": "2026-07",
+      "seat": "E",
+      "spot": "spots/genki-sign.html",
+      "links": [
+        "https://www.city.iwata.shizuoka.jp/shiseijouhou/profile/shippei/1002311.html"
+      ]
+    },
+    {
+      "id": "farming",
+      "image": "images/billboards/farming.webp",
+      "full": "images/20260820_farming-sign_18635_michikusa.jpg",
+      "date": "2026-08",
+      "spot": "spots/gamagori-greenhouses.html",
+      "links": []
+    },
+    {
+      "id": "murata",
+      "image": "images/thumbs/20260820_727_board_ichibancho_michikusa.webp",
+      "full": "images/20260820_727_board_ichibancho_michikusa.jpg",
+      "date": "2026-08",
+      "seat": "A",
+      "links": [
+        "https://murata-kimpaku.com/"
+      ]
+    },
+    {
+      "id": "gulfnet",
+      "image": "images/billboards/gulfnet.webp",
+      "full": "images/20260820_727_board_hirano_michikusa.jpg",
+      "date": "2026-08",
+      "seat": "A",
+      "links": [
+        "https://www.gulfnet.co.jp/company/history.html"
+      ]
+    },
+    {
+      "id": "tenant-shop",
+      "image": "images/billboards/tenant.webp",
+      "full": "images/billboards/tenant.webp",
+      "date": "2026-10",
+      "seat": "E",
+      "links": [
+        "https://tenant.shop/about/"
+      ]
+    },
+    {
+      "id": "sennenq",
+      "image": "images/thumbs/20260816_sennenq_sign_michikusa.webp",
+      "full": "images/20260816_sennenq_sign_michikusa.jpg",
+      "date": "2026-08",
+      "seat": "A",
+      "spot": "spots/sennenq-sign.html",
+      "links": [
+        "https://konstone.s-kon.net/modules/notebook/archives/62"
+      ]
+    }
+  ],
+  "history": "https://dailyportalz.jp/kiji/180831203814",
+  "related": [
+    {
+      "href": "spots/tamaruya-wasabi-sign.html",
+      "image": "images/thumbs/20261029_tamaruya-wasabi-sign_context_123500_michikusa.webp"
+    },
+    {
+      "href": "spots/gifu-hashima-mahalo.html",
+      "image": "images/thumbs/20260816_gifu_hashima_mahalo_1_michikusa.webp"
+    },
+    {
+      "href": "factories.html",
+      "image": "images/factories/kirin-640.webp"
+    }
+  ]
+}

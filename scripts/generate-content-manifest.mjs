@@ -165,6 +165,8 @@ const contentFiles = [
   "en/rivers.html",
   "rivers.js",
   "rivers.css",
+  "billboards.html", "en/billboards.html", "billboards.css",
+  ...await walkFiles("images/billboards", p => /\.webp$/.test(p)),
   ...await walkFiles("images/rivers", p => /\.jpg$/.test(p)),
 
   // 天気で出会う一度きりの車窓（日英）

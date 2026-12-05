@@ -43,6 +43,14 @@
       "label": "TRACKSIDE SIGNS"
     },
     {
+      "id": "billboards",
+      "title": "新幹線から見える野立て看板",
+      "description": "248やプチプチの看板を、写真で東京から順に。",
+      "path": "/billboards.html",
+      "image": "/images/billboards/kuzuhara.webp",
+      "label": "TRACKSIDE BILLBOARDS"
+    },
+    {
       "id": "yakei",
       "title": "新幹線の夜景",
       "description": "暗くなる区間を、出発時刻から。",

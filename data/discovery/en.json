@@ -99,6 +99,14 @@
       "label": "TRACKSIDE SIGNS"
     },
     {
+      "id": "billboards",
+      "title": "Trackside Billboards from the Shinkansen",
+      "description": "From yellow 248 to a bubble wrap riddle, spot the signs that flash past your window.",
+      "path": "/en/billboards.html",
+      "image": "/images/billboards/kuzuhara.webp",
+      "label": "TRACKSIDE BILLBOARDS"
+    },
+    {
       "id": "story_window",
       "title": "Stories Beyond the Window",
       "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball and Shinkalion: stories that lead to places in Japan.",

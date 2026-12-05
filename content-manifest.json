@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1c87fc06257d0e41",
+  "contentVersion": "49667481042c75f2",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1403,6 +1403,18 @@
       "sha256": "654c0e2dbadec19134716b8fe4d45e01e3357861f9ae64ec85aa4a803cb33f23"
     },
     {
+      "path": "billboards.css",
+      "url": "https://www.michikusa-travel.com/billboards.css",
+      "bytes": 6923,
+      "sha256": "5ff6ee95d102132956a55a9af1e90f5e72d2b99f555055ffecae49e2112d349a"
+    },
+    {
+      "path": "billboards.html",
+      "url": "https://www.michikusa-travel.com/billboards.html",
+      "bytes": 28086,
+      "sha256": "44dde1adab8f0de200d3af8fab0efee594a32365c615ffd94b1156001c064eb4"
+    },
+    {
       "path": "castles.css",
       "url": "https://www.michikusa-travel.com/castles.css",
       "bytes": 5623,
@@ -1471,8 +1483,8 @@
     {
       "path": "data/discovery/en.json",
       "url": "https://www.michikusa-travel.com/data/discovery/en.json",
-      "bytes": 8052,
-      "sha256": "bd0c4ffd9c65663deab5dae0a32c72147f5b2ad96b14ef19d9b40eccfabd0e16"
+      "bytes": 8385,
+      "sha256": "bfd91ba22d0a584ba6aacf8d8c417e22768d4ccc2a201e93e366752bce11c682"
     },
     {
       "path": "data/discovery/es.json",
@@ -1495,8 +1507,8 @@
     {
       "path": "data/discovery/ja.json",
       "url": "https://www.michikusa-travel.com/data/discovery/ja.json",
-      "bytes": 7671,
-      "sha256": "98bf66cb6759411b1104f7de6495df4d32f751a488854614444626cddf2df65b"
+      "bytes": 7979,
+      "sha256": "bc2688b1bbe3fcde7dd70474eb9453de25874b7ecbe7080da022a15c896154dd"
     },
     {
       "path": "data/discovery/ko.json",
@@ -2177,6 +2189,12 @@
       "sha256": "20327c55abfc19b168963e8a41fe619cc1ea843ba26feda83bb1790926133aa8"
     },
     {
+      "path": "en/billboards.html",
+      "url": "https://www.michikusa-travel.com/en/billboards.html",
+      "bytes": 26848,
+      "sha256": "cb87421e5aa55fb79ed901fce8d4e648c363f998964484de5d8b867d21ac54a8"
+    },
+    {
       "path": "en/castles.html",
       "url": "https://www.michikusa-travel.com/en/castles.html",
       "bytes": 31505,
@@ -2413,8 +2431,8 @@
     {
       "path": "en/zukan.html",
       "url": "https://www.michikusa-travel.com/en/zukan.html",
-      "bytes": 26975,
-      "sha256": "9ecae491d9ef30367113067f4610f833a23923a2fc8b2ff97289ed696030c95e"
+      "bytes": 27506,
+      "sha256": "3cecf0fb52385db4578dbcd290bc3c665c946144a51048a072e0a2e601f455ef"
     },
     {
       "path": "es/727-collection.html",
@@ -4365,6 +4383,36 @@
       "url": "https://www.michikusa-travel.com/images/beer/20261004-sapporo-black-label-michikusa.webp",
       "bytes": 72250,
       "sha256": "e84cfd9f1d3afd2cd8065e1ddb1a704b4ae60d7006e7e1a05fc86024a0be95dc"
+    },
+    {
+      "path": "images/billboards/farming.webp",
+      "url": "https://www.michikusa-travel.com/images/billboards/farming.webp",
+      "bytes": 48406,
+      "sha256": "1f07c14f083c3dc691e6f32f5713056ec5d5e0006418f4ca3ec69ff79ef1b77d"
+    },
+    {
+      "path": "images/billboards/gulfnet.webp",
+      "url": "https://www.michikusa-travel.com/images/billboards/gulfnet.webp",
+      "bytes": 37860,
+      "sha256": "60923a0a85af92abbb9af26cb44f8f307768ab178631faf336ce0a7563e46a23"
+    },
+    {
+      "path": "images/billboards/kuzuhara.webp",
+      "url": "https://www.michikusa-travel.com/images/billboards/kuzuhara.webp",
+      "bytes": 111408,
+      "sha256": "0078c84793b5af37a6d27020ced36cb4cae5f27740440e283f1240fcca94b280"
+    },
+    {
+      "path": "images/billboards/minna.webp",
+      "url": "https://www.michikusa-travel.com/images/billboards/minna.webp",
+      "bytes": 32632,
+      "sha256": "7f64102b953aeb947aaeeb8120ed0f9c44439ed9383522d08c599d041ec6a185"
+    },
+    {
+      "path": "images/billboards/tenant.webp",
+      "url": "https://www.michikusa-travel.com/images/billboards/tenant.webp",
+      "bytes": 85810,
+      "sha256": "207cc4cc48699c3975667744b1bf1521019af3420192f0d52af5b3eb93064c18"
     },
     {
       "path": "images/donburi/gyudon-basic.webp",
@@ -10501,8 +10549,8 @@
     {
       "path": "zukan.html",
       "url": "https://www.michikusa-travel.com/zukan.html",
-      "bytes": 26946,
-      "sha256": "487a1e796515c9686132990eaa89e81b3324f751e6e985d0729495e497238ae6"
+      "bytes": 27452,
+      "sha256": "4099500693aa0c48c2b33f28e8e960f9dcc2b319c3bf80df0b2a8afdb6c748d7"
     }
   ],
   "audioPacks": [

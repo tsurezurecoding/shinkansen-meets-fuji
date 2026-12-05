@@ -62,7 +62,8 @@ const pairs = [
   ["/window-moments.html", "/en/window-moments.html"],
   ["/reflections.html", "/en/reflections.html"],
   ["/727-collection.html", "/en/727-collection.html"],
-  ["/rivers.html", "/en/rivers.html"]
+  ["/rivers.html", "/en/rivers.html"],
+  ["/billboards.html", "/en/billboards.html"]
 ];
 
 function diskPath(urlPath) {

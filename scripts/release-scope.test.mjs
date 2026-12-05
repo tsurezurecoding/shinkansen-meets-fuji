@@ -1382,3 +1382,17 @@ test('Kanji Window selects its artwork and distribution checks only', () => {
   assert.equal(chooseReleaseScope([...changes, change('en/window-artworks.html')]).scope, 'unmapped');
   assert.equal(chooseReleaseScope([...changes, change('data.js')]).scope, 'unmapped');
 });
+
+test('the bilingual billboard feature validates its generated editions and catalogue entries', () => {
+  const files = [
+    {path:'scripts/generate-billboards-page.mjs',status:'A'},
+    {path:'images/billboards/kuzuhara.webp',status:'A'},
+    change('zukan.html'), change('en/zukan.html'), change('data/discovery/en.json'),
+    change('sitemap.xml'), change('content-manifest.json'),
+  ];
+  const plan = chooseReleaseScope(files);
+  assert.equal(plan.scope,'billboards-feature');
+  assert(plan.commands.some(command => command.includes('scripts/generate-billboards-page.mjs') && command.includes('--check')));
+  assert(plan.commands.some(command => command.includes('scripts/validate-site-navigation.mjs') && command.includes('zukan.html')));
+  assert.notEqual(chooseReleaseScope([...files,change('app.js')]).scope,'billboards-feature');
+});

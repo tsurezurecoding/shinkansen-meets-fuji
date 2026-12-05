@@ -702,6 +702,26 @@ function selectExistingScope(changes, options = {}) {
         node('scripts/check-content-manifest.mjs')],
     };
   }
+  const billboardFiles = new Set([
+    'billboards.html', 'en/billboards.html', 'billboards.css', 'scripts/generate-billboards-page.mjs',
+    'scripts/shared/story-window.mjs', 'scripts/content-metadata.json', 'scripts/generate-spot-pages.mjs',
+    'scripts/generate-content-manifest.mjs', 'scripts/validate-language-pages.mjs', 'package.json',
+    'zukan.html', 'en/zukan.html', 'data/discovery/ja.json', 'data/discovery/en.json',
+    'sitemap.xml', 'content-manifest.json', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
+  ]);
+  const billboardAsset = /^(?:data\/billboards\/(?:ja|en|route)\.json|images\/billboards\/[a-z0-9-]+\.webp)$/;
+  if (files.some(file => file === 'scripts/generate-billboards-page.mjs' || billboardAsset.test(file))
+    && changes.every(({path:file,status}) => status !== 'D' && (billboardFiles.has(file) || billboardAsset.test(file)))) return {
+    scope:'billboards-feature', needsDependencies:true, pagesCandidate:true,
+    reason:'Bilingual billboard feature, field-guide entries, localized navigation, sitemap and distributed assets.',
+    commands:[...syntax,node('--test','scripts/release-scope.test.mjs'),
+      node('scripts/generate-billboards-page.mjs','--check'),
+      node('scripts/generate-story-window-pages.mjs','--check'),
+      node('scripts/validate-language-pages.mjs'),
+      node('scripts/validate-site-navigation.mjs','--route','billboards.html','--route','zukan.html'),
+      node('--input-type=module','-e',"import assert from 'node:assert/strict'; import fs from 'node:fs'; import {sitemapXML} from './scripts/generate-spot-pages.mjs'; assert.equal(fs.readFileSync('sitemap.xml','utf8'),sitemapXML());"),
+      node('scripts/check-content-manifest.mjs')],
+  };
   const riversSources = new Set(['locales.js','language-router.js','package.json','scripts/generate-rivers-page.mjs',
     'scripts/validate-language-pages.mjs','scripts/generate-content-manifest.mjs','scripts/generate-spot-pages.mjs',
     'scripts/generate-language-mirrors.mjs','scripts/generate-utility-locales.mjs','scripts/templates/site-source/zukan.html.tpl',
