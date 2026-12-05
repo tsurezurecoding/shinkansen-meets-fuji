@@ -1395,4 +1395,10 @@ test('the bilingual billboard feature validates its generated editions and catal
   assert(plan.commands.some(command => command.includes('scripts/generate-billboards-page.mjs') && command.includes('--check')));
   assert(plan.commands.some(command => command.includes('scripts/validate-site-navigation.mjs') && command.includes('zukan.html')));
   assert.notEqual(chooseReleaseScope([...files,change('app.js')]).scope,'billboards-feature');
+  const announced = chooseReleaseScope([...files, ...[
+    'scripts/content-news.json', 'scripts/content-news.test.mjs', 'data/discovery/local-news.js',
+    'index.html', 'en/index.html', 'data/discovery/fr.json',
+  ].map(change)]);
+  assert.equal(announced.scope,'billboards-feature');
+  assert(announced.commands.some(command => command.includes('scripts/content-news.test.mjs')));
 });
