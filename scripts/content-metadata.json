@@ -3112,5 +3112,27 @@
       "og",
       "article"
     ]
+  },
+  "billboards.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "Initial trackside billboard feature with Shizuoka outdoor advertising sources.",
+    "image": "images/20261010_727-board_20182_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "Kuzuhara photograph from the Michikusa ride on 2026-10-10, also used in the 248 spot article.",
+    "imageAlt": "藤沢市葛原の畑に並ぶ黄色い248、白い727、ピンクのみんなの介護の看板",
+    "imageCredit": "michikusa"
+  },
+  "en/billboards.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-05",
+    "modifiedEvidence": "Initial trackside billboard feature with Shizuoka outdoor advertising sources.",
+    "image": "images/20261010_727-board_20182_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "Kuzuhara photograph from the Michikusa ride on 2026-10-10, also used in the 248 spot article.",
+    "imageAlt": "Yellow 248, white 727 and pink Minna no Kaigo billboards standing in fields in Fujisawa",
+    "imageCredit": "michikusa"
   }
 }

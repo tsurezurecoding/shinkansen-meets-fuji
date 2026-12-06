@@ -28,7 +28,22 @@ export const storyAsset=name=>name.startsWith('20261103_sekigahara-')?`images/${
 export const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function storyCopy(root,lang){return JSON.parse(fs.readFileSync(path.join(root,'data/story-window',lang,'ui.json'),'utf8'));}
 export function storyLanguage(file){return STORY_LANGUAGES.find(lang=>lang!=='ja'&&file.startsWith(lang+'/'))||'ja';}
-export function stripStoryWindowLinks(html){return stripFactoryWindowLinks(html.replace(/<!-- STORY-WINDOW:START -->[\s\S]*?<!-- STORY-WINDOW:END -->/g,'<!-- STORY_WINDOW_CARD -->'));}
+export function stripStoryWindowLinks(html){return stripFactoryWindowLinks(html.replace(/<!-- STORY-WINDOW:START -->[\s\S]*?<!-- STORY-WINDOW:END -->/g,'<!-- STORY_WINDOW_CARD -->').replace(/<!-- BILLBOARD-FEATURE:START -->[\s\S]*?<!-- BILLBOARD-FEATURE:END -->/g,''));}
+// Use the billboard feature’s reviewed copy in the two catalogue editions.
+function withBillboardCard(html, root, lang, prefix) {
+  if (lang !== 'ja' && lang !== 'en') return html;
+  const {entry: [kicker, title, deck]} = JSON.parse(fs.readFileSync(path.join(root, 'data/billboards', lang + '.json'), 'utf8'));
+  const {cover} = JSON.parse(fs.readFileSync(path.join(root, 'data/billboards/route.json'), 'utf8'));
+  const href = prefix + (lang === 'en' ? 'en/' : '') + 'billboards.html';
+  const card = `<!-- BILLBOARD-FEATURE:START --><a class="journey-intent-card journey-intent-family" href="${href}" hreflang="${lang}" data-cta-track="zukan_theme_click" data-cta-id="billboards"><img src="${prefix}${cover}" alt="" loading="lazy" decoding="async"><span class="journey-intent-copy"><small>${escapeHTML(kicker)}</small><strong>${escapeHTML(title)}</strong><span>${escapeHTML(deck)}</span></span></a><!-- BILLBOARD-FEATURE:END -->`;
+  const document = parse(html, {sourceCodeLocationInfo:true});
+  const findCollection = node => node.attrs?.some(attr => attr.name === 'data-cta-id' && attr.value === '727_collection')
+    ? node : (node.childNodes || []).map(findCollection).find(Boolean);
+  const offset = findCollection(document)?.sourceCodeLocation?.endOffset;
+  if (offset === undefined) throw Error('Billboard catalogue card has no 727 collection anchor: ' + lang);
+  return html.slice(0, offset) + card + html.slice(offset);
+}
+
 // Called after the host page's existing translation pass. Story copy has its own
 // reviewed dictionary, so it must not enter the unrelated utility dictionaries.
 export function withStoryWindowLinks(html,file,root){
@@ -47,7 +62,8 @@ export function withStoryWindowLinks(html,file,root){
     const findGrid=node=>node.attrs?.some(a=>a.name==='class'&&a.value.split(/\s+/).includes('journey-intent-grid'))?node:(node.childNodes||[]).map(findGrid).find(Boolean);
     const offset=findGrid(document)?.sourceCodeLocation?.endTag?.startOffset;
     if(offset===undefined)throw Error(`Story card catalogue grid missing: ${file}`);
-    return withFactoryWindowLinks(html.slice(0,offset)+card+html.slice(offset),file,root);
+    const catalogue = withFactoryWindowLinks(html.slice(0,offset)+card+html.slice(offset),file,root);
+    return withBillboardCard(catalogue, root, lang, prefix);
   }
   if(!html.includes('story-window-links.css'))html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}story-window-links.css?v=${assetVersion('story-window-links.css')}"></head>`);
   const item=copy.stories[slug];
