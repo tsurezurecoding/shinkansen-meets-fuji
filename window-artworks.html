@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-  <link rel="manifest" href="manifest.json"><meta name="viewport" content="width=device-width, initial-scale=1"><title>車窓の作品集 | 新幹線の窓</title><meta name="description" content="写真と地図で旅をつないだり、走馬灯や墨絵を眺めたり。新幹線の車窓から生まれた作品を集めました。"><link rel="canonical" href="https://www.michikusa-travel.com/window-artworks.html"><link rel="alternate" hreflang="ja" href="https://www.michikusa-travel.com/window-artworks.html"><link rel="alternate" hreflang="en" href="https://www.michikusa-travel.com/en/window-artworks.html"><link rel="alternate" hreflang="x-default" href="https://www.michikusa-travel.com/en/window-artworks.html"><meta property="og:type" content="website"><meta property="og:title" content="車窓の作品集"><meta property="og:description" content="写真と地図で旅をつないだり、走馬灯や墨絵を眺めたり。新幹線の車窓から生まれた作品を集めました。"><meta property="og:url" content="https://www.michikusa-travel.com/window-artworks.html"><meta property="og:image" content="https://www.michikusa-travel.com/images/og-somato-window.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.michikusa-travel.com/images/og-somato-window.jpg"><link rel="stylesheet" href="style.css?v=790b732f"><link rel="stylesheet" href="window-artworks.css?v=d43dcd7f"><script src="language-router.js?v=c7edc8e6"></script>  <!-- ANDROID_APP_INVITE_RESET_START -->
+  <link rel="manifest" href="manifest.json"><meta name="viewport" content="width=device-width, initial-scale=1"><title>車窓の作品集 | 新幹線の窓</title><meta name="description" content="写真と地図で旅をつないだり、走馬灯や墨絵を眺めたり。新幹線の車窓から生まれた作品を集めました。"><link rel="canonical" href="https://www.michikusa-travel.com/window-artworks.html"><link rel="alternate" hreflang="ja" href="https://www.michikusa-travel.com/window-artworks.html"><link rel="alternate" hreflang="en" href="https://www.michikusa-travel.com/en/window-artworks.html"><link rel="alternate" hreflang="x-default" href="https://www.michikusa-travel.com/en/window-artworks.html"><meta property="og:type" content="website"><meta property="og:title" content="車窓の作品集"><meta property="og:description" content="写真と地図で旅をつないだり、走馬灯や墨絵を眺めたり。新幹線の車窓から生まれた作品を集めました。"><meta property="og:url" content="https://www.michikusa-travel.com/window-artworks.html"><meta property="og:image" content="https://www.michikusa-travel.com/images/og-somato-window.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.michikusa-travel.com/images/og-somato-window.jpg"><link rel="stylesheet" href="style.css?v=790b732f"><link rel="stylesheet" href="window-artworks.css?v=d43dcd7f"><script src="language-router.js?v=92460fb0"></script>  <!-- ANDROID_APP_INVITE_RESET_START -->
 <script>/* Consumed before the existing GA initializer; never overrides invite eligibility. */
 (function () {
   'use strict';
@@ -110,6 +110,20 @@
  var cover=image.parentElement; cover.hidden=false; cover.setAttribute('href',"artworks/727-hunt/index.html");
  var open=card.querySelector('.artwork-open'); open.setAttribute('href',"artworks/727-hunt/index.html");
  open.firstChild.textContent="遊んでみる →";
+})();
+</script>
+<article class="artwork-card" data-artwork="folded-tokyo"><a hidden href="https://funapps-48l.pages.dev/folded-tokyo-live" tabindex="-1" aria-hidden="true"><img data-film-image="artworks/folded-tokyo/poster.jpg" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">30秒の3D短編</p><h2>折り目の東京</h2><p>一枚の地図から、折り紙のように東京の街が立ち上がる。窓に明かりがともり、高架を走る電車の上を赤い折り鶴が飛びます。</p><a class="artwork-open" href="https://funapps-48l.pages.dev/folded-tokyo-live">オンラインで鑑賞（通信が必要です）<span class="sr-only"> — 折り目の東京</span></a></div></article><script>
+(function () {
+ var card=document.currentScript.previousElementSibling;
+ var native=!!(window.Capacitor && ((typeof window.Capacitor.isNativePlatform==='function' && window.Capacitor.isNativePlatform()) || (typeof window.Capacitor.getPlatform==='function' && window.Capacitor.getPlatform()!=='web')));
+ // A local browser preview also uses file: or localhost; only native bundle
+ // signals justify suppressing an image that is absent from the Android bundle.
+ var bundled=native || location.protocol==='capacitor:' || (location.protocol==='file:' && /^\/android_asset(?:\/|$)/.test(location.pathname));
+ if(bundled) { card.querySelector('a[hidden]').remove(); return; }
+ var image=card.querySelector('img'); image.src=image.dataset.filmImage;
+ var cover=image.parentElement; cover.hidden=false; cover.setAttribute('href',"https://funapps-48l.pages.dev/folded-tokyo-live");
+ var open=card.querySelector('.artwork-open'); open.setAttribute('href',"https://funapps-48l.pages.dev/folded-tokyo-live");
+ open.firstChild.textContent="WebGL版を見る →";
 })();
 </script>
 <article class="artwork-card" data-artwork="kanji-window"><a hidden href="https://www.michikusa-travel.com/artworks/kanji-window/index.html" tabindex="-1" aria-hidden="true"><img data-film-image="artworks/kanji-window/poster.jpg" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">33秒の短編映像</p><h2>文字の車窓</h2><p>流れる漢字が、富士山や茶畑の車窓へ。文字と実写でたどる東海道新幹線の旅。</p><a class="artwork-open" href="https://www.michikusa-travel.com/artworks/kanji-window/index.html">オンラインで鑑賞（通信が必要です）<span class="sr-only"> — 文字の車窓</span></a></div></article><script>

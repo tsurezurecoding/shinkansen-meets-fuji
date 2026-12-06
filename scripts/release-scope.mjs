@@ -233,6 +233,20 @@ export function onlyKonamonoEnglishCardAddedToJapaneseCompanion(file, before, af
   return restored === before || onlyArticleAssetReferencesChanged(before, restored);
 }
 
+export function onlyAnkoEnglishCardAddedToJapaneseCompanion(file, before, after) {
+  if (file !== 'donburi.html' && file !== 'ramen.html' && file !== 'konamono.html') return false;
+  const card = /<a class="everyday-story-card" href="en\/anko\.html" data-edition-only="en" data-cta-track="everyday_related_click" data-cta-id="anko" lang="en"><span class="everyday-story-photo"><img src="images\/anko\/hero-akafuku-tea\.webp" alt="" width="1200" height="797" loading="lazy" decoding="async"><\/span><span class="everyday-story-copy"><small>[^<]*<\/small><strong>[^<]*<\/strong><span>[^<]*<\/span><b>[^<]* <span aria-hidden="true">→<\/span><\/b><\/span><\/a>/g;
+  const credit = /<p class="everyday-related-credits" data-edition-only="en">[^<]*<a href="https:\/\/commons\.wikimedia\.org\/wiki\/File:Akafuku-mochi_001\.jpg">Ocdp<\/a> · <a href="https:\/\/creativecommons\.org\/publicdomain\/zero\/1\.0\/deed\.en">CC0<\/a>\.<\/p>/g;
+  const cardMatches = [...after.matchAll(card)];
+  const creditMatches = [...after.matchAll(credit)];
+  if (cardMatches.length !== 1 || creditMatches.length !== 1 || before.includes('data-cta-id="anko"')) return false;
+  const navStart = after.indexOf('<nav class="everyday-related-grid"');
+  const navEnd = after.indexOf('</nav>', navStart);
+  if (navStart < 0 || cardMatches[0].index < navStart || cardMatches[0].index + cardMatches[0][0].length > navEnd) return false;
+  const restored = after.replace(cardMatches[0][0], '').replace(creditMatches[0][0], '');
+  return restored === before || onlyArticleAssetReferencesChanged(before, restored);
+}
+
 export function onlyKanjiWindowChromeIndentChanged(before, after) {
   const normalize = text => text
     .replace(/^  (<script id="mado-shared-ui-config" type="application\/json">)/m, '$1')
@@ -455,6 +469,8 @@ function selectExistingScope(changes, options = {}) {
       (options.fileContents && onlyRamenEnglishCardAddedToJapaneseDonburi(file, ...options.fileContents(file)));
     if (id === 'konamono' && (file === 'donburi.html' || file === 'ramen.html')) return options.konamonoJapaneseCompanionOnly ??
       (options.fileContents && onlyKonamonoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
+    if (id === 'anko' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html')) return options.ankoJapaneseCompanionOnly ??
+      (options.fileContents && onlyAnkoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'konamono' && file === 'artworks/kanji-window/index.html') return options.fileContents &&
       onlyKanjiWindowChromeIndentChanged(...options.fileContents(file));
     if (id === 'donburi' && file === 'everyday.css') return options.donburiEverydayLayoutOnly ??
@@ -897,6 +913,18 @@ function selectExistingScope(changes, options = {}) {
       node('scripts/generate-spot-pages.mjs', 'fuji-paper-mills', '--check', '--defer-manifest'),
       node('scripts/generate-castle-locales.mjs', '--route', 'spots/fuji-paper-mills.html', '--check'),
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
+  const artworkCollectionFiles = new Set([
+    'artworks/folded-tokyo/poster.jpg', 'data/window-artworks.json', 'window-artworks.html', 'en/window-artworks.html',
+    'content-manifest.json', 'scripts/generate-content-manifest.mjs', 'scripts/generate-window-artworks-page.mjs',
+    'scripts/window-artworks-page.test.mjs', 'scripts/release-scope.mjs',
+  ]);
+  if (files.includes('data/window-artworks.json')
+    && changes.every(({path, status}) => status !== 'D' && artworkCollectionFiles.has(path))) return {
+    scope: 'artwork-collection', needsDependencies: true, pagesCandidate: true,
+    reason: 'Artwork collection cards, their web and native links, and thumbnail distribution',
+    commands: [...syntax, node('--test', 'scripts/release-scope.test.mjs', 'scripts/window-artworks-page.test.mjs'),
+      node('scripts/generate-window-artworks-page.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
   };
   const kanjiWindowFiles = new Set([
     'artworks/kanji-window/index.html', 'artworks/kanji-window/film.css',

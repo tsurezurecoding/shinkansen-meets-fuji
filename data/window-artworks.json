@@ -16,6 +16,26 @@
       }
     },
     {
+      "id": "folded-tokyo",
+      "status": "published",
+      "webOnly": true,
+      "position": 2,
+      "externalUrl": "https://funapps-48l.pages.dev/folded-tokyo-live",
+      "image": "artworks/folded-tokyo/poster.jpg",
+      "ja": {
+        "title": "折り目の東京",
+        "medium": "30秒の3D短編",
+        "description": "一枚の地図から、折り紙のように東京の街が立ち上がる。窓に明かりがともり、高架を走る電車の上を赤い折り鶴が飛びます。",
+        "open": "WebGL版を見る"
+      },
+      "en": {
+        "title": "Tokyo in Folds",
+        "medium": "A 30-second 3D short",
+        "description": "Tokyo unfolds from a paper map. As windows light up, a red origami crane flies over a train on the elevated tracks.",
+        "open": "Watch in WebGL"
+      }
+    },
+    {
       "id": "kanji-window",
       "status": "published",
       "languages": [

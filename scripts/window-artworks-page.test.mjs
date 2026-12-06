@@ -26,12 +26,15 @@ for(const lang of ['ja','en'])test(`${lang}: artwork thumbnails and original cal
   const relative=(lang==='en'?'en/':'')+'window-artworks.html';
   for(const url of [new URL(relative,origin).href,new URL(relative,'http://localhost:4173/').href,new URL(relative,'http://127.0.0.1:4173/').href,pathToFileURL(path.join(root,relative)).href]){
     const dom=page(lang,url,{isNativePlatform:()=>false,getPlatform:()=>'web'});
-    try{for(const work of catalog.works.filter(w=>w.status==='published'&&(!w.languages||w.languages.includes(lang)))){
+    try{
+      assert.equal(dom.window.document.querySelectorAll('[data-artwork]')[1].dataset.artwork,'folded-tokyo');
+      for(const work of catalog.works.filter(w=>w.status==='published'&&(!w.languages||w.languages.includes(lang)))){
       const card=dom.window.document.querySelector(`[data-artwork="${work.id}"]`),image=card.querySelector('img'),open=card.querySelector('.artwork-open');
       assert.ok(image,`${url}: ${work.id} thumbnail`);assert.equal(image.parentElement.hidden,false);
       assert.equal(image.getAttribute('src'),(lang==='en'?'../':'')+work.image);
       assert.equal(image.width,1200);assert.equal(image.height,630);
-      assert.equal(image.parentElement.getAttribute('href'),work.route);assert.equal(open.getAttribute('href'),work.route);
+      const href=work.externalUrl||work.route;
+      assert.equal(image.parentElement.getAttribute('href'),href);assert.equal(open.getAttribute('href'),href);
       assert.ok(open.textContent.startsWith((work[lang].open||(lang==='ja'?'作品を見る':'Explore the work'))+' →'));
       if(url.startsWith('file:'))assert.ok(fs.existsSync(fileURLToPath(image.src)),image.src);
     }}finally{dom.window.close();}
@@ -48,7 +51,7 @@ test('native bundles retain the online-only film contract without requesting exc
     const relative=(lang==='en'?'en/':'')+'window-artworks.html',dom=page(lang,new URL(relative,scenario.origin).href,scenario.bridge);
     try{for(const work of catalog.works.filter(w=>(w.id==='window-film'||w.webOnly)&&(!w.languages||w.languages.includes(lang)))){
       const card=dom.window.document.querySelector(`[data-artwork="${work.id}"]`),open=card.querySelector('.artwork-open');
-      assert.equal(card.querySelector('img'),null);assert.equal(open.href,origin+(lang==='en'?'en/':'')+work.route);
+      assert.equal(card.querySelector('img'),null);assert.equal(open.href,work.externalUrl||origin+(lang==='en'?'en/':'')+work.route);
       assert.ok(open.textContent.startsWith(work[lang].online||(lang==='ja'?'オンラインで鑑賞（通信が必要です）':'Watch online (internet connection required)')));
     }}finally{dom.window.close();}
   }
@@ -99,7 +102,7 @@ test('Kanji Window is an on-demand Japanese artwork with local media and a sitem
   const japanese = page('ja', new URL('window-artworks.html', origin).href);
   try {
     const cards = [...japanese.window.document.querySelectorAll('[data-artwork]')];
-    assert.deepEqual(cards.slice(0, 2).map(card => card.dataset.artwork), ['727-hunt', 'kanji-window']);
+    assert.deepEqual(cards.slice(0, 3).map(card => card.dataset.artwork), ['727-hunt', 'folded-tokyo', 'kanji-window']);
   } finally {
     japanese.window.close();
   }
