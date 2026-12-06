@@ -1681,8 +1681,9 @@ function artworkNavigationScope(changes, { fileContents }) {
 }
 
 function solarArkArchiveScope(changes, { fileContents }) {
+  if (!changes.some(({path}) => path === 'data.js')) return null;
   const pair = fileContents?.('data.js');
-  if (!pair) return null;
+  if (!pair || !pair.every(code => /\bid["']?\s*:\s*["']solar-ark["']/.test(code))) return null;
   const normalize = (code, fields) => {
     const data = vm.runInNewContext(code + '\n;({SPOTS, ROUTE, BOARD_COLLECTION, WHEEL_COLLECTION})', {}, { timeout: 5000 });
     const spot = data.SPOTS.find(item => item.id === 'solar-ark');
