@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "anko-guide",
+      "date": "2026-12-05",
+      "kind": "feature",
+      "title": "A guide to Japan’s anko sweets: manju, taiyaki & anmitsu",
+      "path": "/en/anko.html"
+    },
+    {
       "id": "trackside-billboards",
       "date": "2026-12-05",
       "kind": "feature",
@@ -245,6 +252,7 @@
     }
   ],
   "newsBaseline": [
+    "anko-guide",
     "trackside-billboards",
     "konamono-guide",
     "iga-ueno-ninja-train",

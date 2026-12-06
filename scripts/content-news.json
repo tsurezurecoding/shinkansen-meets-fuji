@@ -1,5 +1,26 @@
 [
   {
+    "id": "anko-guide",
+    "date": "2026-12-05",
+    "kind": "feature",
+    "route": "anko.html",
+    "titles": {
+      "ja": [
+        "日本の「あんこ」おやつ案内",
+        "｜まんじゅう・たい焼き・あんみつ"
+      ],
+      "en": "A guide to Japan’s anko sweets: manju, taiyaki & anmitsu",
+      "zh-Hant": "日本紅豆餡點心指南：饅頭、鯛魚燒與餡蜜",
+      "fr": "Guide des douceurs à l’anko : manju, taiyaki et anmitsu",
+      "de": "Guide zu Japans Anko-Süßigkeiten: Manju, Taiyaki & Anmitsu",
+      "es": "Guía de dulces de anko: manju, taiyaki y anmitsu",
+      "zh-Hans": "日本红豆馅点心指南：馒头、鲷鱼烧与馅蜜",
+      "ko": "일본 팥소 간식 가이드: 만주·붕어빵·안미츠",
+      "it": "Guida ai dolci all’anko: manju, taiyaki e anmitsu",
+      "th": "คู่มือขนมถั่วแดงกวนญี่ปุ่น: มันจู ไทยากิ และอันมิตสึ"
+    }
+  },
+  {
     "id": "trackside-billboards",
     "date": "2026-12-05",
     "kind": "feature",

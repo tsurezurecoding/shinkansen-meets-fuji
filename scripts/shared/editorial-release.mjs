@@ -98,11 +98,13 @@ function onlyOwnDeclaration(id, registry, statuses, versions, own, declarationOn
     && previous.companionArticles.every(other => current.companionArticles.includes(other));
 }
 
-function articleCommands(id, companions, routes, syntax, articleOnly = false) {
+function articleCommands(id, companions, routes, syntax, articleOnly = false, includeNews = false) {
   const node = (...args) => ['node', ...args];
+  const newsChecks = includeNews ? [node('--test', 'scripts/content-news.test.mjs'), node('scripts/generate-discovery.mjs', '--check')] : [];
   if (articleOnly) {
     return [...syntax, node('--test', ownTest(id), 'scripts/release-scope.test.mjs', 'scripts/locales-contract.test.mjs'),
       node(ownGenerator(id), '--check'),
+      ...newsChecks,
       node('scripts/validate-site-navigation.mjs', '--route', id + '.html'),
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')];
   }
@@ -114,6 +116,7 @@ function articleCommands(id, companions, routes, syntax, articleOnly = false) {
     ...[id, ...companions].map(article => node(ownGenerator(article), '--check')),
     ...relatedGenerators.map(name => node('scripts/' + name + '.mjs', '--check')),
     ...castleRoutes.map(route => node('scripts/generate-castle-locales.mjs', '--route', route, '--check')),
+    ...newsChecks,
     node('--input-type=module', '-e', spotAndMap), node('scripts/validate-site-navigation.mjs', ...routes.flatMap(route => ['--route', route])),
     node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')];
 }
@@ -140,7 +143,11 @@ export function selectEditorialRelease(changes, options, syntax, special) {
       || !onlyPackageRegistration(id, options.packageBefore, options.packageAfter, statuses.get(ownGenerator(id)) === 'A'))) continue;
 
     const routes = [id + '.html', ...companions.map(article => article + '.html'), ...relatedRoutes];
-    const files = new Set([...own, ...commonInputs, ...companions.map(ownTest), articleRegistryPath, 'package.json']);
+    const newsFiles = new Set(['scripts/content-news.json', 'scripts/content-news.test.mjs', 'data/discovery/local-news.js',
+      ...editions.map(lang => 'data/discovery/' + lang + '.json'),
+      ...editions.map(lang => (lang === 'ja' ? '' : lang + '/') + 'index.html')]);
+    const includeNews = changes.some(c => c.path === 'scripts/content-news.json');
+    const files = new Set([...own, ...commonInputs, ...companions.map(ownTest), articleRegistryPath, 'package.json', ...(includeNews ? newsFiles : [])]);
     if (declarationOnly) files.add(articleReleaseHelper);
     for (const lang of editions) {
       files.add('shared-ui/' + lang.toLowerCase() + '.shell.js');
@@ -163,12 +170,12 @@ export function selectEditorialRelease(changes, options, syntax, special) {
     });
     if (matches) {
       const ownOnlyFiles = new Set([...own, articleRegistryPath, articleReleaseHelper, 'content-manifest.json', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
-      const articleOnly = !declarationOnly && changes.every(c => ownOnlyFiles.has(c.path));
+      const articleOnly = !declarationOnly && !includeNews && changes.every(c => ownOnlyFiles.has(c.path));
       return { scope: id + '-everyday', needsDependencies: true, pagesCandidate: !declarationOnly,
         reason: articleOnly
           ? 'Check the ten editions of ' + id + ', its photographs and Web distribution; shared chrome and other Everyday Japan pages are unchanged.'
           : 'Check the ten editions of ' + id + ', the linked Everyday Japan articles, their photographs and Web distribution.',
-        commands: articleCommands(id, companions, routes, syntax, articleOnly) };
+        commands: articleCommands(id, companions, routes, syntax, articleOnly, includeNews) };
     }
   }
   return null;

@@ -1,0 +1,103 @@
+/* Article-only styles for the Anko Sweets guide. Shared tokens, chrome and food layout remain unchanged. */
+.anko-page { --anko-accent:#7b3e45; --anko-accent-deep:#632f35; --anko-tint:#f7f0ed; --anko-border:#e1d1cc; }
+.anko-page .food-hero h1 { line-height:1.45; }
+.anko-page .food-hero figure { min-width:0; }
+.anko-page .food-hero figure img { aspect-ratio:4/3; object-fit:cover; object-position:50% 52%; }
+.anko-page .don-intro { margin-bottom:25px; }
+.anko-page .don-article a { color:var(--anko-accent); }
+.anko-page .don-article a:hover { color:var(--ink); }
+.anko-page .don-article > .don-section { padding-top:58px; }
+.anko-page .don-section-heading,
+.anko-page .don-ending > h2 { text-align:center; }
+.anko-page .don-eyebrow { color:var(--anko-accent); }
+.anko-page .don-romaji { color:var(--anko-accent); }
+.anko-page .don-prose h3 { margin:30px 0 15px; font:700 23px/1.6 var(--font-serif); }
+.anko-page .food-chapters { grid-template-columns:repeat(6,minmax(0,1fr)); }
+.anko-page.don-en .food-chapters a { font-size:12px; line-height:1.45; padding:12px 6px; overflow-wrap:break-word; }
+
+/* 3-card overview grid */
+.anko-trio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:28px; }
+.anko-trio > section { min-width:0; padding-top:22px; border-top:1px solid var(--line); }
+.anko-trio h3 { font-size:23px; margin:0 0 12px; }
+.anko-trio h3 span { display:block; font:500 13px/1.7 var(--font-sans); color:var(--ink-soft); margin-top:4px; }
+.anko-trio figure { margin:0 0 16px; }
+.anko-trio .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.anko-trio p:not(.don-romaji) { font-size:14px; line-height:1.95; margin:0 0 12px; }
+.anko-meta { font-size:12px !important; color:var(--ink-soft); padding-top:10px; border-top:1px solid var(--line); }
+.anko-meta strong { color:var(--ink); }
+
+/* 2-column compare / photo grids */
+.anko-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin-top:28px; }
+.anko-grid-2 > section,
+.anko-grid-2 > figure { min-width:0; }
+.anko-grid-2 .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.anko-cards > section { background:var(--paper-deep); border-radius:var(--radius); padding:26px; }
+.anko-cards h3 { font-size:23px; margin:0 0 12px; }
+.anko-cards figure { margin:0 0 20px; }
+.anko-cards .don-photo img { aspect-ratio:16/10; object-fit:cover; }
+.anko-cards p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+.anko-card-lead { font-weight:700; font-size:15px !important; }
+.anko-mini { padding-top:15px; border-top:1px solid #d9d0c0; font-size:12px !important; color:var(--ink-soft); }
+.anko-mini strong { color:var(--ink); }
+
+/* Feature split */
+.anko-split { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; margin:34px 0 12px; }
+.anko-split figure { min-width:0; margin:0; }
+.anko-split .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.anko-split h3 { font:700 23px/1.6 var(--font-serif); margin:0 0 14px; }
+.anko-split p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+
+/* Interactive regional name picker */
+.anko-region-box { max-width:860px; margin:28px auto 0; padding:24px 26px; background:var(--anko-tint); border:1px solid var(--anko-border); border-radius:var(--radius); }
+.anko-region-head { margin:0 0 14px; }
+.anko-region-head h3 { font:700 20px/1.6 var(--font-serif); margin:4px 0 6px; color:var(--ink); }
+.anko-region-head p { margin:0; font-size:13px; line-height:1.85; color:var(--ink-soft); }
+.anko-region-buttons { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 18px; }
+.anko-region-buttons button { appearance:none; border:1px solid var(--anko-border); background:#fff; color:var(--ink); border-radius:999px; padding:8px 15px; font:600 13px/1.4 var(--font-sans); cursor:pointer; transition:background .15s ease,color .15s ease,border-color .15s ease; }
+.anko-region-buttons button:hover { border-color:var(--anko-accent); color:var(--anko-accent-deep); }
+.anko-region-buttons button[aria-pressed="true"] { background:var(--anko-accent); border-color:var(--anko-accent); color:#fff; }
+.anko-region-buttons button:focus-visible { outline:2px solid var(--anko-accent); outline-offset:2px; }
+.anko-region-panel { background:#fff; border:1px solid var(--anko-border); border-radius:calc(var(--radius) - 2px); padding:16px 18px; }
+.anko-region-panel-top { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 14px; margin-bottom:6px; }
+.anko-region-panel strong { font:700 18px/1.5 var(--font-serif); color:var(--anko-accent-deep); }
+.anko-region-area { font-size:12px; font-weight:600; color:var(--ink-soft); background:var(--anko-tint); padding:2px 10px; border-radius:999px; }
+.anko-region-panel p { margin:0; font-size:14px; line-height:1.9; color:var(--ink); }
+
+/* Comparison table */
+.anko-table-wrap { max-width:900px; margin:30px auto 0; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.anko-table { width:100%; border-collapse:collapse; font-size:13px; line-height:1.8; min-width:560px; }
+.anko-table th, .anko-table td { text-align:left; padding:13px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+.anko-table thead th { font-size:12px; color:var(--anko-accent); border-top:1px solid var(--line); background:var(--paper-deep); font-weight:700; white-space:nowrap; }
+.anko-table tbody th { font:700 14px/1.6 var(--font-serif); white-space:nowrap; color:var(--ink); }
+
+/* Glossary */
+.anko-glossary { max-width:680px; margin:30px auto 0; }
+.anko-glossary h3 { font:700 23px/1.65 var(--font-serif); margin:0 0 14px; }
+.anko-glossary > p { font-size:14px; line-height:2; margin:0 0 16px; }
+.anko-glossary dl { margin:18px 0; }
+.anko-glossary dl > div { display:grid; grid-template-columns:138px 1fr; gap:18px; padding:15px 0; border-top:1px solid var(--line); }
+.anko-glossary dl > div:last-child { border-bottom:1px solid var(--line); }
+.anko-glossary dt { font-weight:700; font-size:15px; }
+.anko-glossary dt small { display:block; font-size:11px; font-weight:500; color:var(--anko-accent); letter-spacing:.04em; margin-top:2px; }
+.anko-glossary dd { margin:0; font-size:14px; line-height:1.9; }
+
+.anko-page .don-aside p + p { margin-top:14px; }
+.anko-page .don-ending p { font-size:15px; line-height:2.1; margin-bottom:18px; }
+.anko-page .don-sources { overflow-wrap:anywhere; }
+.anko-page .spot-page-rail .active { color:inherit; }
+
+@media(max-width:900px) {
+  .anko-trio { grid-template-columns:1fr; gap:28px; }
+}
+@media(max-width:680px) {
+  .anko-page .food-hero h1 { font-size:30px; }
+  .anko-page .food-chapters { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .anko-page .food-chapters a { padding:10px 4px; word-break:keep-all; overflow-wrap:anywhere; }
+  .anko-page .don-article > .don-section { padding-top:43px; }
+  .anko-grid-2, .anko-split { grid-template-columns:1fr; gap:22px; }
+  .anko-cards > section { padding:22px 20px; }
+  .anko-split figure { order:-1; }
+  .anko-region-box { padding:20px 18px; }
+  .anko-glossary dl > div { grid-template-columns:1fr; gap:6px; }
+  .anko-glossary dt small { display:inline-block; margin-left:8px; }
+}

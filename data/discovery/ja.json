@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "anko-guide",
+      "date": "2026-12-05",
+      "kind": "feature",
+      "title": "日本の「あんこ」おやつ案内｜まんじゅう・たい焼き・あんみつ",
+      "path": "/anko.html"
+    },
+    {
       "id": "trackside-billboards",
       "date": "2026-12-05",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "anko-guide",
     "trackside-billboards",
     "konamono-guide",
     "iga-ueno-ninja-train",
