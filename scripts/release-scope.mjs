@@ -914,6 +914,18 @@ function selectExistingScope(changes, options = {}) {
       node('scripts/generate-castle-locales.mjs', '--route', 'spots/fuji-paper-mills.html', '--check'),
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
   };
+  const artworkCollectionFiles = new Set([
+    'artworks/folded-tokyo/poster.jpg', 'data/window-artworks.json', 'window-artworks.html', 'en/window-artworks.html',
+    'content-manifest.json', 'scripts/generate-content-manifest.mjs', 'scripts/generate-window-artworks-page.mjs',
+    'scripts/window-artworks-page.test.mjs', 'scripts/release-scope.mjs',
+  ]);
+  if (files.includes('data/window-artworks.json')
+    && changes.every(({path, status}) => status !== 'D' && artworkCollectionFiles.has(path))) return {
+    scope: 'artwork-collection', needsDependencies: true, pagesCandidate: true,
+    reason: 'Artwork collection cards, their web and native links, and thumbnail distribution',
+    commands: [...syntax, node('--test', 'scripts/release-scope.test.mjs', 'scripts/window-artworks-page.test.mjs'),
+      node('scripts/generate-window-artworks-page.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
   const kanjiWindowFiles = new Set([
     'artworks/kanji-window/index.html', 'artworks/kanji-window/film.css',
     'artworks/kanji-window/kanji-window.mp4', 'artworks/kanji-window/poster.jpg',

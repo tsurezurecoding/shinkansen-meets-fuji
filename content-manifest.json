@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6d4e38a2890c04a0",
+  "contentVersion": "0a594174ba88543f",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -267,6 +267,12 @@
       "url": "https://www.michikusa-travel.com/artworks/727-hunt/targets.js",
       "bytes": 33203,
       "sha256": "69d7623a25e3ba82b1acc4166109878cec35a2b2cb03eacb93c47f91c9a0e0a2"
+    },
+    {
+      "path": "artworks/folded-tokyo/poster.jpg",
+      "url": "https://www.michikusa-travel.com/artworks/folded-tokyo/poster.jpg",
+      "bytes": 98321,
+      "sha256": "db62779a960b957ddb0cf15e111bc1219170e663dde2609f9ce7c0bebd7301b1"
     },
     {
       "path": "artworks/kanji-window/film.css",
@@ -1633,8 +1639,8 @@
     {
       "path": "data/window-artworks.json",
       "url": "https://www.michikusa-travel.com/data/window-artworks.json",
-      "bytes": 4336,
-      "sha256": "3be7cd05991f7b229c499ff983176ac3f9e4a13c8a2a3ca03c8cc3f1a283acda"
+      "bytes": 5181,
+      "sha256": "f7586def3397a05c9bf2da1175094092dcc18dba766d1cc9fd6e0b46fcac1763"
     },
     {
       "path": "data/window-trip-photo-sources.json",
@@ -2449,8 +2455,8 @@
     {
       "path": "en/window-artworks.html",
       "url": "https://www.michikusa-travel.com/en/window-artworks.html",
-      "bytes": 11454,
-      "sha256": "23e737c1d1514db83f066abeeb21cc6c2b7773f2340b7c8257f61d929552c4ca"
+      "bytes": 13206,
+      "sha256": "5f18134df89988d440a7d3f308ae8032eddb137faeb547c27764cb523f4aea4a"
     },
     {
       "path": "en/window-moments.html",
@@ -9643,8 +9649,8 @@
     {
       "path": "window-artworks.html",
       "url": "https://www.michikusa-travel.com/window-artworks.html",
-      "bytes": 17585,
-      "sha256": "19ebd1f3e260b7b2896f199745db60e9411452929bb322d7769a542c18c93847"
+      "bytes": 19405,
+      "sha256": "1f6cef1375593f0e95bb29ce51388adc2e9a1df1f9bde175d2b2b37ee6cd1385"
     },
     {
       "path": "window-guesser.html",
