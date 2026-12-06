@@ -1652,6 +1652,43 @@ function artworkNavigationScope(changes, { fileContents }) {
   };
 }
 
+function solarArkArchiveScope(changes, { fileContents }) {
+  const pair = fileContents?.('data.js');
+  if (!pair || !pair[1].includes('20261204_solar-ark_magic-hour_bon3141.jpg') ||
+      !pair[1].includes('tOtcG50G--A')) return null;
+  const withoutArticleMedia = code => {
+    const data = vm.runInNewContext(code + '\n;({SPOTS, ROUTE, BOARD_COLLECTION, WHEEL_COLLECTION})', {}, { timeout: 5000 });
+    const spot = data.SPOTS.find(item => item.id === 'solar-ark');
+    for (const key of ['articleLeadPhoto', 'photos', 'media']) delete spot[key];
+    return JSON.stringify(data);
+  };
+  if (withoutArticleMedia(pair[0]) !== withoutArticleMedia(pair[1])) return null;
+  const exact = new Set(['data.js', 'content-manifest.json', 'images/thumbs/display/index.json',
+    'images/thumbs/gallery/index.json', 'scripts/generate-runtime-data.mjs',
+    'scripts/generate-spot-page-shared-data.mjs', 'scripts/release-scope.mjs']);
+  const locale = '(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)';
+  const page = new RegExp(`^(?:(?:en|${locale})/)?spots/solar-ark\\.html$`);
+  const dictionary = new RegExp(`^scripts/locales/expansion-${locale}\\.json$`);
+  const payload = /^data\/spot-pages\/solar-ark\.(?:ja|en)\.js$/;
+  const image = /^images\/(?:thumbs\/(?:gallery\/|display\/)?)?20261204_solar-ark_magic-hour_bon3141(?:-[a-f0-9]{8}-(?:640|1920))?\.(?:jpg|webp)$/;
+  if (!changes.every(({path, status}) => status === 'A' ? image.test(path) :
+    status === 'M' && (exact.has(path) || page.test(path) || dictionary.test(path) || payload.test(path)))) return null;
+  return {
+    scope: 'solar-ark-archive', needsDependencies: true, pagesCandidate: true,
+    reason: 'Validate Solar Ark photo and video projections, localized articles, responsive assets, and distribution.',
+    commands: [
+      node('--check', 'data.js'),
+      node('--test', 'scripts/release-scope.test.mjs', 'scripts/responsive-photos.test.mjs'),
+      ...['validate-spot-schema', 'validate-runtime-data', 'validate-spot-page-shared', 'check-content-manifest']
+        .map(name => node(`scripts/${name}.mjs`)),
+      ...['audit-photo-credits', 'generate-spot-page-shared-data', 'generate-gallery-thumbnails', 'sync-asset-versions']
+        .map(name => node(`scripts/${name}.mjs`, '--check')),
+      node('scripts/generate-castle-locales.mjs', '--route', 'spots/solar-ark.html', '--check'),
+      node('--input-type=module', '-e', "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {planSpotPage, finalPageOutput} from './scripts/generate-spot-pages.mjs'; for (const lang of ['ja', 'en']) {const p=planSpotPage('solar-ark', lang, {requireExisting:true, preserveHead:true}); assert.equal(fs.readFileSync(p.outputPath,'utf8'), finalPageOutput(p.outputPath,p.generatedHTML));}"),
+    ],
+  };
+}
+
 function morningRideMediaScope(changes, { fileContents, assetVersionOnly }) {
   const spots = ['solar-ark', 'ota-fuji', 'fujikawa-bridge'];
   const pair = fileContents?.('data.js');
@@ -1745,7 +1782,7 @@ function igaUenoScope(changes, {factoryAssetVersionOnly = () => false} = {}) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = igaUenoScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
