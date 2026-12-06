@@ -27,6 +27,7 @@ const CHECK_ONLY = process.argv.includes("--check");
 
 // ページ生成器だけが読むフィールド。ブラウザへは送らない。
 export const BUILD_ONLY_SPOT_FIELDS = [
+  "articleLeadPhoto",
   "explainer",
   "explainerFigure",
   "guideHighlight",
@@ -100,7 +101,13 @@ export function runtimeSpot(spot) {
   const out = {};
   for (const key of Object.keys(spot)) {
     if (BUILD_ONLY_SPOT_FIELDS.includes(key)) continue;
-    out[key] = spot[key];
+    if (key === "photos" && spot.articleLeadPhoto) {
+      out[key] = spot.photos.filter((photo) => photo.src !== spot.articleLeadPhoto);
+    } else if (key === "media" && spot.media?.videos?.some((video) => video.articleOnly)) {
+      out[key] = { ...spot.media, videos: spot.media.videos.filter((video) => !video.articleOnly) };
+    } else {
+      out[key] = spot[key];
+    }
   }
   return out;
 }

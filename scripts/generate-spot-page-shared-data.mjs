@@ -661,6 +661,12 @@ function englishReadingLayout(spot) {
 function projectPage(spot, lang) {
   const data = spot[lang] || spot.ja || {};
   const allPhotos = photoItems(spot);
+  if (spot.articleLeadPhoto) {
+    const leadIndex = allPhotos.findIndex((photo) => photo.src === spot.articleLeadPhoto);
+    if (leadIndex === -1) throw new Error(`Article lead photo missing from gallery: ${spot.id}`);
+    const [lead] = allPhotos.splice(leadIndex, 1);
+    allPhotos.unshift(lead);
+  }
   const inlineIndices = inlinePhotoIndices(spot);
   const inlineSrcs = new Set(inlineIndices.map((index) => spot.photos?.[index]?.src).filter(Boolean));
   const projectedPhotos = allPhotos.map((item, index) => projectPhoto(item, spot, lang, index));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0a594174ba88543f",
+  "contentVersion": "0222995415561c53",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1483,8 +1483,8 @@
     {
       "path": "data.js",
       "url": "https://www.michikusa-travel.com/data.js",
-      "bytes": 863920,
-      "sha256": "6266b17312e85c034844498a277c35ea2d5f35a3b265458bb068bbc23415a2f8"
+      "bytes": 865433,
+      "sha256": "1434ce0eb92765df0edca5ed8b1ee143fb8f663dc495179478a52d2992f3f472"
     },
     {
       "path": "data/anko-photo-sources.json",
@@ -2059,8 +2059,8 @@
     {
       "path": "de/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/de/spots/solar-ark.html",
-      "bytes": 41867,
-      "sha256": "9fb23049d96c9c5d0d3d304616858ad3d080dc3ad14b6173a0e391e074d20e02"
+      "bytes": 46756,
+      "sha256": "4ee5ceb879158a8eccf8f61f992262c966ae05ad4d54ed21f4d22a1aad3a6fba"
     },
     {
       "path": "de/spots/toji.html",
@@ -2390,7 +2390,7 @@
       "path": "en/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/en/spots/solar-ark.html",
       "bytes": 11607,
-      "sha256": "05ac23db9b386eabd7e28f71091d9f5b614228ba989e4198d1484f041faffb01"
+      "sha256": "e27ba15be0fade90eb9bd23b1f3ea777979e8513e1e572170f8a6685689f6b6e"
     },
     {
       "path": "en/spots/tamaruya-wasabi-sign.html",
@@ -2887,8 +2887,8 @@
     {
       "path": "es/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/es/spots/solar-ark.html",
-      "bytes": 42157,
-      "sha256": "de4f0687518eaa0433a97141735a5193b2492193df71db4f4fb7b293b217591a"
+      "bytes": 47120,
+      "sha256": "8dce415ab9970b2dcc6cd31d6cf2456749ab32e1caed86aef4e877575478f8d4"
     },
     {
       "path": "es/spots/toji.html",
@@ -3469,8 +3469,8 @@
     {
       "path": "fr/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/fr/spots/solar-ark.html",
-      "bytes": 42423,
-      "sha256": "34d3ab9ef8801668b4d239809b85536fba5e756463de2cce338897f9d7083a47"
+      "bytes": 47396,
+      "sha256": "e0d5a81326e019c6f79a2c57771ee12aab8e8013b2a485ac3c76453b9d4de3d7"
     },
     {
       "path": "fr/spots/toji.html",
@@ -6733,8 +6733,8 @@
     {
       "path": "it/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/it/spots/solar-ark.html",
-      "bytes": 41744,
-      "sha256": "7189b0b454f78b12d1112b28d0d26bb20e05e46b8010d72810f847bd7dde4cc4"
+      "bytes": 46654,
+      "sha256": "97f3fc53bd678ecc3d064d1078f3ec862693e79bd63d30a51d5a942182c9abdb"
     },
     {
       "path": "it/spots/toji.html",
@@ -7267,8 +7267,8 @@
     {
       "path": "ko/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/ko/spots/solar-ark.html",
-      "bytes": 41948,
-      "sha256": "576cf9ae7338c2eff82bbb30b4d4cfbb82eecc990ceec577c3f72306b72a48a3"
+      "bytes": 46812,
+      "sha256": "1aa40ba4cf26902d0a08267b713d1127a6228d8427ede12b3aad22d73c1aa3fa"
     },
     {
       "path": "ko/spots/toji.html",
@@ -8780,7 +8780,7 @@
       "path": "spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/spots/solar-ark.html",
       "bytes": 12285,
-      "sha256": "00e1b07e165a820af4e21105e2f6cfa592104a18e007690d957f90a42f28a3c9"
+      "sha256": "6c7c12839452a0c371caea5c026c741cc6ffd664dbd5bd2470102f16570ba7fd"
     },
     {
       "path": "spots/tamaruya-wasabi-sign.html",
@@ -9403,8 +9403,8 @@
     {
       "path": "th/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/th/spots/solar-ark.html",
-      "bytes": 51578,
-      "sha256": "0ef6c353948063ab414ed93e194b4426cd55db4b784888d2bb694f4e8655b5cd"
+      "bytes": 57013,
+      "sha256": "7b53c11793c763f32dbc002b5951b295ad9365990c7b170b2a6ac9d48d9f7924"
     },
     {
       "path": "th/spots/toji.html",
@@ -10117,8 +10117,8 @@
     {
       "path": "zh-Hans/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/spots/solar-ark.html",
-      "bytes": 40569,
-      "sha256": "52b418292e0ac3f179cf4172bd4ce395f8a5f15c0b6ca65ae3d45a5bb7f4055a"
+      "bytes": 45385,
+      "sha256": "7d8c4edcb46f4f0a06fca1aae2a20b6da26dc0138ebfdf4c23490ad8dff132db"
     },
     {
       "path": "zh-Hans/spots/toji.html",
@@ -10627,8 +10627,8 @@
     {
       "path": "zh-Hant/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html",
-      "bytes": 40585,
-      "sha256": "2bcb44b25f3931f17a79d49398b0e2e609450c01c1e59df46f3d568f439021f4"
+      "bytes": 45410,
+      "sha256": "a78a23a86df41de4248673016efbc69fa8e268277082980b6bc6ccf427a53665"
     },
     {
       "path": "zh-Hant/spots/toji.html",
@@ -11662,8 +11662,8 @@
     }
   ],
   "thumbnails": {
-    "itemCount": 1246,
-    "bytes": 70561394,
+    "itemCount": 1250,
+    "bytes": 70826062,
     "items": [
       {
         "path": "images/thumbs/190103_hamanako_fuji_sentokia.webp",
@@ -13818,6 +13818,12 @@
         "url": "https://www.michikusa-travel.com/images/thumbs/20261130_solar-ark_framework_michikusa.webp",
         "bytes": 9366,
         "sha256": "77222f4f809cba8e7e3b9acf8e78f89d0b890ac9a6962bd166d8d48636fc38ee"
+      },
+      {
+        "path": "images/thumbs/20261204_solar-ark_magic-hour_bon3141.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/20261204_solar-ark_magic-hour_bon3141.webp",
+        "bytes": 51960,
+        "sha256": "0afce45f46e0b758e589e117d681a4441d78720c0e4d990df20b643a64a55f4a"
       },
       {
         "path": "images/thumbs/250111_hamanako_fuji_proboffin.webp",
@@ -17180,6 +17186,18 @@
         "sha256": "7f8fd4f500eea44159a1dc2914d5b2f7e6561eef709209ff8bd27d9e18411bb2"
       },
       {
+        "path": "images/thumbs/display/20261204_solar-ark_magic-hour_bon3141-6f284971-1920.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261204_solar-ark_magic-hour_bon3141-6f284971-1920.webp",
+        "bytes": 175292,
+        "sha256": "e52ecf7a758715e0b7327287585497b80b47cf5ed21d4705c5275b4b43857740"
+      },
+      {
+        "path": "images/thumbs/display/20261204_solar-ark_magic-hour_bon3141-6f284971-640.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/display/20261204_solar-ark_magic-hour_bon3141-6f284971-640.webp",
+        "bytes": 33618,
+        "sha256": "8f6ae36e19308bb0b159ddb9f0633e0377085e61ca04f8139b1eeaa387d50bb7"
+      },
+      {
         "path": "images/thumbs/display/250111_hamanako_fuji_proboffin-7d23bf3e-640.webp",
         "url": "https://www.michikusa-travel.com/images/thumbs/display/250111_hamanako_fuji_proboffin-7d23bf3e-640.webp",
         "bytes": 51576,
@@ -18984,6 +19002,12 @@
         "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261130_solar-ark_framework_michikusa.webp",
         "bytes": 3416,
         "sha256": "19ce5ce2abdba64dc7ffc11f3ad2335f7c044426eb253c2e52137c39bad717d4"
+      },
+      {
+        "path": "images/thumbs/gallery/20261204_solar-ark_magic-hour_bon3141.webp",
+        "url": "https://www.michikusa-travel.com/images/thumbs/gallery/20261204_solar-ark_magic-hour_bon3141.webp",
+        "bytes": 3798,
+        "sha256": "06b2668bcdb3538c432e3abde6e72ac5779534a7c572c96869a5a76905aba134"
       },
       {
         "path": "images/thumbs/gallery/250111_hamanako_fuji_proboffin.webp",
