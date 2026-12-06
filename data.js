@@ -7415,7 +7415,20 @@ const SPOTS = [
     minutesFromTokyo: 103, side: "E", category: "notable", confidence: "verified", durationSec: 5, spotting: "easy", visibleWhenCloudy: true, scene: "solar",
     image: "images/20261130_solar-ark_dawn_michikusa.jpg",
     photoCredit: {"ja": "michikusa", "en": "michikusa", "date": "2026-11-30", "note": {"ja": "朝焼けに浮かぶ解体中のソーラーアーク", "en": "Solar Ark during dismantling, silhouetted against the dawn sky"}},
+    articleLeadPhoto: "images/20261204_solar-ark_magic-hour_bon3141.jpg",
     photos: [
+      {
+        "src": "images/20261204_solar-ark_magic-hour_bon3141.jpg",
+        "alt": {
+          "ja": "夕暮れの空を背に、骨組みが見える解体中のソーラーアーク",
+          "en": "The Solar Ark at dusk, its framework exposed during dismantling"
+        },
+        "credit": {
+          "ja": "ホッケ☆アジ（@bon3141）",
+          "en": "ホッケ☆アジ (@bon3141)"
+        },
+        "sourceUrl": "https://x.com/bon3141/status/2128792116566610134"
+      },
       {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "note": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}},
       {"src": "images/20261103_solar-ark_dismantling_9859_michikusa.jpg", "alt": {"ja": "11月3日、パネルの一部が外れたソーラーアーク全景", "en": "The full Solar Ark on 3 November with some panels removed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-03"},
       {

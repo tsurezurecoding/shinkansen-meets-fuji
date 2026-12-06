@@ -2335,6 +2335,14 @@
     "quality": 72,
     "sha256": "19ce5ce2abdba64dc7ffc11f3ad2335f7c044426eb253c2e52137c39bad717d4"
   },
+  "images/thumbs/gallery/20261204_solar-ark_magic-hour_bon3141.webp": {
+    "source": "images/20261204_solar-ark_magic-hour_bon3141.jpg",
+    "sourceSha256": "6f284971f1b0b25ab91a9a7b9e1c288f31e872f86e767c0d23f89fa575840b4d",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "06b2668bcdb3538c432e3abde6e72ac5779534a7c572c96869a5a76905aba134"
+  },
   "images/thumbs/gallery/250111_hamanako_fuji_proboffin.webp": {
     "source": "images/250111_hamanako_fuji_proboffin.jpg",
     "sourceSha256": "7d23bf3eb22a0bb2c1b297d9df15fe5e1d0def0a497fbecc496c76f5eeb7ba58",
