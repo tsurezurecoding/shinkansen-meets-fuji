@@ -1681,22 +1681,41 @@ function artworkNavigationScope(changes, { fileContents }) {
 }
 
 function solarArkArchiveScope(changes, { fileContents }) {
+  if (!changes.some(({path}) => path === 'data.js')) return null;
   const pair = fileContents?.('data.js');
-  if (!pair || !pair[1].includes('20261204_solar-ark_magic-hour_bon3141.jpg') ||
-      !pair[1].includes('tOtcG50G--A')) return null;
-  const withoutArticleMedia = code => {
+  if (!pair || !pair.every(code => /\bid["']?\s*:\s*["']solar-ark["']/.test(code))) return null;
+  const normalize = (code, fields) => {
     const data = vm.runInNewContext(code + '\n;({SPOTS, ROUTE, BOARD_COLLECTION, WHEEL_COLLECTION})', {}, { timeout: 5000 });
     const spot = data.SPOTS.find(item => item.id === 'solar-ark');
-    for (const key of ['articleLeadPhoto', 'photos', 'media']) delete spot[key];
+    if (!spot) return null;
+    for (const key of fields) delete spot[key];
     return JSON.stringify(data);
   };
-  if (withoutArticleMedia(pair[0]) !== withoutArticleMedia(pair[1])) return null;
   const exact = new Set(['data.js', 'content-manifest.json', 'images/thumbs/display/index.json',
     'images/thumbs/gallery/index.json', 'scripts/generate-runtime-data.mjs',
     'scripts/generate-spot-page-shared-data.mjs', 'scripts/release-scope.mjs']);
   const locale = '(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)';
   const page = new RegExp(`^(?:(?:en|${locale})/)?spots/solar-ark\\.html$`);
   const dictionary = new RegExp(`^scripts/locales/expansion-${locale}\\.json$`);
+  const checkSpotPages = node('--input-type=module', '-e', "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {planSpotPage, finalPageOutput} from './scripts/generate-spot-pages.mjs'; for (const lang of ['ja', 'en']) {const p=planSpotPage('solar-ark', lang, {requireExisting:true, preserveHead:true}); assert.equal(fs.readFileSync(p.outputPath,'utf8'), finalPageOutput(p.outputPath,p.generatedHTML));}");
+  const metadataInputs = new Set(['data.js', 'content-manifest.json', 'scripts/release-scope.mjs']);
+  const metadataFields = ['pageTitle', 'metaDescription'];
+  if (changes.every(({path, status}) => status === 'M' &&
+      (metadataInputs.has(path) || page.test(path) || dictionary.test(path))) &&
+      normalize(pair[0], metadataFields) === normalize(pair[1], metadataFields)) {
+    return {
+      scope: 'solar-ark-metadata', needsDependencies: true, pagesCandidate: true,
+      reason: 'Validate the Solar Ark page title and description across ten editions and their distribution manifest.',
+      commands: [node('--check', 'data.js'), node('--test', 'scripts/release-scope.test.mjs'),
+        node('scripts/validate-runtime-data.mjs'), checkSpotPages,
+        node('scripts/generate-castle-locales.mjs', '--route', 'spots/solar-ark.html', '--check'),
+        node('scripts/check-content-manifest.mjs')],
+    };
+  }
+  if (!pair[1].includes('20261204_solar-ark_magic-hour_bon3141.jpg') ||
+      !pair[1].includes('tOtcG50G--A')) return null;
+  const mediaFields = ['articleLeadPhoto', 'photos', 'media'];
+  if (normalize(pair[0], mediaFields) !== normalize(pair[1], mediaFields)) return null;
   const payload = /^data\/spot-pages\/solar-ark\.(?:ja|en)\.js$/;
   const image = /^images\/(?:thumbs\/(?:gallery\/|display\/)?)?20261204_solar-ark_magic-hour_bon3141(?:-[a-f0-9]{8}-(?:640|1920))?\.(?:jpg|webp)$/;
   if (!changes.every(({path, status}) => status === 'A' ? image.test(path) :
@@ -1712,7 +1731,7 @@ function solarArkArchiveScope(changes, { fileContents }) {
       ...['audit-photo-credits', 'generate-spot-page-shared-data', 'generate-gallery-thumbnails', 'sync-asset-versions']
         .map(name => node(`scripts/${name}.mjs`, '--check')),
       node('scripts/generate-castle-locales.mjs', '--route', 'spots/solar-ark.html', '--check'),
-      node('--input-type=module', '-e', "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {planSpotPage, finalPageOutput} from './scripts/generate-spot-pages.mjs'; for (const lang of ['ja', 'en']) {const p=planSpotPage('solar-ark', lang, {requireExisting:true, preserveHead:true}); assert.equal(fs.readFileSync(p.outputPath,'utf8'), finalPageOutput(p.outputPath,p.generatedHTML));}"),
+      checkSpotPages,
     ],
   };
 }

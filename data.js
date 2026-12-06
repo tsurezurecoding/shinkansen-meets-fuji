@@ -7369,8 +7369,8 @@ const SPOTS = [
       en: "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo. Use Audio Guide while riding, or the map on this page before you board.",
     },
     pageTitle: {
-      ja: "解体中のソーラーアーク｜11月30日の車窓動画と見える場所 | 新幹線の窓",
-      en: "Solar Ark Dismantling: The View from the Shinkansen on 30 November 2026",
+      ja: "解体中のソーラーアーク｜写真・動画と車窓案内 | 新幹線の窓",
+      en: "Solar Ark Dismantling: Photos, Videos and Shinkansen Views",
     },
     pageHeading: {
       ja: "解体中のソーラーアーク——パネルが外れゆく太陽の船",
@@ -7381,8 +7381,8 @@ const SPOTS = [
       en: ["Solar Ark is being dismantled —","a changing train-window landmark"],
     },
     metaDescription: {
-      ja: "2026年11月30日、朝焼けの中にソーラーアークの骨組みが見えました。11月3日・7日との車窓動画の比較と、新幹線E席側から見える場所を紹介します。",
-      en: "See Solar Ark’s exposed framework at dawn on 30 November 2026, compare footage from 3 and 7 November, and find where to look from Seat E.",
+      ja: "三洋電機時代から解体中までのソーラーアークを写真と動画で紹介。東海道新幹線の岐阜羽島駅付近で、E席側から見える場所も案内します。",
+      en: "See photos and videos of Solar Ark from the Sanyo era to dismantling, and find where to look from Seat E near Gifu-Hashima on the Tokaido Shinkansen.",
     },
     sectionHeading: {
       ja: "ソーラーアークとは？ なぜ解体される？",
