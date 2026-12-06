@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "76132534dff81bf3",
+  "contentVersion": "6d4e38a2890c04a0",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1723,8 +1723,8 @@
     {
       "path": "de/guide.html",
       "url": "https://www.michikusa-travel.com/de/guide.html",
-      "bytes": 83614,
-      "sha256": "e4b0e677936d72050286b3d12c0fa85b282f007557b0caa477cc37cda02971c6"
+      "bytes": 83615,
+      "sha256": "23324e5986d6b9e648abcc04f39479871a552117d433407b44783f47fe10a807"
     },
     {
       "path": "de/hanabi.html",
@@ -1765,8 +1765,8 @@
     {
       "path": "de/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/de/kyoto-station-views.html",
-      "bytes": 36539,
-      "sha256": "19133729301dca1006f943364656d55acf49a8731ef596dddce0bf458a269eb6"
+      "bytes": 31635,
+      "sha256": "23fdc206a1809e4c7b49c918fc51bf500cbbb7a75c73ae3dc27d0b728533cd39"
     },
     {
       "path": "de/live/index.html",
@@ -2281,8 +2281,8 @@
     {
       "path": "en/guide.html",
       "url": "https://www.michikusa-travel.com/en/guide.html",
-      "bytes": 88075,
-      "sha256": "061320afa5d70e6d399a92a8b1b63f55429f1abf9cfe943bc801debcf396d8f0"
+      "bytes": 88092,
+      "sha256": "8b25b4eb2843e6466bf7a3f5e361a47304c9696bd4d7893dae88d5a746deffb9"
     },
     {
       "path": "en/hanabi.html",
@@ -2551,8 +2551,8 @@
     {
       "path": "es/guide.html",
       "url": "https://www.michikusa-travel.com/es/guide.html",
-      "bytes": 83812,
-      "sha256": "6c3fa557cb8764a7d1b49ec4ee6d5f0b8c64f2211d1d21055a9b9b92326daabf"
+      "bytes": 83813,
+      "sha256": "d12e226ab021f6ada101d872b400ef5cf8cecf5af74fbc15ef2155699170d1a7"
     },
     {
       "path": "es/hanabi.html",
@@ -2593,8 +2593,8 @@
     {
       "path": "es/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/es/kyoto-station-views.html",
-      "bytes": 36921,
-      "sha256": "a92ca2719dfea6bb1628e0a09273e0a35a5028922face1897dc83366b4056ae2"
+      "bytes": 31941,
+      "sha256": "2ff963cbd1ef30536c09cf7826e7a9c659a28b130d67a695580c10c464bfc5a1"
     },
     {
       "path": "es/live/index.html",
@@ -3133,8 +3133,8 @@
     {
       "path": "fr/guide.html",
       "url": "https://www.michikusa-travel.com/fr/guide.html",
-      "bytes": 84656,
-      "sha256": "6a5c3ef224e31cf4b7612a0bf1ad88339eccbf82eeac2cda0d9d5c185f408456"
+      "bytes": 84657,
+      "sha256": "0409e36c3fff72eeb44f64c1f011b65de97beb58377a04501da98c8ffa7b5793"
     },
     {
       "path": "fr/hanabi.html",
@@ -3175,8 +3175,8 @@
     {
       "path": "fr/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/fr/kyoto-station-views.html",
-      "bytes": 37080,
-      "sha256": "1d7da4cfc9b668d27c0e9c42eede18d0d166c1dcad630ff01f082e2cb4ca03e6"
+      "bytes": 32081,
+      "sha256": "d5f0384bcac76c1d809a86eaba33e163d6e1e036fb827dedb8ae0d49bb91eb0f"
     },
     {
       "path": "fr/live/index.html",
@@ -3589,8 +3589,8 @@
     {
       "path": "guide.html",
       "url": "https://www.michikusa-travel.com/guide.html",
-      "bytes": 87359,
-      "sha256": "43c77f6d96e814b1d2f9651c608ced40bb9f652ac74ec3a5f0396631f0fe86fb"
+      "bytes": 87360,
+      "sha256": "af4a9671fb2a7d8682f3faed856c8befdd0acd4030835db53cb8ff2e7eff6341"
     },
     {
       "path": "hanabi.css",
@@ -6397,8 +6397,8 @@
     {
       "path": "it/guide.html",
       "url": "https://www.michikusa-travel.com/it/guide.html",
-      "bytes": 89543,
-      "sha256": "9b02b3db79389a82a4e667c1bd30cbf79e87ce1f428c475f1aa65bee329e8af9"
+      "bytes": 89550,
+      "sha256": "2a76424562aa44f173f3149cc231547dbf20d90353ac2fa62b268130d82b0ef8"
     },
     {
       "path": "it/hanabi.html",
@@ -6439,8 +6439,8 @@
     {
       "path": "it/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/it/kyoto-station-views.html",
-      "bytes": 37038,
-      "sha256": "e30e4ff6787abe8f994ae77d6d0a0ad2e15d036272b2ae48abab87b7d5aa98a5"
+      "bytes": 32009,
+      "sha256": "79c75372e063e10d67596148cd5b93e8aed7f632bd37269412f52d7da3fea1e7"
     },
     {
       "path": "it/live/index.html",
@@ -6931,8 +6931,8 @@
     {
       "path": "ko/guide.html",
       "url": "https://www.michikusa-travel.com/ko/guide.html",
-      "bytes": 83245,
-      "sha256": "4c0836d8184fd2ba035ee9d75e6f233185c51fcc06a3f38eb8ce163b0d261fed"
+      "bytes": 83246,
+      "sha256": "0f770c9f8fd8b623b42a484afc384f4bffb77912a3450d3235e2f70a88024fdd"
     },
     {
       "path": "ko/hanabi.html",
@@ -6973,8 +6973,8 @@
     {
       "path": "ko/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/ko/kyoto-station-views.html",
-      "bytes": 36456,
-      "sha256": "c9b0174530bbdadf0cfad144ff4959735ad5793206fe12db742b8e6e525edbfc"
+      "bytes": 31497,
+      "sha256": "c7d05cd9e64771388c01b124c25845b1e7009f895c3cd68b098afd330ca7b8e8"
     },
     {
       "path": "ko/live/index.html",
@@ -9067,8 +9067,8 @@
     {
       "path": "th/guide.html",
       "url": "https://www.michikusa-travel.com/th/guide.html",
-      "bytes": 108480,
-      "sha256": "a22c37561b93c5c641db567c24bc4deda454230e5d7fcbf6e53ca23c343e0014"
+      "bytes": 108487,
+      "sha256": "5e418512fd13285c899be56ce1241ca985c096fd1960b883fd6a140c5be72833"
     },
     {
       "path": "th/hanabi.html",
@@ -9109,8 +9109,8 @@
     {
       "path": "th/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/th/kyoto-station-views.html",
-      "bytes": 52644,
-      "sha256": "9aeb69ee4abb70396518fa4f4b9e56b8bad4b82c40647bab9319439272090e6a"
+      "bytes": 46062,
+      "sha256": "3e8bf0c0085925b32f4a2df7c3ad4751701563bc14cc23ff152b213a1d7030aa"
     },
     {
       "path": "th/live/index.html",
@@ -9781,8 +9781,8 @@
     {
       "path": "zh-Hans/guide.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/guide.html",
-      "bytes": 81742,
-      "sha256": "a401f2dffe8a0e0cf5a4c92ed462a055ddb93273a8bff9577231ee5c321033e5"
+      "bytes": 81743,
+      "sha256": "733704f1f2268832a553660dded0d09fd2e43ddc2f8d73980077fbd8c90ad9da"
     },
     {
       "path": "zh-Hans/hanabi.html",
@@ -9823,8 +9823,8 @@
     {
       "path": "zh-Hans/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/kyoto-station-views.html",
-      "bytes": 34032,
-      "sha256": "adfac6737b74929aabe535f98c2f7318403b334fd3044f86f88b09783ccc4702"
+      "bytes": 29190,
+      "sha256": "0a5816fd2587cac0ff0fa4b625bb016b101ad70ad0f82bf0c90cd2396935c2fb"
     },
     {
       "path": "zh-Hans/live/index.html",
@@ -9871,8 +9871,8 @@
     {
       "path": "zh-Hans/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/sparkling-dreams.html",
-      "bytes": 114047,
-      "sha256": "ba65efa87d32890f1bf43cc4a33cf68802e410950e8dd61f3b3c11539cb732a5"
+      "bytes": 114077,
+      "sha256": "368a6c1fc3e146b99ae40a4e4834a2f3aa0f2175eba6ccd82b617e8386955625"
     },
     {
       "path": "zh-Hans/spots/727-board.html",
@@ -10291,8 +10291,8 @@
     {
       "path": "zh-Hant/guide.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/guide.html",
-      "bytes": 81474,
-      "sha256": "8e4fe5812bdfbf5885cb12fabdc561c24abcb9a2675c5962cb830c116c209292"
+      "bytes": 81475,
+      "sha256": "75b1fef5c10308984cf1b36c13aa5d37d2fe62d8177249c52c3487444c6bca77"
     },
     {
       "path": "zh-Hant/hanabi.html",
@@ -10333,8 +10333,8 @@
     {
       "path": "zh-Hant/kyoto-station-views.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/kyoto-station-views.html",
-      "bytes": 34086,
-      "sha256": "aff3fdcc6ec699fd13c59de96235a2086bd58d3705d673e1cad1369d872392e5"
+      "bytes": 29244,
+      "sha256": "897925fde9971eb29d83fea419e75c050bb3a201d81a6da773b3643adf4af1e2"
     },
     {
       "path": "zh-Hant/live/index.html",
@@ -10381,8 +10381,8 @@
     {
       "path": "zh-Hant/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/sparkling-dreams.html",
-      "bytes": 114044,
-      "sha256": "e8c8b0a94899ddea4a253d51c22c1f9968b3a02d87cd878c3761cc2f1a4c680a"
+      "bytes": 114074,
+      "sha256": "dd99ef8d6bdc8d33abfd5480c4334d3a626531d0497052123cb26f546b839c95"
     },
     {
       "path": "zh-Hant/spots/727-board.html",
