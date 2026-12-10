@@ -1,0 +1,198 @@
+{
+  "slug": "ukiyoe",
+  "heroPrint": {
+    "id": "yoshiwara",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "width": 1280,
+    "height": 874,
+    "creditId": "credit-yoshiwara"
+  },
+  "heroWindow": {
+    "image": "images/rivers/fuji.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "greatWave": {
+    "image": "images/ukiyoe/hokusai-great-wave.jpg",
+    "width": 1280,
+    "height": 860,
+    "creditId": "credit-great-wave"
+  },
+  "routeStops": [
+    { "id": "odawara", "target": "#odawara" },
+    { "id": "yoshiwara", "target": "#fuji-area" },
+    { "id": "yui", "target": "#yui-satta" },
+    { "id": "oi", "target": "#oi-hamanako" },
+    { "id": "hamanako", "target": "#hamanako-card" },
+    { "id": "seta", "target": "#seta-kyoto" }
+  ],
+  "scenes": {
+    "odawara": {
+      "printImage": "images/ukiyoe/hiroshige-odawara.jpg",
+      "printWidth": 1280,
+      "printHeight": 815,
+      "creditId": "credit-odawara",
+      "windowImage": "images/rivers/sakawa.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-e", "is-seat-a"],
+      "links": [
+        { "id": "sakawaRiver", "route": "rivers.html#sakawa" },
+        { "id": "odawaraCastle", "route": "spots/odawara-castle.html" }
+      ]
+    },
+    "yoshiwara": {
+      "printImage": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "printWidth": 1280,
+      "printHeight": 874,
+      "creditId": "credit-yoshiwara",
+      "windowImage": "images/20230913_fuji_michikusa.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-e", "is-seat-a"],
+      "links": [
+        { "id": "leftFuji", "route": "spots/left-fuji.html" },
+        { "id": "fujikawaBridge", "route": "spots/fujikawa-bridge.html" }
+      ]
+    },
+    "katakura": {
+      "printImage": "images/ukiyoe/hokusai-katakura.jpg",
+      "printWidth": 1280,
+      "printHeight": 867,
+      "creditId": "credit-katakura",
+      "windowImage": "images/20260530_shizuoka_tea_fields_1_michikusa.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-both"],
+      "links": [
+        { "id": "teaFields", "route": "spots/shizuoka-tea-fields.html" },
+        { "id": "fujiSpot", "route": "spots/fuji.html" }
+      ]
+    },
+    "yui": {
+      "printImage": "images/ukiyoe/hiroshige-yui.jpg",
+      "printWidth": 1280,
+      "printHeight": 823,
+      "creditId": "credit-yui"
+    },
+    "shimada": {
+      "printImage": "images/ukiyoe/hiroshige-shimada.jpg",
+      "printWidth": 1280,
+      "printHeight": 857,
+      "creditId": "credit-shimada",
+      "windowImage": "images/rivers/oi.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-both"],
+      "secondaryPrint": {
+        "image": "images/ukiyoe/hokusai-kanaya.jpg",
+        "width": 1280,
+        "height": 879,
+        "creditId": "credit-kanaya"
+      },
+      "links": [
+        { "id": "oiRiver", "route": "rivers.html#oi" }
+      ]
+    },
+    "maisaka": {
+      "printImage": "images/ukiyoe/hiroshige-maisaka.jpg",
+      "printWidth": 1280,
+      "printHeight": 811,
+      "creditId": "credit-maisaka",
+      "windowImage": "images/20260516_hamanako_torii_michikusa.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-both"],
+      "links": [
+        { "id": "hamanakoSpot", "route": "spots/hamanako.html" },
+        { "id": "hamanakoFuji", "route": "spots/hamanako.html#hamanako-fuji" }
+      ]
+    },
+    "seta": {
+      "printImage": "images/ukiyoe/hiroshige-seta.jpg",
+      "printWidth": 1280,
+      "printHeight": 837,
+      "creditId": "credit-seta",
+      "windowImage": "images/rivers/seta.jpg",
+      "windowWidth": 1600,
+      "windowHeight": 900,
+      "seatPills": ["is-seat-e"],
+      "links": [
+        { "id": "setaSpot", "route": "spots/seta-karahashi.html" },
+        { "id": "omiFuji", "route": "spots/omi-fuji.html" }
+      ]
+    },
+    "kyoto": {
+      "printImage": "images/ukiyoe/hiroshige-kyoto.jpg",
+      "printWidth": 1280,
+      "printHeight": 864,
+      "creditId": "credit-kyoto",
+      "windowImage": "images/rivers/kamo.jpg",
+      "windowWidth": 1920,
+      "windowHeight": 1080,
+      "seatPills": []
+    }
+  },
+  "museums": [
+    { "id": "sumida", "url": "https://hokusai-museum.jp/" },
+    { "id": "ota", "url": "https://www.ukiyoe-ota-muse.jp/" },
+    { "id": "tnm", "url": "https://www.tnm.jp/" },
+    { "id": "hiroshige", "url": "https://tokaido-hiroshige.jp/" }
+  ],
+  "credits": [
+    {
+      "id": "credit-great-wave",
+      "url": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "credit-odawara",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E5%B0%8F%E7%94%B0%E5%8E%9F_%E9%85%92%E5%8C%82%E5%B7%9D-Odawara_MET_DP122890.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-yoshiwara",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%90%89%E5%8E%9F_%E5%B7%A6%E5%AF%8C%E5%A3%AB-Yoshiwara,_Hidari_Fuji_MET_DP122188.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-katakura",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%86%A8%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E9%A7%BF%E5%B7%9E%E7%89%87%E5%80%89%E8%8C%B6%E5%9C%92%E3%81%AE%E4%B8%8D%E4%BA%8C-Fuji_from_the_Katakura_Tea_Fields_in_Suruga_(Sunsh%C5%AB_Katakura_chaen_no_Fuji),_from_the_series_Thirty-six_Views_of_Mount_Fuji_(Fugaku_sanj%C5%ABrokkei)_MET_DP141019.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-yui",
+      "url": "https://commons.wikimedia.org/wiki/File:Hiroshige-53-Stations-Hoeido-17-Yui-ETM-01.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "credit-shimada",
+      "url": "https://commons.wikimedia.org/wiki/File:De_Suruga_oever_van_de_Oi_rivier_in_Shimada_Shimada_Oigawa_Sungan_(titel_op_object)_De_53_stations_van_de_Tokaido_(serietitel)_Tokaido_gojusan_tsugi_no_uchi_(serietitel_op_object),_RP-P-1965-341.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-kanaya",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%86%A8%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E6%9D%B1%E6%B5%B7%E9%81%93%E9%87%91%E8%B0%B7%E3%81%AE%E4%B8%8D%E4%BA%8C-Fuji_Seen_from_Kanaya_on_the_T%C5%8Dkaid%C5%8D_(T%C5%8Dkaid%C5%8D_Kanaya_no_Fuji),_from_the_series_Thirty-six_Views_of_Mount_Fuji_(Fugaku_sanj%C5%ABrokkei)_MET_DP141002.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-maisaka",
+      "url": "https://commons.wikimedia.org/wiki/File:Hiroshige-53-Stations-Hoeido-31-Maisaka-MFA-01.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "credit-seta",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%BF%91%E6%B1%9F%E5%85%AB%E6%99%AF%E4%B9%8B%E5%86%85_%E7%80%AC%E7%94%B0%E5%A4%95%E7%85%A7-Seta_no_Sekisho._Sunset,_Seta._Lake_Biwa_MET_DP121542.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "credit-kyoto",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto,_Sanjo_Ohashi_MET_DP122235.jpg",
+      "license": "CC0"
+    }
+  ],
+  "related": [
+    { "id": "rivers", "route": "rivers.html", "image": "images/rivers/fuji.jpg" },
+    { "id": "castles", "route": "castles.html", "image": "images/20260820_odawara_castle_michikusa.jpg" }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "lang": "fr",
+  "metaTitle": "Le Shinkansen Tōkaidō en ukiyo-e : Hiroshige et Hokusai aujourd’hui",
+  "description": "Comparez Les Cinquante-Trois Stations du Tōkaidō d’Hiroshige et les Trente-Six Vues du mont Fuji d’Hokusai avec les paysages actuels depuis la fenêtre du Shinkansen, ainsi que les musées où admirer des estampes originales.",
+  "skipLink": "Aller au récit",
+  "backToGuide": "Guide des paysages",
+  "zoom": "Agrandir ↗",
+  "closeDialog": "Fermer",
+  "dialogLabel": "Image agrandie",
+  "viewSwitch": {
+    "ariaLabel": "Mode d’affichage",
+    "both": "Côte à côte",
+    "print": "Estampe",
+    "window": "Fenêtre"
+  },
+  "hero": {
+    "eyebrow": "SHINKANSEN WINDOW · UKIYO-E",
+    "title": "Le Tōkaidō en ukiyo-e, depuis la fenêtre du Shinkansen",
+    "lead": "Les 53 stations d’Hiroshige et le mont Fuji d’Hokusai — confrontez les estampes japonaises d’Edo aux paysages qui défilent aujourd’hui à grande vitesse.",
+    "story": "À l’époque d’Edo, il fallait près de deux semaines à pied pour relier Edo (Tokyo) à Kyoto par le Tōkaidō. Aujourd’hui, le Shinkansen parcourt le même couloir en 2 h 15 environ. En plaçant les estampes face aux photos prises à bord, ce qui a changé — et ce qui demeure — saute aux yeux.",
+    "cta": "Suivre la route de Tokyo à Kyoto",
+    "footnote": "Voir les musées où admirer des ukiyo-e",
+    "printTag": "v. 1833–34 · Ukiyo-e",
+    "printCaption": "Hiroshige, Le Fuji à gauche à Yoshiwara-juku (MET · CC0)",
+    "printCreditLink": "MET · CC0",
+    "printAlt": "Estampe d’Utagawa Hiroshige Yoshiwara : le Fuji à gauche, montrant le mont Fuji sur la gauche au-delà d’une allée de pins.",
+    "printModalCaption": "Utagawa Hiroshige, Yoshiwara : le Fuji à gauche (édition Hōeidō, v. 1833–34). Metropolitan Museum of Art (CC0).",
+    "windowTag": "Aujourd’hui · Siège E",
+    "windowCaption": "Fleuve Fuji et mont Fuji (Siège E · Shinkansen Window)",
+    "windowAlt": "Le mont Fuji s’élevant derrière le fleuve Fuji et les arches blanches de l’aqueduc, vus du Shinkansen.",
+    "windowModalCaption": "Le mont Fuji et l’aqueduc sur le fleuve Fuji entre Shin-Fuji et Shizuoka (Siège E). Photo : Shinkansen Window"
+  },
+  "chaptersNavLabel": "Chapitres : ukiyo-e et Shinkansen Tōkaidō",
+  "chapters": [
+    { "id": "route-overview", "num": "01", "label": "Edo & aujourd’hui" },
+    { "id": "odawara", "num": "02", "label": "Odawara" },
+    { "id": "fuji-area", "num": "03", "label": "Fuji & thé" },
+    { "id": "yui-satta", "num": "04", "label": "Col de Satta" },
+    { "id": "oi-hamanako", "num": "05", "label": "Ōi & Hamana" },
+    { "id": "seta-kyoto", "num": "06", "label": "Kyoto & musées" }
+  ],
+  "sec1": {
+    "eyebrow": "01 / TWO JOURNEYS, ONE CORRIDOR",
+    "title": "Deux semaines à pied, deux heures en train",
+    "lead": "Le carnet de route d’Hiroshige et les compositions d’Hokusai se superposent sur l’axe Tokyo–Kyoto.",
+    "paragraphs": [
+      "L’estampe japonaise (ukiyo-e) a façonné l’image du Japon bien au-delà de ses frontières, notamment en Europe dès le XIXe siècle. Deux séries majeures — Les Cinquante-Trois Stations du Tōkaidō d’Utagawa Hiroshige et les Trente-Six Vues du mont Fuji de Katsushika Hokusai — immortalisent les fleuves, cols et villages qui jalonnaient la route entre Tokyo et Kyoto.",
+      "Le Shinkansen Tōkaidō ne suit pas l’ancienne chaussée au mètre près : il perce des tunnels sous les falaises et franchit sur ponts d’anciens passages en bac. Pourtant, les noms des fleuves, la silhouette des montagnes et les paysages cultivés répondent encore à ces planches gravées."
+    ],
+    "pillarsAria": "Trois regards : Hiroshige, Hokusai et la fenêtre du Shinkansen",
+    "pillars": [
+      {
+        "kanji": "広重",
+        "sub": "HIROSHIGE · TOKAIDO 53",
+        "title": "L’atmosphère de chaque relais",
+        "body": "Pluie, neige, gués et traversées en barque : de Nihonbashi au pont Sanjō de Kyoto, Hiroshige saisit le voyage à hauteur de marcheur."
+      },
+      {
+        "kanji": "北斎",
+        "sub": "HOKUSAI · 36 VIEWS",
+        "title": "La vie quotidienne devant le Fuji",
+        "body": "Dans La Grande Vague comme dans les plantations de thé de Katakura, Hokusai fait dialoguer le travail humain au premier plan et le volcan au loin."
+      },
+      {
+        "kanji": "車窓",
+        "sub": "SHINKANSEN WINDOW",
+        "title": "Lire le présent à la lumière du passé",
+        "body": "Les allées de pins ont cédé la place aux villes et aux papeteries, mais les larges lits de galets et les crêtes demeurent."
+      }
+    ],
+    "routeBoxTitle": "De Tokyo à Kyoto : 6 étapes à comparer",
+    "routeBoxLead": "Choisissez un relais pour comparer la marche d’autrefois et l’horaire indicatif en Nozomi au départ de Tokyo.",
+    "routeStopsAria": "Choisir l’une des six étapes du Tōkaidō",
+    "routeEdoLabel": "Ancien Tōkaidō (époque d’Edo)",
+    "routeNowLabel": "Shinkansen Tōkaidō aujourd’hui",
+    "routeStops": {
+      "odawara": {
+        "time": "~30 min",
+        "name": "Odawara",
+        "sub": "Sakawa · Château",
+        "title": "01 Odawara et le fleuve Sakawa",
+        "seat": "Sakawa : Siège E / Château d’Odawara : Siège A (~30–31 min)",
+        "edo": "2e ou 3e jour depuis Edo. Faute de pont autorisé, des porteurs faisaient traverser le fleuve Sakawa sur leurs épaules avant la ville-château et le col de Hakone.",
+        "now": "Après la plaine de Sagami, le Shinkansen franchit le Sakawa sur un pont métallique, puis laisse entrevoir le château d’Odawara côté siège A.",
+        "jumpLabel": "Comparer Odawara et le Sakawa ↓"
+      },
+      "yoshiwara": {
+        "time": "~45 min",
+        "name": "Yoshiwara",
+        "sub": "Fuji à gauche · Thé",
+        "title": "02 Yoshiwara-juku et les collines de thé",
+        "seat": "Mont Fuji : Siège E / Fuji à gauche : Siège A (~44–62 min)",
+        "edo": "Vers le 4e jour. Un détour de la route à Yoshiwara-juku faisait brièvement passer le mont Fuji sur la gauche des voyageurs (« Hidari Fuji »).",
+        "now": "À Fuji City, le volcan reste à droite (Siège E). Mais le Shinkansen possède son propre « Fuji à gauche » plus loin, juste après Shizuoka (Siège A).",
+        "jumpLabel": "Comparer Yoshiwara et les champs de thé ↓"
+      },
+      "yui": {
+        "time": "~48 min",
+        "name": "Yui",
+        "sub": "Col de Satta",
+        "title": "03 Yui et le col de Satta",
+        "seat": "Point de vue non visible du train (Shin-Fuji – Shizuoka)",
+        "edo": "Les voyageurs grimpaient sur la falaise vertigineuse du col de Satta au-dessus de la baie de Suruga face au mont Fuji.",
+        "now": "Le Shinkansen passe plus bas, en tunnels et le long du rivage. Pour retrouver le panorama d’Hiroshige, on monte au belvédère à pied depuis Yui.",
+        "jumpLabel": "Voir le schéma d’altitude du col de Satta ↓"
+      },
+      "oi": {
+        "time": "~58 min",
+        "name": "Fleuve Ōi",
+        "sub": "Shimada · Kanaya",
+        "title": "04 Shimada et Kanaya (fleuve Ōi)",
+        "seat": "Les deux côtés (Shizuoka – Kakegawa, ~58 min)",
+        "edo": "Ni pont ni bac : les crues bloquaient les voyageurs pendant des jours. Hiroshige et Hokusai ont tous deux représenté les files de porteurs dans le courant.",
+        "now": "Le train franchit en quelques secondes le large lit de graviers dont l’étendue rappelle encore cet obstacle redouté.",
+        "jumpLabel": "Comparer le fleuve Ōi ↓"
+      },
+      "hamanako": {
+        "time": "~73 min",
+        "name": "Hamana",
+        "sub": "Maisaka · Lac",
+        "title": "05 Maisaka et le lac Hamana",
+        "seat": "Les deux côtés (Hamamatsu – Toyohashi, ~73 min)",
+        "edo": "À Maisaka, on embarquait sur le bac d’Imagiri pour rejoindre le poste de contrôle d’Arai, avec le Fuji à l’horizon.",
+        "now": "Le Shinkansen traverse le lac tout droit par Bentenjima : torii rouge côté mer (Siège A), vaste plan d’eau côté Siège E.",
+        "jumpLabel": "Comparer le lac Hamana ↓"
+      },
+      "seta": {
+        "time": "~130 min",
+        "name": "Seta & Kyoto",
+        "sub": "Pont · Kamo",
+        "title": "06 Pont de Seta et Kyoto",
+        "seat": "Seta no Karahashi : Siège E (Maibara – Kyoto, ~130 min)",
+        "edo": "À l’approche de Kyoto, on franchissait le pont de Seta à l’exutoire du lac Biwa avant d’atteindre le pont Sanjō.",
+        "now": "Peu avant la gare de Kyoto, le pont de Seta apparaît côté siège E, suivi du fleuve Kamo qui annonce la fin du trajet.",
+        "jumpLabel": "Comparer Seta et Kyoto ↓"
+      }
+    },
+    "greatWave": {
+      "alt": "La Grande Vague de Kanagawa de Katsushika Hokusai, où une vague bleue encadre un petit mont Fuji enneigé.",
+      "modalCaption": "Katsushika Hokusai, La Grande Vague de Kanagawa (v. 1831). Domaine public.",
+      "captionPrefix": "Hokusai, La Grande Vague de Kanagawa (",
+      "creditLink": "Domaine public",
+      "captionSuffix": "). L’arrivée du bleu de Prusse importé d’Europe a révolutionné l’estampe de paysage. La scène se situe dans la baie de Tokyo, juste au sud du tronçon Shinagawa–Shin-Yokohama."
+    }
+  },
+  "sec2": {
+    "eyebrow": "02 / ODAWARA & SAKAWA RIVER",
+    "title": "Des épaules des porteurs au pont métallique",
+    "lead": "9e relais, Odawara — la ville-château avant Hakone et le vaste lit du fleuve Sakawa.",
+    "sectionPill": "Shin-Yokohama – Odawara",
+    "seatPills": ["Fleuve Sakawa : Siège E", "Château d’Odawara : Siège A"],
+    "caution": "L’estampe et la photo de train proviennent d’emplacements et d’angles différents ; elles mettent en regard la traversée et le relief.",
+    "printTitle": "Hiroshige, Odawara : le Sakawa",
+    "printSub": "v. 1833–34",
+    "printAlt": "Estampe d’Hiroshige montrant des porteurs traversant le fleuve Sakawa vers le château d’Odawara et les montagnes de Hakone.",
+    "printModalCaption": "Utagawa Hiroshige, Odawara : le fleuve Sakawa (édition Hōeidō). Metropolitan Museum of Art (CC0).",
+    "printCapPrefix": "Édition Hōeidō (",
+    "printCapLink": "Metropolitan Museum of Art · CC0",
+    "printCapSuffix": "). Traversée à gué au premier plan, château d’Odawara et monts de Hakone au fond.",
+    "windowTitle": "Le fleuve Sakawa aujourd’hui",
+    "windowSub": "Siège E",
+    "windowAlt": "Bancs de galets du fleuve Sakawa et vannes du barrage d’Iizumi vus à travers les poutres du pont.",
+    "windowModalCaption": "Le fleuve Sakawa et le barrage d’Iizumi vus du siège E entre Shin-Yokohama et Odawara. Photo : Shinkansen Window",
+    "windowCaption": "Bancs de graviers et vannes d’Iizumi en amont (Photo : Shinkansen Window).",
+    "contrasts": [
+      { "label": "Traversée", "val": "Porteurs → Pont d’acier", "note": "Aucun pont n’était permis ici sous les shoguns ; on traversait porté à dos d’homme." },
+      { "label": "Ce qui demeure", "val": "Galets et reliefs de Hakone", "note": "La largeur du lit et la brusque montée des montagnes restent saisissantes." },
+      { "label": "Juste après", "val": "Château d’Odawara (Siège A)", "note": "Quelques instants après le fleuve, le donjon blanc apparaît côté mer." }
+    ],
+    "body": "Dans l’Odawara d’Hiroshige, le lit caillouteux du Sakawa occupe presque tout l’espace devant le château et les hauteurs de Hakone. Trente minutes après Tokyo, franchir ce fleuve marque encore le passage soudain de la plaine côtière aux montagnes et aux tunnels.",
+    "links": {
+      "sakawaRiver": "Voir le Sakawa dans le dossier Fleuves",
+      "odawaraCastle": "Voir le château d’Odawara depuis le train"
+    }
+  },
+  "sec3": {
+    "eyebrow": "03 / YOSHIWARA, TEA FIELDS & MT. FUJI",
+    "title": "Le Fuji à gauche, et le Fuji derrière les champs de thé",
+    "lead": "Yoshiwara-juku chez Hiroshige et les plantations de thé chez Hokusai : deux manières d’inscrire le quotidien devant le volcan.",
+    "yoshiwara": {
+      "sectionPill": "Mishima – Shin-Fuji – Shizuoka",
+      "seatPills": ["Fuji City : Siège E", "Fuji à gauche (train) : Siège A"],
+      "caution": "Il s’agit du relais de Yoshiwara-juku (Fuji City), distinct du quartier de Yoshiwara à Edo. L’estampe et la photo sont prises en deux lieux différents.",
+      "printTitle": "Hiroshige, Yoshiwara : Fuji à gauche",
+      "printSub": "14e relais · Édition Hōeidō",
+      "printAlt": "Estampe d’Hiroshige montrant un cheval sur une allée de pins sinueuse avec le mont Fuji sur la gauche.",
+      "printModalCaption": "Utagawa Hiroshige, Yoshiwara : le Fuji à gauche (édition Hōeidō). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Édition Hōeidō (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). Des rizières bordent la chaussée plantée de pins.",
+      "windowTitle": "De Mishima à Shin-Fuji",
+      "windowSub": "Siège E",
+      "windowAlt": "Le mont Fuji au-dessus de rizières vertes et d’une cheminée rouge et blanche de papeterie, vus du siège E.",
+      "windowModalCaption": "Rizières et mont Fuji depuis le siège E entre Mishima et Shin-Fuji. Photo : Shinkansen Window",
+      "windowCaption": "Le mont Fuji derrière les rizières et une cheminée d’usine (Photo : Shinkansen Window).",
+      "paragraphs": [
+        "En marchant vers Kyoto, les voyageurs gardaient le mont Fuji à leur droite. Mais après des raz-de-marée qui forcèrent Yoshiwara-juku à reculer dans les terres, la route forma un coude vers le nord : sur environ 300 mètres, le volcan apparaissait soudain à gauche (« Hidari Fuji »).",
+        "Aujourd’hui, le Shinkansen file droit d’est en ouest à Fuji City et garde le Fuji à droite (Siège E). Pourtant, le train offre lui aussi un bref « Fuji à gauche » ailleurs : juste après la gare de Shizuoka et le fleuve Abe, une courbe fait apparaître le sommet quelques secondes côté siège A."
+      ],
+      "links": {
+        "leftFuji": "Découvrir le « Fuji à gauche » du Shinkansen",
+        "fujikawaBridge": "Voir le pont du fleuve Fuji et son aqueduc"
+      }
+    },
+    "katakura": {
+      "sectionPill": "Hokusai · 36 vues du mont Fuji",
+      "seatPills": ["Champs de thé : Sièges A & E"],
+      "caution": "La plantation de Katakura peinte par Hokusai se trouvait près de l’actuelle Fuji City ; la photo montre les coteaux de thé entre Shizuoka et Kakegawa.",
+      "printTitle": "Hokusai, Champs de thé de Katakura",
+      "printSub": "v. 1830–32",
+      "printAlt": "Estampe de Hokusai montrant des cueilleurs de thé et des chevaux au premier plan devant le mont Fuji enneigé.",
+      "printModalCaption": "Katsushika Hokusai, Le mont Fuji vu des champs de thé de Katakura en Suruga. Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Trente-Six Vues du mont Fuji (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). L’activité agricole au premier plan, le sommet enneigé en toile de fond.",
+      "windowTitle": "Champs de thé de Shizuoka",
+      "windowSub": "Shizuoka – Kakegawa",
+      "windowAlt": "Rangées vertes de théiers et ventilateurs antigel sur des coteaux vus du Shinkansen.",
+      "windowModalCaption": "Champs de thé de Shizuoka et ventilateurs antigel entre Shizuoka et Kakegawa. Photo : Shinkansen Window",
+      "windowCaption": "Coteaux de théiers et ventilateurs antigel (Photo : Shinkansen Window).",
+      "body": "Si le mont Fuji d’Hokusai fascine toujours, c’est qu’il l’unit au travail quotidien. Les paniers de cueilleurs et les chevaux de bât au premier plan trouvent un écho direct dans les coteaux de thé de Shizuoka qui défilent aujourd’hui sous vos yeux.",
+      "links": {
+        "teaFields": "Explorer les champs de thé de Shizuoka",
+        "fujiSpot": "Guide complet pour voir le mont Fuji"
+      }
+    }
+  },
+  "sec4": {
+    "eyebrow": "04 / YUI & SATTA PASS",
+    "title": "Une vue absente du train — et tout l’intérêt du relief",
+    "lead": "16e relais, Yui : le vertigineux col de Satta face aux tunnels côtiers du Shinkansen.",
+    "sectionPill": "Shin-Fuji – Shizuoka",
+    "notePill": "Angle différent depuis le train",
+    "caution": "Le panorama plongeant d’Hiroshige ne se voit pas depuis le Shinkansen. Ce schéma compare les deux altitudes plutôt que d’ajouter une photo sans lien.",
+    "printTitle": "Hiroshige, Yui : le col de Satta",
+    "printSub": "16e relais · Édition Hōeidō",
+    "printAlt": "Estampe d’Hiroshige Yui : pic de Satta, vue plongeante d’une falaise sur la baie de Suruga et le mont Fuji.",
+    "printModalCaption": "Utagawa Hiroshige, Yui : le col de Satta (édition Hōeidō). Musée Edo-Tokyo (Domaine public).",
+    "printCapPrefix": "Édition Hōeidō (",
+    "printCapLink": "Musée Edo-Tokyo · Domaine public",
+    "printCapSuffix": "). Vue plongeante sur la baie de Suruga et le mont Fuji.",
+    "diagramTitle": "Comparaison d’altitude",
+    "diagramSub": "Col en haut vs rail en bas",
+    "svgTitle": "Différence d’altitude entre le col de Satta et le Shinkansen",
+    "svgDesc": "Schéma comparant le belvédère du col de Satta surplombant la baie de Suruga et le passage inférieur du Shinkansen en tunnels.",
+    "svgFuji": "Mont Fuji",
+    "svgBay": "Baie de Suruga",
+    "svgEdoHead": "Regard d’Hiroshige (Falaise)",
+    "svgEdoLine1": "Ancien Tōkaidō · Col de Satta",
+    "svgEdoLine2": "Baie, côte et Fuji d’un seul regard",
+    "svgTrainBadge": "Shinkansen",
+    "svgNowHead": "Shinkansen actuel (Sous la falaise)",
+    "svgNowLine1": "Passe en bas avec autoroute et voie JR",
+    "svgNowLine2": "* Schéma non à l’échelle",
+    "diagramCaption": "Depuis le belvédère du col de Satta, on embrasse encore le cadre d’Hiroshige avec, tout en bas, l’autoroute et les voies ferrées modernes. Vérifiez l’état des sentiers auprès de la ville de Shizuoka avant de vous y rendre à pied.",
+    "body": "Entre le fleuve Fuji et la gare de Shizuoka, le Shinkansen enchaîne les tunnels juste sous les falaises de Satta. Même sans voir le point de vue du sommet, savoir que l’on glisse sous l’une des estampes les plus célèbres du Tōkaidō donne une autre saveur aux éclats bleus de la baie entre deux tunnels."
+  },
+  "sec5": {
+    "eyebrow": "05 / OI RIVER & LAKE HAMANA",
+    "title": "Franchir en quelques secondes les grands obstacles d’hier",
+    "lead": "Le fleuve Ōi à Shimada et Kanaya, puis la passe du lac Hamana à Maisaka.",
+    "shimada": {
+      "sectionPill": "Shizuoka – Kakegawa",
+      "seatPills": ["Fleuve Ōi : Les deux côtés"],
+      "caution": "Les estampes illustrent le passage à gué d’Edo ; la photo montre la traversée actuelle du fleuve Ōi en Shinkansen.",
+      "printTitle": "Hiroshige, Shimada : fleuve Ōi",
+      "printSub": "23e relais · Édition Hōeidō",
+      "printAlt": "Estampe d’Hiroshige montrant un cortège de daimyo traversant le vaste lit du fleuve Ōi avec des porteurs.",
+      "printModalCaption": "Utagawa Hiroshige, Shimada : rive Suruga du fleuve Ōi (édition Hōeidō). Rijksmuseum (CC0).",
+      "printCapPrefix": "Édition Hōeidō (",
+      "printCapLink": "Rijksmuseum · CC0",
+      "printCapSuffix": "). Un cortège seigneurial traverse l’immense lit de galets.",
+      "windowTitle": "Le fleuve Ōi aujourd’hui",
+      "windowSub": "Shizuoka – Kakegawa",
+      "windowAlt": "Chenal sinueux traversant le large lit de graviers du fleuve Ōi vu entre les poutres du pont.",
+      "windowModalCaption": "Le fleuve Ōi vu du Shinkansen entre Shizuoka et Kakegawa. Photo : Shinkansen Window",
+      "windowCaption": "Un filet d’eau dans un immense lit de galets (Photo : Shinkansen Window).",
+      "body": "Sans pont ni bac, le fleuve Ōi constituait la plus redoutable barrière du Tōkaidō : une crue immobilisait les voyageurs pendant plusieurs jours. Le Shinkansen le franchit en un éclair, mais la largeur des bancs de pierres rappelle aussitôt l’ampleur du fleuve.",
+      "kanayaAlt": "Estampe d’Hokusai Le mont Fuji vu de Kanaya, montrant des porteurs luttant contre les vagues du fleuve Ōi devant le volcan.",
+      "kanayaModalCaption": "Katsushika Hokusai, Le mont Fuji vu de Kanaya sur le Tōkaidō. Metropolitan Museum of Art (CC0).",
+      "kanayaCapPrefix": "Le même passage vu par Hokusai — Kanaya (",
+      "kanayaCapLink": "Metropolitan Museum of Art · CC0",
+      "kanayaCapSuffix": "). Tandis qu’Hiroshige prend de la hauteur, Hokusai plonge au cœur des remous et de l’effort des porteurs.",
+      "links": {
+        "oiRiver": "Voir le fleuve Ōi dans le dossier Fleuves"
+      }
+    },
+    "maisaka": {
+      "sectionPill": "Hamamatsu – Toyohashi",
+      "seatPills": ["Lac Hamana : Sièges A & E"],
+      "caution": "Le Maisaka d’Hiroshige regarde vers le mont Fuji ; la photo cadre le torii rouge de Bentenjima côté mer (Siège A).",
+      "printTitle": "Hiroshige, Maisaka : Imagiri",
+      "printSub": "30e relais · Édition Hōeidō",
+      "printAlt": "Estampe d’Hiroshige montrant la passe bleue d’Imagiri, des pins et le mont Fuji au loin.",
+      "printModalCaption": "Utagawa Hiroshige, Maisaka : vue d’Imagiri (édition Hōeidō). Museum of Fine Arts, Boston (Domaine public).",
+      "printCapPrefix": "Édition Hōeidō (",
+      "printCapLink": "Museum of Fine Arts, Boston · Domaine public",
+      "printCapSuffix": "). L’anse ouverte sur l’océan et le Fuji à l’horizon.",
+      "windowTitle": "Le lac Hamana aujourd’hui",
+      "windowSub": "Siège A · Bentenjima",
+      "windowAlt": "Un torii rouge dressé dans les eaux bleues du lac Hamana près de Bentenjima.",
+      "windowModalCaption": "Le lac Hamana et le torii rouge de Bentenjima depuis le siège A. Photo : Shinkansen Window",
+      "windowCaption": "Le torii rouge de Bentenjima sur le lac Hamana (Photo : Shinkansen Window).",
+      "body": "Autrefois, on embarquait à Maisaka pour traverser la passe d’Imagiri en bateau jusqu’au poste de contrôle d’Arai. Aujourd’hui, le Shinkansen file droit sur des ponts via Bentenjima : torii rouge côté siège A, grand lac côté siège E, où le mont Fuji réapparaît parfois par matin clair d’hiver.",
+      "links": {
+        "hamanakoSpot": "Explorer le lac Hamana depuis le train",
+        "hamanakoFuji": "Apercevoir le mont Fuji depuis le lac Hamana"
+      }
+    }
+  },
+  "sec6": {
+    "eyebrow": "06 / SETA, KYOTO & MUSEUMS",
+    "title": "Le pont de Seta avant Kyoto, et où voir des estampes originales",
+    "lead": "Arrivée à Kyoto par la rivière Seta et le fleuve Kamo, suivie de quatre musées incontournables.",
+    "seta": {
+      "sectionPill": "Maibara – Kyoto",
+      "seatPills": ["Seta no Karahashi : Siège E"],
+      "caution": "Soleil couchant à Seta appartient aux Huit Vues d’Ōmi d’Hiroshige, et non aux 53 stations du Tōkaidō.",
+      "printTitle": "Hiroshige, Soleil couchant à Seta",
+      "printSub": "v. 1834 · Huit Vues d’Ōmi",
+      "printAlt": "Estampe d’Hiroshige montrant le long pont en bois de Seta devant le mont Mikami au soleil couchant.",
+      "printModalCaption": "Utagawa Hiroshige, Soleil couchant à Seta (Huit Vues d’Ōmi, v. 1834). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Huit Vues d’Ōmi (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). La silhouette triangulaire du mont Mikami (« Fuji d’Ōmi ») s’élève à l’arrière-plan.",
+      "windowTitle": "Rivière et pont de Seta",
+      "windowSub": "Siège E",
+      "windowAlt": "Large cours de la rivière Seta quittant le lac Biwa avec le pont Seta no Karahashi au loin.",
+      "windowModalCaption": "La rivière Seta et le pont Seta no Karahashi depuis le siège E entre Maibara et Kyoto. Photo : Shinkansen Window",
+      "windowCaption": "Exutoire du lac Biwa et pont Seta no Karahashi (Photo : Shinkansen Window).",
+      "body": "Après Nagoya, le Shinkansen s’écarte de l’ancien Tōkaidō (via Kuwana) pour passer par Sekigahara et Maibara, mais retrouve le tracé historique au sud du lac Biwa. Côté siège E, le pont de Seta annonce l’entrée imminente dans Kyoto.",
+      "links": {
+        "setaSpot": "Découvrir le pont Seta no Karahashi",
+        "omiFuji": "Voir le mont Mikami (Fuji d’Ōmi)"
+      }
+    },
+    "kyoto": {
+      "sectionPill": "Avant la gare de Kyoto",
+      "notePill": "Terminus · Fleuve Kamo",
+      "caution": "Le pont Sanjō se trouve à environ 3 km au nord de la gare de Kyoto ; le Shinkansen franchit le Kamo plus en aval.",
+      "printTitle": "Hiroshige, Kyoto : pont Sanjō",
+      "printSub": "Dernière planche · Hōeidō",
+      "printAlt": "Estampe d’Hiroshige Kyoto : Sanjō Ōhashi, voyageurs traversant le long pont de bois sur le Kamo devant les collines de Higashiyama.",
+      "printModalCaption": "Utagawa Hiroshige, Kyoto : le grand pont de Sanjō (édition Hōeidō). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Édition Hōeidō (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). Le pont sur le Kamo qui concluait les 53 stations.",
+      "windowTitle": "Le fleuve Kamo à Kyoto",
+      "windowSub": "Juste à l’est de la gare",
+      "windowAlt": "Le fleuve Kamo, ses ponts, la ville de Kyoto et les collines environnantes vus du Shinkansen.",
+      "windowModalCaption": "Traversée du fleuve Kamo juste avant la gare de Kyoto. Photo : Shinkansen Window",
+      "windowCaption": "Le Kamo, les ponts, Kyoto et les montagnes dans un même cadre (Photo : Shinkansen Window)."
+    },
+    "museums": {
+      "eyebrow": "WHERE TO SEE REAL UKIYO-E",
+      "title": "Quatre musées pour voir des ukiyo-e avant ou après le trajet",
+      "lead": "Les pigments végétaux des estampes étant sensibles à la lumière, les accrochages changent toutes les quelques semaines. Consultez le programme officiel avant votre visite.",
+      "visitSite": "Site officiel ↗",
+      "items": {
+        "sumida": {
+          "area": "Ryōgoku, Tokyo (~15 min de Tokyo Station)",
+          "name": "Musée Sumida Hokusai",
+          "body": "Installé dans l’arrondissement où Hokusai passa presque toute sa vie : fac-similés haute définition en permanence et originaux lors des expositions temporaires."
+        },
+        "ota": {
+          "area": "Harajuku, Tokyo",
+          "name": "Musée mémorial d’art d’Ōta",
+          "body": "Entièrement consacré à l’ukiyo-e, il renouvelle presque chaque mois ses expositions thématiques autour d’Hokusai, d’Hiroshige et de la culture d’Edo."
+        },
+        "tnm": {
+          "area": "Ueno, Tokyo",
+          "name": "Musée national de Tokyo (Honkan)",
+          "body": "Sa salle dédiée aux estampes ukiyo-e présente en rotation saisonnière des chefs-d’œuvre d’Hiroshige et d’Hokusai."
+        },
+        "hiroshige": {
+          "area": "Yui, Shizuoka (ancien relais de Yui-juku)",
+          "name": "Musée d’art Tokaido Hiroshige de Shizuoka",
+          "body": "Bâti sur l’emplacement de l’ancienne auberge officielle de Yui-juku près du col de Satta, ce musée est entièrement dédié à Hiroshige."
+        }
+      }
+    }
+  },
+  "ending": {
+    "eyebrow": "NEXT RIDE",
+    "title": "La route d’Edo se superpose à votre prochain trajet",
+    "body": "Choisissez votre Shinkansen pour connaître l’heure de passage et le bon côté de fenêtre pour le mont Fuji, les fleuves et les châteaux.",
+    "cta": "Créer votre guide de trajet"
+  },
+  "sourcesTitle": "Sources et crédits photographiques",
+  "credits": {
+    "credit-great-wave": "Katsushika Hokusai, La Grande Vague de Kanagawa (v. 1831) · Domaine public",
+    "credit-odawara": "Utagawa Hiroshige, Odawara : le fleuve Sakawa (édition Hōeidō, v. 1833–34) · Metropolitan Museum of Art",
+    "credit-yoshiwara": "Utagawa Hiroshige, Yoshiwara : le Fuji à gauche (édition Hōeidō, v. 1833–34) · Metropolitan Museum of Art",
+    "credit-katakura": "Katsushika Hokusai, Le mont Fuji vu des champs de thé de Katakura (v. 1830–32) · Metropolitan Museum of Art",
+    "credit-yui": "Utagawa Hiroshige, Yui : le col de Satta (édition Hōeidō, v. 1833–34) · Musée Edo-Tokyo",
+    "credit-shimada": "Utagawa Hiroshige, Shimada : rive Suruga du fleuve Ōi (édition Hōeidō, v. 1833–34) · Rijksmuseum",
+    "credit-kanaya": "Katsushika Hokusai, Le mont Fuji vu de Kanaya sur le Tōkaidō (v. 1830–32) · Metropolitan Museum of Art",
+    "credit-maisaka": "Utagawa Hiroshige, Maisaka : vue d’Imagiri (édition Hōeidō, v. 1833–34) · Museum of Fine Arts, Boston",
+    "credit-seta": "Utagawa Hiroshige, Soleil couchant à Seta (Huit Vues d’Ōmi, v. 1834) · Metropolitan Museum of Art",
+    "credit-kyoto": "Utagawa Hiroshige, Kyoto : le pont Sanjō (édition Hōeidō, v. 1833–34) · Metropolitan Museum of Art"
+  },
+  "windowPhotoCredit": "Photos prises depuis le Shinkansen (Fuji, Sakawa, mont Fuji, champs de thé de Shizuoka, Ōi, lac Hamana, Seta, Kamo) : Shinkansen Window (michikusa).",
+  "referencesNote": "Sources historiques (japonais) : Ville d’Odawara (Sakawa), Musée municipal de Shimada (fleuve Ōi), Musée d’art Chisoku, Préfecture de Shizuoka, carte du réseau JR Central.",
+  "backTop": "Haut de page ↑",
+  "related": {
+    "eyebrow": "MORE FROM THE WINDOW",
+    "title": "Autres dossiers depuis la fenêtre",
+    "readMore": "Lire le dossier →",
+    "items": {
+      "rivers": {
+        "kicker": "FLEUVES & PONTS",
+        "title": "Un nouveau paysage à chaque fleuve",
+        "body": "Suivez 19 fleuves entre Tokyo et Shin-Osaka, dont le Sakawa, le Fuji, l’Ōi et la Seta."
+      },
+      "castles": {
+        "kicker": "CHÂTEAUX",
+        "title": "Châteaux vus du Shinkansen",
+        "body": "Repérez Odawara, Kakegawa, Kiyosu ou Hikone depuis votre siège."
+      }
+    }
+  }
+}

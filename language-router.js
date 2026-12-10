@@ -42,6 +42,7 @@
     "/reflections.html": "en/reflections.html",
     "/kyoto-station-views.html": "en/kyoto-station-views.html",
     "/rivers.html": "en/rivers.html",
+    "/ukiyoe.html": "en/ukiyoe.html",
     "/live/": "../en/live/",
     "/live/index.html": "../en/live/"
   };

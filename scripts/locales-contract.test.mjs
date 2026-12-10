@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'ut
 
 test('Italian and Thai share every regular translated route and leave limited editions behind', () => {
   const routes = [...new Set([...locales.routes, ...Object.keys(locales.episodes)])];
-  assert.equal(routes.length, 83, '82 canonical pages including Anko, and the Ibuki A-seat alias');
+  assert.equal(routes.length, 84, '83 canonical pages including Anko and Ukiyo-e, and the Ibuki A-seat alias');
   assert.deepEqual(locales.starter, []);
   for (const lang of ['it', 'th']) {
     assert.ok(locales.coreLanguages.includes(lang));
@@ -20,6 +20,7 @@ test('Italian and Thai share every regular translated route and leave limited ed
   }
   assert.deepEqual(locales.supported('727-collection.html'), locales.coreLanguages);
   assert.deepEqual(locales.supported('rivers.html'), locales.coreLanguages);
+  assert.deepEqual(locales.supported('ukiyoe.html'), locales.coreLanguages);
   assert.deepEqual(locales.supported('jr-pass-fuji.html'), ['en', ...locales.translated]);
   for (const route of ['hanabi.html','spots/seta-karahashi.html','spots/musashi-kosugi-towers.html','spots/sagami-fuji.html','spots/left-fuji.html']) assert.deepEqual(locales.supported(route), locales.coreLanguages);
 });
@@ -160,18 +161,20 @@ test('explicit and saved editions preserve train/station/direction/queries/hash'
   assert.equal(route({requested:'unknown'}), undefined);
 });
 
-test('the rivers article resolves the selected language through its registered route', () => {
-  for (const lang of locales.coreLanguages.filter(value => value !== 'ja')) {
-    const target = new URL(route({requested: lang, path: 'rivers.html'}));
-    assert.equal(target.pathname, `/${lang}/rivers.html`);
-    assert.equal(target.searchParams.get('train'), 'Nozomi-1');
-    assert.equal(target.hash, '#journey');
+test('the rivers and ukiyoe articles resolve the selected language through their registered routes', () => {
+  for (const routeName of ['rivers.html', 'ukiyoe.html']) {
+    for (const lang of locales.coreLanguages.filter(value => value !== 'ja')) {
+      const target = new URL(route({requested: lang, path: routeName}));
+      assert.equal(target.pathname, `/${lang}/${routeName}`);
+      assert.equal(target.searchParams.get('train'), 'Nozomi-1');
+      assert.equal(target.hash, '#journey');
+    }
+    assert.equal(route({requested: 'ja', saved: 'fr', path: routeName}), undefined);
   }
-  assert.equal(route({requested: 'ja', saved: 'fr', path: 'rivers.html'}), undefined);
 });
 
-test('castle and episode localization leaves the independently rendered river editions to their generator', () => {
-  for (const [target, expected] of [['rivers.html', 0], ['castles.html', 1], ['spots/maruko-bridge.html', 1]]) {
+test('castle and episode localization leaves the independently rendered river and ukiyoe editions to their generators', () => {
+  for (const [target, expected] of [['rivers.html', 0], ['ukiyoe.html', 0], ['castles.html', 1], ['spots/maruko-bridge.html', 1]]) {
     const output = execFileSync(process.execPath,
       ['scripts/generate-castle-locales.mjs', '--check', '--lang', 'fr', '--route', target],
       {cwd: new URL('../', import.meta.url), encoding: 'utf8'});

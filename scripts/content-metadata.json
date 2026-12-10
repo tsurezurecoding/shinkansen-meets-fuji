@@ -3134,5 +3134,175 @@
     "imageEvidence": "Kuzuhara photograph from the Michikusa ride on 2026-10-10, also used in the 248 spot article.",
     "imageAlt": "Yellow 248, white 727 and pink Minna no Kaigo billboards standing in fields in Fujisawa",
     "imageCredit": "michikusa"
+  },
+  "ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "歌川広重『東海道五十三次之内 吉原 左富士』（メトロポリタン美術館所蔵・CC0）",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "Utagawa Hiroshige, Yoshiwara: Mt. Fuji on the Left (Hidari Fuji), from The Fifty-Three Stations of the Tokaido (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "歌川廣重《東海道五十三次之內 吉原 左富士》（大都會藝術博物館藏，CC0）",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "Utagawa Hiroshige, Yoshiwara : le mont Fuji à gauche (Hidari Fuji), Les Cinquante-Trois Stations du Tokaido (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "Utagawa Hiroshige, Yoshiwara: Der Fuji links (Hidari Fuji), aus den 53 Stationen des Tokaido (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "Utagawa Hiroshige, Yoshiwara: el monte Fuji a la izquierda (Hidari Fuji), de Las 53 estaciones del Tokaido (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "歌川广重《东海道五十三次之内 吉原 左富士》（大都会艺术博物馆藏，CC0）",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "우타가와 히로시게 《도카이도 53역참 중 요시와라: 왼쪽 후지》(메트로폴리탄 미술관 소장, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "Utagawa Hiroshige, Yoshiwara: il Monte Fuji a sinistra (Hidari Fuji), dalle 53 stazioni del Tokaido (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/ukiyoe.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2026-12-11",
+    "modifiedEvidence": "2026-12-11: initial 10-language Ukiyo-e and Tokaido Shinkansen feature page with verified CC0/PD woodblock prints and Shinkansen window photographs",
+    "image": "images/ukiyoe/hiroshige-yoshiwara.jpg",
+    "imageRights": "permission",
+    "imageEvidence": "data/ukiyoe-print-sources.json: Hiroshige Yoshiwara Hidari Fuji (MET CC0)",
+    "imageAlt": "อุตะงาวะ ฮิโรชิเงะ \"โยชิวาระ: ภูเขาไฟฟูจิทางซ้าย\" จากชุด 53 สถานีโทไคโด (The Met, CC0)",
+    "imageCredit": "Utagawa Hiroshige / Metropolitan Museum of Art (CC0)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshiwara-_Hidari_Fuji_(Fuji_on_the_Left)_MET_DP122156.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }

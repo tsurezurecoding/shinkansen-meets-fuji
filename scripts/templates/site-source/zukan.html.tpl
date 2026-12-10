@@ -209,6 +209,13 @@
             <strong data-i18n="themeYakeiTitle">新幹線の夜景</strong>
             <span data-i18n="themeYakeiBody">暗くなる区間を、出発時刻から。</span>
           </span>
+        </a><a class="journey-intent-card journey-intent-cloudy" href="ukiyoe.html" data-cta-track="zukan_theme_click" data-cta-id="ukiyoe">
+          <img src="images/ukiyoe/hiroshige-yoshiwara.jpg" alt="" loading="lazy" decoding="async">
+          <span class="journey-intent-copy">
+            <small>浮世絵×車窓</small>
+            <strong>浮世絵でたどる、東海道新幹線</strong>
+            <span>広重の東海道五十三次と北斎の富士を、いまの車窓と見比べる。</span>
+          </span>
         </a><a class="journey-intent-card journey-intent-night" href="hanabi.html" data-cta-track="zukan_theme_click" data-cta-id="hanabi">
           <img src="images/thumbs/hanabi-hero-pd.webp" alt="" loading="lazy" decoding="async">
           <span class="journey-intent-copy">

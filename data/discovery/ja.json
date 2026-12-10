@@ -59,6 +59,14 @@
       "label": "AFTER DARK"
     },
     {
+      "id": "ukiyoe",
+      "title": "浮世絵でたどる、東海道新幹線",
+      "description": "広重の東海道五十三次と北斎の富士を、いまの車窓と見比べる。",
+      "path": "/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "浮世絵×車窓"
+    },
+    {
       "id": "hanabi",
       "title": "車窓の花火",
       "description": "沿線8大会を、見える区間と時刻で。",

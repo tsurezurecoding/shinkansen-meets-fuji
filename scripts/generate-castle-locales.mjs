@@ -52,8 +52,8 @@ for (const lang of requestedLang ? [requestedLang] : CASTLE_LOCALE_LANGS) {
     return value.replace(key, () => result);
   }
   for (const route of [...CASTLE_LOCALE_ROUTES, ...Object.keys(episodes).filter(route => episodes[route].includes(lang) && (!enOnly.includes(route) || EXPANSION_ROUTES.includes(route)))] .filter(route => !requestedRoute || route === requestedRoute)) {
-    // The locale registry also advertises rivers; generate-rivers-page renders all ten editions from data/rivers.
-    if (route === 'rivers.html') continue;
+    // The locale registry also advertises rivers and ukiyoe; their dedicated generators render all ten editions.
+    if (route === 'rivers.html' || route === 'ukiyoe.html') continue;
     const sceneryRoute = /^spots\/(?:fujikawa-bridge|fuji-paper-mills|ibuki(?:-seat-a)?)\.html$/.test(route);
     dictionary = route === 'spots/yamazaki-distillery.html' ? { ...commonDictionary, ...sceneryDictionary, ...YAMAZAKI_TRANSLATIONS[lang] } : sceneryRoute ? { ...commonDictionary, ...sceneryDictionary } : everydayDictionaries[route] ? { ...commonDictionary, ...everydayDictionaries[route] } : EXPANSION_ROUTES.includes(route) ? { ...commonDictionary, ...expansionDictionary } : commonDictionary;
     if (route === 'spots/maruko-bridge.html') dictionary = {...dictionary, ...JSON.parse(fs.readFileSync(path.join(root,'data/story-window',lang,'maruko.json'),'utf8'))};

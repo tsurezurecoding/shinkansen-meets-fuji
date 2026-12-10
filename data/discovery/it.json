@@ -43,6 +43,14 @@
       "label": "GIAPPONE QUOTIDIANO"
     },
     {
+      "id": "ukiyoe",
+      "title": "Tokaido Shinkansen nell’ukiyo-e",
+      "description": "Confronta le 53 stazioni di Hiroshige e il Fuji di Hokusai con le vedute di oggi dal Shinkansen.",
+      "path": "/it/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "UKIYO-E E VEDUTE"
+    },
+    {
       "id": "hanabi",
       "title": "Fuochi d’artificio dal finestrino",
       "description": "Otto festival, con il tratto e l’orario in cui guardare.",

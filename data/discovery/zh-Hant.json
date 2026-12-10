@@ -43,6 +43,14 @@
       "label": "日常日本"
     },
     {
+      "id": "ukiyoe",
+      "title": "浮世繪裡的東海道新幹線",
+      "description": "把廣重的東海道五十三次與北齋的富士山，與今日的新幹線車窗並排對照。",
+      "path": "/zh-Hant/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "浮世繪與車窗"
+    },
+    {
       "id": "hanabi",
       "title": "車窗外的煙火",
       "description": "沿線8場煙火活動，附觀賞區間與時間。",
