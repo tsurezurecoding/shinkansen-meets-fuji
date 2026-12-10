@@ -14,6 +14,11 @@
     it: ['Novità', 'Tutte le novità', 'Chiudi', 'Da leggere', 'Speciale', 'Nuovo luogo', 'Luogo aggiornato', 'Nuova funzione', 'Storia', 'Opera', 'Novità non disponibili'],
     th: ['มาใหม่', 'ดูรายการล่าสุดทั้งหมด', 'ปิด', 'ยังไม่ได้อ่าน', 'บทความพิเศษ', 'จุดชมวิวใหม่', 'อัปเดตจุดชมวิว', 'ฟังก์ชันใหม่', 'เรื่องเล่า', 'ผลงาน', 'ไม่สามารถแสดงรายการล่าสุดได้']
   };
+  const readAllLabels = {
+    ja: 'すべて既読にする', en: 'Mark all as read', 'zh-Hant': '全部標為已讀',
+    fr: 'Tout marquer comme lu', de: 'Alle als gelesen markieren', es: 'Marcar todo como leído',
+    'zh-Hans': '全部标为已读', ko: '모두 읽음으로 표시', it: 'Segna tutto come letto', th: 'ทำเครื่องหมายว่าอ่านทั้งหมด'
+  };
   const kinds = ['feature', 'spot', 'spot-update', 'function', 'story', 'artwork'];
   const jstDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Tokyo'});
   const buttonIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>';
@@ -49,6 +54,7 @@
       const row = node('li', 'news-row');
       const link = createLink(item);
       link.classList.add('news-item');
+      link.dataset.contentNewsId = item.id;
       const dot = node('small', 'news-dot', labels(lang)[3]);
       const line = node('span', 'news-copy');
       const kind = kindLabel(lang, item.kind);
@@ -68,7 +74,28 @@
     }
   }
 
-  function createBell({lang, guideUrl, createLink, isUnread, markRead}) {
+  function updateListReadState(target, isUnread) {
+    for (const link of target.querySelectorAll('[data-content-news-id]')) {
+      link.classList.toggle('is-unread', isUnread(link.dataset.contentNewsId));
+    }
+  }
+
+  function createReadAll({lang, isUnread, markAllRead}) {
+    const button = node('button', 'news-read-all', readAllLabels[lang] || readAllLabels.en);
+    button.type = 'button';
+    let items = [];
+    button.addEventListener('click', () => {
+      if (items.some(item => isUnread(item.id))) markAllRead(items.map(item => item.id));
+    });
+    function update(next) {
+      items = next;
+      button.setAttribute('aria-disabled', String(!items.some(item => isUnread(item.id))));
+    }
+    update([]);
+    return {button, update};
+  }
+
+  function createBell({lang, guideUrl, createLink, isUnread, markRead, markAllRead}) {
     const [title, all, close, unread] = labels(lang);
     const dialog = node('dialog', 'news-drawer');
     dialog.id = 'header-news-drawer';
@@ -77,6 +104,7 @@
     const heading = node('h2', '', title);
     heading.id = 'header-news-title';
     const status = node('span', 'news-status');
+    status.setAttribute('role', 'status');
     const dismiss = node('button', 'news-close', '×');
     dismiss.type = 'button';
     dismiss.autofocus = true;
@@ -85,7 +113,13 @@
     const list = node('div', 'news-drawer-list');
     const more = node('a', 'news-more', all);
     more.href = guideUrl;
-    dialog.append(head, list, more);
+    const readAll = markAllRead && createReadAll({lang, isUnread, markAllRead});
+    const tools = node('div', 'news-drawer-tools');
+    if (readAll) tools.append(readAll.button);
+    dialog.append(head);
+    if (readAll) dialog.append(tools);
+    dialog.append(list);
+    if (guideUrl) dialog.append(more);
     const bell = node('button', 'news-bell');
     bell.type = 'button';
     bell.innerHTML = buttonIcon;
@@ -157,14 +191,18 @@
       badge.hidden = count === 0;
       status.textContent = count ? unread + ' ' + count : '';
       bell.setAttribute('aria-label', count ? title + ' · ' + status.textContent : title);
-      if (changed && dialog.open) draw();
+      if (readAll) readAll.update(items);
+      if (dialog.open) {
+        if (changed) draw();
+        else updateListReadState(list, isUnread);
+      }
     }
 
     document.addEventListener('mado:shared-ui-ready', mount);
     return update;
   }
 
-  window.MadoContentNews = {createBell, renderList, kindLabel};
+  window.MadoContentNews = {createBell, renderList, updateListReadState, createReadAll, kindLabel};
   const section = document.querySelector('#content-news.content-news');
   const native = window.Capacitor;
   if (window.MADO_EMBEDDED_WEB || window.MADO_NATIVE_APP || native?.isNativePlatform?.() || (native?.getPlatform && native.getPlatform() !== 'web')) {
@@ -203,19 +241,26 @@
     if (!baseline || baseline.has(id) || readHere.has(id)) return false;
     try { return localStorage.getItem(readPrefix + id) !== '1'; } catch { return true; }
   }
-  function markRead(id) {
-    readHere.add(id);
-    try { localStorage.setItem(readPrefix + id, '1'); } catch { /* Use the current page state. */ }
+  function markAllRead(ids) {
+    for (const id of ids) {
+      readHere.add(id);
+      try { localStorage.setItem(readPrefix + id, '1'); } catch { /* Use the current page state. */ }
+    }
     refresh();
   }
+  const markRead = id => markAllRead([id]);
   const updateBell = root && createBell({lang, guideUrl: new URL(prefix + 'index.html#content-news', root).href,
     createLink(item) {
       const a = node('a');
       a.href = new URL(location.protocol === 'file:' ? item.path.replace(/^\//, '') : item.path, root).href;
       return a;
-    }, isUnread, markRead});
+    }, isUnread, markRead, markAllRead});
+  const homeHead = section?.querySelector('.content-news-head');
+  const homeReadAll = homeHead && createReadAll({lang, isUnread, markAllRead});
+  if (homeReadAll) homeHead.append(homeReadAll.button);
 
   function refresh() {
+    if (homeReadAll) homeReadAll.update(items);
     for (const link of links) link.querySelector('[data-news-unread]').hidden = !isUnread(link.dataset.newsId);
     if (updateBell) updateBell(items);
   }
