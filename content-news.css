@@ -190,26 +190,30 @@
   display: flex;
   flex: 0 0 auto;
   justify-content: end;
-  padding-inline: 1rem;
+  padding: .45rem 1rem;
   border-bottom: 1px solid #e0d9cf;
 }
 .news-read-all {
   min-height: 44px;
-  padding: .35rem .25rem;
-  border: 0;
-  background: transparent;
+  padding: .4rem .8rem;
+  border: 1px solid #9f8773;
+  border-radius: 8px;
+  background: #fffcf7;
   color: #523827;
   font-family: inherit;
   font-size: .875rem;
   font-weight: 650;
   line-height: 1.35;
-  text-decoration: underline;
-  text-underline-offset: .18em;
+  text-decoration: none;
   cursor: pointer;
 }
+.news-read-all[aria-disabled="false"]:hover {
+  background: #f0e5d8;
+}
 .news-read-all[aria-disabled="true"] {
+  border-color: #d3cbc0;
+  background: #f1ede7;
   color: #6e655c;
-  text-decoration: none;
   cursor: default;
 }
 .news-read-all:focus-visible {
