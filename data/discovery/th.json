@@ -59,6 +59,14 @@
       "label": "หลังฟ้ามืด"
     },
     {
+      "id": "ukiyoe",
+      "title": "โทไคโดชินคันเซ็นในภาพพิมพ์อุกิโยะเอะ",
+      "description": "เปรียบเทียบ 53 สถานีของฮิโรชิเงะและภูเขาไฟฟูจิของโฮกูไซกับวิวชินคันเซ็นวันนี้",
+      "path": "/th/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "ภาพพิมพ์อุกิโยะเอะและทิวทัศน์"
+    },
+    {
       "id": "window_moments",
       "title": "สภาพอากาศที่เห็นจากชินคันเซ็น",
       "description": "รุ้ง หิมะ เมฆ และฟ้าแลบ ท้องฟ้าที่เกิดขึ้นเพียงครั้งเดียว",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "ตามรอยภาพพิมพ์อุกิโยะเอะ จากหน้าต่างชินคันเซ็นโทไคโด",
+      "path": "/th/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

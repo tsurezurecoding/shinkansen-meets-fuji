@@ -59,6 +59,14 @@
       "label": "入夜之後"
     },
     {
+      "id": "ukiyoe",
+      "title": "浮世绘里的东海道新干线",
+      "description": "将广重的东海道五十三次与北斋的富士山，与今天的新干线车窗对照欣赏。",
+      "path": "/zh-Hans/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "浮世绘与车窗"
+    },
+    {
       "id": "window_moments",
       "title": "新干线上看到的天气",
       "description": "彩虹、雪、云与闪电：只出现一次的天空。",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "透过浮世绘，走读东海道新干线",
+      "path": "/zh-Hans/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

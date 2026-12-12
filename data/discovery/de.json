@@ -59,6 +59,14 @@
       "label": "NACH EINBRUCH DER DUNKELHEIT"
     },
     {
+      "id": "ukiyoe",
+      "title": "Tokaido Shinkansen im Ukiyo-e",
+      "description": "Vergleiche Hiroshiges 53 Stationen und Hokusais Fuji mit heutigen Shinkansen-Ausblicken.",
+      "path": "/de/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "UKIYO-E & AUSBLICKE"
+    },
+    {
       "id": "window_moments",
       "title": "Wetter vom Shinkansen aus",
       "description": "Regenbogen, Schnee, Wolken und Blitze: ein Himmel, den es nur einmal gibt.",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "Der Tōkaidō-Shinkansen im Blick der Ukiyo-e",
+      "path": "/de/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

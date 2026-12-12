@@ -59,6 +59,14 @@
       "label": "어두워진 뒤"
     },
     {
+      "id": "ukiyoe",
+      "title": "우키요에로 따라가는 도카이도 신칸센",
+      "description": "히로시게의 도카이도 53역참과 호쿠사이의 후지산을 오늘의 신칸센 차창과 비교해 보세요.",
+      "path": "/ko/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "우키요에와 차창"
+    },
+    {
       "id": "window_moments",
       "title": "신칸센에서 보는 날씨",
       "description": "무지개와 눈, 구름, 번개. 한 번뿐인 하늘입니다.",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "우키요에로 따라가는 도카이도 신칸센",
+      "path": "/ko/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

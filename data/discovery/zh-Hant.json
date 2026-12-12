@@ -59,6 +59,14 @@
       "label": "入夜之後"
     },
     {
+      "id": "ukiyoe",
+      "title": "浮世繪裡的東海道新幹線",
+      "description": "把廣重的東海道五十三次與北齋的富士山，與今日的新幹線車窗並排對照。",
+      "path": "/zh-Hant/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "浮世繪與車窗"
+    },
+    {
       "id": "window_moments",
       "title": "新幹線上看到的天氣",
       "description": "彩虹、雪、雲與閃電：只出現一次的天空。",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "透過浮世繪，走讀東海道新幹線",
+      "path": "/zh-Hant/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

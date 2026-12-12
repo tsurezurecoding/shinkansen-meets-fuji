@@ -36,6 +36,9 @@ function localizeEnglishRail(html) {
     ["川と橋を、車窓から", "Rivers by Shinkansen"],
     ["東京〜新大阪間の川と橋を、東海道新幹線から眺める。", "From Tokyo to Shin-Osaka, follow rivers and bridges along the Tokaido Shinkansen."],
     ["川と橋", "RIVERS & BRIDGES"],
+    ["浮世絵でたどる、東海道新幹線", "Tokaido Shinkansen in Ukiyo-e"],
+    ["広重の東海道五十三次と北斎の富士を、いまの車窓と見比べる。", "Compare Hiroshige's 53 Stations and Hokusai's Mt. Fuji with today's Shinkansen views."],
+    ["浮世絵×車窓", "UKIYO-E & VIEWS"],
     ["車窓の観覧車を集める", "Find the ferris wheels"],
     ['<span class="copy-chunk">街の向こうの、</span><span class="copy-chunk">小さな輪を探す。</span>', "Look for little wheels beyond the city."],
     ["一度きりの車窓", "Weather Seen from the Shinkansen"],
@@ -70,6 +73,7 @@ function localizeEnglishRail(html) {
   ];
   const routes = [
     ["rivers.html", "en/rivers.html"],
+    ["ukiyoe.html", "en/ukiyoe.html"],
     ["ferris-wheels.html", "en/ferris-wheels.html"],
     ["castles.html", "en/castles.html"],
     ["start.html", "en/start.html"],
@@ -127,7 +131,7 @@ function localizeEnglishRail(html) {
     return card;
   });
   const everyday=`<a class="journey-intent-card journey-intent-cloudy" href="en/everyday-japan.html" data-cta-track="zukan_theme_click" data-cta-id="everyday_japan"><img src="images/foods/onigiri.webp" alt="" loading="lazy" decoding="async"><span class="journey-intent-copy"><small>EVERYDAY JAPAN</small><strong>Everyday Japan</strong><span>Food, drinks and countryside stories.</span></span></a>`;
-  const restOrder=['hanabi','yakei','window_moments','sparkling_dreams','reflections','ferris_wheels','727_collection'];
+  const restOrder=['hanabi','yakei','ukiyoe','window_moments','sparkling_dreams','reflections','ferris_wheels','727_collection'];
   const rest=featureCards.filter(c=>!leading.includes(c));
   rest.sort((a,b)=>restOrder.indexOf(a.match(/data-cta-id="([^"]+)"/)?.[1])-restOrder.indexOf(b.match(/data-cta-id="([^"]+)"/)?.[1]));
   const ordered=[...leading,everyday,...rest];

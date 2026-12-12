@@ -168,6 +168,13 @@ const contentFiles = [
   "en/rivers.html",
   "rivers.js",
   "rivers.css",
+  // Ukiyo-e feature page: ten language editions and its shared runtime assets.
+  "ukiyoe.html",
+  "en/ukiyoe.html",
+  "ukiyoe.js",
+  "ukiyoe.css",
+  "data/ukiyoe-print-sources.json",
+  ...await walkFiles("images/ukiyoe", p => /\.jpg$/.test(p)),
   "billboards.html", "en/billboards.html", "billboards.css",
   ...await walkFiles("images/billboards", p => /\.webp$/.test(p)),
   ...await walkFiles("images/rivers", p => /\.jpg$/.test(p)),

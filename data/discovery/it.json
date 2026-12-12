@@ -59,6 +59,14 @@
       "label": "DOPO IL TRAMONTO"
     },
     {
+      "id": "ukiyoe",
+      "title": "Tokaido Shinkansen nell’ukiyo-e",
+      "description": "Confronta le 53 stazioni di Hiroshige e il Fuji di Hokusai con le vedute di oggi dal Shinkansen.",
+      "path": "/it/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "UKIYO-E E VEDUTE"
+    },
+    {
       "id": "window_moments",
       "title": "Il tempo visto dallo Shinkansen",
       "description": "Arcobaleni, neve, nuvole e fulmini: cieli irripetibili.",
@@ -116,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "Il Tokaido Shinkansen attraverso l’ukiyo-e",
+      "path": "/it/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -216,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

@@ -1,0 +1,423 @@
+{
+  "lang": "en",
+  "metaTitle": "Tokaido Shinkansen Through Ukiyo-e: Hiroshige & Hokusai Today",
+  "description": "Compare Utagawa Hiroshige's Fifty-Three Stations of the Tokaido and Katsushika Hokusai's Thirty-Six Views of Mount Fuji with real views from the Tokaido Shinkansen window, plus museums to see original prints.",
+  "skipLink": "Skip to the story",
+  "backToGuide": "Window field guide",
+  "zoom": "Enlarge ↗",
+  "closeDialog": "Close",
+  "dialogLabel": "Enlarged image",
+  "viewSwitch": {
+    "ariaLabel": "Display mode",
+    "both": "Side by side",
+    "print": "Ukiyo-e",
+    "window": "Window"
+  },
+  "hero": {
+    "eyebrow": "SHINKANSEN WINDOW · UKIYO-E",
+    "title": "The Tokaido Shinkansen Through Ukiyo-e",
+    "lead": "Hiroshige’s Fifty-Three Stations and Hokusai’s Mount Fuji — compare Edo-period woodblock prints with today’s bullet train window.",
+    "story": "The old Tokaido road between Edo (Tokyo) and Kyoto once took about two weeks on foot. Today the Tokaido Shinkansen crosses the same corridor in roughly 2 hours 15 minutes. Place classic prints beside modern window photos, and both what changed and what endured come into focus.",
+    "cta": "Follow Tokyo to Kyoto",
+    "footnote": "Jump to museums for original ukiyo-e prints",
+    "printTag": "c. 1833–34 · Ukiyo-e",
+    "printCaption": "Hiroshige, Left-Side Fuji at Yoshiwara-juku (MET · CC0)",
+    "printCreditLink": "MET · CC0",
+    "printAlt": "Utagawa Hiroshige's woodblock print Yoshiwara: Left-Side Fuji, showing Mount Fuji on the left beyond a winding pine-lined road.",
+    "printModalCaption": "Utagawa Hiroshige, Yoshiwara: Left-Side Fuji (Hoeido edition, c. 1833–34). Metropolitan Museum of Art (CC0).",
+    "windowTag": "Today’s window · Seat E",
+    "windowCaption": "Fuji River and Mount Fuji (Seat E · Shinkansen Window)",
+    "windowAlt": "Mount Fuji rising behind the Fuji River and the white arches of a water-pipeline bridge, seen from the Shinkansen.",
+    "windowModalCaption": "Mount Fuji and the white pipeline bridge over the Fuji River between Shin-Fuji and Shizuoka (Seat E). Photo: Shinkansen Window"
+  },
+  "chaptersNavLabel": "Chapters: Ukiyo-e and the Tokaido Shinkansen",
+  "chapters": [
+    { "id": "route-overview", "num": "01", "label": "Edo & Now" },
+    { "id": "odawara", "num": "02", "label": "Odawara" },
+    { "id": "fuji-area", "num": "03", "label": "Fuji & Tea" },
+    { "id": "yui-satta", "num": "04", "label": "Satta Pass" },
+    { "id": "oi-hamanako", "num": "05", "label": "Oi & Hamana" },
+    { "id": "seta-kyoto", "num": "06", "label": "Kyoto & Art" }
+  ],
+  "sec1": {
+    "eyebrow": "01 / TWO JOURNEYS, ONE CORRIDOR",
+    "title": "A Two-Week Highway, Seen in Two Hours",
+    "lead": "Hiroshige’s traveler’s diary and Hokusai’s bold views of Mount Fuji overlap along the same Tokyo–Kyoto corridor.",
+    "paragraphs": [
+      "Ukiyo-e woodblock prints shaped how the world imagines Japan. Two of the most celebrated series — Utagawa Hiroshige’s Fifty-Three Stations of the Tokaido and Katsushika Hokusai’s Thirty-Six Views of Mount Fuji — depict rivers, passes, tea hills and post towns along the historic route linking Tokyo and Kyoto.",
+      "The Tokaido Shinkansen does not trace the old highway meter for meter. It tunnels beneath mountain passes and bridges inlets once crossed by ferry. Yet the river names, mountain silhouettes and working landscapes outside your window still echo those 19th-century prints."
+    ],
+    "pillarsAria": "Three perspectives: Hiroshige, Hokusai and the Shinkansen window",
+    "pillars": [
+      {
+        "kanji": "広重",
+        "sub": "HIROSHIGE · TOKAIDO 53",
+        "title": "Weather and rhythm of the road",
+        "body": "Rain, snow, river crossings and ferries. Following 53 post stations from Nihonbashi to Kyoto’s Sanjo Bridge, Hiroshige captured the mood of traveling on foot."
+      },
+      {
+        "kanji": "北斎",
+        "sub": "HOKUSAI · 36 VIEWS",
+        "title": "Working lives before Mount Fuji",
+        "body": "In The Great Wave and Fuji from the Katakura Tea Fields, Hokusai framed waves, tea pickers and porters in the foreground against the distant peak."
+      },
+      {
+        "kanji": "車窓",
+        "sub": "SHINKANSEN WINDOW",
+        "title": "Spot what changed — and stayed",
+        "body": "Pine avenues gave way to towns and paper mills, yet broad gravel riverbeds and mountain ridges remain. Noticing the contrast makes every passing mile richer."
+      }
+    ],
+    "routeBoxTitle": "Tokyo to Kyoto: Compare 6 Stops",
+    "routeBoxLead": "Select a stop to compare Edo-period foot travel with today’s Nozomi Shinkansen estimate from Tokyo.",
+    "routeStopsAria": "Select one of six Tokaido stops",
+    "routeEdoLabel": "Old Tokaido Road (Edo period)",
+    "routeNowLabel": "Tokaido Shinkansen today",
+    "routeStops": {
+      "odawara": {
+        "time": "~30 min",
+        "name": "Odawara",
+        "sub": "Sakawa · Castle",
+        "title": "01 Odawara & Sakawa River",
+        "seat": "Sakawa River: Seat E / Odawara Castle: Seat A (~30–31 min)",
+        "edo": "Day 2–3 from Edo. With no bridges allowed, porters carried travelers across the Sakawa River on their shoulders before the castle town and Hakone pass.",
+        "now": "After crossing the Sagami Plain, the Shinkansen sweeps over the Sakawa on a steel bridge, followed moments later by Odawara Castle on the Seat A side.",
+        "jumpLabel": "Compare Odawara & Sakawa River ↓"
+      },
+      "yoshiwara": {
+        "time": "~45 min",
+        "name": "Yoshiwara",
+        "sub": "Left Fuji · Tea",
+        "title": "02 Yoshiwara-juku & Tea Hills",
+        "seat": "Mt. Fuji: Seat E / Shinkansen Left Fuji: Seat A (~44–62 min)",
+        "edo": "Around Day 4. A bend in the relocated post town of Yoshiwara-juku briefly put Mount Fuji on a westbound traveler’s left. Hokusai also painted Fuji beyond tea fields.",
+        "now": "Past Fuji City, Mount Fuji stays on the right (Seat E). The Shinkansen’s own brief 'Left-Side Fuji' appears at a different spot just past Shizuoka Station (Seat A).",
+        "jumpLabel": "Compare Yoshiwara & Tea Fields ↓"
+      },
+      "yui": {
+        "time": "~48 min",
+        "name": "Yui",
+        "sub": "Satta Pass",
+        "title": "03 Yui & Satta Pass",
+        "seat": "Same angle not visible from the train (Shin-Fuji – Shizuoka)",
+        "edo": "Travelers climbed a sheer cliff trail above Suruga Bay to avoid crashing waves, looking straight across the water toward Mount Fuji.",
+        "now": "The Shinkansen runs below the cliff through tunnels and along the coast. To see Hiroshige’s cliffside view, visit the Satta Pass overlook on foot from Yui.",
+        "jumpLabel": "See the Satta Pass elevation diagram ↓"
+      },
+      "oi": {
+        "time": "~58 min",
+        "name": "Oi River",
+        "sub": "Shimada · Kanaya",
+        "title": "04 Shimada & Kanaya (Oi River)",
+        "seat": "Both sides (Shizuoka – Kakegawa, ~58 min)",
+        "edo": "No bridge and no ferries. High water halted travel for days. Both Hiroshige and Hokusai painted long lines of porters wading across the current.",
+        "now": "The bullet train crosses the wide gravel riverbed in seconds, yet the length of the bridge still hints at why this river once stopped entire processions.",
+        "jumpLabel": "Compare the Oi River ↓"
+      },
+      "hamanako": {
+        "time": "~73 min",
+        "name": "Hamana",
+        "sub": "Maisaka · Lake",
+        "title": "05 Maisaka & Lake Hamana",
+        "seat": "Both sides (Hamamatsu – Toyohashi, ~73 min)",
+        "edo": "Travelers boarded ferries at Maisaka across the Imagiri channel to the Arai checkpoint. Hiroshige framed the tranquil inlet with distant Mount Fuji.",
+        "now": "The Shinkansen bridges straight across Bentenjima: look for the red torii gate on Seat A and open lake water on Seat E (with distant Fuji on crisp winter mornings).",
+        "jumpLabel": "Compare Lake Hamana ↓"
+      },
+      "seta": {
+        "time": "~130 min",
+        "name": "Seta & Kyoto",
+        "sub": "Bridge · Kamo",
+        "title": "06 Seta Bridge & Kyoto",
+        "seat": "Seta no Karahashi: Seat E (Maibara – Kyoto, ~130 min)",
+        "edo": "Near journey’s end, travelers crossed Seta no Karahashi at Lake Biwa’s outlet before reaching Sanjo Bridge in Kyoto. Hiroshige also depicted Seta in his Eight Views of Omi.",
+        "now": "Shortly before Kyoto Station, Seta no Karahashi appears on the Seat E side, followed by the Kamo River right as your 2-hour-15-minute ride concludes.",
+        "jumpLabel": "Compare Seta Bridge & Kyoto ↓"
+      }
+    },
+    "greatWave": {
+      "alt": "Katsushika Hokusai's The Great Wave off Kanagawa, with towering blue waves framing a small snow-capped Mount Fuji.",
+      "modalCaption": "Katsushika Hokusai, The Great Wave off Kanagawa (c. 1831). Public domain. One of the world's most recognizable prints, set on Tokyo Bay just south of the Shinkansen route.",
+      "captionPrefix": "Hokusai, The Great Wave off Kanagawa (",
+      "creditLink": "Public domain",
+      "captionSuffix": "). Imported Prussian blue pigment transformed Edo landscape prints. Its setting off Kanagawa lies on Tokyo Bay just south of the Shinagawa–Shin-Yokohama stretch."
+    }
+  },
+  "sec2": {
+    "eyebrow": "02 / ODAWARA & SAKAWA RIVER",
+    "title": "From Porters’ Shoulders to a Steel Bridge",
+    "lead": "Station 9, Odawara — the castle town before Hakone, and the wide gravel bed of the Sakawa River.",
+    "sectionPill": "Shin-Yokohama – Odawara",
+    "seatPills": ["Sakawa River: Seat E", "Odawara Castle: Seat A"],
+    "caution": "The woodblock print and Shinkansen photo are from different vantage points and directions; compare the crossing experience and terrain.",
+    "printTitle": "Hiroshige, Odawara: Sakawa River",
+    "printSub": "c. 1833–34",
+    "printAlt": "Utagawa Hiroshige's Odawara print showing porters carrying travelers across the wide Sakawa River toward Odawara Castle and Hakone mountains.",
+    "printModalCaption": "Utagawa Hiroshige, Odawara: Sakawa River (Hoeido edition, c. 1833–34). Metropolitan Museum of Art (CC0).",
+    "printCapPrefix": "Hoeido edition (",
+    "printCapLink": "Metropolitan Museum of Art · CC0",
+    "printCapSuffix": "). River porters in the foreground, Odawara Castle and Hakone hills beyond.",
+    "windowTitle": "Sakawa River today",
+    "windowSub": "Seat E",
+    "windowAlt": "Broad gravel bars of the Sakawa River and the Iizumi Intake Weir gates seen past steel bridge girders.",
+    "windowModalCaption": "Sakawa River and the Iizumi Intake Weir from Seat E between Shin-Yokohama and Odawara. Photo: Shinkansen Window",
+    "windowCaption": "Gravel bars and the Iizumi Intake Weir upstream (Photo: Shinkansen Window).",
+    "contrasts": [
+      { "label": "Crossing", "val": "Porters → Steel bridge", "note": "No bridges were permitted here in the Edo period; porters carried travelers through the shallows." },
+      { "label": "Still there", "val": "Gravel bars & Hakone hills", "note": "The wide riverbed and the sudden rise of the Hakone range remain unmistakable." },
+      { "label": "Just after", "val": "Odawara Castle on Seat A", "note": "Moments after the river, look toward the sea side (Seat A) for the white castle keep." }
+    ],
+    "body": "In Hiroshige’s Odawara, the wide gravel bed of the Sakawa River fills most of the frame, with Odawara Castle and the Hakone mountains rising behind it. About 30 minutes out of Tokyo, crossing this river still marks the moment flat coastal plains give way to the mountains and tunnels of Hakone.",
+    "links": {
+      "sakawaRiver": "See the Sakawa River in Rivers by Shinkansen",
+      "odawaraCastle": "Explore Odawara Castle from the window"
+    }
+  },
+  "sec3": {
+    "eyebrow": "03 / YOSHIWARA, TEA FIELDS & MT. FUJI",
+    "title": "Left-Side Fuji and Fuji Beyond the Tea Fields",
+    "lead": "Hiroshige’s Yoshiwara-juku and Hokusai’s Katakura Tea Fields show everyday life framed against Mount Fuji.",
+    "yoshiwara": {
+      "sectionPill": "Mishima – Shin-Fuji – Shizuoka",
+      "seatPills": ["Fuji City: Seat E", "Shinkansen Left Fuji: Seat A"],
+      "caution": "Hiroshige’s Yoshiwara-juku (Fuji City, not the Edo pleasure quarter) and the Shinkansen photo are at different locations and angles.",
+      "printTitle": "Hiroshige, Yoshiwara: Left-Side Fuji",
+      "printSub": "Station 14 · Hoeido edition",
+      "printAlt": "Utagawa Hiroshige's Yoshiwara: Left-Side Fuji, showing a horse carrying travelers along a curving pine avenue with Mount Fuji on the left.",
+      "printModalCaption": "Utagawa Hiroshige, Yoshiwara: Left-Side Fuji (Hoeido edition). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Hoeido edition (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). Rice paddies flank the curving pine-lined highway.",
+      "windowTitle": "Mishima to Shin-Fuji today",
+      "windowSub": "Seat E",
+      "windowAlt": "Mount Fuji rising beyond green rice fields and a red-and-white paper-mill chimney, seen from Seat E.",
+      "windowModalCaption": "Rice fields and Mount Fuji from Seat E between Mishima and Shin-Fuji, with a paper-mill chimney on the left. Photo: Shinkansen Window",
+      "windowCaption": "Mount Fuji beyond paddies and a paper-mill chimney (Photo: Shinkansen Window).",
+      "paragraphs": [
+        "Walking west along the old Tokaido, travelers normally kept Mount Fuji on their right. After storm surges forced Yoshiwara-juku inland, the highway bent sharply north — creating a famous 300-meter stretch where Mount Fuji unexpectedly appeared on the left (Hidari Fuji).",
+        "Because the Shinkansen runs straight east–west through Fuji City, Mount Fuji stays on your right (Seat E) here. Yet the bullet train has its own brief 'Left-Side Fuji' at a completely different spot: just past Shizuoka Station after crossing the Abe River, a curve brings Mount Fuji into view for a few seconds on the Seat A side."
+      ],
+      "links": {
+        "leftFuji": "Read about the Shinkansen’s Left-Side Fuji",
+        "fujikawaBridge": "Explore the Fuji River and pipeline bridge"
+      }
+    },
+    "katakura": {
+      "sectionPill": "Hokusai · 36 Views of Mt. Fuji",
+      "seatPills": ["Shizuoka Tea Fields: Seats A & E"],
+      "caution": "Hokusai’s Katakura tea plantation is believed to be near modern Fuji City, while the window photo shows tea slopes between Shizuoka and Kakegawa.",
+      "printTitle": "Hokusai, Katakura Tea Fields",
+      "printSub": "c. 1830–32",
+      "printAlt": "Katsushika Hokusai's Fuji from the Katakura Tea Fields in Suruga, with tea pickers and horses working in the foreground beneath Mount Fuji.",
+      "printModalCaption": "Katsushika Hokusai, Fuji from the Katakura Tea Fields in Suruga. Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Thirty-Six Views of Mount Fuji (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). Daily farm work set against the snow-capped peak.",
+      "windowTitle": "Shizuoka tea fields today",
+      "windowSub": "Shizuoka – Kakegawa",
+      "windowAlt": "Rolling green tea rows dotted with frost-protection fans seen from the Shinkansen window.",
+      "windowModalCaption": "Shizuoka tea fields and frost-protection fans between Shizuoka and Kakegawa. Photo: Shinkansen Window",
+      "windowCaption": "Neat green tea rows and frost fans on the hillside (Photo: Shinkansen Window).",
+      "body": "Part of what makes Hokusai’s Mount Fuji timeless is that he never isolated the mountain from human life. The baskets of tea pickers and packhorses in his foreground lead naturally into the rolling green tea slopes and frost fans passing outside the Shinkansen window in Shizuoka today.",
+      "links": {
+        "teaFields": "Discover Shizuoka’s tea fields",
+        "fujiSpot": "Full guide to seeing Mount Fuji"
+      }
+    }
+  },
+  "sec4": {
+    "eyebrow": "04 / YUI & SATTA PASS",
+    "title": "A View You Cannot See From the Train — and Why",
+    "lead": "Station 16, Yui — comparing Hiroshige’s cliffside Satta Pass with the Shinkansen’s coastal tunnels below.",
+    "sectionPill": "Shin-Fuji – Shizuoka",
+    "notePill": "Different elevation from the train",
+    "caution": "Hiroshige’s elevated cliffside composition is not visible from the Shinkansen window. Instead of forcing an unrelated photo, this diagram compares the two elevations.",
+    "printTitle": "Hiroshige, Yui: Satta Peak",
+    "printSub": "Station 16 · Hoeido edition",
+    "printAlt": "Utagawa Hiroshige's Yui: Satta Peak, looking down from a steep cliff trail over Suruga Bay toward Mount Fuji.",
+    "printModalCaption": "Utagawa Hiroshige, Yui: Satta Peak (Hoeido edition). Edo-Tokyo Museum (Public domain).",
+    "printCapPrefix": "Hoeido edition (",
+    "printCapLink": "Edo-Tokyo Museum · Public domain",
+    "printCapSuffix": "). Looking down across Suruga Bay toward Mount Fuji.",
+    "diagramTitle": "Elevation Comparison",
+    "diagramSub": "Pass above vs. rail below",
+    "svgTitle": "Elevation difference between Satta Pass and the Shinkansen",
+    "svgDesc": "Schematic diagram comparing Hiroshige's cliff-top viewpoint at Satta Pass with the Tokaido Shinkansen passing below through coastal tunnels.",
+    "svgFuji": "Mt. Fuji",
+    "svgBay": "Suruga Bay",
+    "svgEdoHead": "Hiroshige’s view (Cliff top)",
+    "svgEdoLine1": "Old Tokaido · Satta Pass trail",
+    "svgEdoLine2": "Bay, coast and Fuji in one sweep",
+    "svgTrainBadge": "Shinkansen",
+    "svgNowHead": "Shinkansen today (Lower tunnels)",
+    "svgNowLine1": "Runs below with highway & JR rail",
+    "svgNowLine2": "* Schematic diagram (not to scale)",
+    "diagramCaption": "From the Satta Pass overlook in Shizuoka, you can see Hiroshige’s classic panorama with modern expressways and railways layered directly beneath the ridge. Check Shizuoka City’s official trail notices before visiting on foot.",
+    "body": "Between the Fuji River and Shizuoka Station, the Shinkansen slips through a sequence of tunnels right beneath the cliffs of Satta Pass. Even though the train never climbs to Hiroshige’s ridge, knowing you are gliding underneath one of ukiyo-e’s most dramatic viewpoints changes how you watch the flashes of Suruga Bay between tunnels."
+  },
+  "sec5": {
+    "eyebrow": "05 / OI RIVER & LAKE HAMANA",
+    "title": "Crossing Yesterday’s Barriers in Seconds",
+    "lead": "The Oi River at Shimada and Kanaya, and the ferry inlet of Lake Hamana at Maisaka.",
+    "shimada": {
+      "sectionPill": "Shizuoka – Kakegawa",
+      "seatPills": ["Oi River: Both sides"],
+      "caution": "The prints show Edo-period river crossings; the window photo shows the modern Shinkansen crossing over the Oi River.",
+      "printTitle": "Hiroshige, Shimada: Oi River",
+      "printSub": "Station 23 · Hoeido edition",
+      "printAlt": "Utagawa Hiroshige's Shimada print showing a long procession and porters crossing the broad riverbed of the Oi River.",
+      "printModalCaption": "Utagawa Hiroshige, Shimada: Suruga Bank of the Oi River (Hoeido edition). Rijksmuseum (CC0).",
+      "printCapPrefix": "Hoeido edition (",
+      "printCapLink": "Rijksmuseum · CC0",
+      "printCapSuffix": "). A daimyo procession wades across the vast riverbed.",
+      "windowTitle": "Oi River today",
+      "windowSub": "Shizuoka – Kakegawa",
+      "windowAlt": "Curving stream channels across the wide grey gravel bed of the Oi River seen through bridge girders.",
+      "windowModalCaption": "The Oi River from the Shinkansen between Shizuoka and Kakegawa. Photo: Shinkansen Window",
+      "windowCaption": "A curving channel across the wide stony riverbed (Photo: Shinkansen Window).",
+      "body": "With no bridges and no ferries, the Oi River was the Tokaido’s greatest obstacle — heavy rain could strand travelers in Shimada or Kanaya for days. The Shinkansen clears the entire valley in seconds, yet the broad gravel flats beneath the bridge still show why this crossing was feared.",
+      "kanayaAlt": "Katsushika Hokusai's Fuji Seen from Kanaya on the Tokaido, with porters battling choppy waves in the Oi River under Mount Fuji.",
+      "kanayaModalCaption": "Katsushika Hokusai, Fuji Seen from Kanaya on the Tokaido. Metropolitan Museum of Art (CC0).",
+      "kanayaCapPrefix": "Hokusai’s take on the same crossing — Fuji Seen from Kanaya (",
+      "kanayaCapLink": "Metropolitan Museum of Art · CC0",
+      "kanayaCapSuffix": "). Where Hiroshige steps back for a sweeping panorama, Hokusai drops down into the churning waves.",
+      "links": {
+        "oiRiver": "See the Oi River in Rivers by Shinkansen"
+      }
+    },
+    "maisaka": {
+      "sectionPill": "Hamamatsu – Toyohashi",
+      "seatPills": ["Lake Hamana: Seats A & E"],
+      "caution": "Hiroshige’s Maisaka looks across the Imagiri inlet toward Mount Fuji; the photo looks toward the red torii gate at Bentenjima (Seat A).",
+      "printTitle": "Hiroshige, Maisaka: Imagiri",
+      "printSub": "Station 30 · Hoeido edition",
+      "printAlt": "Utagawa Hiroshige's Maisaka print showing a calm blue inlet, pine-fringed shoreline and distant Mount Fuji.",
+      "printModalCaption": "Utagawa Hiroshige, Maisaka: View of Imagiri (Hoeido edition). Museum of Fine Arts, Boston (Public domain).",
+      "printCapPrefix": "Hoeido edition (",
+      "printCapLink": "Museum of Fine Arts, Boston · Public domain",
+      "printCapSuffix": "). The tranquil inlet opening to the Pacific, with distant Fuji.",
+      "windowTitle": "Lake Hamana today",
+      "windowSub": "Seat A · Bentenjima",
+      "windowAlt": "A red torii gate standing in the blue waters of Lake Hamana near Bentenjima, seen from Seat A.",
+      "windowModalCaption": "Lake Hamana and the red torii gate at Bentenjima from Seat A. Photo: Shinkansen Window",
+      "windowCaption": "The red torii gate of Bentenjima in Lake Hamana (Photo: Shinkansen Window).",
+      "body": "Edo travelers boarded ferries at Maisaka to cross the Imagiri channel to the Arai checkpoint. Today the Shinkansen runs straight across the lake via Bentenjima, offering views of the red torii gate toward the ocean (Seat A) and wide lake water on Seat E — where Mount Fuji still appears on crisp winter mornings."
+      ,
+      "links": {
+        "hamanakoSpot": "Explore Lake Hamana from the window",
+        "hamanakoFuji": "Spotting Mount Fuji across Lake Hamana"
+      }
+    }
+  },
+  "sec6": {
+    "eyebrow": "06 / SETA, KYOTO & MUSEUMS",
+    "title": "Seta Bridge Before Kyoto, and Where to See Real Prints",
+    "lead": "Arriving in Kyoto along the Seta and Kamo rivers, plus four museums to view original ukiyo-e.",
+    "seta": {
+      "sectionPill": "Maibara – Kyoto",
+      "seatPills": ["Seta no Karahashi: Seat E"],
+      "caution": "Hiroshige’s Sunset at Seta belongs to his Eight Views of Omi series rather than the Fifty-Three Stations of the Tokaido.",
+      "printTitle": "Hiroshige, Sunset at Seta",
+      "printSub": "c. 1834 · Eight Views of Omi",
+      "printAlt": "Utagawa Hiroshige's Sunset at Seta, showing the long wooden Seta no Karahashi Bridge beneath Mount Mikami in warm evening light.",
+      "printModalCaption": "Utagawa Hiroshige, Sunset at Seta (Eight Views of Omi, c. 1834). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Eight Views of Omi (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). Triangular Mount Mikami ('Omi Fuji') rises behind the bridge.",
+      "windowTitle": "Seta River & Bridge today",
+      "windowSub": "Seat E",
+      "windowAlt": "Broad water of the Seta River flowing out of Lake Biwa, with Seta no Karahashi Bridge spanning the banks.",
+      "windowModalCaption": "The Seta River and Seta no Karahashi Bridge from Seat E between Maibara and Kyoto. Photo: Shinkansen Window",
+      "windowCaption": "Lake Biwa’s natural outlet and Seta no Karahashi Bridge (Photo: Shinkansen Window).",
+      "body": "West of Nagoya, the Shinkansen diverges from the old Tokaido (which went via Kuwana and Suzuka Pass) and heads inland past Sekigahara and Maibara. Near Lake Biwa’s southern tip, the routes reunite: Seta no Karahashi appears on the Seat E side just minutes before you cross the Kamo River into Kyoto.",
+      "links": {
+        "setaSpot": "Discover Seta no Karahashi Bridge",
+        "omiFuji": "See Mount Mikami (Omi Fuji)"
+      }
+    },
+    "kyoto": {
+      "sectionPill": "Approaching Kyoto Station",
+      "notePill": "Final stop · Kamo River",
+      "caution": "Historic Sanjo Bridge lies about 3 km north of Kyoto Station; the Shinkansen crosses the Kamo River farther downstream.",
+      "printTitle": "Hiroshige, Kyoto: Sanjo Bridge",
+      "printSub": "Final print · Hoeido edition",
+      "printAlt": "Utagawa Hiroshige's Kyoto: Sanjo Ohashi, showing travelers crossing the long wooden bridge over the Kamo River toward the Higashiyama hills.",
+      "printModalCaption": "Utagawa Hiroshige, Kyoto: Sanjo Bridge (Hoeido edition). Metropolitan Museum of Art (CC0).",
+      "printCapPrefix": "Hoeido edition (",
+      "printCapLink": "Metropolitan Museum of Art · CC0",
+      "printCapSuffix": "). The Kamo River bridge marking the end of the 53 stations.",
+      "windowTitle": "Kamo River & Kyoto today",
+      "windowSub": "Just east of Kyoto Station",
+      "windowAlt": "The Kamo River, road bridges, Kyoto skyline and surrounding hills seen from the Shinkansen.",
+      "windowModalCaption": "Crossing the Kamo River just east of Kyoto Station. Photo: Shinkansen Window",
+      "windowCaption": "The Kamo River, bridges, city and hills line up in one view (Photo: Shinkansen Window)."
+    },
+    "museums": {
+      "eyebrow": "WHERE TO SEE REAL UKIYO-E",
+      "title": "Museums to See Ukiyo-e Before or After Your Ride",
+      "lead": "Because woodblock print pigments fade under light, museums rotate their galleries every few weeks. Check each museum’s official schedule before visiting if you hope to see a specific print.",
+      "visitSite": "Official website ↗",
+      "items": {
+        "sumida": {
+          "area": "Ryogoku, Tokyo (~15 min from Tokyo Station)",
+          "name": "The Sumida Hokusai Museum",
+          "body": "Located in the ward where Hokusai lived most of his life. Permanent galleries trace his career with high-definition replicas and studio models, while special exhibitions display originals."
+        },
+        "ota": {
+          "area": "Harajuku, Tokyo",
+          "name": "Ota Memorial Museum of Art",
+          "body": "A dedicated ukiyo-e museum presenting rotating themed exhibitions of Hokusai, Hiroshige and Edo-period visual culture almost every month."
+        },
+        "tnm": {
+          "area": "Ueno, Tokyo",
+          "name": "Tokyo National Museum (Honkan)",
+          "body": "Its Japanese Gallery includes a dedicated ukiyo-e room that rotates masterpieces seasonally, often featuring works by Hiroshige and Hokusai."
+        },
+        "hiroshige": {
+          "area": "Yui, Shizuoka (historic Yui-juku post town)",
+          "name": "Shizuoka City Tokaido Hiroshige Museum of Art",
+          "body": "Built on the site of the former Yui-juku main inn near Satta Pass, this museum specializes in Hiroshige and the Tokaido print series."
+        }
+      }
+    }
+  },
+  "ending": {
+    "eyebrow": "NEXT RIDE",
+    "title": "Edo’s Highway, Layered Over Your Next Window View",
+    "body": "Pick your Shinkansen train to see exact passing times and which side to sit on for Mount Fuji, rivers, castles and more.",
+    "cta": "Build your train window guide"
+  },
+  "sourcesTitle": "Sources & Image Credits",
+  "credits": {
+    "credit-great-wave": "Katsushika Hokusai, The Great Wave off Kanagawa (c. 1831) · Public domain",
+    "credit-odawara": "Utagawa Hiroshige, Odawara: Sakawa River (Hoeido edition, c. 1833–34) · Metropolitan Museum of Art",
+    "credit-yoshiwara": "Utagawa Hiroshige, Yoshiwara: Left-Side Fuji (Hoeido edition, c. 1833–34) · Metropolitan Museum of Art",
+    "credit-katakura": "Katsushika Hokusai, Fuji from the Katakura Tea Fields in Suruga (c. 1830–32) · Metropolitan Museum of Art",
+    "credit-yui": "Utagawa Hiroshige, Yui: Satta Peak (Hoeido edition, c. 1833–34) · Edo-Tokyo Museum",
+    "credit-shimada": "Utagawa Hiroshige, Shimada: Suruga Bank of the Oi River (Hoeido edition, c. 1833–34) · Rijksmuseum",
+    "credit-kanaya": "Katsushika Hokusai, Fuji Seen from Kanaya on the Tokaido (c. 1830–32) · Metropolitan Museum of Art",
+    "credit-maisaka": "Utagawa Hiroshige, Maisaka: View of Imagiri (Hoeido edition, c. 1833–34) · Museum of Fine Arts, Boston",
+    "credit-seta": "Utagawa Hiroshige, Sunset at Seta (Eight Views of Omi, c. 1834) · Metropolitan Museum of Art",
+    "credit-kyoto": "Utagawa Hiroshige, Kyoto: Sanjo Bridge (Hoeido edition, c. 1833–34) · Metropolitan Museum of Art"
+  },
+  "windowPhotoCredit": "Shinkansen window photographs (Fuji River, Sakawa River, Mt. Fuji, Shizuoka tea fields, Oi River, Lake Hamana, Seta Bridge, Kamo River): Shinkansen Window (michikusa).",
+  "referencesNote": "Historical references (Japanese): Odawara City on the Sakawa crossing, Shimada City Museum on Oi River porters, Chisoku Art Museum Tokaido notes, Shizuoka Prefecture coastal records, JR Central route map.",
+  "backTop": "Back to top ↑",
+  "related": {
+    "eyebrow": "MORE FROM THE WINDOW",
+    "title": "More Window Features to Explore",
+    "readMore": "Read feature →",
+    "items": {
+      "rivers": {
+        "kicker": "RIVERS & BRIDGES",
+        "title": "A different view at every river",
+        "body": "Follow 19 rivers from Tokyo to Shin-Osaka — including the Sakawa, Fuji, Oi and Seta."
+      },
+      "castles": {
+        "kicker": "CASTLES",
+        "title": "Castles from the Shinkansen",
+        "body": "Spot Odawara, Kakegawa, Kiyosu, Hikone and other historic castles from your seat."
+      }
+    }
+  }
+}

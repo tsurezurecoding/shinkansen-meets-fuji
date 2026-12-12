@@ -59,6 +59,14 @@
       "label": "AFTER DARK"
     },
     {
+      "id": "ukiyoe",
+      "title": "Tokaido Shinkansen in Ukiyo-e",
+      "description": "Compare Hiroshige's 53 Stations and Hokusai's Mt. Fuji with today's Shinkansen views.",
+      "path": "/en/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "UKIYO-E & VIEWS"
+    },
+    {
       "id": "window_moments",
       "title": "Weather Seen from the Shinkansen",
       "description": "Rainbows, snow, clouds and lightning: skies that happen only once.",
@@ -124,6 +132,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "The Tokaido Shinkansen Through Ukiyo-e: Hiroshige & Hokusai",
+      "path": "/en/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -252,6 +267,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",
