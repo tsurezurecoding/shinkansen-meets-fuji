@@ -1,5 +1,26 @@
 [
   {
+    "id": "udon-soba-guide",
+    "date": "2026-12-12",
+    "kind": "feature",
+    "route": "udon-soba.html",
+    "titles": {
+      "ja": [
+        "日本のうどんとそば案内",
+        "｜種類・東西の出汁・讃岐と定番チェーン"
+      ],
+      "en": "A guide to Japan’s udon & soba: styles, dashi, Sanuki & chains",
+      "zh-Hant": "日本烏龍麵與蕎麥麵指南：種類、東西高湯、讚岐與連鎖名店",
+      "fr": "Guide de l’udon et du soba : styles, dashi, Sanuki et chaînes",
+      "de": "Guide zu Udon & Soba: Sorten, Dashi, Sanuki & Ketten",
+      "es": "Guía de udon y soba: estilos, dashi, Sanuki y cadenas",
+      "zh-Hans": "日本乌冬面与荞麦面指南：种类、东西高汤、赞岐与连锁名店",
+      "ko": "일본 우동·소바 가이드: 종류·동서 다시·사누키와 체인점",
+      "it": "Guida a udon e soba: stili, dashi, Sanuki e catene",
+      "th": "คู่มืออุด้งและโซบะญี่ปุ่น: ประเภท น้ำซุปดาชิ ซานุกิ และร้านดัง"
+    }
+  },
+  {
     "id": "ukiyoe-tokaido",
     "date": "2026-12-12",
     "kind": "feature",

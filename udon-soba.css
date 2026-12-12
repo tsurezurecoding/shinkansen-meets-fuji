@@ -1,0 +1,119 @@
+/* Article-only additions for Udon & Soba guide. Shared tokens, chrome and food layout remain unchanged. */
+.us-page { --us-accent:#355068; --us-accent-deep:#22374a; --us-tint:#f1f5f7; --us-border:#cdd7df; --us-warm:#8c542c; --us-warm-tint:#f7f2ec; --us-warm-border:#dfd1c2; }
+.us-page .food-hero h1 { line-height:1.45; }
+.us-page .food-hero figure { min-width:0; }
+.us-page .food-hero figure img { aspect-ratio:4/3; object-fit:cover; object-position:50% 50%; }
+.us-page .don-intro { margin-bottom:25px; }
+.us-page .don-article a { color:var(--us-accent); }
+.us-page .don-article a:hover { color:var(--ink); }
+.us-page .don-article > .don-section { padding-top:58px; }
+.us-page .don-section-heading,
+.us-page #tips > .don-eyebrow,
+.us-page #tips > h2,
+.us-page .don-ending > h2 { text-align:center; }
+.us-page .don-eyebrow { color:var(--us-accent); }
+.us-page .don-romaji { color:var(--us-accent); }
+.us-page .don-prose h3 { margin:30px 0 15px; font:700 23px/1.6 var(--font-serif); }
+.us-page .food-chapters { grid-template-columns:repeat(6,minmax(0,1fr)); }
+
+/* 2-column compare / photo grids */
+.us-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin-top:28px; }
+.us-grid-2 > section,
+.us-grid-2 > figure { min-width:0; }
+.us-grid-2 .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.us-cards > section { background:var(--paper-deep); border-radius:var(--radius); padding:26px; }
+.us-cards h3 { font-size:23px; margin:0 0 12px; }
+.us-cards figure { margin:0 0 20px; }
+.us-cards .don-photo img { aspect-ratio:16/10; object-fit:cover; }
+.us-cards p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+.us-card-lead { font-weight:700; font-size:15px !important; }
+.us-mini { padding-top:15px; border-top:1px solid #d9d0c0; font-size:12px !important; color:var(--ink-soft); }
+.us-mini strong { color:var(--ink); }
+
+/* 3-card overview grid */
+.us-trio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:28px; }
+.us-trio > section { min-width:0; padding-top:22px; border-top:1px solid var(--line); }
+.us-trio h3 { font-size:22px; margin:0 0 12px; }
+.us-trio h3 span { display:block; font:500 13px/1.7 var(--font-sans); color:var(--ink-soft); margin-top:4px; }
+.us-trio figure { margin:0 0 16px; }
+.us-trio .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.us-trio p:not(.don-romaji) { font-size:14px; line-height:1.95; margin:0 0 12px; }
+.us-meta { font-size:12px !important; color:var(--ink-soft); padding-top:10px; border-top:1px solid var(--line); }
+.us-meta strong { color:var(--ink); }
+
+/* Feature split */
+.us-split { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; margin:34px 0 12px; }
+.us-split figure { min-width:0; margin:0; }
+.us-split .don-photo img { aspect-ratio:4/3; object-fit:cover; }
+.us-split h3 { font:700 23px/1.6 var(--font-serif); margin:0 0 14px; }
+.us-split p:not(.don-romaji,.don-source) { font-size:14px; line-height:1.95; margin:0 0 14px; }
+
+/* Interactive East-West dashi & regional switcher */
+.us-region-box { max-width:860px; margin:32px auto 0; padding:24px 26px; background:var(--us-tint); border:1px solid var(--us-border); border-radius:var(--radius); }
+.us-region-head { margin:0 0 14px; }
+.us-region-head h3 { font:700 20px/1.6 var(--font-serif); margin:4px 0 6px; color:var(--ink); }
+.us-region-head p { margin:0; font-size:13px; line-height:1.85; color:var(--ink-soft); }
+.us-region-buttons { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 18px; }
+.us-region-buttons button { appearance:none; border:1px solid var(--us-border); background:#fff; color:var(--ink); border-radius:999px; padding:8px 15px; font:600 13px/1.4 var(--font-sans); cursor:pointer; transition:background .15s ease,color .15s ease,border-color .15s ease; }
+.us-region-buttons button:hover { border-color:var(--us-accent); color:var(--us-accent-deep); }
+.us-region-buttons button[aria-pressed="true"] { background:var(--us-accent); border-color:var(--us-accent); color:#fff; }
+.us-region-buttons button:focus-visible { outline:2px solid var(--us-accent); outline-offset:2px; }
+.us-region-panel { background:#fff; border:1px solid var(--us-border); border-radius:calc(var(--radius) - 2px); padding:18px 20px; }
+.us-region-panel-top { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; margin-bottom:10px; }
+.us-region-swatch { width:20px; height:20px; border-radius:999px; border:1px solid rgba(0,0,0,.15); flex-shrink:0; display:inline-block; }
+.us-region-panel strong { font:700 18px/1.5 var(--font-serif); color:var(--us-accent-deep); }
+.us-region-area { font-size:12px; font-weight:600; color:var(--ink-soft); background:var(--us-tint); padding:2px 10px; border-radius:999px; }
+.us-region-panel p { margin:0 0 10px; font-size:14px; line-height:1.9; color:var(--ink); }
+.us-region-panel p:last-child { margin-bottom:0; }
+.us-region-note { font-size:13px !important; color:var(--ink-soft) !important; padding-top:10px; border-top:1px dashed var(--us-border); }
+.us-region-note strong { font:700 13px/1.6 var(--font-sans); color:var(--ink); }
+
+/* Self-service udon steps */
+.us-steps { max-width:860px; margin:28px auto 0; padding:22px 24px; background:var(--us-warm-tint); border:1px solid var(--us-warm-border); border-radius:var(--radius); }
+.us-steps h3 { font:700 19px/1.6 var(--font-serif); margin:4px 0 14px; color:var(--ink); }
+.us-steps ol { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+.us-steps li { background:#fff; border:1px solid var(--us-warm-border); border-radius:calc(var(--radius) - 2px); padding:12px; font-size:12.5px; line-height:1.75; }
+.us-steps li b { display:block; font-size:11px; letter-spacing:.06em; color:var(--us-warm); margin-bottom:4px; }
+.us-steps li strong { display:block; font-size:13.5px; color:var(--ink); margin-bottom:4px; }
+
+/* Comparison tables */
+.us-table-wrap { max-width:900px; margin:30px auto 0; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.us-table { width:100%; border-collapse:collapse; font-size:13px; line-height:1.8; min-width:560px; }
+.us-table caption { text-align:left; font:700 15px/1.6 var(--font-serif); color:var(--ink); margin-bottom:10px; }
+.us-table th, .us-table td { text-align:left; padding:13px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+.us-table thead th { font-size:12px; color:var(--us-accent); border-top:1px solid var(--line); background:var(--paper-deep); font-weight:700; white-space:nowrap; }
+.us-table tbody th { font:700 14px/1.6 var(--font-serif); white-space:nowrap; color:var(--ink); }
+
+/* Glossary */
+.us-glossary { max-width:680px; margin:30px auto 0; }
+.us-glossary h3 { font:700 23px/1.65 var(--font-serif); margin:0 0 14px; }
+.us-glossary > p { font-size:14px; line-height:2; margin:0 0 16px; }
+.us-glossary dl { margin:18px 0; }
+.us-glossary dl > div { display:grid; grid-template-columns:148px 1fr; gap:18px; padding:15px 0; border-top:1px solid var(--line); }
+.us-glossary dl > div:last-child { border-bottom:1px solid var(--line); }
+.us-glossary dt { font-weight:700; font-size:15px; }
+.us-glossary dt small { display:block; font-size:11px; font-weight:500; color:var(--us-accent); letter-spacing:.04em; margin-top:2px; }
+.us-glossary dd { margin:0; font-size:14px; line-height:1.9; }
+
+.us-page .don-aside p + p { margin-top:14px; }
+.us-page .don-ending p { font-size:15px; line-height:2.1; margin-bottom:18px; }
+.us-page .don-sources { overflow-wrap:anywhere; }
+.us-page .spot-page-rail .active { color:inherit; }
+
+@media(max-width:900px) {
+  .us-trio { grid-template-columns:1fr; gap:28px; }
+  .us-steps ol { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:680px) {
+  .us-page .food-hero h1 { font-size:30px; }
+  .us-page .food-chapters { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .us-page .food-chapters a { padding:10px 2px; word-break:keep-all; overflow-wrap:anywhere; }
+  .us-page .don-article > .don-section { padding-top:43px; }
+  .us-grid-2, .us-split { grid-template-columns:1fr; gap:22px; }
+  .us-cards > section { padding:22px 20px; }
+  .us-split figure { order:-1; }
+  .us-region-box, .us-steps { padding:20px 18px; }
+  .us-steps ol { grid-template-columns:1fr; }
+  .us-glossary dl > div { grid-template-columns:1fr; gap:6px; }
+  .us-glossary dt small { display:inline-block; margin-left:8px; }
+}

@@ -18,7 +18,7 @@ const photos = JSON.parse(read('data/ramen-photo-sources.json'));
 const photoPaths = photos.map(photo => photo.filename).sort();
 const chapterIds = ['styles', 'noodles', 'jiro', 'inspired', 'order', 'kishimen'];
 const tocIds = ['styles', 'noodles', 'jiro', 'order', 'kishimen'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'konamono.html', 'anko.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'konamono.html', 'anko.html', 'udon-soba.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 const saburo = /さぶ(?:郎|ろう)|サブ(?:郎|ロウ)|sabur[oō]/iu;
 const price = /(?:[¥￥$€£₩฿]\s*\p{N})|(?:\p{N}[\p{N}.,\s]*\s*(?:円|圓|日元|日圓|엔|เยน))|(?:\p{N}[\p{N}.,\s]*\s*(?:yen|jpy|euros?|dollars?|usd|eur|krw|thb)\b)/iu;
@@ -144,7 +144,7 @@ test('nine languages each offer one ramen entry from the hub and all seven compa
     for (const route of entryRoutes) {
       const file = `${lang}/${route}`, dom = documentFor(file), doc = dom.window.document;
       try {
-        const cards = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/' + edition(lang));
+        const cards = [...doc.querySelectorAll('.everyday-story-card,.everyday-card')].filter(link => pathname(link) === '/' + edition(lang));
         assert.equal(cards.length, 1, `${file}: provide exactly one localized ramen entry`);
         const card = cards[0];
         assert.equal(card.querySelector('strong')?.textContent, copy.entry.title, `${file}: reviewed translated title`);

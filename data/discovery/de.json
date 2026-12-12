@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "udon-soba-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "Guide zu Udon & Soba: Sorten, Dashi, Sanuki & Ketten",
+      "path": "/de/udon-soba.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "udon-soba-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

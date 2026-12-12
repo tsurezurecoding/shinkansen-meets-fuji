@@ -11,6 +11,7 @@
     "/ramen.html": "en/ramen.html",
     "/konamono.html": "en/konamono.html",
     "/anko.html": "en/anko.html",
+    "/udon-soba.html": "en/udon-soba.html",
     "/factories.html": "en/factories.html",
     "/iga-ueno.html": "en/iga-ueno.html",
     "/stories/index.html": "../en/stories/index.html",

@@ -3304,5 +3304,175 @@
       "og",
       "article"
     ]
+  },
+  "udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木枠のせいろに盛られた冷たいもりそばと、左手にそば猪口、徳利、刻みねぎとわさび、奥に蕎麦湯の急須が並んでいる。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Chilled mori soba noodles on a wooden bamboo tray beside a dipping cup, tsuyu pitcher, sliced scallions, wasabi and a teapot of sobayu.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木框竹簾上盛著冰涼的冷蕎麥麵，一旁擺著沾醬豬口杯、醬汁德利壺、蔥花、山葵與蕎麥湯茶壺。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Nouilles mori soba froides sur un plateau en bois et bambou, accompagnées d’une coupelle à sauce, d’un pichet de tsuyu, de ciboule émincée, de wasabi et d’une théière de sobayu.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Gekühlte Mori-Soba-Nudeln auf einem hölzernen Bambustablett neben einer Dipschale, einem Tsuyu-Kännchen, gehackten Frühlingszwiebeln, Wasabi und einer Kanne Sobayu.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Fideos fríos mori soba sobre una bandeja de madera y bambú junto a una taza para mojar, jarrita de tsuyu, cebolleta picada, wasabi y una tetera de sobayu.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "木框竹屉上盛着冰凉的冷荞麦面，一旁摆着蘸汁猪口杯、酱汁德利壶、葱花、山葵与荞麦汤茶壶。",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "나무 채반에 담긴 차가운 모리소바와 옆에 놓인 츠유 잔, 소스 병, 송송 썬 파, 와사비, 소바유 주전자.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "Noodle freddi mori soba su un vassoio di legno e bambù accanto a una tazza per intingere, brocchetta di tsuyu, cipollotto tritato, wasabi e una teiera di sobayu.",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/udon-soba.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan udon and soba article integration and release",
+    "image": "images/udon-soba/hero-mori-soba.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/udon-soba-photo-sources.json hero / Wikimedia Commons CC0",
+    "imageAlt": "เส้นโมริโซบะเย็นวางบนถาดไม้ไผ่ เคียงข้างถ้วยซอสจุ่ม ขวดซอสสึยุ ต้นหอมซอย วาซาบิ และกาใส่น้ำต้มโซบะโซบายุ",
+    "imageCredit": "Ocdp / CC0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-soba_001.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }

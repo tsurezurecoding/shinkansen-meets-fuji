@@ -17,7 +17,7 @@ const pathname = link => new URL(link.href).pathname;
 const photos = JSON.parse(read('data/anko-photo-sources.json'));
 const photoById = new Map(photos.map(p => [p.id, p]));
 const chapterIds = ['basics', 'handheld', 'griddle', 'bowls', 'bakery', 'tips'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'udon-soba.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 const price = /(?:[¥￥$€£₩฿]\s*\p{N})|(?:\p{N}[\p{N}.,\s]*\s*(?:円|圓|日元|日圓|엔|เยน))|(?:\p{N}[\p{N}.,\s]*\s*(?:yen|jpy|euros?|dollars?|usd|eur|krw|thb)\b)/iu;
 
@@ -158,7 +158,7 @@ test('nine languages each offer one anko entry with photo credit from the hub an
 });
 
 test('Japanese anko is reached via site news and language menu, not Japanese article cards', () => {
-  for (const file of ['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html']) {
+  for (const file of ['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'udon-soba.html']) {
     const dom = documentFor(file), doc = dom.window.document;
     try {
       const jaLinks = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/anko.html');

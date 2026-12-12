@@ -81,6 +81,8 @@ const contentFiles = [
   ...await walkFiles("images/konamono", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}anko.html`), "anko.css", "anko.js", "data/anko-photo-sources.json",
   ...await walkFiles("images/anko", p => /\.webp$/.test(p)),
+  ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}udon-soba.html`), "udon-soba.css", "udon-soba.js", "data/udon-soba-photo-sources.json",
+  ...await walkFiles("images/udon-soba", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}factories.html`), "factories.css", "factories.js",
   ...await walkFiles("images/factories", p => /\.webp$/.test(p)),
   ...locales.supported("iga-ueno.html").map(lang => `${lang === "ja" ? "" : lang + "/"}iga-ueno.html`), "iga-ueno.css",
