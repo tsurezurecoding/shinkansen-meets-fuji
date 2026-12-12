@@ -247,6 +247,20 @@ export function onlyAnkoEnglishCardAddedToJapaneseCompanion(file, before, after)
   return restored === before || onlyArticleAssetReferencesChanged(before, restored);
 }
 
+export function onlyUdonSobaEnglishCardAddedToJapaneseCompanion(file, before, after) {
+  if (file !== 'donburi.html' && file !== 'ramen.html' && file !== 'konamono.html' && file !== 'anko.html') return false;
+  const card = /<a class="everyday-story-card" href="en\/udon-soba\.html" data-edition-only="en" data-cta-track="everyday_related_click" data-cta-id="udon-soba" lang="en"><span class="everyday-story-photo"><img src="images\/udon-soba\/hero-mori-soba\.webp" alt="" width="1280" height="850" loading="lazy" decoding="async"><\/span><span class="everyday-story-copy"><small>[^<]*<\/small><strong>[^<]*<\/strong><span>[^<]*<\/span><b>[^<]* <span aria-hidden="true">→<\/span><\/b><\/span><\/a>/g;
+  const credit = /<p class="everyday-related-credits" data-edition-only="en">[^<]*<a href="https:\/\/commons\.wikimedia\.org\/wiki\/File:Mori-soba_001\.jpg">Ocdp<\/a> · <a href="https:\/\/creativecommons\.org\/publicdomain\/zero\/1\.0\/deed\.en">CC0<\/a>\.<\/p>/g;
+  const cardMatches = [...after.matchAll(card)];
+  const creditMatches = [...after.matchAll(credit)];
+  if (cardMatches.length !== 1 || creditMatches.length !== 1 || before.includes('data-cta-id="udon-soba"')) return false;
+  const navStart = after.indexOf('<nav class="everyday-related-grid"');
+  const navEnd = after.indexOf('</nav>', navStart);
+  if (navStart < 0 || cardMatches[0].index < navStart || cardMatches[0].index + cardMatches[0][0].length > navEnd) return false;
+  const restored = after.replace(cardMatches[0][0], '').replace(creditMatches[0][0], '');
+  return restored === before || onlyArticleAssetReferencesChanged(before, restored);
+}
+
 export function onlyKanjiWindowChromeIndentChanged(before, after) {
   const normalize = text => text
     .replace(/^  (<script id="mado-shared-ui-config" type="application\/json">)/m, '$1')
@@ -490,6 +504,8 @@ function selectExistingScope(changes, options = {}) {
       (options.fileContents && onlyKonamonoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'anko' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html')) return options.ankoJapaneseCompanionOnly ??
       (options.fileContents && onlyAnkoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
+    if (id === 'udon-soba' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html' || file === 'anko.html')) return options.udonSobaJapaneseCompanionOnly ??
+      (options.fileContents && onlyUdonSobaEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'konamono' && file === 'artworks/kanji-window/index.html') return options.fileContents &&
       onlyKanjiWindowChromeIndentChanged(...options.fileContents(file));
     if (id === 'donburi' && file === 'everyday.css') return options.donburiEverydayLayoutOnly ??

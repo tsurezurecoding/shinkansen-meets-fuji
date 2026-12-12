@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "udon-soba-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "日本乌冬面与荞麦面指南：种类、东西高汤、赞岐与连锁名店",
+      "path": "/zh-Hans/udon-soba.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "udon-soba-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

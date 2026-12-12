@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "udon-soba-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "일본 우동·소바 가이드: 종류·동서 다시·사누키와 체인점",
+      "path": "/ko/udon-soba.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "udon-soba-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

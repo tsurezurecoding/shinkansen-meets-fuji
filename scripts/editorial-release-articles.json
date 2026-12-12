@@ -109,5 +109,44 @@
       "momiji-manju"
     ],
     "clientScript": true
+  },
+  "udon-soba": {
+    "sitemapDate": "2026-12-12",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen",
+      "konamono",
+      "anko"
+    ],
+    "photos": [
+      "hero-mori-soba",
+      "kumagaya-udon",
+      "zaru-soba",
+      "musashino-udon",
+      "rayu-soba",
+      "kamatama-udon",
+      "curry-udon",
+      "kake-soba-kanto",
+      "kitsune-kansai",
+      "sanuki-moriya",
+      "kishimen-bowl",
+      "hakata-udon",
+      "inaniwa-udon",
+      "wanko-soba",
+      "marugame-shop",
+      "hanamaru-shop",
+      "kishimen-shop"
+    ],
+    "clientScript": true
   }
 }
