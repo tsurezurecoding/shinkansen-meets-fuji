@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "yokai-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "Yōkai in Japans Straßen: Tanuki, Kitsune, Onigawara, Tengu & Kappa",
+      "path": "/de/yokai.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "yokai-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

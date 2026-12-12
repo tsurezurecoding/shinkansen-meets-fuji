@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "yokai-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "日本の街で出会える妖怪｜たぬき・キツネ・鬼瓦・天狗・河童",
+      "path": "/yokai.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -253,6 +260,7 @@
     }
   ],
   "newsBaseline": [
+    "yokai-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

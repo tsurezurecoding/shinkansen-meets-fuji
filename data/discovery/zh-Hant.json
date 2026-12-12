@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "yokai-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "在日本街頭遇見妖怪：狸貓、狐狸、鬼瓦、天狗與河童",
+      "path": "/zh-Hant/yokai.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -231,6 +238,7 @@
     }
   ],
   "newsBaseline": [
+    "yokai-guide",
     "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",

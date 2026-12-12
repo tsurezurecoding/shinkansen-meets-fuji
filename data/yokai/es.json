@@ -1,0 +1,191 @@
+{
+  "lang": "es",
+  "metaTitle": "Yōkai en las calles de Japón: tanuki, kitsune, onigawara, kappa y anime | Shinkansen Window",
+  "description": "Guía de viaje para descubrir yōkai y guardianes en la vida cotidiana de Japón: tanuki en tiendas, zorros de santuarios Inari, onigawara en tejados, kappa, tengu, ukiyo-e y anime.",
+  "eyebrow": "EVERYDAY JAPAN · YOKAI",
+  "title": "Encontrar yōkai en las calles de Japón",
+  "definition": "Tanuki frente a los locales, onigawara en los tejados, kappa en carteles: la presencia de los yōkai ya forma parte de cualquier paseo por Japón.",
+  "lead": "“¿Qué animal es ese delante de la tienda de soba?” “¿Por qué hay un rostro feroz en el tejado?” En Japón, folclore, humor, amuletos y guardianes conviven sin fronteras.",
+  "cta": "Identificar según el lugar",
+  "skipAfter": "Ver yōkai en anime, ukiyo-e y barrios",
+  "omamoriShortcut": "Ir a la guía de omamori",
+  "skipLink": "Ir al contenido sobre yōkai",
+  "hubLabel": "Todos los artículos de Everyday Japan",
+  "photoZoom": "Ampliar foto",
+  "photoZoomUkiyoe": "Ampliar grabado",
+  "photoClose": "Cerrar foto",
+  "photoCreditLabel": "Foto",
+  "photoOriginal": "Original",
+  "backTop": "Volver arriba",
+  "chapters": [
+    { "id": "about", "label": "¿Qué son?", "kicker": "01 / MORE THAN MONSTERS", "title": "Más que monstruos: vecinos de la vida diaria", "intro": "Yōkai, amuletos protectores y mensajeros divinos comparten la misma esquina." },
+    { "id": "spotter", "label": "Guía rápida", "kicker": "02 / SPOTTER'S GUIDE", "title": "¿Dónde lo viste? Buscador callejero", "intro": "Elige el lugar donde te llamó la atención una figura para descubrir qué es y en qué fijarte." },
+    { "id": "shop-shrine", "label": "Tanuki y Kitsune", "kicker": "03 / SHOPFRONTS & SHRINES", "title": "Tanuki en comercios y zorros en santuarios", "intro": "Dos figuras muy frecuentes en cualquier viaje por Japón: fíjate en lo que llevan." },
+    { "id": "roof-mountain", "label": "Onigawara y Tengu", "kicker": "04 / ROOFS & MOUNTAINS", "title": "Onigawara en tejados y tengu de montaña", "intro": "Alza un poco la vista y encontrarás rostros que protegen tejados y entradas de montaña." },
+    { "id": "river-sign", "label": "Kappa", "kicker": "05 / RIVERS & SIGNS", "title": "Por qué los kappa de río aparecen en la ciudad", "intro": "Nacidos como advertencia junto al agua, hoy son simpáticas estatuas y hasta un cartel desde el Shinkansen." },
+    { "id": "art", "label": "Anime, arte y calles", "kicker": "06 / ART, ANIME & YOKAI STREETS", "title": "Del ukiyo-e de Edo al anime y las calles yōkai", "intro": "La costumbre de transformar el miedo en arte y humor sigue viva en el anime y los barrios japoneses." }
+  ],
+  "aboutParagraphs": [
+    "La palabra japonesa yōkai suele traducirse como «monstruo» o «fantasma», pero abarca mucho más. Se dio forma a fenómenos inexplicables de la naturaleza, advertencias junto a ríos y montañas y al aprecio por objetos antiguos, mezclando misterio e ingenio.",
+    "Por eso, seres que asustan en viejos cuentos dan hoy la bienvenida frente a restaurantes o vigilan desde los tejados. Distinguir tres papeles vecinos es la mejor forma de empezar."
+  ],
+  "compareLabel": "Diferencia entre yōkai, amuletos y mensajeros divinos",
+  "comparisons": [
+    { "kanji": "妖怪", "romaji": "YOKAI", "title": "Dar forma al misterio y la precaución", "text": "Kappa de agua, tengu de montaña y espíritus de objetos (tsukumogami) combinan asombro, advertencia y simpatía.", "href": "#anime", "linkLabel": "Ver yōkai en anime y ukiyo-e", "arrow": "↓" },
+    { "kanji": "縁起物・魔除け", "romaji": "CHARMS & GUARDIANS", "title": "Alejar el mal, atraer la fortuna", "text": "Las tejas onigawara protegen contra incendios y desgracias, y los tanuki de cerámica atraen clientes.", "href": "omamori.html#choose", "linkLabel": "Ver amuletos omamori de protección", "arrow": "→" },
+    { "kanji": "神使", "romaji": "DIVINE MESSENGERS", "title": "Mensajeros sagrados en los santuarios", "text": "Los zorros de los santuarios Inari son mensajeros divinos (shinshi), no yōkai traviesos, aunque el zorro también figure en leyendas.", "href": "omamori.html#companions", "linkLabel": "Ver omikuji y goshuin en santuarios", "arrow": "→" }
+  ],
+  "spotterPrompt": "Elige el lugar donde viste una figura curiosa.",
+  "spotterGroupLabel": "Elegir el lugar",
+  "spotterResultLabel": "Detalles de la figura correspondiente",
+  "spotterPlaces": [
+    { "id": "shop", "label": "Tienda / Bar", "sub": "Soba e izakaya", "kind": "Delante de restaurantes y comercios", "title": "Tanuki de Shigaraki — amuleto de cerámica", "description": "Cambiaformas travieso en los cuentos, pero en cerámica frente a las puertas atrae prosperidad por el juego de palabras ta-nuki («superar a los demás»).", "tip": "En qué fijarte: sombrero de paja, frasco de sake, libro de cuentas y barriga redonda.", "target": "#tanuki", "linkLabel": "Ver detalles del tanuki ↓" },
+    { "id": "shrine", "label": "Torii rojo", "sub": "Santuario Inari", "kind": "Santuarios con portales bermellón", "title": "Kitsune de Inari — mensajero divino", "description": "Aunque el folclore incluye zorros mágicos, las estatuas de los santuarios Inari son mensajeros sagrados de la deidad de las cosechas y el comercio.", "tip": "En qué fijarte: suele llevar en la boca una llave, una joya, espigas de arroz o un pergamino.", "target": "#kitsune", "linkLabel": "Ver detalles del kitsune ↓" },
+    { "id": "roof", "label": "Tejado", "sub": "Templos, castillos y casas", "kind": "Extremos de los tejados de teja", "title": "Onigawara — guardián feroz del tejado", "description": "Colocados en los remates de la cumbrera, estos rostros de oni ahuyentan el fuego y la mala suerte mientras protegen el tejado de la lluvia.", "tip": "En qué fijarte: muchos onigawara llevan olas, nubes o el kanji de agua en vez de una cara.", "target": "#onigawara", "linkLabel": "Ver detalles del onigawara ↓" },
+    { "id": "river", "label": "Río y carteles", "sub": "Orillas, Asakusa y tren", "kind": "Ríos, Kappabashi y carteles", "title": "Kappa — espíritu del agua en la ciudad", "description": "Con plato de agua en la cabeza, pico y caparazón. Nació como advertencia fluvial, pero hoy aparece en estatuas de Kappabashi y carteles.", "tip": "En qué fijarte: la leyenda dice que pierde su fuerza si se seca el plato y que adora el pepino.", "target": "#river-sign", "linkLabel": "Leer sobre kappa y carteles ↓" },
+    { "id": "mountain", "label": "Estación de montaña", "sub": "Kurama y monte Takao", "kind": "Estaciones y templos de montaña", "title": "Tengu — guardián de las montañas", "description": "Su rostro rojo y nariz larga unen el respeto a las montañas con los ascetas yamabushi. Grandes máscaras te reciben en Kurama (Kioto) y el monte Takao (Tokio).", "tip": "En qué fijarte: el dai-tengu de nariz larga frente al karasu-tengu con pico de cuervo.", "target": "#tengu", "linkLabel": "Ver detalles del tengu ↓" },
+    { "id": "souvenir", "label": "Tiendas y arte", "sub": "Máscaras y ukiyo-e", "kind": "Festivales, tiendas y museos", "title": "Máscaras kitsune, oni y grabados ukiyo-e", "description": "Desde máscaras festivas hasta el esqueleto gigante de Kuniyoshi, los yōkai siguen muy presentes en el diseño y el entretenimiento japonés.", "tip": "En qué fijarte: los grabados de Edo mezclan escalofríos con composición audaz y humor.", "target": "#art", "linkLabel": "Ver ukiyo-e, anime y calles ↓" }
+  ],
+  "tanuki": {
+    "kanji": "狸", "romaji": "TANUKI · SHIGARAKI WARE", "title": "De bromista de cuentos a anfitrión de tiendas",
+    "summary": "En las leyendas se coloca una hoja en la cabeza para transformarse; en las calles actuales, las figuras de cerámica de Shigaraki (Shiga) dan la bienvenida en locales de soba e izakaya.",
+    "points": [
+      { "term": "Ocho rasgos de buena fortuna (Hasso Engi)", "text": "El sombrero protege de imprevistos, los ojos grandes juzgan bien, la sonrisa recibe al cliente, el frasco desea abundancia y el libro honra la confianza." },
+      { "term": "Qué comparar la próxima vez", "text": "Las expresiones, el sombrero y las letras del frasco cambian en cada local. Shigaraki está muy cerca del corredor del Tokaido Shinkansen." }
+    ]
+  },
+  "kitsune": {
+    "kanji": "狐", "romaji": "KITSUNE · INARI MESSENGER", "title": "Mensajeros de Inari, no espíritus burlones",
+    "summary": "Las historias del zorro de nueve colas hacen pensar primero en yōkai, pero los zorros sentados junto a los torii rojos se veneran como mensajeros divinos (shinshi).",
+    "points": [
+      { "term": "Mira lo que llevan en la boca", "text": "En cada pareja suele verse una llave del granero por un lado y una joya sagrada, espigas de arroz o un pergamino por el otro." },
+      { "term": "Relación con las máscaras kitsune", "text": "Las máscaras blancas de zorro tan populares en festivales mezclan simbolismo de Inari, teatro clásico y folclore." }
+    ],
+    "omamoriLink": "Ver omamori y goshuin de los mismos santuarios"
+  },
+  "onigawara": {
+    "kanji": "鬼瓦", "romaji": "ONIGAWARA · ROOF GUARDIAN", "title": "Rostros fieros que alejan la desgracia",
+    "summary": "Aunque el oni es temible en los cuentos, en los remates del tejado su fuerza mira hacia fuera para proteger contra incendios y males.",
+    "points": [
+      { "term": "Dónde mirar hacia arriba", "text": "En los extremos de la cumbrera de templos, santuarios, castillos y casas tradicionales, combinando impermeabilización y talismán." },
+      { "term": "No siempre es una cara de oni", "text": "También existen onigawara con olas, nubes, emblemas familiares o el kanji de «agua» para proteger edificios de madera." }
+    ],
+    "omamoriLink": "Ver qué significan los omamori «yakuyoke»",
+    "castlesLink": "Castillos visibles desde el Shinkansen"
+  },
+  "tengu": {
+    "kanji": "天狗", "romaji": "TENGU · MOUNTAIN SPIRIT", "title": "Rostro rojo y nariz larga de las montañas",
+    "summary": "Habitantes alados de las cumbres y maestros de artes marciales, nacieron de la veneración a las montañas y los ascetas yamabushi.",
+    "points": [
+      { "term": "Excursiones fáciles en tren", "text": "Puedes ver grandes máscaras en la estación de Kurama (Kioto) y a lo largo del monte Takao en Tokio." },
+      { "term": "Dos formas clásicas", "text": "El dai-tengu de rostro rojo y nariz larga y el karasu-tengu con pico y alas de cuervo." }
+    ]
+  },
+  "riverLead": "Un platillo de agua en la cabeza, caparazón a la espalda y manos palmeadas: el kappa es el espíritu acuático más célebre de Japón. Nacido para advertir del peligro en ríos y estanques, también ganó fama simpática como amante del sumo y del pepino.",
+  "kappaStreet": {
+    "kanji": "河童", "romaji": "KAPPA · KAPPABASHI, TOKYO", "title": "Kappa simpáticos en la calle Kappabashi de Tokio",
+    "summary": "Cerca de Asakusa, Kappabashi es famosa por sus utensilios de cocina y réplicas de comida; su tradición también recuerda a kappa que ayudaron en obras de drenaje, y sus estatuas salpican la avenida."
+  },
+  "kappaSign": {
+    "kanji": "看板", "romaji": "FROM THE SHINKANSEN WINDOW", "title": "El cartel del kappa de Kizakura desde el tren",
+    "summary": "La bodega de sake Kizakura de Kioto utiliza ilustraciones de kappa desde los años cincuenta: una muestra de cómo el folclore se convirtió en un guiño cotidiano.",
+    "spotLink": "Ver el punto de ventana Kizakura (EN)"
+  },
+  "artLead": "En el periodo Edo, los yōkai pasaron a protagonizar pergaminos y grabados ukiyo-e. Las enciclopedias ilustradas de Toriyama Sekien y el esqueleto gigante de Utagawa Kuniyoshi unieron dramatismo e ingenio visual, sentando las bases del manga y el anime.",
+  "animeHeading": "Sentir el mundo yōkai a través del anime y el manga",
+  "animeLead": "Muchas obras queridas en todo el mundo hispanohablante conservan esta mezcla de folclore, espíritus naturales y leyendas urbanas.",
+  "animeAriaLabel": "Anime y mangas destacados con yōkai",
+  "animeWorks": [
+    { "tag": "CLÁSICO · SHIGERU MIZUKI", "title": "GeGeGe no Kitaro", "text": "La obra clave que definió la imagen moderna de los yōkai entre escalofrío y ternura; su universo cobra vida en Sakaiminato y en Chōfu (Tokio).", "note": "Motivos: Ittan-momen, Nurikabe y folclore regional" },
+    { "tag": "GHIBLI · ESPÍRITUS Y BOSQUES", "title": "El viaje de Chihiro / La princesa Mononoke", "text": "Dioses de la casa de baños y kodama del bosque mostraron al mundo presencias más allá del bien y el mal, muy afines a la calma de los santuarios.", "note": "Motivos: miríada de dioses, kodama, máscaras y baños" },
+    { "tag": "FOLCLORE · VÍNCULOS SERENOS", "title": "Natsume’s Book of Friends (Natsume Yuujinchou)", "text": "Lejos de ser simples enemigos, los yōkai tienen nombre, memoria y soledad, evocando la quietud de los caminos rurales y pequeños altares.", "note": "Motivos: pequeños altares, bosques y espíritus cercanos" },
+    { "tag": "MODERNO · ONI, ZORROS Y LEYENDAS", "title": "Kimetsu no Yaiba / Inuyasha / Dandadan", "text": "Desde oni y zorros clásicos hasta leyendas urbanas como Kuchisake-onna, muestran cómo el imaginario sobrenatural japonés sigue reinventándose.", "note": "Motivos: máscaras oni, kitsune, kappa y leyendas urbanas" }
+  ],
+  "bridgeCard": {
+    "kicker": "STORIES & SHRINES",
+    "title": "Conectar historias y santuarios con tu viaje",
+    "text": "Combina esta lectura con nuestra serie «Historias junto a la vía» (Godzilla, Dragon Ball y más) y con nuestra guía de omamori, omikuji y goshuin.",
+    "storiesLink": "Explorar Historias junto a la vía",
+    "omamoriLink": "Leer la guía de omamori y goshuin"
+  },
+  "streetsHeading": "Calles y pueblos yōkai para ir más allá",
+  "streetsLead": "Si estos guiños urbanos despiertan tu curiosidad, hay lugares en Japón que celebran directamente las leyendas yōkai.",
+  "streetsAriaLabel": "Calles y pueblos vinculados a los yōkai",
+  "streets": [
+    { "place": "KYOTO", "title": "Calle Ichijo Yōkai, Kioto", "text": "La galería Taishogun conserva la leyenda del Desfile Nocturno de los Cien Demonios (Hyakki Yagyō) con figuras artesanales frente a los comercios." },
+    { "place": "SHIGA", "title": "Shigaraki, Shiga (alfarería de tanuki)", "text": "La cuna de los tanuki de cerámica: estatuas de todos los tamaños bordean la estación y los talleres, cerca de la ruta del Tokaido." },
+    { "place": "TOTTORI / IWATE", "title": "Sakaiminato y Tōno", "text": "La avenida Mizuki Shigeru en Sakaiminato y el arroyo Kappabuchi en Tōno, dos destinos de referencia para profundizar en el folclore." }
+  ],
+  "ending": {
+    "kicker": "NEXT TIME YOU WALK IN JAPAN",
+    "title": "Pequeñas historias en puertas y tejados.",
+    "text": "La próxima vez que te cruces con un tanuki, un zorro de santuario o un onigawara, conocer su papel hará aún más disfrutable cualquier paseo.",
+    "link": "Consultar otro lugar"
+  },
+  "sourcesTitle": "Fuentes y créditos de fotos",
+  "sourcesIntro": "Introducción general para viajeros que encuentran yōkai, amuletos y mensajeros de santuarios en Japón. Las creencias varían según la región y el santuario.",
+  "sourceLabels": {
+    "gov": "Highlighting Japan (Gobierno de Japón): Tanuki y amuletos japoneses (inglés)",
+    "mlit": "Base multilingüe MLIT: Tanuki de cerámica de Shigaraki (inglés)",
+    "inari": "Sitio oficial de Fushimi Inari Taisha (japonés)",
+    "kappabashi": "Sitio oficial de Kappabashi Dougu Street (japonés)"
+  },
+  "photoCredits": "Créditos de fotos",
+  "photos": {
+    "tanuki-shigaraki": {
+      "alt": "Gran estatua de tanuki de cerámica de Shigaraki con sombrero de paja y frasco de sake delante de una tienda bajo cielo azul.",
+      "caption": "Tanuki de cerámica dando la bienvenida en Shigaraki (Shiga).",
+      "fullCaption": "Estatuas de tanuki de cerámica de Shigaraki delante de un comercio en Koka, prefectura de Shiga.",
+      "openLabel": "Ampliar foto de los tanuki de Shigaraki"
+    },
+    "tanuki-shop-miyajima": {
+      "alt": "Primer plano de una estatua de tanuki con sombrero de paja, frasco de sake y libro de cuentas delante de una tienda.",
+      "caption": "Tanuki de comercio con sombrero de paja y frasco de sake.",
+      "fullCaption": "Estatua de tanuki de cerámica delante de una tienda en la isla de Miyajima (Hiroshima).",
+      "openLabel": "Ampliar foto del tanuki de comercio"
+    },
+    "kitsune-fushimi-inari": {
+      "alt": "Estatua de zorro de piedra con babero rojo y una llave en la boca frente a un edificio bermellón de Fushimi Inari Taisha.",
+      "caption": "Estatua de zorro con la llave del granero en Fushimi Inari Taisha (Kioto).",
+      "fullCaption": "Mensajero kitsune de piedra con una llave en la boca en Fushimi Inari Taisha, Kioto.",
+      "openLabel": "Ampliar foto del zorro de Fushimi Inari"
+    },
+    "onigawara-roof": {
+      "alt": "Teja gris onigawara esculpida como un rostro de oni con cuernos en la cumbrera de un santuario japonés entre cedros.",
+      "caption": "Teja onigawara protegiendo el remate de un tejado.",
+      "fullCaption": "Teja tradicional onigawara con cuernos y colmillos en el tejado de un santuario japonés.",
+      "openLabel": "Ampliar foto del onigawara"
+    },
+    "tengu-kurama": {
+      "alt": "Máscaras rojas de tengu de nariz larga colocadas en los pilares del andén de la estación de Kurama en Kioto.",
+      "caption": "Máscaras de tengu en el andén de la estación de Kurama (Kioto).",
+      "fullCaption": "Máscaras de tengu expuestas en los pilares de la estación de Kurama (ferrocarril Eizan), Kioto.",
+      "openLabel": "Ampliar foto de las máscaras de tengu en Kurama"
+    },
+    "kappa-kappabashi": {
+      "alt": "Estatua verde de kappa con caparazón rojo y platillo en la cabeza en la acera de Kappabashi, Tokio.",
+      "caption": "Estatua de kappa en la calle Kappabashi de Asakusa, Tokio.",
+      "fullCaption": "Estatua verde de kappa con platillo y caparazón en Kappabashi Hondori, Asakusa, Tokio.",
+      "openLabel": "Ampliar foto del kappa de Kappabashi"
+    },
+    "kizakura-sign-michikusa": {
+      "alt": "Cartel de azotea del sake Kizakura visto desde el Shinkansen, con un kappa ilustrado sosteniendo una copa sobre fondo verde.",
+      "caption": "Cartel del kappa de Kizakura visto desde el Tokaido Shinkansen.",
+      "fullCaption": "Cartel de la bodega Kizakura (Kioto) visto desde la ventanilla del Tokaido Shinkansen.",
+      "openLabel": "Ampliar foto del cartel de Kizakura"
+    },
+    "kuniyoshi-gashadokuro": {
+      "alt": "Tríptico ukiyo-e de Utagawa Kuniyoshi «La bruja Takiyasha y el espectro del esqueleto» con un esqueleto gigante ante guerreros.",
+      "caption": "Utagawa Kuniyoshi, «La bruja Takiyasha y el espectro del esqueleto» (mediados del s. XIX), referente del gashadokuro moderno.",
+      "fullCaption": "Tríptico de grabado en madera de Utagawa Kuniyoshi (c. 1845–1846).",
+      "openLabel": "Ampliar grabado de Utagawa Kuniyoshi"
+    }
+  },
+  "entry": {
+    "label": "EN LA CALLE",
+    "title": "Yōkai en las calles de Japón",
+    "note": "Tanuki, zorros de santuario, onigawara, kappa y anime.",
+    "read": "Leer la guía",
+    "creditLabel": "Foto de yōkai"
+  }
+}

@@ -1,0 +1,229 @@
+/* Yokai Everyday Japan page styles extending omamori.css & foods.css */
+.yokai-page .food-hero-copy .hero-lead {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.yokai-page .yk-place-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.yokai-page .yk-place-grid button {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 13px 10px;
+  min-height: 78px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  text-align: center;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+
+.yokai-page .yk-place-grid strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.yokai-page .yk-place-grid span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.45;
+  margin-top: 5px;
+  color: var(--ink-soft);
+}
+
+.yokai-page .yk-place-grid button[aria-pressed="true"] {
+  background: var(--night);
+  color: #fff;
+  border-color: var(--night);
+}
+
+.yokai-page .yk-place-grid button[aria-pressed="true"] span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.yokai-page .yk-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.yokai-page .yk-result-meta a {
+  color: #945036;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.yokai-page .yk-wide-figure {
+  margin: 22px 0 24px;
+}
+
+.yokai-page .yk-wide-figure .om-photo-button {
+  background: #1a212b;
+  border: 1px solid var(--line);
+}
+
+.yokai-page .yk-wide-figure .om-photo-button img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.yokai-page .yk-spots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 10px;
+}
+
+.yokai-page .yk-spot-mini {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent-soft);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 18px 16px;
+}
+
+.yokai-page .yk-spot-mini small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .1em;
+  color: #9b5033;
+  margin-bottom: 6px;
+}
+
+.yokai-page .yk-spot-mini h3 {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 0 0 8px;
+}
+
+.yokai-page .yk-spot-mini p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.yokai-page .yk-spot-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #945036;
+  text-underline-offset: 4px;
+}
+
+.yokai-page .yk-subhead {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  margin: 34px 0 8px;
+}
+
+.yokai-page .yk-sublead {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 20px;
+}
+
+.yokai-page .yk-anime-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 24px;
+}
+
+.yokai-page .yk-anime-card {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-soft);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 18px 18px 16px;
+}
+
+.yokai-page .yk-anime-card small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .09em;
+  color: #9b5033;
+  margin-bottom: 6px;
+}
+
+.yokai-page .yk-anime-card h4 {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 0 0 8px;
+}
+
+.yokai-page .yk-anime-card p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.yokai-page .yk-anime-tag {
+  margin-top: 10px !important;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: 12px !important;
+  color: var(--ink) !important;
+}
+
+.yokai-page .yk-bridge-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.yokai-page .yk-bridge-links a {
+  color: #945036;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.yokai-page .yk-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+
+.yokai-page .yk-card-links .yk-spot-link {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .yokai-page .yk-place-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .yokai-page .yk-place-grid strong {
+    font-size: 16px;
+  }
+  .yokai-page .yk-spots-grid,
+  .yokai-page .yk-anime-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

@@ -3304,5 +3304,175 @@
       "og",
       "article"
     ]
+  },
+  "yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "青空の下、店先に立つ大きな信楽焼のたぬき像と、周囲に並ぶたくさんの小さな狸の置物。",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "A giant Shigaraki ceramic tanuki statue with straw hat and sake flask standing outside a pottery shop surrounded by smaller tanuki under a blue sky.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "藍天下站在滋賀信樂陶器店門前的大型信樂燒狸貓像，周圍排列著許多小狸貓擺飾。",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "Grande statue de tanuki en céramique de Shigaraki portant un chapeau de paille et une gourde devant une boutique sous un ciel bleu.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "Große Shigaraki-Keramik-Tanuki-Statue mit Strohhut und Sake-Flasche vor einem Keramikladen unter blauem Himmel.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "Gran estatua de tanuki de cerámica de Shigaraki con sombrero de paja y frasco de sake delante de una tienda bajo cielo azul.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "蓝天下立在滋贺信乐陶器店门前的大型信乐烧狸猫像，周围排列着许多小狸猫摆件。",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "푸른 하늘 아래 시가현 시가라키 도자기 가게 앞에 서 있는 커다란 시가라키야키 타누키 상과 주변의 작은 타누키 장식들.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "Grande statua di tanuki in ceramica di Shigaraki con cappello di paglia e fiasca di sake davanti a un negozio sotto il cielo azzurro.",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/yokai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-12",
+    "modifiedEvidence": "2026-12-12: owner-approved multilingual Everyday Japan yokai street guide integration and release",
+    "image": "images/yokai/tanuki-shigaraki.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/yokai-photo-sources.json tanuki-shigaraki / Wikimedia Commons CC BY-SA 4.0",
+    "imageAlt": "รูปปั้นทานูกิเครื่องปั้นชิงารากิขนาดใหญ่สวมหมวกฟางถือขวดสาเกตั้งอยู่หน้าร้านท่ามกลางท้องฟ้าสีคราม",
+    "imageCredit": "663highland / CC BY-SA 4.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5.jpg",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }

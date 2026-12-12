@@ -247,6 +247,20 @@ export function onlyAnkoEnglishCardAddedToJapaneseCompanion(file, before, after)
   return restored === before || onlyArticleAssetReferencesChanged(before, restored);
 }
 
+export function onlyYokaiEnglishCardAddedToJapaneseCompanion(file, before, after) {
+  if (file !== 'donburi.html' && file !== 'ramen.html' && file !== 'konamono.html' && file !== 'anko.html') return false;
+  const card = /<a class="everyday-story-card" href="en\/yokai\.html" data-edition-only="en" data-cta-track="everyday_related_click" data-cta-id="yokai" lang="en"><span class="everyday-story-photo"><img src="images\/yokai\/tanuki-shigaraki\.webp" alt="" width="1200" height="803" loading="lazy" decoding="async"><\/span><span class="everyday-story-copy"><small>[^<]*<\/small><strong>[^<]*<\/strong><span>[^<]*<\/span><b>[^<]* <span aria-hidden="true">→<\/span><\/b><\/span><\/a>/g;
+  const credit = /<p class="everyday-related-credits" data-edition-only="en">[^<]*<a href="https:\/\/commons\.wikimedia\.org\/wiki\/File:071020_Shigaraki_Koka_Shiga_pref_Japan01b8s5\.jpg">663highland<\/a> · <a href="https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/">CC BY-SA 4\.0<\/a>\.<\/p>/g;
+  const cardMatches = [...after.matchAll(card)];
+  const creditMatches = [...after.matchAll(credit)];
+  if (cardMatches.length !== 1 || creditMatches.length !== 1 || before.includes('data-cta-id="yokai"')) return false;
+  const navStart = after.indexOf('<nav class="everyday-related-grid"');
+  const navEnd = after.indexOf('</nav>', navStart);
+  if (navStart < 0 || cardMatches[0].index < navStart || cardMatches[0].index + cardMatches[0][0].length > navEnd) return false;
+  const restored = after.replace(cardMatches[0][0], '').replace(creditMatches[0][0], '');
+  return restored === before || onlyArticleAssetReferencesChanged(before, restored);
+}
+
 export function onlyKanjiWindowChromeIndentChanged(before, after) {
   const normalize = text => text
     .replace(/^  (<script id="mado-shared-ui-config" type="application\/json">)/m, '$1')
@@ -490,6 +504,8 @@ function selectExistingScope(changes, options = {}) {
       (options.fileContents && onlyKonamonoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'anko' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html')) return options.ankoJapaneseCompanionOnly ??
       (options.fileContents && onlyAnkoEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
+    if (id === 'yokai' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html' || file === 'anko.html')) return options.yokaiJapaneseCompanionOnly ??
+      (options.fileContents && onlyYokaiEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'konamono' && file === 'artworks/kanji-window/index.html') return options.fileContents &&
       onlyKanjiWindowChromeIndentChanged(...options.fileContents(file));
     if (id === 'donburi' && file === 'everyday.css') return options.donburiEverydayLayoutOnly ??
