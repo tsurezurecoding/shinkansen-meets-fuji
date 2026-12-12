@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1dcedb760135ab9f",
+  "contentVersion": "a8d51831efb28c3a",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1459,14 +1459,14 @@
     {
       "path": "content-news.css",
       "url": "https://www.michikusa-travel.com/content-news.css",
-      "bytes": 5717,
-      "sha256": "bd207d2565bcba6430245a1886a99bf1ef5abb2e5c2f167a1441696774bc1ed4"
+      "bytes": 6587,
+      "sha256": "1a6fc60ab6cf3b0da5e85e1f4edaa668c3dc58f5071da7932ae5c6e6e6b3abf7"
     },
     {
       "path": "content-news.js",
       "url": "https://www.michikusa-travel.com/content-news.js",
-      "bytes": 12549,
-      "sha256": "22ebe7fbd7b4e58ada4a99183bdc83a390800436a3d70bd08cae2ab854325576"
+      "bytes": 14583,
+      "sha256": "121ae62fad600508051044fd8dfa36352e9a5077ad98138fcd8b53f3e922c201"
     },
     {
       "path": "countryside.css",
@@ -1754,7 +1754,7 @@
       "path": "de/index.html",
       "url": "https://www.michikusa-travel.com/de/index.html",
       "bytes": 63221,
-      "sha256": "6e0643334c352759fa103f5361bc64c68be5d0758f9d5f84a427939582243326"
+      "sha256": "eb815910b5ef1feab712c3af5840f2f0f37f972a70c59ffd6d09a99230721811"
     },
     {
       "path": "de/journal.html",
@@ -2318,7 +2318,7 @@
       "path": "en/index.html",
       "url": "https://www.michikusa-travel.com/en/index.html",
       "bytes": 64107,
-      "sha256": "4ddb565dcfc2bb63fb17a27a35ed909f00ecd84c86ad2c9e0c2b51a6b381f813"
+      "sha256": "f3ce38b213ec6fb85c9e1d0cdf7698cc5b0a044fc954dd67652f7928d3df06fd"
     },
     {
       "path": "en/journal.html",
@@ -2594,7 +2594,7 @@
       "path": "es/index.html",
       "url": "https://www.michikusa-travel.com/es/index.html",
       "bytes": 63130,
-      "sha256": "8f6139f2cd13ca77e80afa538f69e82cb1dac76e1dc53c30a7e7d69cb7204f95"
+      "sha256": "1e28e6494978b98f8dc7c5e0b4e11bcf576ec4a0597a139373e3d1a27116b9b7"
     },
     {
       "path": "es/journal.html",
@@ -3182,7 +3182,7 @@
       "path": "fr/index.html",
       "url": "https://www.michikusa-travel.com/fr/index.html",
       "bytes": 63709,
-      "sha256": "13a6238af9045f521cfc6a3288b1c0884d445de4c0612789a1632094a3d7bd29"
+      "sha256": "a7c4700aad23c596b7ac5873c3eb9f88fca21bc2989293492b0003b619ec9ddf"
     },
     {
       "path": "fr/journal.html",
@@ -6410,7 +6410,7 @@
       "path": "index.html",
       "url": "https://www.michikusa-travel.com/index.html",
       "bytes": 66795,
-      "sha256": "4e6fa44567d8a1963befb2bd9bf170cac89908ec9e52cd88cc87a1f62d1690bb"
+      "sha256": "003f8d085d4aa0fdd86774ee8ad4415b41acff13c5e5b877a64384157477a1d1"
     },
     {
       "path": "it/727-collection.html",
@@ -6512,7 +6512,7 @@
       "path": "it/index.html",
       "url": "https://www.michikusa-travel.com/it/index.html",
       "bytes": 63261,
-      "sha256": "8856ee90eea923c2c6b164659f6900697364e443b7ee528fc3b13b1143402ce5"
+      "sha256": "28cb5220d5364c5a41cfbef69c12808b4b14f531f2cf6677fa98e9d61bfa5da0"
     },
     {
       "path": "it/journal.html",
@@ -7052,7 +7052,7 @@
       "path": "ko/index.html",
       "url": "https://www.michikusa-travel.com/ko/index.html",
       "bytes": 63595,
-      "sha256": "f3f3e9e30c6b7a2867603ef1bf59477ad1fd3cd4b4970e888210278be8256a76"
+      "sha256": "30d7fe50eec00667d36b98d02d87317bbcb74a44ec049f4f6a31b0f9fff27fe3"
     },
     {
       "path": "ko/journal.html",
@@ -8792,7 +8792,7 @@
       "path": "site-runtime.json",
       "url": "https://www.michikusa-travel.com/site-runtime.json",
       "bytes": 4459,
-      "sha256": "b7f29cc8de1b0581a48ac1b5e8dd477de34e8e57797059ce6e4e8c58dbdfd9de"
+      "sha256": "483bb2000a6d869dfeefbcb34c316326fa5dd851f9cdfda2e62377180f946efd"
     },
     {
       "path": "sparkling-dreams.html",
@@ -9194,7 +9194,7 @@
       "path": "th/index.html",
       "url": "https://www.michikusa-travel.com/th/index.html",
       "bytes": 72914,
-      "sha256": "8e0b521c3f7663ea0c4cb09982e7218600d3ff9f1b6fa5d2eeacdca64e483599"
+      "sha256": "f360cde283526e26da59a237ba8914b13e0d3fd5fb4280800b6cf000685b37d5"
     },
     {
       "path": "th/journal.html",
@@ -9932,7 +9932,7 @@
       "path": "zh-Hans/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/index.html",
       "bytes": 62423,
-      "sha256": "fecf57d65c9b7ece5649109f74e7bd6a1d17fb25c531f67f848cd28aafc818fb"
+      "sha256": "5a2e59abf7ce6ffeb06bf034a781bb5f54c69f7ebd2dcb73c0c130f90306f9ce"
     },
     {
       "path": "zh-Hans/journal.html",
@@ -10448,7 +10448,7 @@
       "path": "zh-Hant/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/index.html",
       "bytes": 62408,
-      "sha256": "ab50001118358bcc67330e71491cc049cdb23b14663902e2cef26a600b5fa7f1"
+      "sha256": "6ea6db57a9777a450d953bf46f2685dac93bb9454535c5a4a73ee0498e8ba2b3"
     },
     {
       "path": "zh-Hant/journal.html",

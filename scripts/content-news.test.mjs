@@ -113,7 +113,7 @@ test('first visit, later publication, activation and reopening share stable IDs 
   } finally { home.window.close(); guide.window.close(); back.window.close(); }
 });
 
-test('the header shows a dated, categorized inbox and only opening an item changes its count', async () => {
+test('the header updates its dated inbox after reading one item or all updates', async () => {
   const dom = page('index.html');
   try {
     const {window} = dom;
@@ -141,6 +141,21 @@ test('the header shows a dated, categorized inbox and only opening an item chang
     assert.equal(badge.textContent, '1');
     assert.equal(dialog.open, false);
     assert.equal(dialog.querySelector('.news-more').href, origin + 'index.html#content-news');
+    const homeAction = document.querySelector('#content-news .news-read-all');
+    const drawerAction = dialog.querySelector('.news-read-all');
+    const olderId = feed.news[5].id;
+    const baseline = JSON.parse(window.localStorage.getItem('mado-content-news.baseline.v1')).filter(id => id !== olderId);
+    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(baseline));
+    // The remaining latest item is read in place, leaving the open drawer in focus.
+    bell.click();
+    drawerAction.click();
+    assert.equal(dialog.open, true);
+    assert.equal(drawerAction.getAttribute('aria-disabled'), 'true');
+    assert.equal(homeAction.getAttribute('aria-disabled'), 'true');
+    assert.equal(dialog.querySelectorAll('.is-unread').length, 0);
+    assert.equal(badge.hidden, true);
+    assert.equal(window.localStorage.getItem('mado-content-news.read.' + olderId), '1');
+    assert.equal(window.localStorage.getItem('mado-content-news.read.future'), null);
   } finally { dom.window.close(); }
 });
 
