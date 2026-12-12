@@ -43,14 +43,6 @@
       "label": "일본의 일상"
     },
     {
-      "id": "ukiyoe",
-      "title": "우키요에로 따라가는 도카이도 신칸센",
-      "description": "히로시게의 도카이도 53역참과 호쿠사이의 후지산을 오늘의 신칸센 차창과 비교해 보세요.",
-      "path": "/ko/ukiyoe.html",
-      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
-      "label": "우키요에와 차창"
-    },
-    {
       "id": "hanabi",
       "title": "차창에서 보는 불꽃놀이",
       "description": "불꽃놀이 8개 행사와 관람 구간·시간을 안내합니다.",
@@ -65,6 +57,14 @@
       "path": "/ko/yakei.html",
       "image": "/images/thumbs/20260629_tokyo_tower_night_michikusa.webp",
       "label": "어두워진 뒤"
+    },
+    {
+      "id": "ukiyoe",
+      "title": "우키요에로 따라가는 도카이도 신칸센",
+      "description": "히로시게의 도카이도 53역참과 호쿠사이의 후지산을 오늘의 신칸센 차창과 비교해 보세요.",
+      "path": "/ko/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "우키요에와 차창"
     },
     {
       "id": "window_moments",
@@ -124,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "우키요에로 따라가는 도카이도 신칸센",
+      "path": "/ko/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -224,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

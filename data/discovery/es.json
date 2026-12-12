@@ -43,14 +43,6 @@
       "label": "JAPÓN COTIDIANO"
     },
     {
-      "id": "ukiyoe",
-      "title": "Tokaido Shinkansen en ukiyo-e",
-      "description": "Compara las 53 estaciones de Hiroshige y el Fuji de Hokusai con las vistas del Shinkansen.",
-      "path": "/es/ukiyoe.html",
-      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
-      "label": "UKIYO-E Y VISTAS"
-    },
-    {
       "id": "hanabi",
       "title": "Fuegos artificiales desde la ventana",
       "description": "Ocho festivales, con el tramo y la hora para verlos.",
@@ -65,6 +57,14 @@
       "path": "/es/yakei.html",
       "image": "/images/thumbs/20260629_tokyo_tower_night_michikusa.webp",
       "label": "AL CAER LA NOCHE"
+    },
+    {
+      "id": "ukiyoe",
+      "title": "Tokaido Shinkansen en ukiyo-e",
+      "description": "Compara las 53 estaciones de Hiroshige y el Fuji de Hokusai con las vistas del Shinkansen.",
+      "path": "/es/ukiyoe.html",
+      "image": "/images/ukiyoe/hiroshige-yoshiwara.jpg",
+      "label": "UKIYO-E Y VISTAS"
     },
     {
       "id": "window_moments",
@@ -124,6 +124,13 @@
     }
   ],
   "news": [
+    {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "El Tokaido Shinkansen en ukiyo-e: Hiroshige y Hokusai",
+      "path": "/es/ukiyoe.html"
+    },
     {
       "id": "anko-guide",
       "date": "2026-12-05",
@@ -224,6 +231,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

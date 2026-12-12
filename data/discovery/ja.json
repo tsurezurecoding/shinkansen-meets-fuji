@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "ukiyoe-tokaido",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "浮世絵でたどる、東海道新幹線",
+      "path": "/ukiyoe.html"
+    },
+    {
       "id": "anko-guide",
       "date": "2026-12-05",
       "kind": "feature",
@@ -246,6 +253,7 @@
     }
   ],
   "newsBaseline": [
+    "ukiyoe-tokaido",
     "anko-guide",
     "trackside-billboards",
     "konamono-guide",

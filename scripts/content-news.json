@@ -1,5 +1,26 @@
 [
   {
+    "id": "ukiyoe-tokaido",
+    "date": "2026-12-12",
+    "kind": "feature",
+    "route": "ukiyoe.html",
+    "titles": {
+      "ja": [
+        "浮世絵でたどる、",
+        "東海道新幹線"
+      ],
+      "en": "The Tokaido Shinkansen Through Ukiyo-e: Hiroshige & Hokusai",
+      "zh-Hant": "透過浮世繪，走讀東海道新幹線",
+      "fr": "Le Tokaido Shinkansen en ukiyo-e : Hiroshige et Hokusai",
+      "de": "Der Tōkaidō-Shinkansen im Blick der Ukiyo-e",
+      "es": "El Tokaido Shinkansen en ukiyo-e: Hiroshige y Hokusai",
+      "zh-Hans": "透过浮世绘，走读东海道新干线",
+      "ko": "우키요에로 따라가는 도카이도 신칸센",
+      "it": "Il Tokaido Shinkansen attraverso l’ukiyo-e",
+      "th": "ตามรอยภาพพิมพ์อุกิโยะเอะ จากหน้าต่างชินคันเซ็นโทไคโด"
+    }
+  },
+  {
     "id": "anko-guide",
     "date": "2026-12-05",
     "kind": "feature",

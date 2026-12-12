@@ -789,22 +789,25 @@ function selectExistingScope(changes, options = {}) {
   const ukiyoeSources = new Set(['locales.js','language-router.js','package.json','scripts/generate-ukiyoe-page.mjs',
     'scripts/generate-castle-locales.mjs','scripts/validate-language-pages.mjs','scripts/generate-content-manifest.mjs',
     'scripts/generate-spot-pages.mjs','scripts/generate-language-mirrors.mjs','scripts/generate-utility-locales.mjs',
-    'scripts/templates/site-source/zukan.html.tpl','scripts/content-metadata.json','scripts/locales-contract.test.mjs',
-    'scripts/release-scope.mjs','scripts/release-scope.test.mjs','content-manifest.json','sitemap.xml',
-    'data/ukiyoe-print-sources.json']);
+    'scripts/templates/site-source/zukan.html.tpl','scripts/content-metadata.json','scripts/content-news.json',
+    'scripts/content-news.test.mjs','scripts/locales-contract.test.mjs','scripts/release-scope.mjs','scripts/release-scope.test.mjs',
+    'content-manifest.json','sitemap.xml','data/ukiyoe-print-sources.json','data/discovery/local-news.js']);
   const ukiyoeOutput = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?ukiyoe\.html$/;
+  const ukiyoeIndexOutput = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?index\.html$/;
+  const ukiyoeDiscovery = /^data\/discovery\/(?:ja|en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\.json$/;
   const ukiyoeInput = file => file.startsWith('data/ukiyoe/') || /^images\/ukiyoe\/.+\.jpg$/i.test(file)
     || ['ukiyoe.css','ukiyoe.js'].includes(file);
   let ukiyoePackage = !files.includes('package.json');
   if (!ukiyoePackage) ukiyoePackage = onlyUkiyoePackageChange(packageBefore, packageAfter);
   const ukiyoeChange = files.some(file => file === 'scripts/generate-ukiyoe-page.mjs' || file.startsWith('data/ukiyoe/'));
   if (ukiyoeChange && ukiyoePackage && changes.every(({path:file,status}) => status !== 'D'
-    && (ukiyoeSources.has(file) || ukiyoeOutput.test(file) || riversZukanOutput.test(file)
+    && (ukiyoeSources.has(file) || ukiyoeOutput.test(file) || riversZukanOutput.test(file) || ukiyoeIndexOutput.test(file)
       || riversLocaleDictionary.test(file) || riversLocalePayload.test(file) || ukiyoeInput(file)
+      || ukiyoeDiscovery.test(file)
       || file.endsWith('.html') && status === 'M' && assetVersionOnly(file)))) return {
     scope:'ukiyoe-feature', needsDependencies:true, pagesCandidate:true,
-    reason:'Ukiyo-e feature editions, the field-guide entry, route registration, sitemap and offline Web manifest; unrelated page families remain unchanged.',
-    commands:[...syntax,node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs'),
+    reason:'Ukiyo-e feature editions, the field-guide entry, news registration, route registration, sitemap and offline Web manifest; unrelated page families remain unchanged.',
+    commands:[...syntax,node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs','scripts/content-news.test.mjs'),
       node('scripts/generate-ukiyoe-page.mjs','--check'),node('scripts/generate-utility-locales.mjs','--route','zukan.html','--check'),
       node('scripts/validate-language-pages.mjs'),node('scripts/validate-site-navigation.mjs','--route','ukiyoe.html'),
       node('scripts/validate-site-navigation.mjs','--route','zukan.html'),node('scripts/sync-asset-versions.mjs','--check'),

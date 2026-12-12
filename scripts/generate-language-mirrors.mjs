@@ -131,7 +131,7 @@ function localizeEnglishRail(html) {
     return card;
   });
   const everyday=`<a class="journey-intent-card journey-intent-cloudy" href="en/everyday-japan.html" data-cta-track="zukan_theme_click" data-cta-id="everyday_japan"><img src="images/foods/onigiri.webp" alt="" loading="lazy" decoding="async"><span class="journey-intent-copy"><small>EVERYDAY JAPAN</small><strong>Everyday Japan</strong><span>Food, drinks and countryside stories.</span></span></a>`;
-  const restOrder=['ukiyoe','hanabi','yakei','window_moments','sparkling_dreams','reflections','ferris_wheels','727_collection'];
+  const restOrder=['hanabi','yakei','ukiyoe','window_moments','sparkling_dreams','reflections','ferris_wheels','727_collection'];
   const rest=featureCards.filter(c=>!leading.includes(c));
   rest.sort((a,b)=>restOrder.indexOf(a.match(/data-cta-id="([^"]+)"/)?.[1])-restOrder.indexOf(b.match(/data-cta-id="([^"]+)"/)?.[1]));
   const ordered=[...leading,everyday,...rest];
