@@ -36,6 +36,7 @@ const pairs = [
   ["/ramen.html", "/en/ramen.html"],
   ["/konamono.html", "/en/konamono.html"],
   ["/anko.html", "/en/anko.html"],
+  ["/yokai.html", "/en/yokai.html"],
   ["/factories.html", "/en/factories.html"],
   ["/iga-ueno.html", "/en/iga-ueno.html"],
   ["/countryside.html", "/en/countryside.html"],

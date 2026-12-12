@@ -109,5 +109,35 @@
       "momiji-manju"
     ],
     "clientScript": true
+  },
+  "yokai": {
+    "sitemapDate": "2026-12-12",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen",
+      "konamono",
+      "anko"
+    ],
+    "photos": [
+      "tanuki-shigaraki",
+      "tanuki-shop-miyajima",
+      "kitsune-fushimi-inari",
+      "onigawara-roof",
+      "tengu-kurama",
+      "kappa-kappabashi",
+      "kizakura-sign-michikusa",
+      "kuniyoshi-gashadokuro"
+    ],
+    "clientScript": true
   }
 }

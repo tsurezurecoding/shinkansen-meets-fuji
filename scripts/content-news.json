@@ -1,5 +1,26 @@
 [
   {
+    "id": "yokai-guide",
+    "date": "2026-12-12",
+    "kind": "feature",
+    "route": "yokai.html",
+    "titles": {
+      "ja": [
+        "日本の街で出会える妖怪",
+        "｜たぬき・キツネ・鬼瓦・天狗・河童"
+      ],
+      "en": "Yokai on Japan’s streets: tanuki, kitsune, onigawara, tengu & kappa",
+      "zh-Hant": "在日本街頭遇見妖怪：狸貓、狐狸、鬼瓦、天狗與河童",
+      "fr": "Les yōkai dans les rues du Japon : tanuki, kitsune, onigawara, tengu et kappa",
+      "de": "Yōkai in Japans Straßen: Tanuki, Kitsune, Onigawara, Tengu & Kappa",
+      "es": "Yōkai en las calles de Japón: tanuki, kitsune, onigawara, tengu y kappa",
+      "zh-Hans": "在日本街头遇见妖怪：狸猫、狐狸、鬼瓦、天狗与河童",
+      "ko": "일본 거리에서 만나는 요괴: 타누키·키츠네·오니가와라·텐구·갓파",
+      "it": "Yōkai nelle strade del Giappone: tanuki, kitsune, onigawara, tengu e kappa",
+      "th": "พบโยไคตามท้องถนนญี่ปุ่น: ทานูกิ คิตสึเนะ โอนิกาวาระ เท็นงุ และกัปปะ"
+    }
+  },
+  {
     "id": "ukiyoe-tokaido",
     "date": "2026-12-12",
     "kind": "feature",
