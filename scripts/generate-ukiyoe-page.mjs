@@ -459,7 +459,7 @@ ${chrome.header}
           <p>${esc(copy.ending.body)}</p>
           <a class="btn btn-primary" href="${esc(startRoute)}">${esc(copy.ending.cta)}</a>
         </section>
-        <details class="om-sources">
+        <details class="om-sources" id="source-details">
           <summary>${esc(copy.sourcesTitle)}</summary>
           <ul>
             ${creditItems}

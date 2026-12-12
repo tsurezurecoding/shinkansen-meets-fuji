@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "a8d51831efb28c3a",
+  "contentVersion": "8c35ffc40cc61fec",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -2143,8 +2143,8 @@
     {
       "path": "de/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/de/ukiyoe.html",
-      "bytes": 58371,
-      "sha256": "365514d528cb900c3f762e1f98d23357aef9014fd5f29325a657f98406de7c4d"
+      "bytes": 58391,
+      "sha256": "c4db8fbf23cee7b180cbe25a54296f0ac3a9d954a720e0806fde6bd6d01f961c"
     },
     {
       "path": "de/utility-data.js",
@@ -2467,8 +2467,8 @@
     {
       "path": "en/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/en/ukiyoe.html",
-      "bytes": 60065,
-      "sha256": "eea98d0cee6c4a069c2dfb8e2af34e86a550aa1c01245502152979d68a893530"
+      "bytes": 60085,
+      "sha256": "58218a26feaedf2c04d1a4561309a5a0da2ee2815fae8db4d794856ffae11966"
     },
     {
       "path": "en/window-artworks.html",
@@ -2983,8 +2983,8 @@
     {
       "path": "es/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/es/ukiyoe.html",
-      "bytes": 58493,
-      "sha256": "4d5b6ce85426e9f2860f888cc1f029a0b79117c369cb932c246b2a8e21ad1888"
+      "bytes": 58513,
+      "sha256": "8c0b52add0d51d60e6f6c2e802bcb46cf253c3eaa0335e91a99d0a8f1b4b9991"
     },
     {
       "path": "es/utility-data.js",
@@ -3571,8 +3571,8 @@
     {
       "path": "fr/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/fr/ukiyoe.html",
-      "bytes": 60283,
-      "sha256": "3b972e351ccd471b58c061495060f7af799233d67f62c7c23c36aa5c0560ca9e"
+      "bytes": 60303,
+      "sha256": "71b80c069c127829aafe99935e5b65b6162d52f8d0eea15cf43c199cdd84dac9"
     },
     {
       "path": "fr/utility-data.js",
@@ -6901,8 +6901,8 @@
     {
       "path": "it/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/it/ukiyoe.html",
-      "bytes": 58031,
-      "sha256": "32fd2151d9c09d2fce3225aa09415f3b4ae8571be1eea4bda0dbbc03b8c08766"
+      "bytes": 58051,
+      "sha256": "3881db85f40dc670ab4515d63855770b0d6eaedf6b746a87996e7028b0cad65e"
     },
     {
       "path": "it/utility-data.js",
@@ -7441,8 +7441,8 @@
     {
       "path": "ko/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/ko/ukiyoe.html",
-      "bytes": 62233,
-      "sha256": "b5a4498663a12689744d34dfb63761898449a37517552f9f82c48e7e89e4d5c4"
+      "bytes": 62253,
+      "sha256": "7c9ff7735e1e2efe15cb8d3b5d3b237454d1c0abbca94c537ffd21e8da3c47a7"
     },
     {
       "path": "ko/utility-data.js",
@@ -9583,8 +9583,8 @@
     {
       "path": "th/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/th/ukiyoe.html",
-      "bytes": 89853,
-      "sha256": "cc5f143ded04432e6091508ba864d03bb418b92c846d02b330234909c4251d11"
+      "bytes": 89873,
+      "sha256": "c4fa6b2e387e89b9f9da5d258acdb5403deaaa926e550e70d84fdec58049fd7f"
     },
     {
       "path": "th/utility-data.js",
@@ -9673,8 +9673,8 @@
     {
       "path": "ukiyoe.html",
       "url": "https://www.michikusa-travel.com/ukiyoe.html",
-      "bytes": 66216,
-      "sha256": "3d02cb9dc5f947dc1f73b0c72c2866ff83f2f8d00fd0a770a0e2985b1f491e57"
+      "bytes": 66236,
+      "sha256": "f8077c2ae3e89b02c52a5bc1863f1699d8414d08b4adf5eb121aa1f7d560ab1c"
     },
     {
       "path": "ukiyoe.js",
@@ -10321,8 +10321,8 @@
     {
       "path": "zh-Hans/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/ukiyoe.html",
-      "bytes": 59779,
-      "sha256": "0bb35d011afb951a2fc478055b0f50619fafaf1bca8439cc03945af1f7694aab"
+      "bytes": 59799,
+      "sha256": "d5eb814c9d84c29b639bf591a4bd325042bf8d8482435a5e6bfae7485dd3590f"
     },
     {
       "path": "zh-Hans/utility-data.js",
@@ -10837,8 +10837,8 @@
     {
       "path": "zh-Hant/ukiyoe.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/ukiyoe.html",
-      "bytes": 59797,
-      "sha256": "51e4efd453a363541ab36367e8ea2dafe41047a7c56c11d8ee487272baed1840"
+      "bytes": 59817,
+      "sha256": "45357cdb7f0d1ae0eed41c231dec3e57a8b4054d64be5920c0b2eb85662fbe2d"
     },
     {
       "path": "zh-Hant/utility-data.js",
