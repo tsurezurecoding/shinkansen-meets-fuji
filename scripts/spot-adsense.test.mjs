@@ -8,13 +8,13 @@ import {SPOTS,spotPageHTML,planSpotPage,finalPageOutput} from './generate-spot-p
 import {withPageAndroidAppInvite} from './shared/android-app-invite.mjs';
 import {readSiteSource,finalizeSiteChrome} from './shared/site-chrome.mjs';
 const source=fs.readFileSync('spot-adsense.js','utf8');
-function harness({url='https://www.michikusa-travel.com/spots/kakegawa.html',position='before-map',lang='ja',id='kakegawa',map=true,embedded=false,native=false,iframe=false,ready=false}={}) {
+function harness({url='https://www.michikusa-travel.com/spots/kakegawa.html',position='before-map',lang='ja',id='kakegawa',map=true,embedded=false,native=false,iframe=false,ready=false,viewportWidth=1280,boxWidth=728}={}) {
  const config={version:1,spot:'kakegawa',lang:'ja',client:'ca-pub-5756673901202661',slot:'6439684093',position};
  const dom=new JSDOM('<!doctype html><body data-spot-page-shared-lang="'+lang+'" data-spot-page-shared-id="'+id+'"><script type="application/json" id="mado-spot-ad-config">'+JSON.stringify(config)+'</script><article class="spot-page-article"><section class="story">Story</section>'+(map?'<section class="spot-static-map"><button>Map control</button></section>':'')+'<section class="guide">Guide</section></article>',{url});
- const observers=[];let resolveReady;const root={document:dom.window.document,location:new URL(url),MADO_EMBEDDED_WEB:embedded,Capacitor:{isNativePlatform:()=>native}};root.self=root;root.top=iframe?{}:root;
+ const observers=[];let resolveReady;const root={document:dom.window.document,location:new URL(url),MADO_EMBEDDED_WEB:embedded,Capacitor:{isNativePlatform:()=>native},innerWidth:viewportWidth,matchMedia:q=>({matches:q==='(max-width: 767px)'?viewportWidth<768:false})};root.self=root;root.top=iframe?{}:root;
  root.IntersectionObserver=class {constructor(callback,options){this.callback=callback;this.options=options;observers.push(this);}observe(node){this.node=node;}disconnect(){this.disconnected=true;}};
  if(ready)root.MADO_SPOT_PAGE_READY=new Promise(resolve=>{resolveReady=resolve;});
- dom.window.HTMLElement.prototype.getBoundingClientRect=function(){return {width:728};};
+ dom.window.HTMLElement.prototype.getBoundingClientRect=function(){return {width:boxWidth};};
  const run=()=>vm.runInNewContext(source,{window:root});run();
  return {root,doc:root.document,observers,run,resolveReady,intersect:()=>observers[0]?.callback([{isIntersecting:true}]),sdk:()=>root.document.querySelectorAll('script[src*="adsbygoogle.js"]').length};
 }
@@ -65,15 +65,26 @@ test('Kakegawa keeps the same ad and loader order through both generation paths'
    dom.window.close();
  }
 });
-test('reserves the slot before the map and defers all Google work to proximity',()=>{
+ test('reserves the slot before the map and defers all Google work to proximity',()=>{
  const h=harness();assert.equal(h.doc.querySelector('.spot-static-map').previousElementSibling.id,'mado-spot-ad');
  assert.equal(h.sdk(),0);assert.equal(h.root.adsbygoogle,undefined);assert.equal(h.observers[0].options.rootMargin,'300px 0px');
  h.intersect();h.intersect();assert.equal(h.sdk(),1);assert.equal(h.root.adsbygoogle.length,1);assert.equal(h.observers[0].disconnected,true);
  h.run();assert.equal(h.doc.querySelectorAll('#mado-spot-ad').length,1);assert.equal(h.sdk(),1);
- const unit=h.doc.querySelector('.spot-ad-unit');unit.setAttribute('data-ad-status','unfilled');unit.style.display='none';
+ const unit=h.doc.querySelector('.spot-ad-unit');
+ assert.equal(unit.getAttribute('data-ad-format'),null);
+ assert.equal(unit.getAttribute('data-full-width-responsive'),'false');
+ unit.setAttribute('data-ad-status','unfilled');unit.style.display='none';
  assert.ok(h.doc.querySelector('style').textContent.includes('.spot-ad-space{min-height:250px}'));
  assert.ok(h.doc.querySelector('style').textContent.includes('.spot-ad-space{min-height:90px}'));
  assert.equal(h.doc.querySelector('.spot-static-map button').textContent,'Map control');
+});
+test('mobile viewports enable full-width auto-height responsive mode on pilot spot slots',()=>{
+ const m=harness({viewportWidth:390,boxWidth:354});
+ m.intersect();
+ const unit=m.doc.querySelector('.spot-ad-unit');
+ assert.equal(unit.getAttribute('data-ad-format'),'auto');
+ assert.equal(unit.getAttribute('data-full-width-responsive'),'true');
+ assert.ok(m.doc.querySelector('style').textContent.includes('.spot-ad-unit{display:block;width:100%}'));
 });
 test('position changes use the same implementation and missing anchors make no requests',()=>{
  let h=harness({position:'after-map'});assert.equal(h.doc.querySelector('.spot-static-map').nextElementSibling.id,'mado-spot-ad');
