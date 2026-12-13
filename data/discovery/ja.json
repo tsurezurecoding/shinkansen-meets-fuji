@@ -133,20 +133,6 @@
   ],
   "news": [
     {
-      "id": "udon-soba-guide",
-      "date": "2026-12-12",
-      "kind": "feature",
-      "title": "日本のうどんとそば案内｜種類・東西の出汁・讃岐と定番チェーン",
-      "path": "/udon-soba.html"
-    },
-    {
-      "id": "yokai-guide",
-      "date": "2026-12-12",
-      "kind": "feature",
-      "title": "日本の街で出会える妖怪｜たぬき・キツネ・鬼瓦・天狗・河童",
-      "path": "/yokai.html"
-    },
-    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -154,25 +140,11 @@
       "path": "/ukiyoe.html"
     },
     {
-      "id": "anko-guide",
-      "date": "2026-12-05",
-      "kind": "feature",
-      "title": "日本の「あんこ」おやつ案内｜まんじゅう・たい焼き・あんみつ",
-      "path": "/anko.html"
-    },
-    {
       "id": "trackside-billboards",
       "date": "2026-12-05",
       "kind": "feature",
       "title": "新幹線から見える野立て看板の特集",
       "path": "/billboards.html"
-    },
-    {
-      "id": "konamono-guide",
-      "date": "2026-12-04",
-      "kind": "feature",
-      "title": "日本の粉ものガイド｜お好み焼き・もんじゃ・たこ焼き",
-      "path": "/konamono.html"
     },
     {
       "id": "iga-ueno-ninja-train",

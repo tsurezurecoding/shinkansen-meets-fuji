@@ -1460,6 +1460,10 @@ function timelineScope(changes, { assetVersionOnly }) {
 const discoveryFeed = /^data\/discovery\/(?:ja|en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json$/;
 const discoveryPage = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:index|zukan)\.html$/;
 const discoveryArticle = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:rivers|factories)\.html$/;
+const everydayHubPage = /^(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/everyday-japan\.html$/;
+const everydayUtilityData = /^(?:zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/utility-data\.js$/;
+const everydayLocaleFile = /^scripts\/locales\/(?:utility|expansion)-(?:zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json$/;
+const omamoriCopyFile = /^data\/omamori\/(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json$/;
 
 function discoveryScope(changes, options) {
   const files = new Set(changes.map(change => change.path));
@@ -1468,8 +1472,11 @@ function discoveryScope(changes, options) {
   if (!sources.some(file => files.has(file))) return null;
   const bridge = files.has('app-embedded.js');
   const header = files.has('site-runtime-loader.js') || files.has('site-runtime.json');
+  const everydayHub = files.has('scripts/templates/everyday-en.html.tpl') || files.has('scripts/generate-language-mirrors.mjs')
+    || [...files].some(file => everydayHubPage.test(file) || omamoriCopyFile.test(file));
   const owned = new Set([...sources, 'data/discovery/local-news.js', 'ARCHITECTURE.md', 'scripts/shared/utility-locales.mjs', 'scripts/shared/utility-localization.mjs',
     'scripts/generate-content-manifest.mjs', 'content-manifest.json', 'scripts/konamono-page.test.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
+  if (everydayHub) for (const file of ['scripts/templates/everyday-en.html.tpl', 'scripts/generate-language-mirrors.mjs']) owned.add(file);
   if (header) for (const file of ['site-runtime-loader.js', 'site-runtime.json', 'scripts/generate-site-runtime.mjs',
     'scripts/generate-site-runtime.test.mjs']) owned.add(file);
   if (files.has('scripts/shared/story-window.mjs') && options.fileContents) {
@@ -1488,12 +1495,22 @@ function discoveryScope(changes, options) {
     owned.add('package.json');
   }
   if (!changes.every(({path: file, status}) => ['A', 'M'].includes(status) && (owned.has(file) || discoveryFeed.test(file) ||
+    everydayHub && (everydayHubPage.test(file) || everydayUtilityData.test(file) || everydayLocaleFile.test(file) || omamoriCopyFile.test(file)) ||
     status === 'M' && (discoveryPage.test(file) || bridge && discoveryArticle.test(file) ||
-      (bridge || header) && file.endsWith('.html') && options.assetVersionOnly?.(file))))) return null;
+      (bridge || header || everydayHub) && file.endsWith('.html') && options.assetVersionOnly?.(file))))) return null;
   const tests = ['scripts/content-news.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.test.mjs'];
   if (files.has('scripts/konamono-page.test.mjs')) tests.push('scripts/konamono-page.test.mjs');
   const routes = ['index.html', 'zukan.html'];
   const articles = [];
+  if (everydayHub) {
+    tests.push('scripts/yokai-page.test.mjs', 'scripts/udon-soba-page.test.mjs', 'scripts/omamori-page.test.mjs');
+    routes.push('everyday-japan.html');
+    articles.push(
+      node('scripts/generate-everyday-page.mjs', '--check'),
+      node('scripts/generate-castle-locales.mjs', '--route', 'everyday-japan.html', '--check'),
+      node('scripts/generate-discovery.mjs', '--check')
+    );
+  }
   if (header) {
     tests.push('scripts/site-runtime-loader.test.mjs', 'scripts/generate-site-runtime.test.mjs');
     routes.push('start.html', 'live/index.html', 'spots/fuji.html');

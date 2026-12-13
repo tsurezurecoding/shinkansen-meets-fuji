@@ -5,10 +5,6 @@
     "kind": "feature",
     "route": "udon-soba.html",
     "titles": {
-      "ja": [
-        "日本のうどんとそば案内",
-        "｜種類・東西の出汁・讃岐と定番チェーン"
-      ],
       "en": "A guide to Japan’s udon & soba: styles, dashi, Sanuki & chains",
       "zh-Hant": "日本烏龍麵與蕎麥麵指南：種類、東西高湯、讚岐與連鎖名店",
       "fr": "Guide de l’udon et du soba : styles, dashi, Sanuki et chaînes",
@@ -26,10 +22,6 @@
     "kind": "feature",
     "route": "yokai.html",
     "titles": {
-      "ja": [
-        "日本の街で出会える妖怪",
-        "｜たぬき・キツネ・鬼瓦・天狗・河童"
-      ],
       "en": "Yokai on Japan’s streets: tanuki, kitsune, onigawara, tengu & kappa",
       "zh-Hant": "在日本街頭遇見妖怪：狸貓、狐狸、鬼瓦、天狗與河童",
       "fr": "Les yōkai dans les rues du Japon : tanuki, kitsune, onigawara, tengu et kappa",
@@ -68,10 +60,6 @@
     "kind": "feature",
     "route": "anko.html",
     "titles": {
-      "ja": [
-        "日本の「あんこ」おやつ案内",
-        "｜まんじゅう・たい焼き・あんみつ"
-      ],
       "en": "A guide to Japan’s anko sweets: manju, taiyaki & anmitsu",
       "zh-Hant": "日本紅豆餡點心指南：饅頭、鯛魚燒與餡蜜",
       "fr": "Guide des douceurs à l’anko : manju, taiyaki et anmitsu",
@@ -99,10 +87,6 @@
     "kind": "feature",
     "route": "konamono.html",
     "titles": {
-      "ja": [
-        "日本の粉ものガイド",
-        "｜お好み焼き・もんじゃ・たこ焼き"
-      ],
       "en": "A guide to Japan’s konamono: okonomiyaki, monjayaki & takoyaki",
       "zh-Hant": "日本粉物指南：大阪燒、文字燒與章魚燒",
       "fr": "Guide du konamono japonais : okonomiyaki, monjayaki et takoyaki",
