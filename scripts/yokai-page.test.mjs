@@ -18,7 +18,7 @@ const pathname = link => new URL(link.href).pathname;
 const photos = JSON.parse(read('data/yokai-photo-sources.json'));
 const photoById = new Map(photos.map(p => [p.id, p]));
 const chapterIds = ['about', 'spotter', 'shop-shrine', 'roof-mountain', 'river-sign', 'art'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html', 'udon-soba.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 
 test('yokai has ten reviewed language editions and eight licensed photographs', () => {
@@ -171,7 +171,7 @@ test('nine languages each offer one yokai entry with photo credit from the hub a
 });
 
 test('Japanese yokai is reached via site news and language menu, not Japanese article cards', () => {
-  for (const file of ['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html']) {
+  for (const file of ['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html', 'udon-soba.html']) {
     const dom = documentFor(file), doc = dom.window.document;
     try {
       const jaLinks = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/yokai.html');

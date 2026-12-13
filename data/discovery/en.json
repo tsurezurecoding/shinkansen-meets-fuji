@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "udon-soba-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "A guide to Japan’s udon & soba: styles, dashi, Sanuki & chains",
+      "path": "/en/udon-soba.html"
+    },
+    {
       "id": "yokai-guide",
       "date": "2026-12-12",
       "kind": "feature",
@@ -274,6 +281,7 @@
     }
   ],
   "newsBaseline": [
+    "udon-soba-guide",
     "yokai-guide",
     "ukiyoe-tokaido",
     "anko-guide",
