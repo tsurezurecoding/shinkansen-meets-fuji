@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "a9d22d09b25e6045",
+  "contentVersion": "7636e79fd6d54740",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -9007,8 +9007,8 @@
     {
       "path": "site-adsense.js",
       "url": "https://www.michikusa-travel.com/site-adsense.js",
-      "bytes": 12930,
-      "sha256": "b607c12c00aaa71a12ee4f513b7ce5ac98770682db7bc3d840c1d93854985155"
+      "bytes": 13818,
+      "sha256": "b35e83b15d95d731cb240c9214ca0f25052fb2b2ddf2f6e108e50253dfe7c235"
     },
     {
       "path": "site-chrome.js",
@@ -9026,7 +9026,7 @@
       "path": "site-runtime.json",
       "url": "https://www.michikusa-travel.com/site-runtime.json",
       "bytes": 4459,
-      "sha256": "483bb2000a6d869dfeefbcb34c316326fa5dd851f9cdfda2e62377180f946efd"
+      "sha256": "3cfad73489d257347c2545daa7c31d1a899ef742b310d596c39b9ccbe3df0b2a"
     },
     {
       "path": "sparkling-dreams.html",
@@ -9049,8 +9049,8 @@
     {
       "path": "spot-adsense.js",
       "url": "https://www.michikusa-travel.com/spot-adsense.js",
-      "bytes": 3683,
-      "sha256": "5c3dc2c5906045bd6dd5ba59cb992014f79e8f710cef8730f2d55ef0872a1697"
+      "bytes": 4352,
+      "sha256": "3b1a008e3566634baf0ff27c5c28a1935bcb38901c629fc332396927cdb4dbcf"
     },
     {
       "path": "spot-map.js",
@@ -9116,7 +9116,7 @@
       "path": "spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/spots/solar-ark.html",
       "bytes": 12201,
-      "sha256": "57ee8ea8cbf88fdd8a425659c0456832a927b04812697da1526ed1f1722edfe5"
+      "sha256": "7204355ca9ca924619b60e333839daaa6d967f2e1aeaf9d77d22a02be6afb656"
     },
     {
       "path": "spots/tamaruya-wasabi-sign.html",

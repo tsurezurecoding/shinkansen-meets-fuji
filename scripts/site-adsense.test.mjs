@@ -20,6 +20,7 @@ function harness({
   existingSpotAdConfig = false,
   railWidth = 234,
   articleWidth = 728,
+  viewportWidth = null,
   embedded = false,
   nativeFlag = false,
   capacitorNative = false,
@@ -61,6 +62,10 @@ function harness({
       getPlatform: () => capacitorPlatform,
     },
   };
+  if (typeof viewportWidth === 'number') {
+    root.innerWidth = viewportWidth;
+    root.matchMedia = query => ({ matches: query === '(max-width: 767px)' ? viewportWidth < 768 : false });
+  }
   root.self = root;
   root.top = iframe ? {} : root;
   root.IntersectionObserver = class {
@@ -134,6 +139,7 @@ test('PC (>=1100px) on spot pages: mounts both left rail (after head) and before
     const ins = ad.querySelector('ins.adsbygoogle');
     assert.equal(ins.getAttribute('data-ad-client'), 'ca-pub-5756673901202661');
     assert.equal(ins.getAttribute('data-ad-slot'), '6439684093');
+    assert.equal(ins.getAttribute('data-ad-format'), null);
     assert.equal(ins.getAttribute('data-full-width-responsive'), 'false');
   }
 
@@ -142,18 +148,34 @@ test('PC (>=1100px) on spot pages: mounts both left rail (after head) and before
   assert.equal(h.doc.querySelectorAll('#mado-site-ad-article').length, 1);
 });
 
-test('Mobile (<1100px): hidden left rail never adds <ins> so visible mid-article slot gets the AdSense push', t => {
-  const h = harness({ railWidth: 0, articleWidth: 358 });
+test('Mobile (<768px): hidden left rail never adds <ins> and visible inline slot uses full-width responsive auto format', t => {
+  const h = harness({ railWidth: 0, articleWidth: 354, viewportWidth: 390 });
   t.after(() => h.close());
   assert.ok(h.doc.getElementById('mado-site-ad-rail'));
   assert.ok(h.doc.getElementById('mado-site-ad-article'));
+  const css = h.doc.getElementById('mado-site-ad-style').textContent;
+  assert.ok(css.includes('.site-ad-article .site-ad-space,.site-ad-showcase .site-ad-space{min-height:250px}'));
+  assert.ok(css.includes('.site-ad-article .site-ad-unit,.site-ad-showcase .site-ad-unit{display:block;width:100%}'));
   h.intersectAll();
   assert.equal(h.sdkCount(), 1);
   assert.equal(h.root.adsbygoogle.length, 1);
   assert.equal(h.doc.getElementById('mado-site-ad-rail').getAttribute('data-site-ad-requested'), null);
   assert.equal(h.doc.getElementById('mado-site-ad-rail').querySelectorAll('ins.adsbygoogle').length, 0);
   assert.equal(h.doc.getElementById('mado-site-ad-article').getAttribute('data-site-ad-requested'), '1');
-  assert.equal(h.doc.getElementById('mado-site-ad-article').querySelectorAll('ins.adsbygoogle').length, 1);
+  const ins = h.doc.getElementById('mado-site-ad-article').querySelector('ins.adsbygoogle');
+  assert.ok(ins);
+  assert.equal(ins.getAttribute('data-ad-format'), 'auto');
+  assert.equal(ins.getAttribute('data-full-width-responsive'), 'true');
+});
+
+test('Tablet (768px..1099px): inline slot keeps fixed 90px banner mode without full-width responsive', t => {
+  const h = harness({ railWidth: 0, articleWidth: 728, viewportWidth: 768 });
+  t.after(() => h.close());
+  h.intersectAll();
+  const ins = h.doc.getElementById('mado-site-ad-article').querySelector('ins.adsbygoogle');
+  assert.ok(ins);
+  assert.equal(ins.getAttribute('data-ad-format'), null);
+  assert.equal(ins.getAttribute('data-full-width-responsive'), 'false');
 });
 
 test('multi-section guides and features skip short intros and mount after the first substantial chapter', t => {
@@ -387,7 +409,10 @@ test('Journey (start.html) Mobile (<900px): mounts once at bottom of #timelineSe
   assert.equal(h.sdkCount(), 1);
   assert.equal(h.root.adsbygoogle.length, 1);
   assert.equal(h.doc.getElementById('mado-site-ad-journey-rail').querySelectorAll('ins.adsbygoogle').length, 0);
-  assert.equal(ad.querySelectorAll('ins.adsbygoogle').length, 1);
+  const mobileIns = ad.querySelector('ins.adsbygoogle');
+  assert.ok(mobileIns);
+  assert.equal(mobileIns.getAttribute('data-ad-format'), 'auto');
+  assert.equal(mobileIns.getAttribute('data-full-width-responsive'), 'true');
 });
 
 test('TOP (index.html / en/index.html): mounts one band directly before .enjoy-window (after #live-guide)', t => {
@@ -428,5 +453,31 @@ test('TOP (index.html / en/index.html): mounts one band directly before .enjoy-w
     observers.forEach(o => o.cb([{ isIntersecting: true }]));
     assert.equal(root.adsbygoogle.length, 1);
     assert.equal(root.document.querySelectorAll('script[src*="adsbygoogle.js"]').length, 1);
+    const ins = ad.querySelector('ins.adsbygoogle');
+    assert.equal(ins.getAttribute('data-ad-format'), null);
+    assert.equal(ins.getAttribute('data-full-width-responsive'), 'false');
   }
+  const mobileHtml = `<!doctype html><html lang="ja"><head></head><body><main id="main" class="top-redesign"><section id="live-guide"></section><section class="enjoy-window"></section></main></body></html>`;
+  const dom = new JSDOM(mobileHtml, { url: 'https://www.michikusa-travel.com/' });
+  t.after(() => dom.window.close());
+  const observers = [];
+  const root = {
+    document: dom.window.document,
+    location: new URL('https://www.michikusa-travel.com/'),
+    innerWidth: 390,
+    matchMedia: q => ({ matches: q === '(max-width: 767px)' }),
+  };
+  root.self = root; root.top = root;
+  root.IntersectionObserver = class {
+    constructor(cb) { this.cb = cb; observers.push(this); }
+    observe() {}
+    disconnect() {}
+  };
+  dom.window.HTMLElement.prototype.getBoundingClientRect = () => ({ width: 360, height: 250, top: 0, bottom: 250 });
+  vm.runInNewContext(source, { window: root });
+  observers.forEach(o => o.cb([{ isIntersecting: true }]));
+  const mobileIns = root.document.querySelector('#mado-site-ad-article ins.adsbygoogle');
+  assert.ok(mobileIns);
+  assert.equal(mobileIns.getAttribute('data-ad-format'), 'auto');
+  assert.equal(mobileIns.getAttribute('data-full-width-responsive'), 'true');
 });

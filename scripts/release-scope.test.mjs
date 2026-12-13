@@ -60,7 +60,9 @@ test('Yatsuyama metadata update is restricted to the Japanese description and sp
 test('shared site AdSense scope accepts only runtime dependencies and version-only HTML changes', () => {
   const files = [
     { path: 'site-adsense.js', status: 'A' },
+    { path: 'spot-adsense.js', status: 'M' },
     { path: 'scripts/site-adsense.test.mjs', status: 'A' },
+    { path: 'scripts/spot-adsense.test.mjs', status: 'M' },
     ...['site-runtime-loader.js', 'site-runtime.json', 'scripts/site-runtime-loader.test.mjs',
       'scripts/generate-site-runtime.mjs', 'scripts/generate-content-manifest.mjs',
       'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs', 'content-manifest.json', 'package.json', 'spots/fuji.html'].map(change),
@@ -68,6 +70,7 @@ test('shared site AdSense scope accepts only runtime dependencies and version-on
   const plan = chooseReleaseScope(files, { assetVersionOnly: file => file === 'spots/fuji.html' });
   assert.equal(plan.scope, 'site-adsense-shared');
   assert.ok(plan.commands.some(command => command.includes('scripts/site-adsense.test.mjs')));
+  assert.ok(plan.commands.some(command => command.includes('spot-adsense.js')));
   assert.notEqual(chooseReleaseScope([...files, change('data.js')], { assetVersionOnly: () => true }).scope, 'site-adsense-shared');
 });
 
