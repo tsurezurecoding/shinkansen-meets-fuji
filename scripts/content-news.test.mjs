@@ -34,6 +34,7 @@ for (const language of languages) {
     assert.ok(!feed.newsBaseline.includes('solar-ark-section-correction'));
     const billboardEdition = language === 'ja' || language === 'en';
     const latest = [
+      'udon-soba-guide',
       'yokai-guide',
       'ukiyoe-tokaido',
       'anko-guide',
@@ -41,7 +42,7 @@ for (const language of languages) {
       'konamono-guide', 'iga-ueno-ninja-train',
     ];
     assert.deepEqual(feed.news.slice(0, latest.length).map(item => item.id), latest);
-    assert.equal(feed.news[0].path, '/' + prefix + 'yokai.html');
+    assert.equal(feed.news[0].path, '/' + prefix + 'udon-soba.html');
     assert.equal(feed.news.some(item => item.id === 'trackside-billboards'), billboardEdition);
     assert.equal(feed.news.find(item => item.id === 'konamono-guide').path, '/' + prefix + 'konamono.html');
     assert.equal(feed.news.find(item => item.id === 'iga-ueno-ninja-train').path, '/' + prefix + 'iga-ueno.html');
@@ -125,7 +126,7 @@ test('the header updates its dated inbox after reading one item or all updates',
     const prototype = window.HTMLDialogElement.prototype;
     prototype.showModal = function () { this.open = true; };
     prototype.close = function () { this.open = false; this.dispatchEvent(new window.Event('close')); };
-    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'yokai-guide' && id !== 'ukiyoe-tokaido')));
+    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'udon-soba-guide' && id !== 'yokai-guide')));
     window.eval(script);
     await new Promise(resolve => setTimeout(resolve, 0));
     const bell = document.querySelector('.news-bell');
@@ -135,7 +136,7 @@ test('the header updates its dated inbox after reading one item or all updates',
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-12', '2026-12-05', '2026-12-04']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-12', '2026-12-05']);
     assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','特集','特集','特集','特集']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();

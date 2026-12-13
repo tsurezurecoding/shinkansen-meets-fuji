@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "udon-soba-guide",
+      "date": "2026-12-12",
+      "kind": "feature",
+      "title": "คู่มืออุด้งและโซบะญี่ปุ่น: ประเภท น้ำซุปดาชิ ซานุกิ และร้านดัง",
+      "path": "/th/udon-soba.html"
+    },
+    {
       "id": "yokai-guide",
       "date": "2026-12-12",
       "kind": "feature",
@@ -238,6 +245,7 @@
     }
   ],
   "newsBaseline": [
+    "udon-soba-guide",
     "yokai-guide",
     "ukiyoe-tokaido",
     "anko-guide",
