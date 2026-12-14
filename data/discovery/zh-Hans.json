@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "kanto-kansai-divide",
+      "date": "2026-12-15",
+      "kind": "feature",
+      "title": "乘新干线跨越东西日本：关东与关西的文化边界",
+      "path": "/zh-Hans/kanto-kansai.html"
+    },
+    {
       "id": "udon-soba-guide",
       "date": "2026-12-12",
       "kind": "feature",
@@ -245,6 +252,7 @@
     }
   ],
   "newsBaseline": [
+    "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",
     "ukiyoe-tokaido",

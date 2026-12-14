@@ -36,6 +36,7 @@ for (const language of languages) {
     const visitorEdition = language !== 'ja';
     const latest = visitorEdition
       ? [
+        'kanto-kansai-divide',
         'udon-soba-guide',
         'yokai-guide',
         'ukiyoe-tokaido',
@@ -43,9 +44,9 @@ for (const language of languages) {
         ...(billboardEdition ? ['trackside-billboards'] : []),
         'konamono-guide', 'iga-ueno-ninja-train',
       ]
-      : ['ukiyoe-tokaido', 'trackside-billboards', 'iga-ueno-ninja-train'];
+      : ['kanto-kansai-divide', 'ukiyoe-tokaido', 'trackside-billboards', 'iga-ueno-ninja-train'];
     assert.deepEqual(feed.news.slice(0, latest.length).map(item => item.id), latest);
-    assert.equal(feed.news[0].path, '/' + prefix + (visitorEdition ? 'udon-soba.html' : 'ukiyoe.html'));
+    assert.equal(feed.news[0].path, '/' + prefix + 'kanto-kansai.html');
     assert.equal(feed.news.some(item => item.id === 'trackside-billboards'), billboardEdition);
     for (const id of ['udon-soba-guide', 'yokai-guide', 'anko-guide', 'konamono-guide', 'donburi-guide']) {
       assert.equal(feed.news.some(item => item.id === id), visitorEdition, id);
@@ -131,7 +132,7 @@ test('the header updates its dated inbox after reading one item or all updates',
     const prototype = window.HTMLDialogElement.prototype;
     prototype.showModal = function () { this.open = true; };
     prototype.close = function () { this.open = false; this.dispatchEvent(new window.Event('close')); };
-    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'ukiyoe-tokaido' && id !== 'trackside-billboards')));
+    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'kanto-kansai-divide' && id !== 'ukiyoe-tokaido')));
     window.eval(script);
     await new Promise(resolve => setTimeout(resolve, 0));
     const bell = document.querySelector('.news-bell');
@@ -141,8 +142,8 @@ test('the header updates its dated inbox after reading one item or all updates',
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-12', '2026-12-05', '2026-12-01', '2026-11-29']);
-    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','特集','特集','スポット更新','新スポット']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-15', '2026-12-12', '2026-12-05', '2026-12-01']);
+    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['特集','特集','特集','特集','スポット更新']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
     assert.equal(badge.textContent, '1');

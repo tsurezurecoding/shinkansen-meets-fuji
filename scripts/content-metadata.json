@@ -3644,5 +3644,115 @@
       "og",
       "article"
     ]
+  },
+  "kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "富士川の広い河原と白いアーチが並ぶ富士川水管橋、その向こうに雪化粧の富士山が見える東海道新幹線の車窓風景。",
+    "imageCredit": "michikusa"
+  },
+  "en/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "The wide riverbed of the Fuji River, ten white arches of the Fuji River aqueduct, and snow-capped Mt. Fuji seen from the Tokaido Shinkansen.",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hant/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "從東海道新幹線車窗望見寬闊的富士川河床、十座白色拱橋組成的富士川水管橋，以及遠方白雪覆頂的富士山。",
+    "imageCredit": "michikusa"
+  },
+  "fr/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "Large lit du fleuve Fuji, dix arches blanches de l’aqueduc du fleuve Fuji et mont Fuji enneigé vus depuis le Tokaido Shinkansen.",
+    "imageCredit": "michikusa"
+  },
+  "de/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "Breites Flussbett des Fuji, zehn weiße Bögen des Fujikawa-Aquädukts und schneebedeckter Berg Fuji aus dem Tokaido-Shinkansen gesehen.",
+    "imageCredit": "michikusa"
+  },
+  "es/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "El amplio cauce del río Fuji, los diez arcos blancos del acueducto del río Fuji y el monte Fuji nevado vistos desde el Tokaido Shinkansen.",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hans/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "从东海道新干线车窗望见宽阔的富士川河床、十座白色拱桥组成的富士川水管桥，以及远方白雪覆顶的富士山。",
+    "imageCredit": "michikusa"
+  },
+  "ko/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "도카이도 신칸센에서 바라본 넓은 후지카와 강바닥, 흰 아치 10개가 이어진 후지카와 수관교, 그리고 눈 덮인 후지산.",
+    "imageCredit": "michikusa"
+  },
+  "it/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "L’ampio letto del fiume Fuji, i dieci archi bianchi dell’acquedotto del fiume Fuji e il Monte Fuji innevato visti dal Tokaido Shinkansen.",
+    "imageCredit": "michikusa"
+  },
+  "th/kanto-kansai.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-15",
+    "modifiedEvidence": "2026-12-15: owner-approved multilingual Everyday Japan Kanto vs. Kansai cultural borders guide integration and release",
+    "image": "images/kanto-kansai/hero-fujikawa.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
+    "imageAlt": "ลำน้ำกว้างของแม่น้ำฟูจิ ซุ้มโค้งสีขาวสิบช่องของสะพานส่งน้ำแม่น้ำฟูจิ และภูเขาไฟฟูจิยอดปกคลุมหิมะเมื่อมองจากโทไคโด ชินคันเซ็น",
+    "imageCredit": "michikusa"
   }
 }

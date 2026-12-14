@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "kanto-kansai-divide",
+      "date": "2026-12-15",
+      "kind": "feature",
+      "title": "新幹線でまたぐ、関東と関西の文化境界",
+      "path": "/kanto-kansai.html"
+    },
+    {
       "id": "ukiyoe-tokaido",
       "date": "2026-12-12",
       "kind": "feature",
@@ -239,6 +246,7 @@
     }
   ],
   "newsBaseline": [
+    "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",
     "ukiyoe-tokaido",

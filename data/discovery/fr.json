@@ -125,6 +125,13 @@
   ],
   "news": [
     {
+      "id": "kanto-kansai-divide",
+      "date": "2026-12-15",
+      "kind": "feature",
+      "title": "Kanto contre Kansai : les frontières culturelles traversées en Shinkansen",
+      "path": "/fr/kanto-kansai.html"
+    },
+    {
       "id": "udon-soba-guide",
       "date": "2026-12-12",
       "kind": "feature",
@@ -245,6 +252,7 @@
     }
   ],
   "newsBaseline": [
+    "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",
     "ukiyoe-tokaido",

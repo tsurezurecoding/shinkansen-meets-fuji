@@ -1,5 +1,26 @@
 [
   {
+    "id": "kanto-kansai-divide",
+    "date": "2026-12-15",
+    "kind": "feature",
+    "route": "kanto-kansai.html",
+    "titles": {
+      "ja": [
+        "新幹線でまたぐ、",
+        "関東と関西の文化境界"
+      ],
+      "en": "Kanto vs. Kansai: Cultural Borders Crossed by the Shinkansen",
+      "zh-Hant": "搭新幹線跨越東西日本：關東與關西的文化邊界",
+      "fr": "Kanto contre Kansai : les frontières culturelles traversées en Shinkansen",
+      "de": "Kantō vs. Kansai: Kulturgrenzen entlang des Shinkansen",
+      "es": "Kanto frente a Kansai: fronteras culturales que cruza el Shinkansen",
+      "zh-Hans": "乘新干线跨越东西日本：关东与关西的文化边界",
+      "ko": "신칸센으로 넘는 일본의 동서 경계: 간토 vs 간사이",
+      "it": "Kanto contro Kansai: i confini culturali lungo lo Shinkansen",
+      "th": "คันโต vs คันไซ: เส้นแบ่งวัฒนธรรมที่ชินคันเซ็นแล่นผ่าน"
+    }
+  },
+  {
     "id": "udon-soba-guide",
     "date": "2026-12-12",
     "kind": "feature",
