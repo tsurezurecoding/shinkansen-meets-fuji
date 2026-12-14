@@ -43,8 +43,8 @@ for (const lang of languages) test(`${edition(lang)}: localized travel article, 
     assert.deepEqual([...doc.querySelectorAll('link[rel="alternate"][hreflang]')].map(link => [link.hreflang, link.href]).sort(),
       [...languages.map(code => [code, site + edition(code)]), ['x-default', site + edition('en')]].sort());
     const robots = doc.querySelector('meta[name="robots"]').content.split(',').map(v => v.trim());
-    assert.ok(robots.includes(lang === 'ja' ? 'noindex' : 'index'));
-    assert.ok(!robots.includes(lang === 'ja' ? 'index' : 'noindex'));
+    assert.ok(robots.includes('index'));
+    assert.ok(!robots.includes('noindex'));
     assert.equal(doc.title, copy.metaTitle);
     assert.equal(doc.querySelector('meta[name="description"]').content, copy.description);
     assert.equal(doc.querySelector('meta[property="og:image"]').content, site + 'images/konamono/hero-okonomiyaki.webp');
@@ -171,7 +171,7 @@ test('Japanese konamono is not promoted by Japanese discovery pages or article c
   }
 });
 
-test('Web distribution includes all ten editions and photos; sitemap lists only the nine visitor languages', () => {
+test('Web distribution includes all ten editions and photos; sitemap lists all ten editions', () => {
   const manifest = JSON.parse(read('content-manifest.json'));
   const required = [...languages.map(edition), 'konamono.css', 'donburi.js', 'article-locales.js', 'locales.js', 'data/konamono-photo-sources.json', ...photos.map(p => p.filename)];
   for (const asset of required) {
@@ -184,8 +184,8 @@ test('Web distribution includes all ten editions and photos; sitemap lists only 
   try {
     const locations = [...sitemap.window.document.querySelectorAll('loc')].map(loc => loc.textContent);
     const konamonoLocations = locations.filter(location => new URL(location).pathname.endsWith('/konamono.html'));
-    assert.deepEqual(konamonoLocations.sort(), languages.filter(lang => lang !== 'ja').map(lang => site + edition(lang)).sort());
-    assert.ok(!locations.includes(site + edition('ja')));
+    assert.deepEqual(konamonoLocations.sort(), languages.map(lang => site + edition(lang)).sort());
+
   } finally {
     sitemap.window.close();
   }

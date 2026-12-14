@@ -43,8 +43,8 @@ for (const lang of languages) test(`${edition(lang)}: localized travel article, 
     assert.deepEqual([...doc.querySelectorAll('link[rel="alternate"][hreflang]')].map(link => [link.hreflang, link.href]).sort(),
       [...languages.map(code => [code, site + edition(code)]), ['x-default', site + edition('en')]].sort());
     const robots = doc.querySelector('meta[name="robots"]').content.split(',').map(v => v.trim());
-    assert.ok(robots.includes(lang === 'ja' ? 'noindex' : 'index'));
-    assert.ok(!robots.includes(lang === 'ja' ? 'index' : 'noindex'));
+    assert.ok(robots.includes('index'));
+    assert.ok(!robots.includes('noindex'));
     assert.equal(doc.title, copy.metaTitle);
     assert.equal(doc.querySelector('meta[name="description"]').content, copy.description);
     assert.equal(doc.querySelector('meta[property="og:image"]').content, site + 'images/anko/hero-akafuku-tea.webp');
@@ -166,5 +166,16 @@ test('Japanese anko is reached via site news and language menu, not Japanese art
     } finally {
       dom.window.close();
     }
+  }
+});
+
+test('sitemap lists all ten editions of anko', () => {
+  const sitemap = new JSDOM(read('sitemap.xml'), {contentType: 'text/xml'});
+  try {
+    const locations = [...sitemap.window.document.querySelectorAll('loc')].map(loc => loc.textContent);
+    assert.deepEqual(locations.filter(loc => new URL(loc).pathname.endsWith('/anko.html')).sort(),
+      languages.map(lang => site + edition(lang)).sort());
+  } finally {
+    sitemap.window.close();
   }
 });

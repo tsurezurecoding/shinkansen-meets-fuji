@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7636e79fd6d54740",
+  "contentVersion": "70c8e7e5612230dd",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -37,8 +37,8 @@
     {
       "path": "anko.html",
       "url": "https://www.michikusa-travel.com/anko.html",
-      "bytes": 72210,
-      "sha256": "51ee7540f279b56099860cee7afdf66680210e47f1a8964c8c65136ffdc05f18"
+      "bytes": 72268,
+      "sha256": "7fe04648fd05e4c4f47b63d6bf58dcdae0ec6cefaa2ffab7777081f6f12af5be"
     },
     {
       "path": "anko.js",
@@ -2203,8 +2203,8 @@
     {
       "path": "donburi.html",
       "url": "https://www.michikusa-travel.com/donburi.html",
-      "bytes": 45321,
-      "sha256": "d2b1b012e85f3fe1a6b2f56bf5d43b0288e8574f35e944ecb5f2691eac79a4b9"
+      "bytes": 45379,
+      "sha256": "bb33a2206567c1ce750e96c3b7f17625900fa7e713294c6c799419b6cf8c327b"
     },
     {
       "path": "donburi.js",
@@ -7711,8 +7711,8 @@
     {
       "path": "konamono.html",
       "url": "https://www.michikusa-travel.com/konamono.html",
-      "bytes": 50880,
-      "sha256": "af711240de89fd35fc55d38badf8c3d8ee1d1b5beebbebb1b3d169d9ff4e3042"
+      "bytes": 50938,
+      "sha256": "74c27cfc90122e3a26d67f122acbf4ae3a6c6757dd49cbfdedb21208cd6993d5"
     },
     {
       "path": "kyoto-station-views.html",
@@ -8491,8 +8491,8 @@
     {
       "path": "ramen.html",
       "url": "https://www.michikusa-travel.com/ramen.html",
-      "bytes": 45903,
-      "sha256": "3876cd3ed1c22f38c2eeb724c95e9d2bd3d103f940db56123fb431731a82b162"
+      "bytes": 45961,
+      "sha256": "299c85d4be26db2720357d78d5fa2cd2c885908dc11ce40a7f784c37f1fa21bd"
     },
     {
       "path": "reflections.css",
@@ -9919,8 +9919,8 @@
     {
       "path": "udon-soba.html",
       "url": "https://www.michikusa-travel.com/udon-soba.html",
-      "bytes": 75322,
-      "sha256": "93aa23bd9b81f39bc68fe5df411a1d2abbed179bd9710240a70749f266abb1b3"
+      "bytes": 75380,
+      "sha256": "40b078b0b2ad4076ffc99175a56cd77e153629cff7cb33270a37c444e3738aeb"
     },
     {
       "path": "udon-soba.js",
@@ -10105,8 +10105,8 @@
     {
       "path": "yokai.html",
       "url": "https://www.michikusa-travel.com/yokai.html",
-      "bytes": 54117,
-      "sha256": "6eaa6d78688352da0377f3fdb0ffb6edf7b6212b02ff2fbc07c94e9f03b663bd"
+      "bytes": 54175,
+      "sha256": "0761cca82b7f093b46ab670d2264315b0c94c34f653a9384d3da4643df286dc9"
     },
     {
       "path": "yokai.js",

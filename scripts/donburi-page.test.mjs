@@ -25,7 +25,8 @@ for (const lang of languages) test(`${edition(lang)}: complete travel article, l
   assert.deepEqual([...doc.querySelectorAll('link[rel="alternate"]')].map(link => [link.hreflang, link.href]).sort(),
     [...languages.map(code => [code, site + edition(code)]), ['x-default', site + edition('en')]].sort());
   const robots = doc.querySelector('meta[name="robots"]').content;
-  assert.match(robots, lang === 'ja' ? /(?:^|,)noindex(?:,|$)/ : /(?:^|,)index(?:,|$)/);
+  assert.match(robots, /(?:^|,)index(?:,|$)/);
+  assert.doesNotMatch(robots, /(?:^|,)noindex(?:,|$)/);
   assert.equal(doc.querySelectorAll('h1').length, 1);
   assert.ok(doc.querySelector('.topbar') && doc.querySelector('footer'), 'Use the current common chrome');
   assert.ok(doc.querySelector('.food-hero') && doc.querySelector('.spot-page-shell .food-article') && doc.querySelector('.food-chapters'), 'Use the Everyday Japan article layout');
@@ -134,14 +135,14 @@ test('donburi ends with seven localized photo stories, an all-stories link and t
   }
 });
 
-test('Web distribution contains ten editions and all photos, while search discovery excludes Japanese', () => {
+test('Web distribution contains ten editions and all photos, and sitemap lists all editions', () => {
   const manifest = read('content-manifest.json');
   for (const asset of [...languages.map(edition), 'donburi.css', 'donburi.js', 'data/donburi-photo-sources.json', ...photoPaths])
     assert.ok(manifest.includes('"' + asset + '"'), asset);
   const sitemap = new JSDOM(read('sitemap.xml'), {contentType: 'text/xml'}).window.document;
   const locations = [...sitemap.querySelectorAll('loc')].map(loc => loc.textContent);
-  for (const lang of languages.filter(code => code !== 'ja')) assert.ok(locations.includes(site + edition(lang)), lang);
-  assert.ok(!locations.includes(site + 'donburi.html'));
+  for (const lang of languages) assert.ok(locations.includes(site + edition(lang)), lang);
+
   assert.equal(photos.length, 11);
   for (const photo of photos) {
     assert.ok(photo.candidateId && photo.permission.includes('approved'), photo.filename);

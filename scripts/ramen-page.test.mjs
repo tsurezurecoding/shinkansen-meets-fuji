@@ -48,8 +48,8 @@ for (const lang of languages) test(`${edition(lang)}: localized travel article, 
     assert.deepEqual([...doc.querySelectorAll('link[rel="alternate"][hreflang]')].map(link => [link.hreflang, link.href]).sort(),
       [...languages.map(code => [code, site + edition(code)]), ['x-default', site + edition('en')]].sort());
     const robots = doc.querySelector('meta[name="robots"]').content.split(',').map(value => value.trim());
-    assert.ok(robots.includes(lang === 'ja' ? 'noindex' : 'index'));
-    assert.ok(!robots.includes(lang === 'ja' ? 'index' : 'noindex'));
+    assert.ok(robots.includes('index'));
+    assert.ok(!robots.includes('noindex'));
     assert.equal(doc.title, copy.metaTitle);
     assert.equal(doc.querySelector('meta[name="description"]').content, copy.description);
     assert.equal(doc.querySelector('meta[property="og:image"]').content, site + 'images/ramen/jiro.webp');
@@ -177,7 +177,7 @@ test('Japanese ramen is not promoted by Japanese discovery pages or article card
   }
 });
 
-test('Web distribution includes all ten editions and photos; search discovery lists only the nine visitor languages', () => {
+test('Web distribution includes all ten editions and photos; search discovery lists all ten editions', () => {
   const manifest = JSON.parse(read('content-manifest.json'));
   const required = [...languages.map(edition), 'ramen.css', 'donburi.js', 'article-locales.js', 'locales.js', 'data/ramen-photo-sources.json', ...photoPaths];
   for (const asset of required) {
@@ -190,8 +190,8 @@ test('Web distribution includes all ten editions and photos; search discovery li
   try {
     const locations = [...sitemap.window.document.querySelectorAll('loc')].map(loc => loc.textContent);
     const ramenLocations = locations.filter(location => new URL(location).pathname.endsWith('/ramen.html'));
-    assert.deepEqual(ramenLocations.sort(), languages.filter(lang => lang !== 'ja').map(lang => site + edition(lang)).sort());
-    assert.ok(!locations.includes(site + edition('ja')), 'Keep the Japanese language-switch edition out of the sitemap');
+    assert.deepEqual(ramenLocations.sort(), languages.map(lang => site + edition(lang)).sort());
+
   } finally {
     sitemap.window.close();
   }

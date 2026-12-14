@@ -390,6 +390,21 @@ function selectExistingScope(changes, options = {}) {
     chromeExtractionOnly = () => false, artworkSitemapOnly = false, packageBefore, packageAfter } = options;
   const files = changes.map(change => change.path);
   const syntax = files.filter(file => /\.(?:mjs|cjs|js)$/.test(file)).map(file => node('--check', file));
+  const articleIndexingIds = ['donburi', 'ramen', 'konamono', 'anko', 'yokai', 'udon-soba'];
+  const articleIndexingFiles = new Set(['sitemap.xml', 'content-manifest.json', 'scripts/generate-spot-pages.mjs',
+    'scripts/shared/editorial-release.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
+    ...articleIndexingIds.flatMap(id => [id + '.html', 'scripts/generate-' + id + '-page.mjs', 'scripts/' + id + '-page.test.mjs'])]);
+  if (files.includes('scripts/shared/editorial-release.mjs') && files.includes('sitemap.xml') && files.some(file => articleIndexingIds.includes(file.replace(/\.html$/, '')))
+    && changes.every(({path, status}) => status === 'M' && articleIndexingFiles.has(path))) return {
+    scope: 'editorial-search-indexing', needsDependencies: true, pagesCandidate: true,
+    reason: 'Published Japanese editorial article crawl directives and sitemap; the news feed remains unchanged.',
+    commands: [...syntax,
+      node('--test', '--test-concurrency=2', 'scripts/release-scope.test.mjs', 'scripts/content-news.test.mjs',
+        ...articleIndexingIds.map(id => 'scripts/' + id + '-page.test.mjs')),
+      ...articleIndexingIds.map(id => node('scripts/generate-' + id + '-page.mjs', '--check')),
+      node('--input-type=module', '-e', "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {sitemapXML} from './scripts/generate-spot-pages.mjs'; assert.equal(fs.readFileSync('sitemap.xml','utf8'),sitemapXML());"),
+      node('scripts/validate-live-sitemap.mjs'), node('scripts/check-content-manifest.mjs')],
+  };
   const spotAdRoutes = Object.keys(SPOT_AD_PLACEMENTS).filter(key => key.startsWith('ja/')).map(key => 'spots/' + key.slice(3) + '.html');
   const changedSpotAdRoutes = spotAdRoutes.filter(route => files.includes(route));
   const spotAdsenseFiles = new Set(['spot-adsense.js', ...spotAdRoutes, 'privacy.html', 'en/privacy.html',
