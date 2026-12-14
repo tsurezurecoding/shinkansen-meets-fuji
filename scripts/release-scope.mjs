@@ -390,6 +390,38 @@ function selectExistingScope(changes, options = {}) {
     chromeExtractionOnly = () => false, artworkSitemapOnly = false, packageBefore, packageAfter } = options;
   const files = changes.map(change => change.path);
   const syntax = files.filter(file => /\.(?:mjs|cjs|js)$/.test(file)).map(file => node('--check', file));
+  const kkStandaloneFiles = new Set([
+    'scripts/generate-kanto-kansai-page.mjs', 'scripts/kanto-kansai-page.test.mjs', 'scripts/shared/kanto-kansai-entry.mjs',
+    'scripts/shared/story-window.mjs', 'scripts/shared/everyday-related.mjs', 'scripts/editorial-release-articles.json',
+    'scripts/generate-everyday-page.mjs', 'scripts/generate-castle-locales.mjs', 'scripts/generate-drinks-locales.mjs',
+    'scripts/generate-omamori-page.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs', 'content-manifest.json',
+    ...['donburi', 'ramen', 'konamono', 'anko', 'yokai', 'udon-soba'].flatMap(id => [id + '.html', 'scripts/' + id + '-page.test.mjs']),
+    ...editions.flatMap(lang => {
+      const p = lang === 'ja' ? '' : lang + '/';
+      const base = [p + 'kanto-kansai.html', p + 'zukan.html', 'data/discovery/' + lang + '.json'];
+      if (lang === 'ja') return base;
+      return [...base, ...['everyday-japan', 'foods', 'drinks', 'beer-on-shinkansen', 'countryside', 'spots/gamagori-greenhouses',
+        'omamori', 'donburi', 'ramen', 'konamono', 'anko', 'yokai', 'udon-soba'].map(r => p + r + '.html')];
+    }),
+  ]);
+  if (files.includes('scripts/shared/kanto-kansai-entry.mjs') && files.includes('scripts/generate-kanto-kansai-page.mjs')
+    && changes.every(c => c.status === 'M' && kkStandaloneFiles.has(c.path))) return {
+    scope: 'kanto-kansai-standalone', needsDependencies: true, pagesCandidate: true,
+    reason: 'Promote Kanto vs. Kansai to a standalone 10-language feature in zukan.html and remove it from Everyday Japan hub/companion cards.',
+    commands: [...syntax,
+      node('--test', '--test-concurrency=2', 'scripts/kanto-kansai-page.test.mjs', 'scripts/content-news.test.mjs',
+        'scripts/factories-page.test.mjs', 'scripts/donburi-page.test.mjs', 'scripts/ramen-page.test.mjs',
+        'scripts/konamono-page.test.mjs', 'scripts/anko-page.test.mjs', 'scripts/yokai-page.test.mjs',
+        'scripts/udon-soba-page.test.mjs', 'scripts/release-scope.test.mjs', 'scripts/locales-contract.test.mjs'),
+      ...['generate-kanto-kansai-page', 'generate-donburi-page', 'generate-ramen-page', 'generate-konamono-page',
+        'generate-anko-page', 'generate-yokai-page', 'generate-udon-soba-page', 'generate-omamori-page',
+        'generate-foods-page', 'generate-everyday-page', 'generate-drinks-page', 'generate-beer-page',
+        'generate-countryside-page', 'generate-drinks-locales', 'generate-discovery', 'generate-site-chrome'].map(n => node('scripts/' + n + '.mjs', '--check')),
+      ...['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'everyday-japan.html'].map(r => node('scripts/generate-castle-locales.mjs', '--route', r, '--check')),
+      node('scripts/generate-utility-locales.mjs', '--route', 'zukan.html', '--check'),
+      node('scripts/validate-site-navigation.mjs', '--route', 'kanto-kansai.html', '--route', 'zukan.html', '--route', 'everyday-japan.html'),
+      node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
   const articleIndexingIds = ['donburi', 'ramen', 'konamono', 'anko', 'yokai', 'udon-soba'];
   const articleIndexingFiles = new Set(['sitemap.xml', 'content-manifest.json', 'scripts/generate-spot-pages.mjs',
     'scripts/shared/editorial-release.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
