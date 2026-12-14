@@ -17,7 +17,7 @@ const pathname = link => new URL(link.href).pathname;
 const photos = JSON.parse(read('data/konamono-photo-sources.json'));
 const photoById = new Map(photos.map(p => [p.id, p]));
 const chapterIds = ['three', 'monja', 'west', 'more', 'order'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'anko.html', 'yokai.html', 'udon-soba.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'anko.html', 'yokai.html', 'udon-soba.html', 'kanto-kansai.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 const price = /(?:[¥￥$€£₩฿]\s*\p{N})|(?:\p{N}[\p{N}.,\s]*\s*(?:円|圓|日元|日圓|엔|เยน))|(?:\p{N}[\p{N}.,\s]*\s*(?:yen|jpy|euros?|dollars?|usd|eur|krw|thb)\b)/iu;
 
@@ -136,7 +136,7 @@ test('nine languages each offer one konamono entry with photo credit from the hu
     for (const route of entryRoutes) {
       const file = `${lang}/${route}`, dom = documentFor(file), doc = dom.window.document;
       try {
-        const cards = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/' + edition(lang));
+        const cards = [...doc.querySelectorAll('.everyday-card[href], .everyday-story-card[href]')].filter(link => pathname(link) === '/' + edition(lang));
         assert.equal(cards.length, 1, `${file}: provide exactly one localized konamono entry`);
         const card = cards[0];
         assert.equal(card.querySelector('strong')?.textContent, copy.entry.title, `${file}: reviewed translated title`);

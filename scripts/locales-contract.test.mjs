@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'ut
 
 test('Italian and Thai share every regular translated route and leave limited editions behind', () => {
   const routes = [...new Set([...locales.routes, ...Object.keys(locales.episodes)])];
-  assert.equal(routes.length, 86, '85 canonical pages including Anko, Ukiyo-e, Yokai and Udon & Soba, and the Ibuki A-seat alias');
+  assert.equal(routes.length, 87, '86 canonical pages including Anko, Ukiyo-e, Yokai, Udon & Soba and Kanto-Kansai, and the Ibuki A-seat alias');
   assert.deepEqual(locales.starter, []);
   for (const lang of ['it', 'th']) {
     assert.ok(locales.coreLanguages.includes(lang));
@@ -99,9 +99,9 @@ test('edition registry loads before synchronous routing and after the base URL',
     assert.equal(withLocaleRegistry(html, '../'), html);
   }
 });
-test('new editions match the 42 active pages and Arabic stays guide-only', () => {
-  assert.equal(locales.routes.length, 42);
-  assert.equal(new Set(locales.routes).size, 42);
+test('new editions match the 43 active pages and Arabic stays guide-only', () => {
+  assert.equal(locales.routes.length, 43);
+  assert.equal(new Set(locales.routes).size, 43);
   assert.deepEqual(locales.supported('factories.html'),locales.languages);
   assert.deepEqual(locales.supported('iga-ueno.html'),locales.languages);
   assert.deepEqual(locales.supported('omamori.html'),locales.languages);
@@ -111,6 +111,7 @@ test('new editions match the 42 active pages and Arabic stays guide-only', () =>
   assert.deepEqual(locales.supported('anko.html'),locales.languages, 'Anko is available in all ten editions, including Japanese through the language menu');
   assert.deepEqual(locales.supported('yokai.html'),locales.languages, 'Yokai is available in all ten editions, including Japanese through the language menu');
   assert.deepEqual(locales.supported('udon-soba.html'),locales.languages, 'Udon & Soba is available in all ten editions, including Japanese through the language menu');
+  assert.deepEqual(locales.supported('kanto-kansai.html'),locales.languages, 'Kanto-Kansai is available in all ten editions, including Japanese through the language menu');
   for (const route of locales.routes) for (const lang of locales.translated) assert.ok(locales.supported(route).includes(lang), lang + '/' + route);
   assert.ok(locales.supported('guide.html').includes('ar'));
   assert.ok(!locales.supported('start.html').includes('ar'));
