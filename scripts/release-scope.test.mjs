@@ -376,7 +376,7 @@ test('a third Everyday Japan article registers its roles without adding a planne
     'preflight:spots': 'node ' + generator + ' --check && node existing.mjs --check', 'test:generator': 'node --test ' + articleTest + ' scripts/existing.test.mjs'}};
   const registered = "['guide.html', 'omamori.html', 'donburi.html', 'ramen.html', 'factories.html']";
   const sitemap = 'function sitemapXML() {\n  return [\n  ];\n}';
-  const line = "    ...languages.filter(lang=>lang!=='ja').map(lang=>({loc:`${siteRoot}/${lang}/udon.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-19'})),\n";
+  const line = "    ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}udon.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-19'})),\n";
   const data = {
     [articleRegistryPath]: [JSON.stringify(articleRegistry), JSON.stringify(registry)],
     'scripts/generate-spot-pages.mjs': [sitemap, sitemap.replace('  ];', line + '  ];')],
@@ -526,12 +526,12 @@ test('ramen collateral HTML accepts only the existing locale-route version proof
 });
 
 test('ramen source guards allow one route addition without unrelated sitemap or routing edits', () => {
-  const addition = "    ...languages.filter(lang=>lang!=='ja').map(lang=>({loc:`${siteRoot}/${lang}/ramen.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-17'})),\n";
+  const addition = "    ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}ramen.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-17'})),\n";
   const beforeMap = 'function sitemapXML() {\n  return [\n  ];\n}\n';
   const afterMap = beforeMap.replace('  ];', addition + '  ];');
   assert(onlyRamenSitemapChanged(beforeMap, afterMap));
   assert(!onlyRamenSitemapChanged(beforeMap, beforeMap));
-  assert(!onlyRamenSitemapChanged(beforeMap, afterMap.replace("lang!=='ja'", "lang==='ja'")));
+  assert(!onlyRamenSitemapChanged(beforeMap, afterMap.replace("lang==='ja'", "lang!=='ja'")));
   assert(!onlyRamenSitemapChanged(beforeMap, afterMap.replace('  ];', addition + '  ];')));
   assert(!onlyRamenSitemapChanged(beforeMap, afterMap + 'unrelated'));
   const beforeLocale = "var routes = utility.concat(castles, extra, ['guide.html', 'omamori.html', 'donburi.html'], storyRoutes);";
@@ -696,11 +696,11 @@ test('donburi allows only route-contract version references in other HTML pages'
 });
 
 test('donburi source guards reject unrelated sitemap, locale and redirect behavior', () => {
-  const addition = "    ...languages.filter(lang=>lang!=='ja').map(lang=>({loc:`${siteRoot}/${lang}/donburi.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-15'})),\n";
+  const addition = "    ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}donburi.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-15'})),\n";
   const beforeMap = 'function sitemapXML() {\n  return [\n  ];\n}\n';
   const afterMap = beforeMap.replace('  ];', addition + '  ];');
   assert(onlyDonburiSitemapChanged(beforeMap, afterMap));
-  assert(!onlyDonburiSitemapChanged(beforeMap, afterMap.replace("lang!=='ja'", "lang==='ja'")));
+  assert(!onlyDonburiSitemapChanged(beforeMap, afterMap.replace("lang==='ja'", "lang!=='ja'")));
   assert(!onlyDonburiSitemapChanged(beforeMap, afterMap + 'unrelated'));
   const beforeLocale = "var routes = utility.concat(castles, extra, ['guide.html', 'omamori.html'], storyRoutes);";
   const afterLocale = beforeLocale.replace("'omamori.html'", "'omamori.html', 'donburi.html'");
@@ -1404,4 +1404,12 @@ test('the bilingual billboard feature validates its generated editions and catal
   ].map(change)]);
   assert.equal(announced.scope,'billboards-feature');
   assert(announced.commands.some(command => command.includes('scripts/content-news.test.mjs')));
+});
+
+test('editorial search indexing ships only the declared updates, not changes to news', () => {
+  const files = ['yokai.html', 'scripts/generate-yokai-page.mjs', 'scripts/shared/editorial-release.mjs', 'sitemap.xml', 'content-manifest.json'];
+  const plan = chooseReleaseScope(files.map(change));
+  assert.equal(plan.scope, 'editorial-search-indexing');
+  assert.equal(plan.pagesCandidate, true);
+  assert.notEqual(chooseReleaseScope([...files, 'scripts/content-news.json'].map(change)).scope, plan.scope);
 });

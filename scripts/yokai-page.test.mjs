@@ -45,8 +45,8 @@ for (const lang of languages) test(`${edition(lang)}: localized street-yokai art
     assert.deepEqual([...doc.querySelectorAll('link[rel="alternate"][hreflang]')].map(link => [link.hreflang, link.href]).sort(),
       [...languages.map(code => [code, site + edition(code)]), ['x-default', site + edition('en')]].sort());
     const robots = doc.querySelector('meta[name="robots"]').content.split(',').map(v => v.trim());
-    assert.ok(robots.includes(lang === 'ja' ? 'noindex' : 'index'));
-    assert.ok(!robots.includes(lang === 'ja' ? 'index' : 'noindex'));
+    assert.ok(robots.includes('index'));
+    assert.ok(!robots.includes('noindex'));
     assert.equal(doc.title, copy.metaTitle);
     assert.equal(doc.querySelector('meta[name="description"]').content, copy.description);
     assert.equal(doc.querySelector('meta[property="og:image"]').content, site + 'images/yokai/tanuki-shigaraki.webp');
@@ -182,13 +182,13 @@ test('Japanese yokai is reached via site news and language menu, not Japanese ar
   }
 });
 
-test('sitemap and Web distribution include all ten editions and eight WebP photos, while sitemap excludes Japanese', () => {
+test('sitemap and Web distribution include all ten editions and eight WebP photos, and sitemap lists all editions', () => {
   const manifest = read('content-manifest.json');
   for (const asset of [...languages.map(edition), 'yokai.css', 'yokai.js', 'data/yokai-photo-sources.json', ...photos.map(p => p.filename)]) {
     assert.ok(manifest.includes('"' + asset + '"'), asset);
   }
   const sitemap = new JSDOM(read('sitemap.xml'), {contentType: 'text/xml'}).window.document;
   const locations = [...sitemap.querySelectorAll('loc')].map(loc => loc.textContent);
-  for (const lang of languages.filter(code => code !== 'ja')) assert.ok(locations.includes(site + edition(lang)), lang);
-  assert.ok(!locations.includes(site + 'yokai.html'));
+  for (const lang of languages) assert.ok(locations.includes(site + edition(lang)), lang);
+
 });

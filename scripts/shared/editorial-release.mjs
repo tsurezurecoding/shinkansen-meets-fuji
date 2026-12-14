@@ -56,7 +56,7 @@ export function onlyArticleRegistrationChanged(id, file, before, after, article 
   }
   let addition;
   if (file === 'language-router.js') addition = '    "/' + id + '.html": "en/' + id + '.html",\n';
-  else if (file === 'scripts/generate-spot-pages.mjs') addition = "    ...languages.filter(lang=>lang!=='ja').map(lang=>({loc:`${siteRoot}/${lang}/" + id + ".html`,priority:'0.7',changefreq:'monthly',lastmod:'" + article.sitemapDate + "'})),\n";
+  else if (file === 'scripts/generate-spot-pages.mjs') addition = "    ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}" + id + ".html`,priority:'0.7',changefreq:'monthly',lastmod:'" + article.sitemapDate + "'})),\n";
   else return false;
   return after.split(addition).length === 2 && after.replace(addition, '') === before;
 }
