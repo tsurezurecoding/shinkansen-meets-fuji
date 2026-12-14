@@ -121,6 +121,14 @@
       "path": "/zh-Hant/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "搭新幹線跨越關東與關西",
+      "description": "從手扶梯、Suica與ICOCA、鰻魚飯、壽喜燒、櫻餅，到關西腔的沿線觀察。",
+      "path": "/zh-Hant/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "日本東西文化"
     }
   ],
   "news": [

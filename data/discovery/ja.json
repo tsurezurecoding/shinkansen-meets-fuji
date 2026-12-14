@@ -129,6 +129,14 @@
       "path": "/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "新幹線で越える、東と西の境目",
+      "description": "エスカレーター、SuicaとICOCA、うなぎ、すき焼き、桜餅、関西弁まで。",
+      "path": "/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "EAST & WEST JAPAN"
     }
   ],
   "news": [

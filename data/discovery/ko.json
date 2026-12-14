@@ -121,6 +121,14 @@
       "path": "/ko/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "신칸센으로 넘는 간토와 간사이",
+      "description": "에스컬레이터, Suica와 ICOCA, 장어구이, 스키야키, 사쿠라모치, 간사이 사투리까지 노선 따라 살펴보기.",
+      "path": "/ko/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "일본 동서 문화"
     }
   ],
   "news": [

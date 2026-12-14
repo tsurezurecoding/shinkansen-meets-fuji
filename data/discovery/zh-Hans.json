@@ -121,6 +121,14 @@
       "path": "/zh-Hans/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "坐新干线跨越关东与关西",
+      "description": "从自动扶梯、Suica与ICOCA、烤鳗鱼、寿喜烧、樱饼，到关西腔的沿线观察。",
+      "path": "/zh-Hans/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "日本东西文化"
     }
   ],
   "news": [

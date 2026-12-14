@@ -180,49 +180,5 @@
       "kishimen-shop"
     ],
     "clientScript": true
-  },
-  "kanto-kansai": {
-    "sitemapDate": "2026-12-15",
-    "previousLocaleRoutes": [
-      "guide",
-      "omamori",
-      "donburi",
-      "ramen",
-      "factories",
-      "iga-ueno",
-      "konamono",
-      "anko",
-      "yokai",
-      "udon-soba"
-    ],
-    "companionArticles": [
-      "donburi",
-      "ramen",
-      "konamono",
-      "anko",
-      "yokai",
-      "udon-soba"
-    ],
-    "photos": [
-      "hero-fujikawa",
-      "odawara-castle",
-      "hamanako",
-      "nagoya-skyline",
-      "sekigahara-sign",
-      "escalator-tokyo",
-      "escalator-osaka",
-      "suica-tap",
-      "unaju",
-      "hitsumabushi",
-      "sukiyaki",
-      "ozoni-kanto",
-      "ozoni-kansai",
-      "horai-551",
-      "inari-kanto",
-      "sakuramochi-kanto",
-      "sakuramochi-kansai",
-      "tamago-sando-thick"
-    ],
-    "clientScript": true
   }
 }
