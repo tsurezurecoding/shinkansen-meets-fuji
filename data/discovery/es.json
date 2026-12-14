@@ -121,6 +121,14 @@
       "path": "/es/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "Kanto vs. Kansai en Shinkansen",
+      "description": "Escaleras mecánicas, Suica e ICOCA, unagi, sukiyaki, sakura mochi y dialecto de Kansai a lo largo de la ruta.",
+      "path": "/es/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "JAPÓN ESTE Y OESTE"
     }
   ],
   "news": [

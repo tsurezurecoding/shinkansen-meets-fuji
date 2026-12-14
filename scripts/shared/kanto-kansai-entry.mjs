@@ -1,14 +1,31 @@
 import fs from 'node:fs';
-const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export function kantoKansaiStoryCard(lang='en',root='../',hub=false){
-  if(lang==='ja')throw Error('Japanese kanto-kansai is reached through the language menu.');
-  const copy=JSON.parse(fs.readFileSync(new URL(`../../data/kanto-kansai/${lang}.json`,import.meta.url),'utf8')).entry,e=escape;
-  const image=`<img src="${root}images/kanto-kansai/hero-fujikawa.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">`;
-  if(hub)return `<a class="journey-intent-card journey-intent-cloudy everyday-card" href="kanto-kansai.html" data-article="kanto-kansai" data-edition-only="${lang}">${image}<span class="journey-intent-copy"><small>${e(copy.label)}</small><strong>${e(copy.title)}</strong><span>${e(copy.note)}</span><b class="everyday-read">${e(copy.read)} <span aria-hidden="true">→</span></b></span></a>`;
-  return `<a class="everyday-story-card" href="${root}${lang}/kanto-kansai.html" data-edition-only="${lang}" data-cta-track="everyday_related_click" data-cta-id="kanto-kansai"><span class="everyday-story-photo">${image}</span><span class="everyday-story-copy"><small>${e(copy.label)}</small><strong>${e(copy.title)}</strong><span>${e(copy.note)}</span><b>${e(copy.read)} <span aria-hidden="true">→</span></b></span></a>`;
+import path from 'node:path';
+import {parse} from 'parse5';
+import {languages, stripEdition} from './locales.mjs';
+
+const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Keep this reviewed copy out of the host page's utility translation pass.
+export function stripKantoKansaiZukanCard(html) {
+  return html.replace(/<!-- KANTO-KANSAI:START -->[\s\S]*?<!-- KANTO-KANSAI:END -->/g, '');
 }
-export function addKantoKansaiHubCard(html,lang='en'){
-  const anchor=/(<a\b[^>]*data-article="greenhouses"[\s\S]*?<\/a>)/;
-  if(!anchor.test(html))throw Error('Missing Everyday Japan greenhouses card: '+lang);
-  return html.replace(anchor,match=>match+kantoKansaiStoryCard(lang,'../',true));
+
+export function withKantoKansaiZukanCard(html, file, root) {
+  if (stripEdition(file) !== 'zukan.html') return html;
+  const lang = languages.find(value => value !== 'ja' && file.startsWith(value + '/')) || 'ja';
+  const source = path.join(root, 'data/kanto-kansai', lang + '.json');
+  if (!fs.existsSync(source)) return html;
+  const {entry} = JSON.parse(fs.readFileSync(source, 'utf8'));
+  if (!entry?.label || !entry?.title || !entry?.note) throw Error(`Kanto-Kansai catalogue copy missing: ${lang}`);
+  html = stripKantoKansaiZukanCard(html);
+  const base = html.match(/<base\b[^>]*href=(["'])(.*?)\1/i)?.[2] || '.';
+  const depth = new URL(base, 'https://www.michikusa-travel.com/' + file).pathname.split('/').filter(Boolean).length;
+  const prefix = '../'.repeat(depth);
+  const route = `${lang === 'ja' ? '' : lang + '/'}kanto-kansai.html`;
+  const card = `<!-- KANTO-KANSAI:START --><a class="journey-intent-card journey-intent-cloudy" href="${prefix}${route}" hreflang="${lang}" data-cta-track="zukan_theme_click" data-cta-id="kanto_kansai"><img src="${prefix}images/kanto-kansai/hero-fujikawa.webp" alt="" loading="lazy" decoding="async"><span class="journey-intent-copy"><small>${escapeHTML(entry.label)}</small><strong>${escapeHTML(entry.title)}</strong><span>${escapeHTML(entry.note)}</span></span></a><!-- KANTO-KANSAI:END -->`;
+  const document = parse(html, {sourceCodeLocationInfo: true});
+  const findGrid = node => node.attrs?.some(a => a.name === 'class' && a.value.split(/\s+/).includes('journey-intent-grid')) ? node : (node.childNodes || []).map(findGrid).find(Boolean);
+  const offset = findGrid(document)?.sourceCodeLocation?.endTag?.startOffset;
+  if (offset === undefined) throw Error(`Kanto-Kansai catalogue grid missing: ${file}`);
+  return html.slice(0, offset) + card + html.slice(offset);
 }

@@ -121,6 +121,14 @@
       "path": "/de/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "Kanto vs. Kansai im Shinkansen",
+      "description": "Rolltreppen, Suica & ICOCA, Unagi, Sukiyaki, Sakura-Mochi und Kansai-Dialekt entlang der Strecke.",
+      "path": "/de/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "OST- & WESTJAPAN"
     }
   ],
   "news": [

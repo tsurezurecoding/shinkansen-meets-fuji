@@ -117,60 +117,42 @@ for (const lang of languages) test(`${edition(lang)}: localized east-west border
     assert.ok(dialog?.querySelector('img') && doc.getElementById(dialog.getAttribute('aria-labelledby')));
     assert.equal(dialog.querySelector('.don-close').getAttribute('aria-label'), copy.closePhoto);
 
-    const related = doc.querySelector('main > .everyday-related');
-    assert.ok(related?.querySelector('h2')?.textContent.trim());
-    const targetLang = lang === 'ja' ? 'en' : lang;
-    assert.equal(pathname(related.querySelector('.everyday-all-stories')), `/${targetLang}/everyday-japan.html`);
-    const cards = [...related.querySelectorAll('.everyday-story-card')];
-    const destinations = cards.map(pathname);
-    assert.equal(cards.length, companionRoutes.length, 'Offer all twelve companion articles');
-    assert.equal(new Set(destinations).size, companionRoutes.length, 'No repeated related recommendation');
-    assert.deepEqual([...destinations].sort(), companionRoutes.map(route => `/${targetLang}/${route}`).sort());
-    for (const card of cards) {
-      assert.notEqual(pathname(card), '/' + file);
-      assert.ok(card.querySelector('strong')?.textContent.trim());
-      const image = card.querySelector('img');
-      assert.ok(image && fs.existsSync(path.join(root, new URL(image.src).pathname.slice(1))));
-      assert.equal(card.closest('[lang]')?.lang, targetLang);
-    }
+    assert.equal(doc.querySelector('main > .everyday-related'), null, 'Standalone feature does not attach the Everyday Japan related grid');
+    const backLink = hero.querySelector('.food-hub-back a');
+    assert.equal(pathname(backLink), `/${lang === 'ja' ? '' : lang + '/'}zukan.html`, `${file}: return to the matching Window field guide`);
   } finally {
     dom.window.close();
   }
 });
 
-test('nine languages each offer one kanto-kansai entry from the hub and all eleven companion articles', () => {
-  for (const lang of languages.filter(code => code !== 'ja')) {
+test('all ten zukan field-guide editions expose one standalone kanto-kansai feature card', () => {
+  for (const lang of languages) {
     const copy = copyFor(lang);
-    for (const route of entryRoutes) {
-      const file = `${lang}/${route}`, dom = documentFor(file), doc = dom.window.document;
-      try {
-        const cards = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/' + edition(lang));
-        assert.equal(cards.length, 1, `${file}: provide exactly one localized kanto-kansai entry`);
-        const card = cards[0];
-        assert.equal(card.querySelector('strong')?.textContent, copy.entry.title, `${file}: reviewed translated title`);
-        assert.ok(card.textContent.includes(copy.entry.note), `${file}: reviewed translated introduction`);
-        const image = card.querySelector('img');
-        assert.equal(image && new URL(image.src).pathname, '/images/kanto-kansai/hero-fujikawa.webp');
-        if (route === 'everyday-japan.html') assert.ok(card.closest('#countryside'), `${file}: place kanto-kansai in the between-cities section`);
-        else assert.ok(card.closest('.everyday-related-grid'), `${file}: use common related-story grid`);
-        const related = [...doc.querySelectorAll('.everyday-story-card')].map(pathname);
-        assert.equal(new Set(related).size, related.length, `${file}: no duplicate related destination`);
-        assert.ok(!related.includes('/' + file), `${file}: no self-recommendation`);
-        assert.ok(!related.includes('/kanto-kansai.html'), `${file}: Japanese is reached via language menu`);
-      } finally {
-        dom.window.close();
-      }
+    const file = `${lang === 'ja' ? '' : lang + '/'}zukan.html`;
+    const dom = documentFor(file), doc = dom.window.document;
+    try {
+      const cards = [...doc.querySelectorAll('.journey-intent-grid a[data-cta-id="kanto_kansai"]')];
+      assert.equal(cards.length, 1, `${file}: provide exactly one standalone kanto-kansai feature card`);
+      const card = cards[0];
+      assert.equal(pathname(card), '/' + edition(lang));
+      assert.equal(card.getAttribute('hreflang'), lang);
+      assert.equal(card.querySelector('strong')?.textContent, copy.entry.title, `${file}: reviewed translated title`);
+      assert.ok(card.textContent.includes(copy.entry.note), `${file}: reviewed translated introduction`);
+      const image = card.querySelector('img');
+      assert.equal(image && new URL(image.src).pathname, '/images/kanto-kansai/hero-fujikawa.webp');
+    } finally {
+      dom.window.close();
     }
   }
   assert.deepEqual(metadataProblems(), []);
 });
 
-test('Japanese kanto-kansai is reached via site news and language menu, not Japanese article cards', () => {
-  for (const file of ['foods.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html', 'yokai.html', 'udon-soba.html']) {
+test('Everyday Japan hub and companion cards no longer list kanto-kansai', () => {
+  for (const file of ['en/everyday-japan.html', 'en/donburi.html', 'en/ramen.html', 'en/konamono.html', 'en/anko.html', 'en/yokai.html', 'en/udon-soba.html']) {
     const dom = documentFor(file), doc = dom.window.document;
     try {
-      const jaLinks = [...doc.querySelectorAll('a[href]')].filter(link => pathname(link) === '/kanto-kansai.html');
-      assert.equal(jaLinks.length, 0, `${file}: do not promote Japanese kanto-kansai in article cards`);
+      const cards = [...doc.querySelectorAll('.everyday-card[href], .everyday-story-card[href]')].filter(link => pathname(link).endsWith('/kanto-kansai.html'));
+      assert.equal(cards.length, 0, `${file}: standalone feature is not duplicated in Everyday Japan cards`);
     } finally {
       dom.window.close();
     }

@@ -7,7 +7,19 @@ import {enhanceContentHead} from './shared/content-metadata.mjs';
 import {readSiteSource} from './shared/site-chrome.mjs';
 import {withLocaleRegistry,languages,editions} from './shared/locales.mjs';
 import {ANALYTICS} from './shared/feature-page.mjs';
-import {kantoKansaiRelatedHTML} from './shared/everyday-related.mjs';
+
+const BACK_TO_GUIDE = {
+  ja: '車窓図鑑へ',
+  en: 'Window field guide',
+  'zh-Hant': '返回車窗圖鑑',
+  fr: 'Guide des paysages',
+  de: 'Ausblicks-Katalog',
+  es: 'Guía de vistas',
+  'zh-Hans': '返回车窗图鉴',
+  ko: '차창 도감으로',
+  it: 'Guida dei panorami',
+  th: 'กลับสู่คู่มือวิวหน้าต่าง',
+};
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const origin='https://www.michikusa-travel.com';
@@ -30,8 +42,8 @@ for(const lang of selected?[selected]:languages){
   }
   if(lang!=='ja')for(const span of main.querySelectorAll('.copy-chunk'))span.replaceWith(...span.childNodes);
   const back=hero.querySelector('.food-hub-back a');
-  back.href=`${lang==='ja'?'en/':''}everyday-japan.html${lang==='ja'?'?lang=en':''}`;
-  back.textContent='← '+copy.backLabel;
+  back.href='zukan.html';
+  back.textContent='← '+BACK_TO_GUIDE[lang];
   article.classList.add('food-article');
   article.querySelector('.don-related')?.remove();
   for(const link of article.querySelectorAll('a[href]')){
@@ -60,7 +72,7 @@ for(const lang of selected?[selected]:languages){
   shellDom.window.close();
   const alternates=[...languages.map(code=>[code,`${code==='ja'?'':code+'/'}kanto-kansai.html`]),['x-default','en/kanto-kansai.html']].map(([code,route])=>`<link rel="alternate" hreflang="${code}" href="${origin}/${route}">`).join('\n');
   const head=`<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><title>${e(copy.metaTitle)}</title><meta name="description" content="${e(copy.description)}"><link rel="canonical" href="${origin}/${file}">${alternates}<meta property="og:title" content="${e(copy.metaTitle)}"><meta property="og:description" content="${e(copy.description)}"><meta property="og:url" content="${origin}/${file}"><meta property="og:locale" content="${editions[lang].og}"><meta property="og:image" content="${origin}/images/kanto-kansai/hero-fujikawa.webp"><meta property="og:image:alt" content="${e(heroAlt)}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="${prefix}favicon.ico">${['style.css','castles.css','foods.css','everyday-related.css','donburi.css','kanto-kansai.css','article-locales.css'].map(asset=>`<link rel="stylesheet" href="${prefix+asset}?v=${assetVersion(asset)}">`).join('')}${lang==='ja'?`<script src="language-router.js?v=${assetVersion('language-router.js')}"></script>`:''}${ANALYTICS.withEmbeddedGuard}`;
-  let html=`<!doctype html>\n<html lang="${lang}"><head>${head}</head><body id="top" class="spot-page spot-page-utility foods-page don-page don-product kk-page${lang==='ja'?'':' don-en'}" data-article-localized="" data-spot-page-shared-lang="${lang}" data-spot-page-shared-root="${prefix||'./'}" data-spot-page-shared-route="kanto-kansai.html"><a class="skip-link" href="#kanto-kansai-content">${e(copy.skipLink)}</a>${parts['.topbar']}<main>${heroHTML}<div class="spot-page-shell">${parts['.spot-page-rail']}${bodyMain}</div>${kantoKansaiRelatedHTML(lang)}${parts['.content-rail-section']}</main>${parts.footer}<dialog class="don-lightbox" aria-labelledby="don-photo-caption"><button class="don-close" type="button" aria-label="${e(copy.closePhoto)}">×</button><img alt=""><p id="don-photo-caption"></p></dialog><script defer src="${prefix}article-locales.js?v=${assetVersion('article-locales.js')}"></script><script src="${prefix}donburi.js?v=${assetVersion('donburi.js')}"></script><script defer src="${prefix}kanto-kansai.js?v=${assetVersion('kanto-kansai.js')}"></script></body></html>\n`;
+  let html=`<!doctype html>\n<html lang="${lang}"><head>${head}</head><body id="top" class="spot-page spot-page-utility foods-page don-page don-product kk-page${lang==='ja'?'':' don-en'}" data-article-localized="" data-spot-page-shared-lang="${lang}" data-spot-page-shared-root="${prefix||'./'}" data-spot-page-shared-route="kanto-kansai.html"><a class="skip-link" href="#kanto-kansai-content">${e(copy.skipLink)}</a>${parts['.topbar']}<main>${heroHTML}<div class="spot-page-shell">${parts['.spot-page-rail']}${bodyMain}</div>${parts['.content-rail-section']}</main>${parts.footer}<dialog class="don-lightbox" aria-labelledby="don-photo-caption"><button class="don-close" type="button" aria-label="${e(copy.closePhoto)}">×</button><img alt=""><p id="don-photo-caption"></p></dialog><script defer src="${prefix}article-locales.js?v=${assetVersion('article-locales.js')}"></script><script src="${prefix}donburi.js?v=${assetVersion('donburi.js')}"></script><script defer src="${prefix}kanto-kansai.js?v=${assetVersion('kanto-kansai.js')}"></script></body></html>\n`;
   html=enhanceContentHead(withLocaleRegistry(html,prefix),file,root,{lang}).replace(/^[\t ]+$/gm,'');
   const target=path.join(root,file);
   if(check){if(!fs.existsSync(target)||fs.readFileSync(target,'utf8')!==html)throw Error('Kanto-Kansai edition stale: '+file);}

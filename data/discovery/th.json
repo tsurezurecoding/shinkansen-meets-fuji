@@ -121,6 +121,14 @@
       "path": "/th/factories.html",
       "image": "/images/factories/kirin-640.webp",
       "label": "FACTORIES"
+    },
+    {
+      "id": "kanto_kansai",
+      "title": "คันโต vs. คันไซ บนชินคันเซ็น",
+      "description": "บันไดเลื่อน Suica และ ICOCA ปลาไหลย่าง สุกี้ยากี้ ซากุระโมจิ และสำเนียงคันไซตลอดเส้นทาง",
+      "path": "/th/kanto-kansai.html",
+      "image": "/images/kanto-kansai/hero-fujikawa.webp",
+      "label": "ญี่ปุ่นตะวันออก & ตะวันตก"
     }
   ],
   "news": [
