@@ -18,7 +18,7 @@ const pathname = link => new URL(link.href).pathname;
 const photos = JSON.parse(read('data/yokai-photo-sources.json'));
 const photoById = new Map(photos.map(p => [p.id, p]));
 const chapterIds = ['about', 'spotter', 'shop-shrine', 'roof-mountain', 'river-sign', 'art'];
-const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html', 'udon-soba.html'];
+const companionRoutes = ['foods.html', 'drinks.html', 'beer-on-shinkansen.html', 'countryside.html', 'spots/gamagori-greenhouses.html', 'omamori.html', 'donburi.html', 'ramen.html', 'konamono.html', 'anko.html', 'udon-soba.html', 'tonkatsu.html'];
 const entryRoutes = ['everyday-japan.html', ...companionRoutes];
 
 test('yokai has ten reviewed language editions and eight licensed photographs', () => {

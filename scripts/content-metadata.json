@@ -3754,5 +3754,115 @@
     "imageEvidence": "data/kanto-kansai-photo-sources.json: hero-fujikawa; owner-supplied photograph",
     "imageAlt": "ลำน้ำกว้างของแม่น้ำฟูจิ ซุ้มโค้งสีขาวสิบช่องของสะพานส่งน้ำแม่น้ำฟูจิ และภูเขาไฟฟูจิยอดปกคลุมหิมะเมื่อมองจากโทไคโด ชินคันเซ็น",
     "imageCredit": "michikusa"
+  },
+  "tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "黒い和皿に盛られたきつね色の厚切りロースかつ、千切りキャベツ、赤いお椀の味噌汁。",
+    "imageCredit": "michikusa"
+  },
+  "en/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "Golden-brown sliced pork loin tonkatsu served on a dark ceramic plate with shredded cabbage and a red bowl of miso soup.",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hant/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "盛裝在深色陶盤上的金黃切塊里肌炸豬排，搭配高麗菜絲與一碗紅色味噌湯。",
+    "imageCredit": "michikusa"
+  },
+  "fr/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "Tranches de tonkatsu de longe de porc dorées servies sur une assiette en céramique sombre avec du chou émincé et un bol rouge de soupe miso.",
+    "imageCredit": "michikusa"
+  },
+  "de/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "Goldbraun gebratenes, in Streifen geschnittenes Schweinelenden-Tonkatsu auf einem dunklen Keramikteller mit fein geschnittenem Weißkohl und einer roten Schale Misosuppe.",
+    "imageCredit": "michikusa"
+  },
+  "es/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "Chuleta de lomo de cerdo tonkatsu dorada y cortada en tiras sobre un plato de cerámica oscura con repollo rallado y un cuenco rojo de sopa de miso.",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hans/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "深色陶盘中盛放着金黄切块里脊炸猪排，搭配圆白菜丝和一碗红色味噌汤。",
+    "imageCredit": "michikusa"
+  },
+  "ko/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "어두운 도자기 접시에 채 썬 양배추와 붉은 그릇의 미소된장국과 함께 담긴 노릇하게 썬 로스 돈카츠.",
+    "imageCredit": "michikusa"
+  },
+  "it/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "Cotoletta di lonza di maiale tonkatsu dorata e tagliata a fette su un piatto in ceramica scura con cavolo tagliato fine e una ciotola rossa di zuppa di miso.",
+    "imageCredit": "michikusa"
+  },
+  "th/tonkatsu.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-19",
+    "modifiedEvidence": "2026-12-19: owner-approved multilingual Everyday Japan tonkatsu article integration and release",
+    "image": "images/tonkatsu/hero-tonkatsu.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
+    "imageAlt": "ทงคัตสึหมูสันนอกหั่นชิ้นสีเหลืองทอง เสิร์ฟบนจานเซรามิกสีเข้มคู่กะหล่ำปลีซอยและซุปมิโสะในถ้วยสีแดง",
+    "imageCredit": "michikusa"
   }
 }

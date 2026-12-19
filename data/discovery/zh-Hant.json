@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "tonkatsu-guide",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "日本炸豬排指南：部位選法、豬排丼、名古屋味噌豬排與各地特色",
+      "path": "/zh-Hant/tonkatsu.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -260,6 +267,7 @@
     }
   ],
   "newsBaseline": [
+    "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",
