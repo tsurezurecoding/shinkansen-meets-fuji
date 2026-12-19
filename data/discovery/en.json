@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "tonkatsu-guide",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "A guide to Japan’s tonkatsu: cuts, katsudon, miso katsu & regional styles",
+      "path": "/en/tonkatsu.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -296,6 +303,7 @@
     }
   ],
   "newsBaseline": [
+    "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",

@@ -180,5 +180,44 @@
       "kishimen-shop"
     ],
     "clientScript": true
+  },
+  "tonkatsu": {
+    "sitemapDate": "2026-12-19",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba"
+    ],
+    "photos": [
+      "hero-tonkatsu",
+      "tonkatsu-cut",
+      "katsudon",
+      "katsu-curry",
+      "katsu-sando",
+      "miso-katsu",
+      "sauce-katsudon",
+      "gyukatsu",
+      "chicken-katsu",
+      "menchi-katsu",
+      "kushikatsu",
+      "yabaton-hq"
+    ],
+    "clientScript": true
   }
 }

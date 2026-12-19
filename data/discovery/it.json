@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "tonkatsu-guide",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "Guida al tonkatsu in Giappone: tagli, katsudon, miso katsu e varianti regionali",
+      "path": "/it/tonkatsu.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -260,6 +267,7 @@
     }
   ],
   "newsBaseline": [
+    "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",

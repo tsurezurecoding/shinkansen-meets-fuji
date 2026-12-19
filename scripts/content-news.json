@@ -1,5 +1,22 @@
 [
   {
+    "id": "tonkatsu-guide",
+    "date": "2026-12-19",
+    "kind": "feature",
+    "route": "tonkatsu.html",
+    "titles": {
+      "en": "A guide to Japan’s tonkatsu: cuts, katsudon, miso katsu & regional styles",
+      "zh-Hant": "日本炸豬排指南：部位選法、豬排丼、名古屋味噌豬排與各地特色",
+      "fr": "Guide du tonkatsu au Japon : morceaux, katsudon, miso katsu et styles régionaux",
+      "de": "Guide zu Japans Tonkatsu: Stücke, Katsudon, Miso Katsu & regionale Varianten",
+      "es": "Guía del tonkatsu en Japón: cortes, katsudon, miso katsu y estilos regionales",
+      "zh-Hans": "日本炸猪排指南：部位选法、猪排丼、名古屋味噌猪排与各地特色",
+      "ko": "일본 돈카츠 가이드: 부위·가츠동·나고야 미소카츠와 지역별 스타일",
+      "it": "Guida al tonkatsu in Giappone: tagli, katsudon, miso katsu e varianti regionali",
+      "th": "คู่มือทงคัตสึญี่ปุ่น: การเลือกเนื้อ คัตสึด้ง มิโซะคัตสึ และสไตล์ท้องถิ่น"
+    }
+  },
+  {
     "id": "kanto-kansai-divide",
     "date": "2026-12-15",
     "kind": "feature",
