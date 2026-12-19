@@ -1111,6 +1111,14 @@
     "quality": 72,
     "sha256": "dc9c735ed6700048ba810a1f191efb70c663c09755466aea870aa049c409047e"
   },
+  "images/thumbs/gallery/20260816_kakegawa_city_hall_michikusa.webp": {
+    "source": "images/20260816_kakegawa_city_hall_michikusa.jpg",
+    "sourceSha256": "c5e9e65d8c704f4e3d7cbb3fd331fa6da514c75e7f8c202b12fe31592e5ae324",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "c9d0e36360f9a856c6057dcd45888a8fb4ca40ea3ba4eaa8a952907d3078e5ef"
+  },
   "images/thumbs/gallery/20260816_nagoya_station_skyline_michikusa.webp": {
     "source": "images/20260816_nagoya_station_skyline_michikusa.jpg",
     "sourceSha256": "760788b62681aea75f57d8a98d7fabac04035823e1697a2220c67438a4650451",
@@ -2046,6 +2054,14 @@
     "height": 198,
     "quality": 72,
     "sha256": "019db9a4e55af05e6e976b42917fa4a85caec6b8bdbc09db54567deafd766ebf"
+  },
+  "images/thumbs/gallery/20261029_kakegawa_city_hall_michikusa.webp": {
+    "source": "images/20261029_kakegawa_city_hall_michikusa.jpg",
+    "sourceSha256": "aead8a343b5d4cb5f51589e2e8d912ee0203b5de803716b5ed5bd27a1a01aa68",
+    "width": 264,
+    "height": 198,
+    "quality": 72,
+    "sha256": "90bb25da369707aee635df1a4ba6eba5b8d4dfed1969b0eb036222bfc55a9613"
   },
   "images/thumbs/gallery/20261029_tamaruya-wasabi-sign_123500_michikusa.webp": {
     "source": "images/20261029_tamaruya-wasabi-sign_123500_michikusa.jpg",

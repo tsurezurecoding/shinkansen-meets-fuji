@@ -71,7 +71,8 @@ export const BUILD_ONLY_SPOT_FIELDS = [
 // November 15: the limited KOUEN night view adds one localized gallery photograph.
 // November 28: localized timeline endpoints for 5 existing views.
 // November 30: four ride photographs and two videos, including the retained comparison photos.
-export const RUNTIME_DATA_BYTE_BUDGET = 378 * 1024;
+// December 19: 65th spot, Kakegawa City Hall, with two owned window photographs; measured 389,471 bytes.
+export const RUNTIME_DATA_BYTE_BUDGET = 384 * 1024;
 
 // 観覧車コレクションのうち、ferris-wheels.html の本文・出典リンクだけが読むフィールド。
 // タイムラインは ja / en の name・area・hook・story しか使わない。

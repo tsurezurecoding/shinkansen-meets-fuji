@@ -1,7 +1,4 @@
 {
-  "70": "70",
-  "7.5": "7,5",
-  "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo.": "Guarda dal finestrino del posto E subito dopo Gifu-Hashima se viaggi verso Shin-Osaka, o poco prima se viaggi verso Tokyo.",
   "3": "3",
   "10": "10",
   "13": "13",
@@ -22,6 +19,8 @@
   "64": "64",
   "65": "65",
   "68": "68",
+  "70": "70",
+  "71": "71",
   "73": "73",
   "77": "77",
   "82": "82",
@@ -48,6 +47,8 @@
   "135": "135",
   "139": "139",
   "141": "141",
+  "7.5": "7,5",
+  "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo.": "Guarda dal finestrino del posto E subito dopo Gifu-Hashima se viaggi verso Shin-Osaka, o poco prima se viaggi verso Tokyo.",
   "Shinkansen Window": "Shinkansen Window",
   "Discover more through the train window.": "Scopri di più dal finestrino del treno.",
   "Train Search": "Ricerca treni",
@@ -1160,5 +1161,6 @@
   "About 82.5 min from Tokyo (Mikawa Oshima)": "Circa 82,5 min da Tokyo (Mikawa Oshima)",
   "Mikawa Oshima and Takeshima window stamp": "Mikawa Oshima e Takeshima a Gamagori · timbro di viaggio",
   "Choose a photo of Mikawa Oshima and Takeshima": "Scegli una foto di Mikawa Oshima e Takeshima a Gamagori",
-  "Mikawa Oshima and Takeshima from the Shinkansen window": "Dal finestrino dello Shinkansen: Mikawa Oshima e Takeshima a Gamagori"
+  "Mikawa Oshima and Takeshima from the Shinkansen window": "Dal finestrino dello Shinkansen: Mikawa Oshima e Takeshima a Gamagori",
+  "64.3": "64,3"
 }
