@@ -1,9 +1,9 @@
 {
   "reviewed": "2026-10-12",
   "counts": {
-    "scenery": 56,
+    "scenery": 57,
     "boards": 24,
-    "dayScenery": 55,
+    "dayScenery": 56,
     "nightScenery": 18
   },
   "coverage": [
@@ -217,6 +217,14 @@
       "state": "included",
       "representativeIds": [
         "kakegawa"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "kakegawa-city-hall",
+      "state": "included",
+      "representativeIds": [
+        "kakegawa-city-hall"
       ],
       "reason": ""
     },
@@ -885,6 +893,19 @@
       "light": "night",
       "sha256": "617268218a36ff27bf86d0e954ec4f294644d4289a029c806551e293266e34e2",
       "bytes": 35604,
+      "lightEvidence": "2026-10-12 source annotation and original photograph review"
+    },
+    {
+      "stopId": "kakegawa-city-hall",
+      "kind": "scenery",
+      "src": "images/20260816_kakegawa_city_hall_michikusa.jpg",
+      "credit": "michikusa",
+      "date": "2026-08-16",
+      "note": "屋上に載る半円形の銀色ドームと、ガラス張りの庁舎外観",
+      "alt": "掛川市役所の車窓",
+      "light": "day",
+      "sha256": "c5e9e65d8c704f4e3d7cbb3fd331fa6da514c75e7f8c202b12fe31592e5ae324",
+      "bytes": 516577,
       "lightEvidence": "2026-10-12 source annotation and original photograph review"
     },
     {
@@ -1774,7 +1795,7 @@
   ],
   "mapCredit": "地理院タイル（淡色地図を加工）",
   "sourceHashes": {
-    "data.js": "6266b17312e85c034844498a277c35ea2d5f35a3b265458bb068bbc23415a2f8",
+    "data.js": "cd8df3aae7781c39a7733d506cb8ea013f46f18c87ac001d655563dfb24921cc",
     "track.js": "fa004fe2dbd9edb935d6128b6338f34ca19869ccaf070ae6f74a2200423a0a79"
   }
 }

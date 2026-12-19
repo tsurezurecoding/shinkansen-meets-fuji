@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "kakegawa-city-hall-added",
+      "date": "2026-12-19",
+      "kind": "spot",
+      "title": "掛川市役所を追加",
+      "path": "/spots/kakegawa-city-hall.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -254,6 +261,7 @@
     }
   ],
   "newsBaseline": [
+    "kakegawa-city-hall-added",
     "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",

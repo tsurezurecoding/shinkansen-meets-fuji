@@ -567,6 +567,13 @@ for (const [lang, name] of Object.entries({
 })) {
   if (GUIDE_RAIL_LOCALIZATION[lang]) GUIDE_RAIL_LOCALIZATION[lang].spots["yatsuyama-bridge"] = name;
 }
+for (const [lang, name] of Object.entries({
+  "zh-Hant": "掛川市役所", "zh-Hans": "挂川市役所", ko: "가케가와 시청",
+  fr: "Mairie de Kakegawa", de: "Rathaus Kakegawa", es: "Ayuntamiento de Kakegawa",
+  it: "Municipio di Kakegawa", th: "ศาลาว่าการเมืองคาเคงาวะ",
+})) {
+  if (GUIDE_RAIL_LOCALIZATION[lang]) GUIDE_RAIL_LOCALIZATION[lang].spots["kakegawa-city-hall"] = name;
+}
 
 
 const GUIDE_MOBILE_SPOTS = [

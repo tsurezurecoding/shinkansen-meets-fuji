@@ -16,7 +16,7 @@ test('Japanese municipality articles have complete public links, metadata and pe
 });
 test('Field guide keeps Fuji first and places stories after the Japanese-only municipality entry',()=>{
  const dom=new JSDOM(fs.readFileSync(new URL('zukan.html',root),'utf8')),cards=[...dom.window.document.querySelectorAll('.journey-intent-card')];
- assert.deepEqual(cards.slice(0,6).map(c=>c.getAttribute('href')),['guide.html','castles.html','rivers.html','arenani.html','727-collection.html','yakei.html']);assert.deepEqual(cards.slice(-3).map(c=>c.getAttribute('href')),['sudoori/index.html','stories/index.html','factories.html']);dom.window.close();
+ assert.deepEqual(cards.slice(0,6).map(c=>c.getAttribute('href')),['guide.html','castles.html','rivers.html','arenani.html','727-collection.html','billboards.html']);assert.deepEqual(cards.slice(-4).map(c=>c.getAttribute('href')),['sudoori/index.html','stories/index.html','factories.html','kanto-kansai.html']);dom.window.close();
  const en=fs.readFileSync(new URL('en/zukan.html',root),'utf8');assert(!en.includes('data-cta-id="sudoori"'));assert(!en.includes('素通りの街'));
 });
 test('Public portal starts at Shimamoto and keeps article, time and return state aligned',()=>{

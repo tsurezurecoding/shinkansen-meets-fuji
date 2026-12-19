@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "kakegawa-city-hall-added",
+      "date": "2026-12-19",
+      "kind": "spot",
+      "title": "New window view: Kakegawa City Hall",
+      "path": "/en/spots/kakegawa-city-hall.html"
+    },
+    {
       "id": "tonkatsu-guide",
       "date": "2026-12-19",
       "kind": "feature",
@@ -303,6 +310,7 @@
     }
   ],
   "newsBaseline": [
+    "kakegawa-city-hall-added",
     "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",

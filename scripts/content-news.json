@@ -1,5 +1,17 @@
 [
   {
+    "id": "kakegawa-city-hall-added",
+    "date": "2026-12-19",
+    "kind": "spot",
+    "route": "spots/kakegawa-city-hall.html",
+    "titles": {
+      "ja": [
+        "掛川市役所を追加"
+      ],
+      "en": "New window view: Kakegawa City Hall"
+    }
+  },
+  {
     "id": "tonkatsu-guide",
     "date": "2026-12-19",
     "kind": "feature",

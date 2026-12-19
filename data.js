@@ -252,6 +252,18 @@ const REFERENCES = {
     label: { ja: "全国転勤OLの休日：掛川城と城下町の旅", en: "Zenkoku Tenkin OL no Kyujitsu: Kakegawa Castle and its castle town (Japanese only)" },
     url: "https://note.com/mtryna/n/nbae8afed6626",
   },
+  kakegawaCityOfficial: {
+    label: { ja: "掛川市公式サイト", en: "Kakegawa City official website (Japanese only)" },
+    url: "https://www.city.kakegawa.shizuoka.jp/",
+  },
+  jiaOfficial: {
+    label: { ja: "公益社団法人日本建築家協会（JIA）", en: "Japan Institute of Architects (JIA, Japanese only)" },
+    url: "https://www.jia.or.jp/",
+  },
+  nikkenSekkeiOfficial: {
+    label: { ja: "日建設計", en: "Nikken Sekkei official website" },
+    url: "https://www.nikken.co.jp/",
+  },
   genkiSignBlog: {
     label: { ja: "新幹線の車窓から: しっぺいの応援看板車窓記事", en: "Shinkansen window blog: Shippei cheer-up signs window article (Japanese only)" },
     url: "https://cotetu.seesaa.net/article/516019488.html",
@@ -5299,6 +5311,98 @@ const SPOTS = [
     references: [REFERENCES.kakegawaCastle, REFERENCES.kakegawaCastleTravel],
     map: { lat: 34.775417, lng: 138.0147333, ja: "掛川城", en: "Kakegawa Castle" },
     viewpoint: { lat: 34.769664, lng: 138.017389 },
+  },
+  {
+    id: "kakegawa-city-hall",
+    icon: "🏛️",
+    ja: {
+      name: "掛川市役所",
+      area: "掛川 → 浜松（掛川駅のすぐ西）",
+      hook: "屋上に銀のドーム、ガラスの市庁舎。",
+      story: "掛川駅のすぐ西、E席側に現れる半円形の銀色ドームを載せた建物は1996年竣工の掛川市役所です。設計は林昌二率いる日建設計。屋上のドームは6階の市議会議場で、ガラス張りの内部には茶畑の段々畑をモチーフにした6層吹き抜けのアトリウムが広がります。2023年度JIA25年賞を受賞した名建築です。"
+    },
+    en: {
+      name: "Kakegawa City Hall",
+      area: "Kakegawa → Hamamatsu (just west of Kakegawa Sta.)",
+      hook: "A silver dome atop a glass city hall.",
+      story: "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023."
+    },
+    pageTitle: {
+      ja: "新幹線から見える掛川市役所｜屋上の銀色ドームとガラス庁舎 | 新幹線の窓",
+      en: "Kakegawa City Hall from the Shinkansen | Silver Dome & Glass Atrium"
+    },
+    pageHeading: {
+      ja: "銀のドームが目を引く掛川市役所のガラス庁舎",
+      en: "Kakegawa City Hall's silver dome and glass facade"
+    },
+    pageHeadingChunks: {
+      ja: ["銀のドームが目を引く、", "掛川市役所のガラス庁舎"],
+      en: ["Kakegawa City Hall's", "silver dome and glass facade"]
+    },
+    metaDescription: {
+      ja: "掛川駅のすぐ西、新幹線のE席側に現れる銀色ドームの建物は掛川市役所。林昌二（日建設計）による1996年竣工のシティホールと6階議場ドームの見どころを紹介します。",
+      en: "Just west of Kakegawa Station, spot Kakegawa City Hall's semicircular silver council dome and glass atrium from Seat E—a 1996 landmark by Shoji Hayashi and Nikken Sekkei."
+    },
+    sectionHeading: {
+      ja: "あの銀色のドームは何？",
+      en: "What is that silver dome on the roof?"
+    },
+    pageStory: {
+      ja: "掛川駅のすぐ西、新幹線の車窓から目を引く半円形の銀色ドームを載せた建物は、1996年2月に竣工した掛川市役所（掛川市庁舎）です。設計は日建設計で、構想を率いたのは日本のモダニズム建築を代表する建築家・林昌二。1956年竣工の旧庁舎にも若き日に携わっていた縁があり、40年越しに「庁舎はオフィスではなく、市民に開かれたシティホールである」という理念をこの新庁舎で形にしました。屋上のドームは6階の市議会議場で、開かれた議論の場を象徴する造形であり、新幹線からの視線も意識してデザインされています。2023年度には、25年以上にわたり地域社会に貢献し美しく維持されてきた建築に贈られる「JIA25年賞」を受賞しました。",
+      en: "Just west of Kakegawa Station, a striking semicircular silver dome rises above a glass building on the north side of the tracks. This is Kakegawa City Hall, completed in February 1996 by Nikken Sekkei under the leadership of renowned Japanese modernist architect Shoji Hayashi. Hayashi had also worked on Kakegawa's former 1956 city hall early in his career, and forty years later he returned with the conviction that a city hall should be an open civic place rather than a closed office block. The rooftop dome houses the sixth-floor city council chamber—designed both as a symbol of open public debate and with the Shinkansen window view in mind. In 2023, the building received the JIA 25-Year Award for architecture that has served its community and been well maintained for over a quarter century."
+    },
+    explainer: {
+      heading: {
+        ja: "屋上のドームと、ガラス越しの吹き抜け",
+        en: "The ribbed dome and terraced glass atrium"
+      },
+      ja: [
+        "まず目に飛び込むのは、丘の緑を背に庁舎の屋上からせり出す半円形のステンレス製ドームです。放射状に走るリブ（筋）が光を受けて、見る角度によっては巨大なレンズやパラボラアンテナ、あるいは貝殻のようにも見えます。その下に横長に続くのが、鉄骨格子と全面ガラスで構成された明るい外観です。",
+        "ガラスの向こう側には、掛川名産の茶畑の段々畑をモチーフにした6層吹き抜けのアトリウム「生涯学習テラス」が広がっています。よく見るとガラス越しに斜めの階段やフロアの重なりが透けて見え、一般的な庁舎ビルとは異なる開放感が車窓からもうかがえます。",
+        "掛川城とは約1.5kmしか離れていません。下り列車では駅の隣の白い天守（掛川城）を過ぎて約20秒後にこの銀色ドームが現れ、上り列車ではその逆順になります。江戸の木造復元天守と平成のモダン建築が同じE席側で立て続けに現れる対比も、この区間ならではの面白さです。"
+      ],
+      en: [
+        "The first thing that catches your eye is the semicircular stainless-steel dome emerging from the roof against the green hill behind it. Its radial ribs catch the sunlight so that, depending on the angle, it can look like a giant camera lens, a parabolic dish, or a shell. Stretching horizontally beneath it is a bright facade of steel framing and floor-to-ceiling glass.",
+        "Behind that glass lies a six-story open atrium called the Lifelong Learning Terrace, stepped in tiers inspired by Kakegawa's hillside tea fields. Look closely as the train passes and you can glimpse the diagonal stairs and layered floors through the facade—far more open than a typical municipal office building.",
+        "The city hall sits only about 1.5 kilometers west of Kakegawa Castle. On a westbound Nozomi, the silver dome appears roughly 20 seconds after the white wooden keep beside Kakegawa Station; eastbound, the order reverses. Seeing a reconstructed Edo castle and a landmark 1990s civic building back-to-back on the same Seat E side is a signature contrast of this stretch."
+      ]
+    },
+    guideHighlight: {
+      ja: "下りなら掛川駅（掛川城）を通過してから約20秒後、白いNECの工場建屋を過ぎた直後にE席側へ現れます。上りなら掛川駅の手前約20秒。手前に住宅地や架線柱が挟まるため、少し高めの目線で銀色の半円ドームを探すと見つけやすくなります。",
+      en: "Westbound, keep watching Seat E for about 20 seconds after passing Kakegawa Station and Kakegawa Castle—the city hall appears right after the white NEC factory buildings. Eastbound, look out about 20 seconds before Kakegawa Station. Because houses and catenary poles pass in the foreground, aim slightly upward to catch the silver dome against the hill."
+    },
+    minutesFromTokyo: 64.3, side: "E", category: "notable", confidence: "verified", durationSec: 4, visibleWhenCloudy: true, scene: "city",
+    image: "images/20260816_kakegawa_city_hall_michikusa.jpg",
+    photoCredit: {
+      ja: "michikusa",
+      en: "michikusa",
+      note: {
+        ja: "屋上に載る半円形の銀色ドームと、ガラス張りの庁舎外観",
+        en: "The semicircular silver council dome and glass facade of Kakegawa City Hall."
+      }
+    },
+    photos: [
+      {
+        src: "images/20261029_kakegawa_city_hall_michikusa.jpg",
+        width: 1920,
+        height: 1080,
+        alt: {
+          ja: "青空の下、丘の緑を背に立つ掛川市役所の全景",
+          en: "Wide view of Kakegawa City Hall with its silver dome against the green hill under a morning sky"
+        },
+        credit: {
+          ja: "michikusa",
+          en: "michikusa"
+        },
+        note: {
+          ja: "朝の光を受ける掛川市役所。屋上のドームが街並みの上から顔をのぞかせる",
+          en: "Kakegawa City Hall in morning light, its rooftop dome rising above the neighborhood."
+        }
+      }
+    ],
+    references: [REFERENCES.kakegawaCityOfficial, REFERENCES.jiaOfficial, REFERENCES.nikkenSekkeiOfficial],
+    map: { lat: 34.76875, lng: 137.99839, ja: "掛川市役所", en: "Kakegawa City Hall" },
+    viewpoint: { lat: 34.7660, lng: 137.9984 },
   },
   {
     "id": "pocari-fukuroi",

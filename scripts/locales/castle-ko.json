@@ -1,7 +1,4 @@
 {
-  "70": "70",
-  "7.5": "7.5",
-  "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo.": "신오사카 방면은 기후하시마를 지난 직후에, 도쿄 방면은 기후하시마에 도착하기 직전에 E석 쪽 창밖을 보세요.",
   "3": "3",
   "10": "10",
   "13": "13",
@@ -24,6 +21,8 @@
   "62": "62",
   "64": "64",
   "68": "68",
+  "70": "70",
+  "71": "71",
   "73": "73",
   "77": "77",
   "82": "82",
@@ -50,6 +49,8 @@
   "135": "135",
   "139": "139",
   "141": "141",
+  "7.5": "7.5",
+  "Look out the Seat E window just after Gifu-Hashima toward Shin-Osaka, or just before Gifu-Hashima toward Tokyo.": "신오사카 방면은 기후하시마를 지난 직후에, 도쿄 방면은 기후하시마에 도착하기 직전에 E석 쪽 창밖을 보세요.",
   "窓": "창",
   "Shinkansen Window": "Shinkansen Window",
   "Discover more through the train window.": "열차 차창에서 더 많은 것을 발견해 보세요.",
@@ -1243,5 +1244,6 @@
   "About 82.5 min from Tokyo (Mikawa Oshima)": "도쿄에서 약 82.5분(미카와오시마)",
   "Mikawa Oshima and Takeshima window stamp": "미카와오시마와 가마고리 다케시마 차창 스탬프",
   "Choose a photo of Mikawa Oshima and Takeshima": "미카와오시마와 가마고리 다케시마 사진 선택",
-  "Mikawa Oshima and Takeshima from the Shinkansen window": "신칸센 차창에서 보이는 미카와오시마와 가마고리 다케시마"
+  "Mikawa Oshima and Takeshima from the Shinkansen window": "신칸센 차창에서 보이는 미카와오시마와 가마고리 다케시마",
+  "64.3": "64.3"
 }

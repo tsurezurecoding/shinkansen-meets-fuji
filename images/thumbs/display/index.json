@@ -1261,6 +1261,15 @@
       "thumbWidth": 960,
       "thumbHeight": 540
     },
+    "images/20260816_kakegawa_city_hall_michikusa.jpg": {
+      "sha256": "c5e9e65d8c704f4e3d7cbb3fd331fa6da514c75e7f8c202b12fe31592e5ae324",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20260816_kakegawa_city_hall_michikusa.webp",
+      "thumbSha256": "1b0edb612f1ea6aac7598867a65b243a5d58c4c4abed4b5d17daec7e7a86e4b9",
+      "thumbWidth": 960,
+      "thumbHeight": 540
+    },
     "images/20260816_nagoya_station_skyline_michikusa.jpg": {
       "sha256": "760788b62681aea75f57d8a98d7fabac04035823e1697a2220c67438a4650451",
       "width": 4032,
@@ -2313,6 +2322,15 @@
       "thumbSha256": "42c466b800f1d7310b4eaa1942b1065a44cf4b440a865b231e39d73905656258",
       "thumbWidth": 480,
       "thumbHeight": 270
+    },
+    "images/20261029_kakegawa_city_hall_michikusa.jpg": {
+      "sha256": "aead8a343b5d4cb5f51589e2e8d912ee0203b5de803716b5ed5bd27a1a01aa68",
+      "width": 1920,
+      "height": 1080,
+      "thumb": "images/thumbs/20261029_kakegawa_city_hall_michikusa.webp",
+      "thumbSha256": "ad34542e1440c9900dc94a295497d53233871cb36e8b9cf89c76e04eabcabe72",
+      "thumbWidth": 960,
+      "thumbHeight": 540
     },
     "images/20261029_tamaruya-wasabi-sign_123500_michikusa.jpg": {
       "sha256": "4e4f308ac7196c7e09d6e92d54423c90352b02552bb3fc8ae2b6f5731f025e95",
@@ -4881,6 +4899,24 @@
       "quality": 86,
       "sha256": "a8d114c6ab79e3dc62f5ce7a02204753fe7f7dd5f0eff81d672278b13ef748a7"
     },
+    "images/thumbs/display/20260816_kakegawa_city_hall_michikusa-c5e9e65d-1920.webp": {
+      "source": "images/20260816_kakegawa_city_hall_michikusa.jpg",
+      "sourceSha256": "c5e9e65d8c704f4e3d7cbb3fd331fa6da514c75e7f8c202b12fe31592e5ae324",
+      "target": "images/thumbs/display/20260816_kakegawa_city_hall_michikusa-c5e9e65d-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "c7767dba2aff4794255cc76eea34d00fad5eb66611a436edb5954228f768386a"
+    },
+    "images/thumbs/display/20260816_kakegawa_city_hall_michikusa-c5e9e65d-640.webp": {
+      "source": "images/20260816_kakegawa_city_hall_michikusa.jpg",
+      "sourceSha256": "c5e9e65d8c704f4e3d7cbb3fd331fa6da514c75e7f8c202b12fe31592e5ae324",
+      "target": "images/thumbs/display/20260816_kakegawa_city_hall_michikusa-c5e9e65d-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "004df44cf58aec33312a46af2cd8f695646073d30c8ef1020c0f9cc6b0703456"
+    },
     "images/thumbs/display/20260816_nagoya_station_skyline_michikusa-760788b6-1920.webp": {
       "source": "images/20260816_nagoya_station_skyline_michikusa.jpg",
       "sourceSha256": "760788b62681aea75f57d8a98d7fabac04035823e1697a2220c67438a4650451",
@@ -6968,6 +7004,24 @@
       "height": 540,
       "quality": 86,
       "sha256": "c79e497fa216feda4a709bc852ecc5e6da34085c55454ff8b4cc8a52104e9c66"
+    },
+    "images/thumbs/display/20261029_kakegawa_city_hall_michikusa-aead8a34-1920.webp": {
+      "source": "images/20261029_kakegawa_city_hall_michikusa.jpg",
+      "sourceSha256": "aead8a343b5d4cb5f51589e2e8d912ee0203b5de803716b5ed5bd27a1a01aa68",
+      "target": "images/thumbs/display/20261029_kakegawa_city_hall_michikusa-aead8a34-1920.webp",
+      "width": 1920,
+      "height": 1080,
+      "quality": 86,
+      "sha256": "1c6d8476c917225fbf1b5362099e2641df90303f2cf2c1240b615d6302edb8b5"
+    },
+    "images/thumbs/display/20261029_kakegawa_city_hall_michikusa-aead8a34-640.webp": {
+      "source": "images/20261029_kakegawa_city_hall_michikusa.jpg",
+      "sourceSha256": "aead8a343b5d4cb5f51589e2e8d912ee0203b5de803716b5ed5bd27a1a01aa68",
+      "target": "images/thumbs/display/20261029_kakegawa_city_hall_michikusa-aead8a34-640.webp",
+      "width": 640,
+      "height": 360,
+      "quality": 86,
+      "sha256": "13b309dcfcccb9ea3bf54cb8e9a3e02dd01daabeddbae03b5579e34f25c17af4"
     },
     "images/thumbs/display/20261029_tamaruya-wasabi-sign_123500_michikusa-4e4f308a-640.webp": {
       "source": "images/20261029_tamaruya-wasabi-sign_123500_michikusa.jpg",
