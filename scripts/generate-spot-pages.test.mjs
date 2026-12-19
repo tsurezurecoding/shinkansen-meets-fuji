@@ -334,7 +334,8 @@ test('Japanese Solar Ark preloads the imported CSS and activates only the select
     const section = doc.querySelector('.spot-page-video-section');
     const buttons = [...section.querySelectorAll('button.spot-video-play')];
     const videos = dom.window.MADO_SPOT_PAGE_DATA.media.videos;
-    assert.equal(buttons.length, 4);
+    assert.equal(buttons.length, videos.length);
+    assert.ok(buttons.length >= 4);
     assert.equal(section.querySelectorAll('iframe').length, 0);
     for (const [index, button] of buttons.entries()) {
       assert.ok(button.getAttribute('aria-label').includes(videos[index].title));
