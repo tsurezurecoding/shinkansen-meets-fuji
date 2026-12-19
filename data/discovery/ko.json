@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "tonkatsu-guide",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "일본 돈카츠 가이드: 부위·가츠동·나고야 미소카츠와 지역별 스타일",
+      "path": "/ko/tonkatsu.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -261,6 +268,7 @@
   ],
   "newsBaseline": [
     "kakegawa-city-hall-added",
+    "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",

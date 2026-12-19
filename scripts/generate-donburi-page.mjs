@@ -48,6 +48,24 @@ for(const lang of selected?[selected]:languages){
   for(const heading of article.querySelectorAll('.don-section-heading'))heading.classList.add('chapter-heading');
   const market=doc.createElement('aside');market.className='don-aside don-market';market.id='familiar-name';
   if(copy.marketNote.html){market.innerHTML=`<h3>${e(copy.marketNote.title)}</h3>${copy.marketNote.html}`;article.querySelector('.don-signs').after(market);}
+  const tonkatsuLinkLabels={
+    ja:'とんかつ（ロース・ヒレ・味噌カツ・ソースカツ丼）の詳しい案内を見る',
+    en:'Explore tonkatsu cuts, Nagoya miso katsu & sauce katsudon',
+    'zh-Hant':'延伸閱讀：日式炸豬排、名古屋味噌豬排與醬汁豬排丼指南',
+    'zh-Hans':'延伸阅读：日式炸猪排、名古屋味噌猪排与酱汁猪排丼指南',
+    ko:'함께 보기: 돈카츠 부위·나고야 미소카츠·소스카츠동 가이드',
+    fr:'Découvrir le guide du tonkatsu : morceaux, miso katsu et sauce katsudon',
+    de:'Zum Tonkatsu-Guide: Rosu & Hire, Miso Katsu und Sauce Katsudon',
+    es:'Explora la guía de tonkatsu: cortes, miso katsu y sauce katsudon',
+    it:'Scopri la guida al tonkatsu: tagli, miso katsu e sauce katsudon',
+    th:'อ่านต่อ: คู่มือทงคัตสึ มิโซะคัตสึนาโกย่า และซอสคัตสึด้ง'
+  };
+  const katsudonCard=article.querySelector('#everyday .don-pair > section:first-child');
+  if(katsudonCard&&!katsudonCard.querySelector('a[href$="tonkatsu.html"]')){
+    const linkNote=doc.createElement('p');linkNote.className='don-source';
+    linkNote.innerHTML=`<a href="tonkatsu.html">${e(tonkatsuLinkLabels[lang]||tonkatsuLinkLabels.en)} →</a>`;
+    katsudonCard.append(linkNote);
+  }
   article.querySelector('.don-related')?.remove();
   const relatedHTML=donburiRelatedHTML(lang);
   const bodyMain=article.outerHTML;dom.window.close();

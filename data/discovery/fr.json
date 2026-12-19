@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "tonkatsu-guide",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "Guide du tonkatsu au Japon : morceaux, katsudon, miso katsu et styles régionaux",
+      "path": "/fr/tonkatsu.html"
+    },
+    {
       "id": "kanto-kansai-divide",
       "date": "2026-12-15",
       "kind": "feature",
@@ -261,6 +268,7 @@
   ],
   "newsBaseline": [
     "kakegawa-city-hall-added",
+    "tonkatsu-guide",
     "kanto-kansai-divide",
     "udon-soba-guide",
     "yokai-guide",

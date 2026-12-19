@@ -1924,6 +1924,7 @@ function sitemapXML() {
     ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}yokai.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-12-12'})),
     ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}udon-soba.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-12-12'})),
     ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}kanto-kansai.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-12-15'})),
+    ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}tonkatsu.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-12-19'})),
     ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}factories.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-11-18'})),
     ...languages.map(lang=>({loc:`${siteRoot}/${lang==='ja'?'':lang+'/'}iga-ueno.html`,priority:'0.7',changefreq:'monthly',lastmod:'2026-12-01'})),
     { loc: `${siteRoot}/foods.html`, priority: "0.7", changefreq: "monthly", lastmod: "2026-10-23" },
