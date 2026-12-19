@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "d0d41288d4615ed5",
+  "contentVersion": "2fb31770143657e4",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -3409,8 +3409,8 @@
     {
       "path": "fr/spots/gamagori-greenhouses.html",
       "url": "https://www.michikusa-travel.com/fr/spots/gamagori-greenhouses.html",
-      "bytes": 119831,
-      "sha256": "5a49a2b6fcdffeba74b678a528a70cc114f263708b4490e06dcb2c9e25b606f0"
+      "bytes": 120840,
+      "sha256": "13718a598941ae61c443299fc2b358c0f6fbbfe90309334713d89aef9bf9c530"
     },
     {
       "path": "fr/spots/gifu-castle.html",
