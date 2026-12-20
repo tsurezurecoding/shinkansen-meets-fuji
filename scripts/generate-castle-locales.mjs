@@ -27,6 +27,7 @@ import {ankoStoryCard,ankoPhotoCredit} from './shared/anko-entry.mjs';
 import {yokaiStoryCard,yokaiPhotoCredit} from './shared/yokai-entry.mjs';
 import {udonSobaStoryCard,udonSobaPhotoCredit} from './shared/udon-soba-entry.mjs';
 import {tonkatsuStoryCard} from './shared/tonkatsu-entry.mjs';
+import {odenStoryCard} from './shared/oden-entry.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://www.michikusa-travel.com';
 const check = process.argv.includes('--check');
@@ -225,7 +226,7 @@ for (const lang of requestedLang ? [requestedLang] : CASTLE_LOCALE_LANGS) {
     appendArticleEditorialNote(doc, lang, route);
     if(route==='everyday-japan.html'){
       doc.querySelector('.everyday-more').insertAdjacentHTML('beforebegin',omamoriEverydaySection(lang));
-      doc.querySelector('[data-article="foods"]').insertAdjacentHTML('afterend',donburiStoryCard(lang,'../',true)+ramenStoryCard(lang,'../',true)+konamonoStoryCard(lang,'../',true)+ankoStoryCard(lang,'../',true)+udonSobaStoryCard(lang,'../',true)+tonkatsuStoryCard(lang,'../',true));
+      doc.querySelector('[data-article="foods"]').insertAdjacentHTML('afterend',donburiStoryCard(lang,'../',true)+ramenStoryCard(lang,'../',true)+konamonoStoryCard(lang,'../',true)+ankoStoryCard(lang,'../',true)+udonSobaStoryCard(lang,'../',true)+tonkatsuStoryCard(lang,'../',true)+odenStoryCard(lang,'../',true));
       doc.querySelector('#taste').insertAdjacentHTML('beforeend',konamonoPhotoCredit(lang)+ankoPhotoCredit(lang)+udonSobaPhotoCredit(lang));
       doc.querySelector('[data-article="omamori"]').insertAdjacentHTML('afterend',yokaiStoryCard(lang,'../',true));
       doc.querySelector('#small-wishes').insertAdjacentHTML('beforeend',yokaiPhotoCredit(lang));
@@ -235,7 +236,7 @@ for (const lang of requestedLang ? [requestedLang] : CASTLE_LOCALE_LANGS) {
       doc.querySelector('.everyday-related-grid').insertAdjacentHTML('afterend',omamoriPhotoCredit(lang));
     }
     if(['foods.html','countryside.html','spots/gamagori-greenhouses.html'].includes(route)){
-      doc.querySelector('.everyday-related-grid').insertAdjacentHTML('beforeend',donburiStoryCard(lang,prefix)+ramenStoryCard(lang,prefix)+konamonoStoryCard(lang,prefix)+ankoStoryCard(lang,prefix)+yokaiStoryCard(lang,prefix)+udonSobaStoryCard(lang,prefix)+tonkatsuStoryCard(lang,prefix));
+      doc.querySelector('.everyday-related-grid').insertAdjacentHTML('beforeend',donburiStoryCard(lang,prefix)+ramenStoryCard(lang,prefix)+konamonoStoryCard(lang,prefix)+ankoStoryCard(lang,prefix)+yokaiStoryCard(lang,prefix)+udonSobaStoryCard(lang,prefix)+tonkatsuStoryCard(lang,prefix)+odenStoryCard(lang,prefix));
       doc.querySelector('.everyday-related-grid').insertAdjacentHTML('afterend',konamonoPhotoCredit(lang)+ankoPhotoCredit(lang)+yokaiPhotoCredit(lang)+udonSobaPhotoCredit(lang));
     }
     if (route === 'arenani.html') doc.querySelector('#kintetsu').insertAdjacentHTML('beforeend', renderIgaEntry(lang));

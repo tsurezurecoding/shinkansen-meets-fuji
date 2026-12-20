@@ -1,0 +1,220 @@
+{
+  "lang": "en",
+  "metaTitle": "Japanese Oden: What It Is, 9 Ingredients, Regional Styles & Ordering Guide | Window to Japan",
+  "description": "What is Japanese oden? Learn how to recognize 9 classic ingredients from daikon to chikuwabu and gyusuji, compare Kanto, Kansai, Shizuoka, Nagoya, Himeji and Kanazawa styles, order at izakaya or konbini, and check halal, vegetarian and allergy notes.",
+  "skipLink": "Skip to main content",
+  "closePhoto": "Close photo",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Table of contents",
+  "aiCredit": "AI-generated image",
+  "entry": {
+    "label": "WINTER SIMMERED",
+    "title": "Oden: Broth, Ingredients & Regional Styles",
+    "note": "What oden is, how to spot 9 classic items in the pot, plus Shizuoka, Nagoya, Himeji and Kanazawa styles.",
+    "read": "Read the story"
+  },
+  "hero": {
+    "eyebrow": "JAPANESE WINTER COMFORT",
+    "titleChunks": ["Oden.", "A Winter Simmer", "of Broth and Craft."],
+    "leadChunks": ["What oden is,", "how to tell 9 ingredients apart,", "and how broth changes across Japan."],
+    "intro": "On cold nights in Japan, steam rises from square partitioned pots behind izakaya counters and convenience store registers. Oden lets you pick individual simmered ingredients one by one—here is how to recognize what is in the pot, order with confidence, and navigate dietary needs.",
+    "cta": "Start with the basics",
+    "photoAria": "Enlarge photo of Japanese oden bowl",
+    "photoAlt": "A dark stoneware bowl of Japanese oden with daikon radish, braised egg, triangular konnyaku, chikuwa, mochi kinchaku, and a beef tendon skewer with yellow karashi mustard on the rim.",
+    "photoCaption": "Simmered daikon, egg, konnyaku, chikuwa, mochi kinchaku, and beef tendon with a dab of karashi mustard."
+  },
+  "chapters": [
+    { "id": "what", "label": "What is Oden?" },
+    { "id": "pick", "label": "First Three" },
+    { "id": "guide", "label": "9 Ingredients" },
+    { "id": "regional", "label": "Regional Styles" },
+    { "id": "places", "label": "Where to Eat" },
+    { "id": "notes", "label": "Dietary Notes" }
+  ],
+  "what": {
+    "eyebrow": "WHAT IS ODEN?",
+    "titleChunks": ["What Is Oden?", "The Essentials at a Glance."],
+    "paragraphs": [
+      "Walk past a warm izakaya counter or winter street stall in Japan and you will often see a partitioned metal pot gently steaming. Inside is <strong>oden</strong>—one of Japan's most beloved cold-weather comfort foods.",
+      "In short, oden is <strong>a dish of daikon radish, boiled eggs, konnyaku, fish cakes, tofu, and other ingredients slowly simmered in a light dashi broth</strong> made from kelp (kombu) and bonito flakes. It evolved from Edo-period grilled tofu skewers glazed with miso (dengaku) into an everyday winter staple.",
+      "Unlike <em>nabe</em> (shared hot pots ordered for a group), <strong>oden is ordered piece by piece</strong>, making it easy for solo travelers to try three or four items as a light meal or bar snack. While Taiwan's <em>guandongzhu</em> and Korea's <em>odeng</em> share roots with oden, Japanese oden puts equal spotlight on broth-soaked daikon, eggs, mochi pouches, Kanto wheat tubes (chikuwabu), and Kansai beef tendon."
+    ],
+    "steps": [
+      { "title": "Pick piece by piece", "body": "Order individual items straight from the pot rather than a fixed course. Three or four pieces is a great starting plate." },
+      { "title": "Enjoy with the broth", "body": "Your selections are served in a bowl of hot dashi that has absorbed the umami of every ingredient in the pot." },
+      { "title": "Add a dab of condiment", "body": "Put a small dot of sharp Japanese karashi mustard or citrusy yuzu kosho onto each bite instead of dissolving it in the soup." }
+    ]
+  },
+  "pick": {
+    "eyebrow": "YOUR FIRST THREE",
+    "title": "What are you in the mood for tonight?",
+    "leadChunks": ["Choose a mood to see", "three recommended pieces", "and a ready-to-use Japanese phrase."],
+    "groupAria": "Choose your oden mood",
+    "slipEyebrow": "AT THE COUNTER",
+    "presets": [
+      {
+        "label": "Classic Trio",
+        "ids": [0, 1, 2],
+        "yakumis": ["Karashi", "Karashi", "Sweet miso"],
+        "phrase": "Daikon to, tamago to, konnyaku o, hitotsu-zutsu onegaishimasu. (One each of daikon, egg, and konnyaku, please.)",
+        "hint": "The quintessential starter plate—ideal for tasting how different textures soak up the dashi."
+      },
+      {
+        "label": "Broth Soakers",
+        "ids": [0, 5, 4],
+        "yakumis": ["Karashi", "Ginger soy", "Plain"],
+        "phrase": "Daikon to, atsuage to, hanpen o, hitotsu-zutsu onegaishimasu. (One each of daikon, fried tofu, and hanpen, please.)",
+        "hint": "Three ingredients that drink up the hot broth. Take your first bite slowly—they stay piping hot."
+      },
+      {
+        "label": "Chewy & Bouncy",
+        "ids": [6, 7, 2],
+        "yakumis": ["Yuzu kosho", "Karashi", "Sweet miso"],
+        "phrase": "Mochi-kinchaku to, chikuwabu to, konnyaku o, hitotsu-zutsu onegaishimasu. (Mochi pouch, chikuwabu, and konnyaku, please.)",
+        "hint": "A hearty, satisfying texture trio starring melted mochi rice cake and chewy wheat chikuwabu."
+      },
+      {
+        "label": "Fish Cake & Tofu",
+        "ids": [3, 4, 5],
+        "yakumis": ["Karashi", "Plain", "Yuzu kosho"],
+        "phrase": "Chikuwa to, hanpen to, atsuage o, hitotsu-zutsu onegaishimasu. (Chikuwa, hanpen, and thick fried tofu, please.)",
+        "hint": "Savory fish-cake umami paired with rich fried tofu—classic izakaya favorites."
+      },
+      {
+        "label": "East vs. West",
+        "ids": [0, 7, 8],
+        "yakumis": ["Karashi", "Kanto classic", "Kansai classic"],
+        "phrase": "Daikon to, chikuwabu to, gyusuji o, hitotsu-zutsu onegaishimasu. (Daikon, chikuwabu, and beef tendon, please.)",
+        "hint": "Compare Tokyo's signature wheat chikuwabu alongside Kansai's tender beef tendon skewer."
+      }
+    ]
+  },
+  "guide": {
+    "eyebrow": "INSIDE THE POT",
+    "titleChunks": ["9 Classic Oden Ingredients,", "Explained by Look & Texture."],
+    "lead": "Even when you peer into an oden pot, white triangles and ridged tubes do not give away what they are made of. Knowing what each item actually is makes ordering effortless.",
+    "filterAria": "Filter ingredients by type",
+    "aiNote": "Hanpen and chikuwabu images are AI-generated.",
+    "labels": { "material": "Made of", "yakumi": "Best with" },
+    "filters": [
+      { "key": "all", "label": "All (9)" },
+      { "key": "veg", "label": "Veg, Egg & Konnyaku" },
+      { "key": "nerimono", "label": "Fish Cakes & Tofu" },
+      { "key": "special", "label": "Mochi, Wheat & Beef" }
+    ],
+    "items": [
+      { "name": "Daikon", "reading": "大根 · Radish", "category": "veg", "shortNote": "Tender enough to cut with chopsticks", "detail": "Thick rounds of white radish simmered for hours until translucent. Each bite releases a burst of hot, savory dashi.", "material": "Radish", "yakumi": "Karashi mustard" },
+      { "name": "Tamago", "reading": "玉子 · Boiled Egg", "category": "veg", "shortNote": "Mix the yolk gently into the broth", "detail": "Peeled boiled egg tinted light brown by the simmering dashi. Many locals gently mash the yolk into the remaining broth.", "material": "Egg", "yakumi": "Karashi mustard" },
+      { "name": "Konnyaku", "reading": "こんにゃく · Konjac", "category": "veg", "shortNote": "Springy, light, and scored to hold broth", "detail": "A firm, jelly-like triangle made from konjac yam. Lightly scored on the surface so the broth clings to every bite.", "material": "Konjac yam", "yakumi": "Sweet miso" },
+      { "name": "Chikuwa", "reading": "ちくわ · Grilled Fish Cake", "category": "nerimono", "shortNote": "Roasty aroma with a hollow center", "detail": "Fish paste wrapped around a rod and broiled into a hollow tube. Broth flows right through the center for juicy, bouncy bites.", "material": "Fish paste", "yakumi": "Karashi mustard" },
+      { "name": "Hanpen", "reading": "はんぺん · Fluffy Fish Cake", "category": "nerimono", "shortNote": "Cloud-soft white triangle (Kanto classic)", "detail": "Surimi whipped with grated mountain yam and egg white into a pillowy white triangle that melts softly on the tongue.", "material": "Fish & yam", "yakumi": "Plain" },
+      { "name": "Atsuage", "reading": "厚揚げ · Thick Fried Tofu", "category": "nerimono", "shortNote": "Golden fried skin, silky tofu inside", "detail": "Thick blocks of tofu deep-fried whole. The golden exterior absorbs broth while the white interior stays creamy and mild.", "material": "Soy (tofu)", "yakumi": "Ginger soy" },
+      { "name": "Mochi Kinchaku", "reading": "餅巾着 · Mochi Pouch", "category": "special", "shortNote": "Melty rice cake tucked inside fried tofu", "detail": "A fried tofu pouch tied with dried gourd ribbon (kanpyo), hiding a piece of soft, stretchy mochi rice cake inside.", "material": "Tofu & mochi", "yakumi": "Yuzu kosho" },
+      { "name": "Chikuwabu", "reading": "ちくわぶ · Wheat Tube", "category": "special", "shortNote": "Chewy flower-shaped Tokyo favorite", "detail": "Not fish cake at all—it is kneaded wheat flour boiled into a scalloped white tube with a dense, dumpling-like chew.", "material": "Wheat flour", "yakumi": "Karashi mustard" },
+      { "name": "Gyusuji", "reading": "牛すじ · Beef Tendon", "category": "special", "shortNote": "Melt-in-your-mouth richness (Kansai classic)", "detail": "Skewered beef tendon simmered until meltingly tender. It also enriches the entire pot's broth with deep savory flavor.", "material": "Beef", "yakumi": "Yuzu kosho" }
+    ]
+  },
+  "regional": {
+    "eyebrow": "EAST TO WEST",
+    "titleChunks": ["Broth and Ingredients", "Change Across Japan."],
+    "lead": "Just like {{UDON_LINK}}, oden broth shifts dramatically as you ride the Tokaido Shinkansen west from Tokyo.",
+    "udonLinkText": "udon and soba",
+    "kanto": {
+      "title": "Kanto Style (Tokyo)",
+      "body": "Amber-colored broth seasoned with bonito dashi and dark soy sauce. Wheat chikuwabu and fluffy white hanpen are fixtures in Tokyo pots, exemplified by historic counters like Otako in Ginza and Shinbashi."
+    },
+    "kansai": {
+      "title": "Kansai Style (Osaka & Kyoto)",
+      "body": "Clear, golden kelp-forward broth made with light soy sauce—delicate enough to drink to the last spoonful. Beef tendon (gyusuji) and octopus shine at beloved Osaka institutions like Hanakujira and Takoume."
+    },
+    "nightAria": "Enlarge winter oden alley scene",
+    "nightAlt": "A narrow Japanese winter alley lit by red paper lanterns, with steam rising from a small wooden oden counter behind an indigo noren curtain.",
+    "nightCaption": "A steaming counter glowing behind red lanterns on a winter night.",
+    "regions": [
+      {
+        "id": "shizuoka",
+        "img": "regional-shizuoka.webp",
+        "aria": "Enlarge photo of Shizuoka Oden",
+        "alt": "Shizuoka oden skewered on bamboo sticks—black hanpen, dark daikon, egg, and beef tendon—dusted with fish powder and green aonori.",
+        "caption": "Skewered black hanpen topped with dashi powder and green aonori.",
+        "eyebrow": "SHIZUOKA / 60 MIN BY SHINKANSEN",
+        "title": "Shizuoka Oden (Aoba Oden Street)",
+        "body": "Simmered in a jet-black beef-tendon broth, every piece comes on a bamboo skewer. Look for grey-black kuro-hanpen made from whole sardines, finished with a generous shake of fish powder (dashi-ko) and green seaweed."
+      },
+      {
+        "id": "nagoya",
+        "img": "regional-nagoya.webp",
+        "aria": "Enlarge photo of Nagoya Miso Oden",
+        "alt": "Nagoya miso oden with daikon, egg, konnyaku, and beef tendon glazed in rich dark reddish-brown Hatcho miso sauce.",
+        "caption": "Rich, glossy Hatcho red miso glaze—a Nagoya signature.",
+        "eyebrow": "NAGOYA / 97 MIN BY SHINKANSEN",
+        "title": "Nagoya Miso Oden",
+        "body": "Either simmered directly in sweet-savory Hatcho red miso or served with thick miso sauce ladled over dashi oden. Eggs, konnyaku, and beef tendon (doteni) soak up the deep roasted miso flavor."
+      },
+      {
+        "id": "himeji",
+        "img": "regional-himeji.webp",
+        "aria": "Enlarge photo of Himeji Oden",
+        "alt": "Himeji oden in clear broth topped with freshly grated ginger and soy sauce, with a small dipping dish beside it.",
+        "caption": "Kansai-style oden brightened with grated ginger and soy sauce.",
+        "eyebrow": "HIMEJI / SANYO SHINKANSEN",
+        "title": "Himeji Oden",
+        "body": "Looks like standard Kansai oden at first glance, until you dip or drizzle it with fresh ginger soy sauce (shoga-joyu). The bright ginger kick warms you right up on chilly evenings."
+      },
+      {
+        "id": "kanazawa",
+        "img": "regional-kanazawa.webp",
+        "aria": "Enlarge photo of Kanazawa Oden",
+        "alt": "Kanazawa oden in clear golden broth with wheel-shaped kurumafu wheat gluten, red-and-white spiral akamaki, daikon, and snow crab shell kanimen.",
+        "caption": "Kurumafu wheat gluten, red-swirl akamaki, and winter snow crab kanimen.",
+        "eyebrow": "KANAZAWA / HOKURIKU WINTER",
+        "title": "Kanazawa Oden",
+        "body": "Served in a refined clear broth featuring large wheel-shaped wheat gluten (kurumafu), spiral red-and-white fish cake (akamaki), and—during a brief winter window—kanimen (female snow crab packed into its shell)."
+      }
+    ]
+  },
+  "places": {
+    "eyebrow": "WHERE & HOW TO EAT",
+    "titleChunks": ["At the Counter,", "or at the Konbini."],
+    "tips": [
+      {
+        "title": "Saying 'Omakase' works everywhere",
+        "body": "At specialty oden bars and izakaya counters, simply point to the pot or ask for 'Osusume o san-pin onegaishimasu' (three recommendations, please). Pair with hot sake or beer."
+      },
+      {
+        "title": "Use condiments one bite at a time",
+        "body": "Sharp yellow karashi mustard is the universal classic. Citrus-chili yuzu kosho shines on beef tendon and mochi pouches, while sweet miso suits konnyaku. Dab a tiny amount onto each piece rather than stirring it into the broth."
+      }
+    ],
+    "konbiniTitle": "Konbini (Convenience Store) Oden Today",
+    "konbiniBody": "Convenience store oden is famous among visitors, though not every branch keeps an open counter pot anymore. Alongside <strong>stores with a steaming pot by the register</strong> (where you point to items or serve yourself into a cup), many locations now stock <strong>chilled oden packs in the refrigerated section</strong> that staff or your hotel microwave can heat up in minutes."
+  },
+  "notes": {
+    "eyebrow": "RELIGIOUS & DIETARY NOTES",
+    "titleChunks": ["Religious Considerations,", "Dietary Needs & Allergies."],
+    "lead": "Because <strong>every oden ingredient simmers together in one shared pot of broth</strong>, hidden ingredients in the dashi matter just as much as the item you pick.",
+    "cards": [
+      {
+        "eyebrow": "HALAL / MUSLIM TRAVELERS",
+        "title": "Mirin, cooking sake, and shared-pot meats",
+        "body": "Traditional oden broth almost always includes <strong>mirin and cooking sake (alcohol)</strong> alongside soy sauce. Many pots also simmer non-halal <strong>beef tendon</strong> or—depending on the shop—<strong>pork offal or sausages</strong> in the same broth. Even daikon or eggs share that liquid, so strict halal diners should seek a halal-certified restaurant or dedicated menu."
+      },
+      {
+        "eyebrow": "NO BEEF / HINDU & BEEF-FREE TRAVELERS",
+        "title": "Watch for beef tendon (gyusuji) in the shared pot",
+        "body": "In Kansai, Shizuoka, and many convenience store pots, <strong>beef tendon (gyusuji)</strong> is simmered right alongside vegetables to enrich the broth. If you avoid beef, ask beforehand whether beef tendon is cooked in the same pot."
+      },
+      {
+        "eyebrow": "VEGETARIAN & VEGAN",
+        "title": "Plant-based items are simmered in fish dashi",
+        "body": "Daikon, konnyaku, fried tofu, and mochi pouches look vegetarian, but the standard broth is made from <strong>bonito flakes or dried sardines</strong> plus juices from fish cakes and meat. Fully plant-based oden requires a vegan-friendly shop using pure kelp-and-shiitake dashi."
+      },
+      {
+        "eyebrow": "FOOD ALLERGIES",
+        "title": "Fish, wheat, egg, soy, and mountain yam",
+        "body": "Fish cakes (chikuwa, hanpen) contain <strong>fish</strong> and often use <strong>egg white or wheat</strong> as binders. <strong>Chikuwabu is pure wheat flour</strong>, soy sauce contains wheat and soy, and fluffy hanpen contains <strong>mountain yam (yamaimo)</strong>."
+      }
+    ],
+    "againLabel": "Pick another three pieces"
+  }
+}

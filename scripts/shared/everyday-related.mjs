@@ -6,6 +6,7 @@ import {ankoStoryCard,ankoPhotoCredit} from './anko-entry.mjs';
 import {yokaiStoryCard,yokaiPhotoCredit} from './yokai-entry.mjs';
 import {udonSobaStoryCard,udonSobaPhotoCredit} from './udon-soba-entry.mjs';
 import {tonkatsuStoryCard} from './tonkatsu-entry.mjs';
+import {odenStoryCard} from './oden-entry.mjs';
 import fs from 'node:fs';
 import {JSDOM} from 'jsdom';
 import path from 'node:path';
@@ -37,7 +38,7 @@ export function everydayRelatedHTML(id, englishRoot = '', exclude = []) {
     return `<a class="everyday-story-card" href="${englishRoot}${story.route}" data-cta-track="everyday_related_click" data-cta-id="${id}_to_${story.id}"><span class="everyday-story-photo"><img src="${englishRoot}../images/${src}" alt="${escape(alt)}" width="640" height="480" loading="lazy" decoding="async" style="object-position:${position}"></span><span class="everyday-story-copy"><small>${label}</small><strong>${escape(story.title)}</strong><span>${escape(story.note)}</span><b>Read the story <span aria-hidden="true">→</span></b></span></a>`;
   }).join('');
   const credits = !related.some(story => story.id === 'foods') ? 'Photographs: Michikusa.' : 'Photographs: Michikusa. Onigiri: <a href="https://commons.wikimedia.org/wiki/File:Onigiri_001.jpg">Ocdp</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a> (resized, WebP, responsive crop).';
-  return `<section class="everyday-related" aria-labelledby="everydayRelatedTitle"><div class="section-head"><div><p class="eyebrow">EVERYDAY JAPAN</p><h2 id="everydayRelatedTitle">Another small discovery.</h2></div><a class="everyday-all-stories" href="${englishRoot}everyday-japan.html">All stories <span aria-hidden="true">→</span></a></div><nav class="everyday-related-grid" aria-label="More Everyday Japan stories">${cards}${id!=='donburi'?donburiStoryCard('en',englishRoot+'../'):''}${ramenStoryCard('en',englishRoot+'../')}${konamonoStoryCard('en',englishRoot+'../')}${ankoStoryCard('en',englishRoot+'../')}${yokaiStoryCard('en',englishRoot+'../')}${udonSobaStoryCard('en',englishRoot+'../')}${tonkatsuStoryCard('en',englishRoot+'../')}${['foods','drinks'].includes(id)?omamoriStoryCard('en',englishRoot+'../'):''}</nav>${['foods','drinks'].includes(id)?omamoriPhotoCredit():''}${konamonoPhotoCredit('en')}${ankoPhotoCredit('en')}${yokaiPhotoCredit('en')}${udonSobaPhotoCredit('en')}<p class="everyday-related-credits">${credits}</p></section>`;
+  return `<section class="everyday-related" aria-labelledby="everydayRelatedTitle"><div class="section-head"><div><p class="eyebrow">EVERYDAY JAPAN</p><h2 id="everydayRelatedTitle">Another small discovery.</h2></div><a class="everyday-all-stories" href="${englishRoot}everyday-japan.html">All stories <span aria-hidden="true">→</span></a></div><nav class="everyday-related-grid" aria-label="More Everyday Japan stories">${cards}${id!=='donburi'?donburiStoryCard('en',englishRoot+'../'):''}${ramenStoryCard('en',englishRoot+'../')}${konamonoStoryCard('en',englishRoot+'../')}${ankoStoryCard('en',englishRoot+'../')}${yokaiStoryCard('en',englishRoot+'../')}${udonSobaStoryCard('en',englishRoot+'../')}${tonkatsuStoryCard('en',englishRoot+'../')}${odenStoryCard('en',englishRoot+'../')}${['foods','drinks'].includes(id)?omamoriStoryCard('en',englishRoot+'../'):''}</nav>${['foods','drinks'].includes(id)?omamoriPhotoCredit():''}${konamonoPhotoCredit('en')}${ankoPhotoCredit('en')}${yokaiPhotoCredit('en')}${udonSobaPhotoCredit('en')}<p class="everyday-related-credits">${credits}</p></section>`;
 }
 
 // Reuse the existing series copy and photographs; article translations remain independent.
@@ -61,6 +62,7 @@ export function donburiRelatedHTML(lang='en') {
   grid.querySelector('[data-cta-id="yokai"]')?.remove();
   grid.querySelector('[data-cta-id="udon-soba"]')?.remove();
   grid.querySelector('[data-cta-id="tonkatsu"]')?.remove();
+  grid.querySelector('[data-cta-id="oden"]')?.remove();
   doc.querySelectorAll('.everyday-related-credits[data-edition-only]').forEach(el=>el.remove());
   grid.insertAdjacentHTML('beforeend',ramenStoryCard(edition,japanese?'':'../'));
   grid.insertAdjacentHTML('beforeend',konamonoStoryCard(edition,japanese?'':'../'));
@@ -68,6 +70,7 @@ export function donburiRelatedHTML(lang='en') {
   grid.insertAdjacentHTML('beforeend',yokaiStoryCard(edition,japanese?'':'../'));
   grid.insertAdjacentHTML('beforeend',udonSobaStoryCard(edition,japanese?'':'../'));
   grid.insertAdjacentHTML('beforeend',tonkatsuStoryCard(edition,japanese?'':'../'));
+  grid.insertAdjacentHTML('beforeend',odenStoryCard(edition,japanese?'':'../'));
   grid.insertAdjacentHTML('beforeend',omamoriStoryCard(edition,japanese?'':'../'));
   grid.insertAdjacentHTML('afterend',omamoriPhotoCredit(edition)+konamonoPhotoCredit(edition)+ankoPhotoCredit(edition)+yokaiPhotoCredit(edition)+udonSobaPhotoCredit(edition));
   if(japanese){
@@ -77,7 +80,7 @@ export function donburiRelatedHTML(lang='en') {
     grid.setAttribute('aria-label','Everyday Japanの関連記事（英語）');
     for(const card of grid.querySelectorAll('a')){
       card.lang='en';
-      if(['omamori','ramen','konamono','anko','yokai','udon-soba','tonkatsu'].includes(card.dataset.ctaId))card.href='en/'+card.dataset.ctaId+'.html';
+      if(['omamori','ramen','konamono','anko','yokai','udon-soba','tonkatsu','oden'].includes(card.dataset.ctaId))card.href='en/'+card.dataset.ctaId+'.html';
     }
   }
   const result=doc.body.innerHTML;dom.window.close();return result;
@@ -164,6 +167,19 @@ export function tonkatsuRelatedHTML(lang='en') {
   const edition=lang==='ja'?'en':lang,dom=new JSDOM(donburiRelatedHTML(lang)),doc=dom.window.document;
   const grid=doc.querySelector('.everyday-related-grid');
   grid.querySelector('[data-cta-id="tonkatsu"]')?.remove();
+  grid.insertAdjacentHTML('beforeend',donburiStoryCard(edition,lang==='ja'?'':'../'));
+  if(lang==='ja'){
+    const card=grid.querySelector('[data-cta-id="donburi"]');
+    card.lang='en';
+    card.href='en/donburi.html';
+  }
+  const html=doc.body.innerHTML;dom.window.close();return html;
+}
+
+export function odenRelatedHTML(lang='en') {
+  const edition=lang==='ja'?'en':lang,dom=new JSDOM(donburiRelatedHTML(lang)),doc=dom.window.document;
+  const grid=doc.querySelector('.everyday-related-grid');
+  grid.querySelector('[data-cta-id="oden"]')?.remove();
   grid.insertAdjacentHTML('beforeend',donburiStoryCard(edition,lang==='ja'?'':'../'));
   if(lang==='ja'){
     const card=grid.querySelector('[data-cta-id="donburi"]');

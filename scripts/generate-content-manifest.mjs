@@ -89,6 +89,8 @@ const contentFiles = [
   ...await walkFiles("images/kanto-kansai", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}tonkatsu.html`), "tonkatsu.css", "tonkatsu.js", "data/tonkatsu-photo-sources.json",
   ...await walkFiles("images/tonkatsu", p => /\.webp$/.test(p)),
+  ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}oden.html`), "oden.css", "oden.js", "data/oden-photo-sources.json",
+  ...await walkFiles("images/oden", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}factories.html`), "factories.css", "factories.js",
   ...await walkFiles("images/factories", p => /\.webp$/.test(p)),
   ...locales.supported("iga-ueno.html").map(lang => `${lang === "ja" ? "" : lang + "/"}iga-ueno.html`), "iga-ueno.css",

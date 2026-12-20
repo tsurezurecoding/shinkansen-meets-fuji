@@ -1,0 +1,220 @@
+{
+  "lang": "fr",
+  "metaTitle": "Oden japonais : qu'est-ce que c'est, 9 ingrédients, bouillons régionaux et guide | Fenêtre du Shinkansen",
+  "description": "Découvrez l'oden japonais : le plat mijoté d'hiver, comment reconnaître 9 ingrédients classiques du daikon au chikuwabu et gyusuji, les styles de Tokyo, Osaka, Shizuoka, Nagoya, Himeji et Kanazawa, ainsi que les précautions halal, végétariennes et allergies.",
+  "skipLink": "Aller au contenu principal",
+  "closePhoto": "Fermer la photo",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Sommaire",
+  "aiCredit": "Image générée par IA",
+  "entry": {
+    "label": "WINTER SIMMERED",
+    "title": "Oden : bouillons, ingrédients et spécialités",
+    "note": "Reconnaître 9 ingrédients dans la marmite et comparer les styles de Tokyo, Osaka, Shizuoka et Nagoya.",
+    "read": "Lire l'article"
+  },
+  "hero": {
+    "eyebrow": "PLAT RÉCONFORTANT D'HIVER",
+    "titleChunks": ["Oden japonais.", "Bouillon dashi et", "ingrédients mijotés."],
+    "leadChunks": ["Qu'est-ce que l'oden,", "reconnaître 9 ingrédients,", "et les variantes régionales."],
+    "intro": "Les soirs d'hiver au Japon, la vapeur s'élève des marmites cloisonnées des izakaya et des konbini. L'oden se commande pièce par pièce : voici comment identifier ce qui mijote, commander facilement et vérifier les précautions alimentaires.",
+    "cta": "Découvrir les bases",
+    "photoAria": "Agrandir la photo d'un bol d'oden japonais",
+    "photoAlt": "Bol en grès sombre d'oden japonais avec radis daikon, œuf dur, konnyaku triangulaire, chikuwa, mochi kinchaku, brochette de tendon de bœuf et moutarde karashi.",
+    "photoCaption": "Daikon, œuf, konnyaku, chikuwa, mochi kinchaku et tendon de bœuf mijotés, avec une pointe de moutarde karashi."
+  },
+  "chapters": [
+    { "id": "what", "label": "Qu'est-ce que l'oden ?" },
+    { "id": "pick", "label": "3 premiers choix" },
+    { "id": "guide", "label": "9 ingrédients" },
+    { "id": "regional", "label": "Styles régionaux" },
+    { "id": "places", "label": "Où manger" },
+    { "id": "notes", "label": "Régimes & allergies" }
+  ],
+  "what": {
+    "eyebrow": "WHAT IS ODEN?",
+    "titleChunks": ["Qu'est-ce que l'oden ?", "L'essentiel en un coup d'œil."],
+    "paragraphs": [
+      "En hiver au Japon, une marmite rectangulaire compartimentée fume doucement derrière les comptoirs d'izakaya : c'est l'<strong>oden</strong>, un grand classique de la cuisine quotidienne japonaise.",
+      "Il s'agit de <strong>radis daikon, œufs durs, konnyaku, pâtes de poisson (nerimono) et tofu mijotés longuement dans un bouillon dashi</strong> au kombu et à la bonite séchée.",
+      "Contrairement au <em>nabe</em> (fondue partagée en groupe), <strong>l'oden se commande à la pièce</strong> : idéal pour un voyageur seul qui souhaite goûter trois ou quatre morceaux comme repas léger ou accompagnement."
+    ],
+    "steps": [
+      { "title": "Choisir pièce par pièce", "body": "Pas de menu imposé : désignez les morceaux un par un. Trois ou quatre pièces forment une excellente première assiette." },
+      { "title": "Savourer avec le bouillon", "body": "Les ingrédients sont servis dans leur bouillon dashi brûlant, enrichi de toutes les saveurs de la marmite." },
+      { "title": "Ajouter une pointe de condiment", "body": "Déposez un peu de moutarde japonaise (karashi) ou de yuzu kosho sur chaque bouchée plutôt que dans le bouillon." }
+    ]
+  },
+  "pick": {
+    "eyebrow": "YOUR FIRST THREE",
+    "title": "De quoi avez-vous envie ce soir ?",
+    "leadChunks": ["Choisissez une envie pour voir", "trois ingrédients recommandés", "et la phrase japonaise prête à l'emploi."],
+    "groupAria": "Choisir une sélection d'oden",
+    "slipEyebrow": "AU COMPTOIR",
+    "presets": [
+      {
+        "label": "Classiques",
+        "ids": [0, 1, 2],
+        "yakumis": ["Karashi", "Karashi", "Miso doux"],
+        "phrase": "Daikon to, tamago to, konnyaku o, hitotsu-zutsu onegaishimasu. (Un daikon, un œuf et un konnyaku, s'il vous plaît.)",
+        "hint": "Le trio incontournable pour découvrir l'équilibre du bouillon et des textures."
+      },
+      {
+        "label": "Gorgés de bouillon",
+        "ids": [0, 5, 4],
+        "yakumis": ["Karashi", "Soja gingembre", "Nature"],
+        "phrase": "Daikon to, atsuage to, hanpen o, hitotsu-zutsu onegaishimasu. (Daikon, tofu frit et hanpen, s'il vous plaît.)",
+        "hint": "Trois morceaux très juteux qui retiennent la chaleur : croquez doucement."
+      },
+      {
+        "label": "Moelleux & fondants",
+        "ids": [6, 7, 2],
+        "yakumis": ["Yuzu kosho", "Karashi", "Miso doux"],
+        "phrase": "Mochi-kinchaku to, chikuwabu to, konnyaku o, hitotsu-zutsu onegaishimasu. (Mochi kinchaku, chikuwabu et konnyaku.)",
+        "hint": "Un trio rassasiant mettant à l'honneur le mochi fondant et le chikuwabu au blé."
+      },
+      {
+        "label": "Poisson & tofu",
+        "ids": [3, 4, 5],
+        "yakumis": ["Karashi", "Nature", "Yuzu kosho"],
+        "phrase": "Chikuwa to, hanpen to, atsuage o, hitotsu-zutsu onegaishimasu. (Chikuwa, hanpen et tofu frit, s'il vous plaît.)",
+        "hint": "L'umami des gâteaux de poisson grillés associé à la douceur du tofu."
+      },
+      {
+        "label": "Tokyo vs Osaka",
+        "ids": [0, 7, 8],
+        "yakumis": ["Karashi", "Spécialité Kanto", "Spécialité Kansai"],
+        "phrase": "Daikon to, chikuwabu to, gyusuji o, hitotsu-zutsu onegaishimasu. (Daikon, chikuwabu et tendon de bœuf.)",
+        "hint": "Comparez le chikuwabu de Tokyo et le gyusuji fondant d'Osaka dans le même bol."
+      }
+    ]
+  },
+  "guide": {
+    "eyebrow": "INSIDE THE POT",
+    "titleChunks": ["Reconnaître 9 ingrédients", "d'oden par leur forme."],
+    "lead": "Triangles blancs, tubes cannelés : savoir ce que cache chaque forme rend la commande simple et ludique.",
+    "filterAria": "Filtrer les ingrédients",
+    "aiNote": "Les images du hanpen et du chikuwabu sont générées par IA.",
+    "labels": { "material": "Base", "yakumi": "Condiment" },
+    "filters": [
+      { "key": "all", "label": "Tous (9)" },
+      { "key": "veg", "label": "Légumes, œuf, konnyaku" },
+      { "key": "nerimono", "label": "Surimi & tofu" },
+      { "key": "special", "label": "Mochi, blé & bœuf" }
+    ],
+    "items": [
+      { "name": "Daikon", "reading": "大根 · Radis blanc", "category": "veg", "shortNote": "Fondant au point de céder aux baguettes", "detail": "Épaisses tranches de radis blanc mijotées jusqu'à devenir translucides et gorgées de bouillon.", "material": "Radis", "yakumi": "Karashi" },
+      { "name": "Tamago", "reading": "玉子 · Œuf dur", "category": "veg", "shortNote": "À savourer en écrasant le jaune dans le bouillon", "detail": "Œuf dur teinté par le dashi ; beaucoup d'habitués mélangent le jaune au fond du bol.", "material": "Œuf", "yakumi": "Karashi" },
+      { "name": "Konnyaku", "reading": "こんにゃく · Konjac", "category": "veg", "shortNote": "Ferme, léger et légèrement incisé", "detail": "Triangle gris de racine de konjac, incisé en surface pour mieux accrocher le bouillon.", "material": "Konjac", "yakumi": "Miso doux" },
+      { "name": "Chikuwa", "reading": "ちくわ · Tube de surimi", "category": "nerimono", "shortNote": "Notes grillées et centre creux", "detail": "Pâte de poisson grillée en tube creux, permettant au bouillon d'en imprégner l'intérieur.", "material": "Surimi", "yakumi": "Karashi" },
+      { "name": "Hanpen", "reading": "はんぺん · Triangle aérien", "category": "nerimono", "shortNote": "Texture nuageuse (classique de Tokyo)", "detail": "Surimi fouetté avec de l'igname et du blanc d'œuf en un triangle blanc très léger.", "material": "Poisson & igname", "yakumi": "Nature" },
+      { "name": "Atsuage", "reading": "厚揚げ · Tofu frit épais", "category": "nerimono", "shortNote": "Peau dorée et cœur soyeux", "detail": "Bloc de tofu frit entier : l'extérieur absorbe le dashi tandis que l'intérieur reste fondant.", "material": "Soja (tofu)", "yakumi": "Soja gingembre" },
+      { "name": "Mochi Kinchaku", "reading": "餅巾着 · Aumônière au mochi", "category": "special", "shortNote": "Mochi fondant dans du tofu frit", "detail": "Poche de tofu frit nouée d'une lanière de courge séchée, renfermant un gâteau de riz mochi.", "material": "Tofu & mochi", "yakumi": "Yuzu kosho" },
+      { "name": "Chikuwabu", "reading": "ちくわぶ · Tube de blé", "category": "special", "shortNote": "Tube fleuri moelleux, emblème de Tokyo", "detail": "Non pas du poisson, mais de la pâte de farine de blé pochée à la texture dense et élastique.", "material": "Farine de blé", "yakumi": "Karashi" },
+      { "name": "Gyusuji", "reading": "牛すじ · Tendon de bœuf", "category": "special", "shortNote": "Brochette fondante (classique du Kansai)", "detail": "Tendon de bœuf mijoté longuement sur brochette, qui enrichit aussi tout le bouillon.", "material": "Bœuf", "yakumi": "Yuzu kosho" }
+    ]
+  },
+  "regional": {
+    "eyebrow": "EAST TO WEST",
+    "titleChunks": ["Le bouillon et les garnitures", "changent selon les régions."],
+    "lead": "Tout comme pour {{UDON_LINK}}, le bouillon de l'oden se transforme en voyageant vers l'ouest en Shinkansen.",
+    "udonLinkText": "les udon et les soba",
+    "kanto": {
+      "title": "Style Kanto (Tokyo)",
+      "body": "Bouillon ambré à la bonite et à la sauce soja foncée. Le chikuwabu et le hanpen y tiennent une place centrale, comme dans les maisons historiques Otako à Ginza et Shinbashi."
+    },
+    "kansai": {
+      "title": "Style Kansai (Osaka & Kyoto)",
+      "body": "Bouillon doré et limpide au kombu et à la sauce soja claire, si délicat qu'on le boit jusqu'à la fin. Le gyusuji et le poulpe brillent à Osaka chez Hanakujira ou Takoume."
+    },
+    "nightAria": "Agrandir la scène nocturne d'une ruelle à oden",
+    "nightAlt": "Ruelle japonaise d'hiver éclairée de lanternes rouges, avec de la vapeur s'élevant d'un petit comptoir à oden.",
+    "nightCaption": "Un comptoir chaleureux sous les lanternes rouges par une nuit d'hiver.",
+    "regions": [
+      {
+        "id": "shizuoka",
+        "img": "regional-shizuoka.webp",
+        "aria": "Agrandir la photo de l'oden de Shizuoka",
+        "alt": "Oden de Shizuoka sur brochettes de bambou avec kuro-hanpen noir, daikon, œuf et tendon de bœuf saupoudrés de poudre de poisson et d'algues.",
+        "caption": "Kuro-hanpen sur brochette avec poudre de poisson et algue aonori.",
+        "eyebrow": "SHIZUOKA / 60 MIN EN SHINKANSEN",
+        "title": "Oden de Shizuoka (Aoba Oden Street)",
+        "body": "Mijoté dans un bouillon très sombre au tendon de bœuf, chaque morceau est sur brochette. Goûtez le kuro-hanpen (sardine) saupoudré de poudre de poisson et d'algue verte."
+      },
+      {
+        "id": "nagoya",
+        "img": "regional-nagoya.webp",
+        "aria": "Agrandir la photo de l'oden au miso de Nagoya",
+        "alt": "Oden au miso de Nagoya nappé de sauce miso rouge Hatcho avec daikon, œuf, konnyaku et tendon de bœuf.",
+        "caption": "Glaçage riche au miso rouge Hatcho, spécialité de Nagoya.",
+        "eyebrow": "NAGOYA / 97 MIN EN SHINKANSEN",
+        "title": "Oden au miso de Nagoya",
+        "body": "Mijoté directement dans du miso rouge Hatcho sucré-salé ou nappé d'une sauce épaisse au miso. Superbe sur l'œuf, le konnyaku et le tendon de bœuf."
+      },
+      {
+        "id": "himeji",
+        "img": "regional-himeji.webp",
+        "aria": "Agrandir la photo de l'oden de Himeji",
+        "alt": "Oden de Himeji dans un bouillon clair garni de gingembre râpé frais et de sauce soja.",
+        "caption": "Oden du Kansai relevé de sauce soja au gingembre râpé.",
+        "eyebrow": "HIMEJI / SHINKANSEN SANYO",
+        "title": "Oden de Himeji",
+        "body": "Sous l'apparence d'un oden du Kansai, il se déguste trempé ou arrosé de sauce soja au gingembre frais râpé : parfait pour se réchauffer."
+      },
+      {
+        "id": "kanazawa",
+        "img": "regional-kanazawa.webp",
+        "aria": "Agrandir la photo de l'oden de Kanazawa",
+        "alt": "Oden de Kanazawa dans un bouillon doré clair avec kurumafu en roue, akamaki rouge et blanc, daikon et carapace de crabe kanimen.",
+        "caption": "Kurumafu, akamaki en spirale et crabe des neiges kanimen en hiver.",
+        "eyebrow": "KANAZAWA / HIVER EN HOKURIKU",
+        "title": "Oden de Kanazawa",
+        "body": "Bouillon limpide raffiné avec de grandes roues de gluten de blé (kurumafu), du kamaboko en spirale rouge (akamaki) et, en plein hiver, le crabe des neiges farci (kanimen)."
+      }
+    ]
+  },
+  "places": {
+    "eyebrow": "WHERE & HOW TO EAT",
+    "titleChunks": ["Au comptoir d'izakaya,", "ou au konbini."],
+    "tips": [
+      {
+        "title": "Demander trois recommandations fonctionne partout",
+        "body": "Dans un bar à oden, désignez simplement dans la marmite ou dites « Osusume o san-pin onegaishimasu » (trois recommandations, s'il vous plaît)."
+      },
+      {
+        "title": "Varier les condiments à chaque bouchée",
+        "body": "Moutarde karashi pour les classiques, yuzu kosho sur le gyusuji ou le mochi kinchaku, miso doux sur le konnyaku."
+      }
+    ],
+    "konbiniTitle": "L'oden en konbini aujourd'hui",
+    "konbiniBody": "Tous les konbini ne disposent plus d'une marmite ouverte près de la caisse. Outre <strong>les magasins équipés d'une marmite fumante</strong>, beaucoup proposent désormais <strong>des barquettes réfrigérées d'oden</strong> que le personnel ou le micro-ondes de votre hôtel réchauffent en quelques minutes."
+  },
+  "notes": {
+    "eyebrow": "RELIGIOUS & DIETARY NOTES",
+    "titleChunks": ["Précautions religieuses,", "régimes et allergies."],
+    "lead": "Parce que <strong>tous les ingrédients mijotent ensemble dans un même bouillon</strong>, sa composition compte autant que le morceau choisi.",
+    "cards": [
+      {
+        "eyebrow": "HALAL / VOYAGEURS MUSULMANS",
+        "title": "Mirin, saké de cuisine et viandes dans la même marmite",
+        "body": "Le bouillon traditionnel contient presque toujours du <strong>mirin et du saké de cuisine (alcool)</strong>, et de nombreuses marmites cuisent aussi du <strong>tendon de bœuf non halal</strong>, parfois des abats ou saucisses de porc. Pour un régime halal strict, recherchez un établissement certifié."
+      },
+      {
+        "eyebrow": "SANS BŒUF / HINDOUISME ET AUTRES",
+        "title": "Attention au tendon de bœuf (gyusuji) dans le bouillon",
+        "body": "Dans le Kansai, à Shizuoka et dans de nombreux konbini, le <strong>tendon de bœuf</strong> mijote dans la même marmite que les légumes. Demandez avant de commander."
+      },
+      {
+        "eyebrow": "VÉGÉTARIENS & VÉGANS",
+        "title": "Les légumes mijotent dans un bouillon de poisson",
+        "body": "Même le daikon ou le konnyaku cuisent dans un dashi à base de <strong>bonite ou sardines séchées</strong>. Une version 100 % végétale nécessite un restaurant végan au bouillon kombu-shiitake."
+      },
+      {
+        "eyebrow": "ALLERGIES ALIMENTAIRES",
+        "title": "Poisson, blé, œuf, soja et igname",
+        "body": "Les surimis contiennent du <strong>poisson</strong> et souvent du <strong>blanc d'œuf ou du blé</strong>. Le <strong>chikuwabu est composé de farine de blé</strong>, la sauce soja contient blé et soja, et le hanpen contient de l'<strong>igname (yamaimo)</strong>."
+      }
+    ],
+    "againLabel": "Choisir trois autres morceaux"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "lang": "de",
+  "metaTitle": "Japanisches Oden: Was es ist, 9 Zutaten, regionale Brühen & Bestellguide | Fenster des Shinkansen",
+  "description": "Was ist japanisches Oden? 9 klassische Zutaten von Daikon über Chikuwabu bis Gyusuji erkennen, Kanto-, Kansai-, Shizuoka-, Nagoya-, Himeji- und Kanazawa-Oden vergleichen, im Izakaya oder Konbini bestellen und Hinweise zu Halal, Vegetarisch & Allergien prüfen.",
+  "skipLink": "Zum Hauptinhalt springen",
+  "closePhoto": "Foto schließen",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Inhaltsverzeichnis",
+  "aiCredit": "KI-generiertes Bild",
+  "entry": {
+    "label": "WINTER SIMMERED",
+    "title": "Oden: Brühe, Zutaten & regionale Stile",
+    "note": "9 Zutaten im Topf erkennen sowie Kanto, Kansai, Shizuoka, Nagoya, Himeji und Kanazawa entdecken.",
+    "read": "Artikel lesen"
+  },
+  "hero": {
+    "eyebrow": "JAPANISCHE WINTERKÜCHE",
+    "titleChunks": ["Oden.", "Winterliche Brühe", "und geschmorte Zutaten."],
+    "leadChunks": ["Was Oden ist,", "wie man 9 Zutaten unterscheidet,", "und regionale Spezialitäten."],
+    "intro": "In kalten japanischen Nächten steigt Dampf aus eckigen, unterteilten Töpfen hinter Izakaya-Theken und in Konbini auf. Oden wird stückweise bestellt – hier erfahren Sie, was im Topf steckt, wie man bestellt und worauf man bei Religion und Allergien achten sollte.",
+    "cta": "Mit den Grundlagen starten",
+    "photoAria": "Foto einer Oden-Schale vergrößern",
+    "photoAlt": "Dunkle Keramikschale mit japanischem Oden: Daikon-Rettich, Ei, dreieckiges Konnyaku, Chikuwa, Mochi Kinchaku, Rindersehnen-Spieß und Karashi-Senf.",
+    "photoCaption": "Geschmorter Daikon, Ei, Konnyaku, Chikuwa, Mochi Kinchaku und Rindersehne mit einem Klecks Karashi-Senf."
+  },
+  "chapters": [
+    { "id": "what", "label": "Was ist Oden?" },
+    { "id": "pick", "label": "Erste 3 Stücke" },
+    { "id": "guide", "label": "9 Zutaten" },
+    { "id": "regional", "label": "Regionen" },
+    { "id": "places", "label": "Wo & wie essen" },
+    { "id": "notes", "label": "Religion & Allergien" }
+  ],
+  "what": {
+    "eyebrow": "WHAT IS ODEN?",
+    "titleChunks": ["Was ist Oden?", "Das Wichtigste auf einen Blick."],
+    "paragraphs": [
+      "Im japanischen Winter sieht man an Izakaya-Theken oft einen dampfenden, unterteilten Topf: Darin köchelt <strong>Oden</strong>, eines der beliebtesten Wintergerichte Japans.",
+      "Kurz gesagt besteht Oden aus <strong>Daikon-Rettich, gekochten Eiern, Konnyaku, Fischkuchen (Nerimono) und Tofu, die langsam in einer leichten Dashi-Brühe</strong> aus Kombu-Algen und Bonitoflocken ziehen.",
+      "Anders als ein <em>Nabe</em> (großer Eintopf für Gruppen) wird <strong>Oden einzeln pro Stück bestellt</strong> – perfekt für Alleinreisende, die drei oder vier Stücke als leichte Mahlzeit oder Snack probieren möchten."
+    ],
+    "steps": [
+      { "title": "Stück für Stück wählen", "body": "Kein festes Menü: Bestellen Sie einzelne Zutaten direkt aus dem Topf. Drei bis vier Stücke sind ein guter Anfang." },
+      { "title": "Mit heißer Brühe genießen", "body": "Ihre Auswahl wird in aromatischer Dashi-Brühe serviert, die das Umami aller Zutaten aufgenommen hat." },
+      { "title": "Würze tupfen statt einrühren", "body": "Geben Sie etwas scharfen Karashi-Senf oder Yuzu Kosho direkt auf jeden Bissen." }
+    ]
+  },
+  "pick": {
+    "eyebrow": "YOUR FIRST THREE",
+    "title": "Worauf haben Sie heute Abend Lust?",
+    "leadChunks": ["Wählen Sie eine Richtung für", "drei empfohlene Stücke", "und den passenden japanischen Bestellsatz."],
+    "groupAria": "Oden-Auswahl treffen",
+    "slipEyebrow": "AN DER THEKE",
+    "presets": [
+      {
+        "label": "Klassiker",
+        "ids": [0, 1, 2],
+        "yakumis": ["Karashi", "Karashi", "Süßes Miso"],
+        "phrase": "Daikon to, tamago to, konnyaku o, hitotsu-zutsu onegaishimasu. (Je einmal Daikon, Ei und Konnyaku, bitte.)",
+        "hint": "Das klassische Einsteiger-Trio, das Brühe und Texturen am besten zeigt."
+      },
+      {
+        "label": "Besonders saftig",
+        "ids": [0, 5, 4],
+        "yakumis": ["Karashi", "Ingwer-Soja", "Pur"],
+        "phrase": "Daikon to, atsuage to, hanpen o, hitotsu-zutsu onegaishimasu. (Daikon, frittierter Tofu und Hanpen, bitte.)",
+        "hint": "Drei Zutaten, die besonders viel heiße Brühe aufsaugen – vorsichtig abbeißen!"
+      },
+      {
+        "label": "Weich & bissfest",
+        "ids": [6, 7, 2],
+        "yakumis": ["Yuzu Kosho", "Karashi", "Süßes Miso"],
+        "phrase": "Mochi-kinchaku to, chikuwabu to, konnyaku o, hitotsu-zutsu onegaishimasu. (Mochi-Täschchen, Chikuwabu, Konnyaku.)",
+        "hint": "Sättigendes Trio mit geschmolzenem Mochi und bissfestem Weizen-Chikuwabu."
+      },
+      {
+        "label": "Fischkuchen & Tofu",
+        "ids": [3, 4, 5],
+        "yakumis": ["Karashi", "Pur", "Yuzu Kosho"],
+        "phrase": "Chikuwa to, hanpen to, atsuage o, hitotsu-zutsu onegaishimasu. (Chikuwa, Hanpen und Atsuage, bitte.)",
+        "hint": "Herzhaftes Surimi-Aroma kombiniert mit cremigem Tofu – beliebt in Izakayas."
+      },
+      {
+        "label": "Ost vs. West",
+        "ids": [0, 7, 8],
+        "yakumis": ["Karashi", "Kanto-Typ", "Kansai-Typ"],
+        "phrase": "Daikon to, chikuwabu to, gyusuji o, hitotsu-zutsu onegaishimasu. (Daikon, Chikuwabu und Rindersehne, bitte.)",
+        "hint": "Vergleichen Sie Tokios Weizen-Chikuwabu mit Osakas zarter Rindersehne."
+      }
+    ]
+  },
+  "guide": {
+    "eyebrow": "INSIDE THE POT",
+    "titleChunks": ["9 klassische Oden-Zutaten", "an Form und Textur erkennen."],
+    "lead": "Weiße Dreiecke oder geriffelte Rollen verraten auf den ersten Blick nicht ihren Inhalt – mit diesem Überblick fällt die Wahl leicht.",
+    "filterAria": "Zutaten nach Typ filtern",
+    "aiNote": "Die Abbildungen von Hanpen und Chikuwabu sind KI-generiert.",
+    "labels": { "material": "Basis", "yakumi": "Passt zu" },
+    "filters": [
+      { "key": "all", "label": "Alle (9)" },
+      { "key": "veg", "label": "Gemüse, Ei, Konnyaku" },
+      { "key": "nerimono", "label": "Fischkuchen & Tofu" },
+      { "key": "special", "label": "Mochi, Weizen & Rind" }
+    ],
+    "items": [
+      { "name": "Daikon", "reading": "大根 · Rettich", "category": "veg", "shortNote": "So zart, dass Stäbchen ihn mühelos teilen", "detail": "Dicke Scheiben weißer Rettich, stundenlang gegart, bis sie voller heißer Brühe sind.", "material": "Rettich", "yakumi": "Karashi-Senf" },
+      { "name": "Tamago", "reading": "玉子 · Gekochtes Ei", "category": "veg", "shortNote": "Eigelb leicht in die Brühe drücken", "detail": "In Dashi geschmortes Ei; viele Japaner mischen das Eigelb mit dem restlichen Sud.", "material": "Ei", "yakumi": "Karashi-Senf" },
+      { "name": "Konnyaku", "reading": "こんにゃく · Konjak", "category": "veg", "shortNote": "Elastisch, leicht und eingeritzt", "detail": "Graues Dreieck aus Konjakwurzel, leicht eingeritzt, damit die Brühe gut haftet.", "material": "Konjakwurzel", "yakumi": "Süßes Miso" },
+      { "name": "Chikuwa", "reading": "ちくわ · Fischkuchenrolle", "category": "nerimono", "shortNote": "Röstaroma mit hohlem Kern", "detail": "Um einen Stab gegrillte Fischpaste: Durch das Loch strömt die heiße Brühe.", "material": "Fischpaste", "yakumi": "Karashi-Senf" },
+      { "name": "Hanpen", "reading": "はんぺん · Luftiges Dreieck", "category": "nerimono", "shortNote": "Wolkenweich (Tokio-Klassiker)", "detail": "Fischpaste mit Yamswurzel und Eiweiß locker aufgeschlagen – schmilzt auf der Zunge.", "material": "Fisch & Yams", "yakumi": "Pur" },
+      { "name": "Atsuage", "reading": "厚揚げ · Frittierter Tofu", "category": "nerimono", "shortNote": "Goldene Hülle, seidiger Kern", "detail": "Im Ganzen frittierter Tofu: Die Haut saugt Brühe auf, innen bleibt er cremig.", "material": "Soja (Tofu)", "yakumi": "Ingwer-Soja" },
+      { "name": "Mochi Kinchaku", "reading": "餅巾着 · Mochi-Täschchen", "category": "special", "shortNote": "Weicher Reiskuchen im Tofubeutel", "detail": "Ein mit Kanpyo zugebundenes Frittier-Tofutäschchen mit geschmolzenem Mochi darin.", "material": "Tofu & Mochi", "yakumi": "Yuzu Kosho" },
+      { "name": "Chikuwabu", "reading": "ちくわぶ · Weizenrolle", "category": "special", "shortNote": "Blütenförmig & bissfest (Tokio)", "detail": "Kein Fisch, sondern gekochter Weizenmehlteig mit kloßartigem Biss – typisch für Kanto.", "material": "Weizenmehl", "yakumi": "Karashi-Senf" },
+      { "name": "Gyusuji", "reading": "牛すじ · Rindersehne", "category": "special", "shortNote": "Butterzart geschmort (Kansai)", "detail": "Aufgespießte Rindersehne, die sehr zart wird und die gesamte Brühe verfeinert.", "material": "Rindfleisch", "yakumi": "Yuzu Kosho" }
+    ]
+  },
+  "regional": {
+    "eyebrow": "EAST TO WEST",
+    "titleChunks": ["Brühe und Zutaten", "ändern sich je nach Region."],
+    "lead": "Ähnlich wie bei {{UDON_LINK}} verändert sich auch die Oden-Brühe auf der Fahrt mit dem Tokaido-Shinkansen nach Westen.",
+    "udonLinkText": "Udon und Soba",
+    "kanto": {
+      "title": "Kanto-Stil (Tokio)",
+      "body": "Bernsteinfarbene Brühe aus Bonito-Dashi und dunkler Sojasauce. Chikuwabu und Hanpen sind Klassiker, etwa im Traditionslokal Otako in Ginza und Shinbashi."
+    },
+    "kansai": {
+      "title": "Kansai-Stil (Osaka & Kyoto)",
+      "body": "Klare, goldene Kombu-Brühe mit heller Sojasauce – mild genug zum Austrinken. Gyusuji und Oktopus glänzen in Osaka bei Hanakujira oder Takoume."
+    },
+    "nightAria": "Winterliche Oden-Gasse vergrößern",
+    "nightAlt": "Schmale japanische Wintergasse mit roten Laternen und Dampf über einer kleinen hölzernen Oden-Theke.",
+    "nightCaption": "Eine dampfende Theke hinter roten Laternen in einer Winternacht.",
+    "regions": [
+      {
+        "id": "shizuoka",
+        "img": "regional-shizuoka.webp",
+        "aria": "Foto von Shizuoka-Oden vergrößern",
+        "alt": "Shizuoka-Oden auf Bambusspießen mit schwarzem Kuro-Hanpen, Daikon, Ei und Rindersehne, bestreut mit Fischpulver und Algen.",
+        "caption": "Kuro-Hanpen am Spieß mit Fischpulver und Aonori-Algen.",
+        "eyebrow": "SHIZUOKA / 60 MIN MIT SHINKANSEN",
+        "title": "Shizuoka-Oden (Aoba Oden Street)",
+        "body": "In tiefschwarzer Rindersehnen-Brühe gegart und vollständig aufgespießt. Typisch ist grauschwarzer Kuro-Hanpen (Sardinen), reichlich bestreut mit Fischpulver und grüner Alge."
+      },
+      {
+        "id": "nagoya",
+        "img": "regional-nagoya.webp",
+        "aria": "Foto von Nagoya-Miso-Oden vergrößern",
+        "alt": "Nagoya-Miso-Oden mit Daikon, Ei, Konnyaku und Rindersehne in dunkler Hatcho-Misosauce.",
+        "caption": "Kräftige Hatcho-Rotmiso-Glasur aus Nagoya.",
+        "eyebrow": "NAGOYA / 97 MIN MIT SHINKANSEN",
+        "title": "Nagoya-Miso-Oden",
+        "body": "Direkt in süß-herzhaftem Hatcho-Rotmiso geschmort oder damit übergossen. Passt hervorragend zu Ei, Konnyaku und Rindersehne."
+      },
+      {
+        "id": "himeji",
+        "img": "regional-himeji.webp",
+        "aria": "Foto von Himeji-Oden vergrößern",
+        "alt": "Himeji-Oden in klarer Brühe mit frisch geriebenem Ingwer und Sojasauce.",
+        "caption": "Kansai-Oden mit frischer Ingwer-Sojasauce.",
+        "eyebrow": "HIMEJI / SANYO-SHINKANSEN",
+        "title": "Himeji-Oden",
+        "body": "Sieht aus wie Kansai-Oden, wird aber mit frisch geriebener Ingwer-Sojasauce (Shoga-Joyu) gegessen – angenehm scharf und wärmend."
+      },
+      {
+        "id": "kanazawa",
+        "img": "regional-kanazawa.webp",
+        "aria": "Foto von Kanazawa-Oden vergrößern",
+        "alt": "Kanazawa-Oden in klarer Brühe mit Kurumafu-Weizengluten, rot-weißem Akamaki, Daikon und Schneekrabbe Kanimen.",
+        "caption": "Kurumafu, Akamaki und winterliche Schneekrabbe Kanimen.",
+        "eyebrow": "KANAZAWA / HOKURIKU-WINTER",
+        "title": "Kanazawa-Oden",
+        "body": "Feine klare Brühe mit radförmigem Weizengluten (Kurumafu), rot-weißem Akamaki und – in kurzer Wintersaison – Kanimen (gefüllte Schneekrabbenschale)."
+      }
+    ]
+  },
+  "places": {
+    "eyebrow": "WHERE & HOW TO EAT",
+    "titleChunks": ["An der Theke", "oder im Konbini."],
+    "tips": [
+      {
+        "title": "Mit drei Empfehlungen starten",
+        "body": "In Oden-Bars einfach auf den Topf zeigen oder „Osusume o san-pin onegaishimasu“ (drei Empfehlungen, bitte) sagen."
+      },
+      {
+        "title": "Würze pro Bissen variieren",
+        "body": "Scharfer Karashi-Senf passt zu fast allem, Yuzu Kosho zu Gyusuji und Mochi Kinchaku, süßes Miso zu Konnyaku."
+      }
+    ],
+    "konbiniTitle": "Konbini-Oden heute",
+    "konbiniBody": "Nicht mehr jeder Konbini hat einen offenen Oden-Topf neben der Kasse. Neben <strong>Filialen mit dampfendem Thekentopf</strong> bieten viele heute <strong>gekühlte Oden-Packungen im Kühlregal</strong> an, die im Laden oder im Hotel in der Mikrowelle erwärmt werden."
+  },
+  "notes": {
+    "eyebrow": "RELIGIOUS & DIETARY NOTES",
+    "titleChunks": ["Religiöse Hinweise,", "Ernährung & Allergien."],
+    "lead": "Da <strong>alle Zutaten gemeinsam in derselben Brühe ziehen</strong>, sind versteckte Bestandteile im Sud genauso wichtig wie das einzelne Stück.",
+    "cards": [
+      {
+        "eyebrow": "HALAL / MUSLIMISCHE REISENDE",
+        "title": "Mirin, Kochsake und Fleisch im selben Topf",
+        "body": "Traditionelle Oden-Brühe enthält fast immer <strong>Mirin und Kochsake (Alkohol)</strong>. Oft köcheln auch nicht-halale <strong>Rindersehne</strong> oder je nach Lokal <strong>Schweineinnereien oder Würstchen</strong> im selben Topf. Bei striktem Halal-Bedarf sollte ein zertifiziertes Lokal gewählt werden."
+      },
+      {
+        "eyebrow": "KEIN RIND / HINDUISMUS U. A.",
+        "title": "Auf Rindersehne (Gyusuji) im gemeinsamen Topf achten",
+        "body": "In Kansai, Shizuoka und vielen Konbini wird <strong>Rindersehne</strong> zusammen mit Gemüse geschmort. Wer Rind meidet, sollte vorab nachfragen."
+      },
+      {
+        "eyebrow": "VEGETARISCH & VEGAN",
+        "title": "Gemüse zieht fast immer in Fischbrühe",
+        "body": "Auch Daikon und Konnyaku garen im Standard-Dashi aus <strong>Bonito oder getrockneten Sardinen</strong>. Rein pflanzliches Oden gibt es nur in spezialisierten veganen Lokalen mit Kombu-Shiitake-Sud."
+      },
+      {
+        "eyebrow": "ALLERGIEN",
+        "title": "Fisch, Weizen, Ei, Soja und Yamswurzel",
+        "body": "Fischkuchen enthalten <strong>Fisch</strong> sowie oft <strong>Eiweiß oder Weizen</strong>. <strong>Chikuwabu besteht aus Weizenmehl</strong>, Sojasauce enthält Weizen und Soja, und Hanpen enthält <strong>Yamswurzel (Yamaimo)</strong>."
+      }
+    ],
+    "againLabel": "Noch einmal drei Stücke wählen"
+  }
+}

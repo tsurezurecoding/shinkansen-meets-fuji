@@ -1,0 +1,68 @@
+{
+  "slug": "oden",
+  "updatedAt": "2026-12-20",
+  "photos": [
+    {
+      "id": "hero-oden",
+      "file": "images/oden/hero-oden.webp",
+      "width": 1200,
+      "height": 800,
+      "source": "User-supplied free photo (credit not required)",
+      "creditRequired": false
+    },
+    {
+      "id": "oden-grid",
+      "file": "images/oden/oden-grid.webp",
+      "width": 1080,
+      "height": 1080,
+      "source": "7 ingredients cropped from user-supplied free photos (daikon, tamago, konnyaku, chikuwa, atsuage, mochi kinchaku, gyusuji); 2 ingredients (hanpen, chikuwabu) AI-generated",
+      "creditRequired": false,
+      "note": "Hanpen and chikuwabu disclosed as AI-generated in article text"
+    },
+    {
+      "id": "oden-night",
+      "file": "images/oden/oden-night.webp",
+      "width": 1344,
+      "height": 756,
+      "source": "AI-generated editorial illustration",
+      "creditRequired": false,
+      "note": "Disclosed as AI-generated in caption"
+    },
+    {
+      "id": "regional-shizuoka",
+      "file": "images/oden/regional-shizuoka.webp",
+      "width": 1152,
+      "height": 864,
+      "source": "AI-generated editorial illustration",
+      "creditRequired": false,
+      "note": "Disclosed as AI-generated in caption"
+    },
+    {
+      "id": "regional-nagoya",
+      "file": "images/oden/regional-nagoya.webp",
+      "width": 1152,
+      "height": 864,
+      "source": "AI-generated editorial illustration",
+      "creditRequired": false,
+      "note": "Disclosed as AI-generated in caption"
+    },
+    {
+      "id": "regional-himeji",
+      "file": "images/oden/regional-himeji.webp",
+      "width": 1152,
+      "height": 864,
+      "source": "AI-generated editorial illustration",
+      "creditRequired": false,
+      "note": "Disclosed as AI-generated in caption"
+    },
+    {
+      "id": "regional-kanazawa",
+      "file": "images/oden/regional-kanazawa.webp",
+      "width": 1152,
+      "height": 864,
+      "source": "AI-generated editorial illustration",
+      "creditRequired": false,
+      "note": "Disclosed as AI-generated in caption"
+    }
+  ]
+}

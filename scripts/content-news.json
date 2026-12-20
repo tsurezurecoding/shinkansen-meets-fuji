@@ -1,5 +1,22 @@
 [
   {
+    "id": "oden-guide",
+    "date": "2026-12-20",
+    "kind": "feature",
+    "route": "oden.html",
+    "titles": {
+      "en": "A guide to Japanese oden: 9 ingredients, regional broths & dietary notes",
+      "zh-Hant": "日本關東煮指南：9種經典食材、東西湯頭、各地特色與飲食注意",
+      "fr": "Guide de l’oden japonais : 9 ingrédients, bouillons régionaux et précautions",
+      "de": "Guide zu Japans Oden: 9 Zutaten, regionale Brühen & Ernährungshinweise",
+      "es": "Guía del oden japonés: 9 ingredientes, caldos regionales y notas dietéticas",
+      "zh-Hans": "日本关东煮指南：9种经典食材、东西汤底与饮食注意事项",
+      "ko": "일본 오뎅 가이드: 9가지 재료·동서 육수·지역 오뎅과 식이 주의사항",
+      "it": "Guida all’oden giapponese: 9 ingredienti, brodi regionali e note dietetiche",
+      "th": "คู่มือโอเด้งญี่ปุ่น: 9 วัตถุดิบ น้ำซุปท้องถิ่น และข้อควรระวังด้านอาหาร"
+    }
+  },
+  {
     "id": "kakegawa-city-hall-added",
     "date": "2026-12-19",
     "kind": "spot",

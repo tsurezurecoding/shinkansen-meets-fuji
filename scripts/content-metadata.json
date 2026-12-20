@@ -3864,5 +3864,115 @@
     "imageEvidence": "data/tonkatsu-photo-sources.json: hero-tonkatsu; owner-supplied photograph",
     "imageAlt": "ทงคัตสึหมูสันนอกหั่นชิ้นสีเหลืองทอง เสิร์ฟบนจานเซรามิกสีเข้มคู่กะหล่ำปลีซอยและซุปมิโสะในถ้วยสีแดง",
     "imageCredit": "michikusa"
+  },
+  "oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "黒い和皿に盛られた大根、玉子、こんにゃく、ちくわ、餅巾着、牛すじ串のおでん。縁に和からしが添えられている。",
+    "imageCredit": ""
+  },
+  "en/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "A dark stoneware bowl of Japanese oden with daikon radish, braised egg, triangular konnyaku, chikuwa, mochi kinchaku, and a beef tendon skewer with yellow karashi mustard on the rim.",
+    "imageCredit": ""
+  },
+  "zh-Hant/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "黑色和風碗盛裝著白蘿蔔、水煮蛋、三角蒟蒻、竹輪、麻糬福袋與牛筋串的日本關東煮，碗緣附有黃芥末。",
+    "imageCredit": ""
+  },
+  "fr/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "Bol en grès sombre d'oden japonais avec radis daikon, œuf dur, konnyaku triangulaire, chikuwa, mochi kinchaku, brochette de tendon de bœuf et moutarde karashi.",
+    "imageCredit": ""
+  },
+  "de/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "Dunkle Keramikschale mit japanischem Oden: Daikon-Rettich, Ei, dreieckiges Konnyaku, Chikuwa, Mochi Kinchaku, Rindersehnen-Spieß und Karashi-Senf.",
+    "imageCredit": ""
+  },
+  "es/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "Cuenco oscuro de oden japonés con rábano daikon, huevo cocido, konnyaku triangular, chikuwa, mochi kinchaku, brocheta de tendón de res y mostaza karashi.",
+    "imageCredit": ""
+  },
+  "zh-Hans/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "黑色陶碗中盛着白萝卜、卤蛋、三角魔芋、竹轮、年糕福袋和牛筋串的日本关东煮，碗边配有黄芥末。",
+    "imageCredit": ""
+  },
+  "ko/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "검은 도자기 그릇에 무, 삶은 달걀, 삼각 곤약, 치쿠와, 모치킨차쿠, 규스지 꼬치가 담긴 일본 오뎅과 연겨자.",
+    "imageCredit": ""
+  },
+  "it/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "Ciotola scura di oden giapponese con daikon, uovo sodo, konnyaku triangolare, chikuwa, mochi kinchaku, spiedino di tendine di manzo e senape karashi.",
+    "imageCredit": ""
+  },
+  "th/oden.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-20",
+    "modifiedEvidence": "2026-12-20: owner-approved multilingual Everyday Japan oden article integration",
+    "image": "images/oden/hero-oden.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
+    "imageAlt": "โอเด้งญี่ปุ่นในชามเซรามิกสีเข้ม ประกอบด้วยหัวไชเท้า ไข่ต้ม บุกสามเหลี่ยม ชิคุวะ โมจิคินฉะคุ และเอ็นเนื้อเสียบไม้ พร้อมมัสตาร์ดคาราชิที่ขอบชาม",
+    "imageCredit": ""
   }
 }
