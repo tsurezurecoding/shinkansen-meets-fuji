@@ -290,6 +290,18 @@ export function onlyTonkatsuEnglishCardAddedToJapaneseCompanion(file, before, af
   return restored === before || onlyArticleAssetReferencesChanged(before, restored);
 }
 
+export function onlyOdenEnglishCardAddedToJapaneseCompanion(file, before, after) {
+  if (file !== 'donburi.html' && file !== 'ramen.html' && file !== 'konamono.html' && file !== 'anko.html' && file !== 'yokai.html' && file !== 'udon-soba.html' && file !== 'tonkatsu.html') return false;
+  const card = /<a class="everyday-story-card" href="en\/oden\.html" data-edition-only="en" data-cta-track="everyday_related_click" data-cta-id="oden" lang="en"><span class="everyday-story-photo"><img src="images\/oden\/hero-oden\.webp" alt="" width="760" height="507" loading="lazy" decoding="async"><\/span><span class="everyday-story-copy"><small>[^<]*<\/small><strong>[^<]*<\/strong><span>[^<]*<\/span><b>[^<]* <span aria-hidden="true">→<\/span><\/b><\/span><\/a>/g;
+  const cardMatches = [...after.matchAll(card)];
+  if (cardMatches.length !== 1 || before.includes('data-cta-id="oden"')) return false;
+  const navStart = after.indexOf('<nav class="everyday-related-grid"');
+  const navEnd = after.indexOf('</nav>', navStart);
+  if (navStart < 0 || cardMatches[0].index < navStart || cardMatches[0].index + cardMatches[0][0].length > navEnd) return false;
+  const restored = after.replace(cardMatches[0][0], '');
+  return restored === before || onlyArticleAssetReferencesChanged(before, restored);
+}
+
 export function onlyKanjiWindowChromeIndentChanged(before, after) {
   const normalize = text => text
     .replace(/^  (<script id="mado-shared-ui-config" type="application\/json">)/m, '$1')
@@ -587,6 +599,8 @@ function selectExistingScope(changes, options = {}) {
     if (id === 'tonkatsu' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html' || file === 'anko.html' || file === 'yokai.html' || file === 'udon-soba.html')) return options.tonkatsuJapaneseCompanionOnly ??
       (options.fileContents && onlyTonkatsuEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'tonkatsu' && file === 'scripts/generate-donburi-page.mjs') return true;
+    if (id === 'oden' && (file === 'donburi.html' || file === 'ramen.html' || file === 'konamono.html' || file === 'anko.html' || file === 'yokai.html' || file === 'udon-soba.html' || file === 'tonkatsu.html')) return options.odenJapaneseCompanionOnly ??
+      (options.fileContents && onlyOdenEnglishCardAddedToJapaneseCompanion(file, ...options.fileContents(file)));
     if (id === 'konamono' && file === 'artworks/kanji-window/index.html') return options.fileContents &&
       onlyKanjiWindowChromeIndentChanged(...options.fileContents(file));
     if (id === 'donburi' && file === 'everyday.css') return options.donburiEverydayLayoutOnly ??
