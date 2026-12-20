@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "4364961b7521b5f6",
+  "contentVersion": "90e626be317e01be",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1609,8 +1609,8 @@
     {
       "path": "data/oden-photo-sources.json",
       "url": "https://www.michikusa-travel.com/data/oden-photo-sources.json",
-      "bytes": 2085,
-      "sha256": "05b873a627e39b5d368926494fcd124a85388117e29101704132bc677f1128e7"
+      "bytes": 2086,
+      "sha256": "90366ccc54f8f33c2d330fa2db0e54a78952b0cf8d0db12dd8fef37ad01c4bb2"
     },
     {
       "path": "data/omamori-photo-sources.json",
@@ -1831,8 +1831,8 @@
     {
       "path": "de/oden.html",
       "url": "https://www.michikusa-travel.com/de/oden.html",
-      "bytes": 37239,
-      "sha256": "402c0e5871cea25f14bc27577f4164f1db3e9bd0dbf80f1e2826fb58b382324f"
+      "bytes": 37243,
+      "sha256": "18a2ee92d9c414a8f985047364a7a78d8da5f8e250c47d8bad0662d59b577064"
     },
     {
       "path": "de/omamori.html",
@@ -2413,8 +2413,8 @@
     {
       "path": "en/oden.html",
       "url": "https://www.michikusa-travel.com/en/oden.html",
-      "bytes": 39003,
-      "sha256": "c5ad113d3497f69eb5ab72eb4c6077adda48f378c18956fa4eb10997eaec2f3a"
+      "bytes": 39007,
+      "sha256": "f20e7fedfdf67d7898d9e5a2ec11d2cc67fa84ffb79b691af53ea6c45c1db32d"
     },
     {
       "path": "en/omamori.html",
@@ -2737,8 +2737,8 @@
     {
       "path": "es/oden.html",
       "url": "https://www.michikusa-travel.com/es/oden.html",
-      "bytes": 37255,
-      "sha256": "06ed84fda48b8af97ac065aa67a552e9e77fc84e6ad54f9ba6bc0c8d80ff5755"
+      "bytes": 37259,
+      "sha256": "151d01f1579374fbeeade8a96be4e5d1dd2d506f189729d847eb218b40ebc894"
     },
     {
       "path": "es/omamori.html",
@@ -3355,8 +3355,8 @@
     {
       "path": "fr/oden.html",
       "url": "https://www.michikusa-travel.com/fr/oden.html",
-      "bytes": 38468,
-      "sha256": "e5dd343014f242d35238bc063903c5b58f397670cda1bedfb11ebfdc92f2d1f6"
+      "bytes": 38472,
+      "sha256": "aca01746c852d9b8ae23fe76ac3ec6202e848a5daae131292148b1480afe0f70"
     },
     {
       "path": "fr/omamori.html",
@@ -5635,8 +5635,8 @@
     {
       "path": "images/oden/hero-oden.webp",
       "url": "https://www.michikusa-travel.com/images/oden/hero-oden.webp",
-      "bytes": 75082,
-      "sha256": "328c2d4ccccbd130c24a9b7b8ccc5ac8518a9e65c249d514afc57ed7525bcde6"
+      "bytes": 144142,
+      "sha256": "b88b963359869c30effc4b4eab35647cfc1cb6f74ae87de840a730ba67cc8f65"
     },
     {
       "path": "images/oden/oden-grid.webp",
@@ -7093,8 +7093,8 @@
     {
       "path": "it/oden.html",
       "url": "https://www.michikusa-travel.com/it/oden.html",
-      "bytes": 37097,
-      "sha256": "4824c476015636489146d2a3dc7de915c4252ac46d8fee1e80f64a1c5249009c"
+      "bytes": 37101,
+      "sha256": "65fa5aa773c55c317f913e05930790e82fef681a6261dbba4bd6dd6df8af32dd"
     },
     {
       "path": "it/omamori.html",
@@ -7681,8 +7681,8 @@
     {
       "path": "ko/oden.html",
       "url": "https://www.michikusa-travel.com/ko/oden.html",
-      "bytes": 40046,
-      "sha256": "d3e79c748cfdcab40e02fd28a5d5b069dd4e87784ecd1ee4d2f2123955984e58"
+      "bytes": 40050,
+      "sha256": "0cfb15a628a22fbe80c737927f2f95999b4d1d6829813ae249efff1551249d5e"
     },
     {
       "path": "ko/omamori.html",
@@ -8155,8 +8155,8 @@
     {
       "path": "oden.html",
       "url": "https://www.michikusa-travel.com/oden.html",
-      "bytes": 42031,
-      "sha256": "c21e7a0a5b86f7dfb185c5645530e7e0df1da7af8f1445267512982d6bf3c1f5"
+      "bytes": 42035,
+      "sha256": "4b4d336e27f858cfe297594834fd814171b4049d3f425ba2ff8cca0b2d75f089"
     },
     {
       "path": "oden.js",
@@ -9877,8 +9877,8 @@
     {
       "path": "th/oden.html",
       "url": "https://www.michikusa-travel.com/th/oden.html",
-      "bytes": 56838,
-      "sha256": "bbe11dcea69b6266a0c3fa2dace1ce6bcb570d9863296f8a6e07e3d195633432"
+      "bytes": 56842,
+      "sha256": "a981c08402bb20dd02245dbd5be449da382d9e388c8c96868ec6d0a3f71fe961"
     },
     {
       "path": "th/omamori.html",
@@ -10699,8 +10699,8 @@
     {
       "path": "zh-Hans/oden.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/oden.html",
-      "bytes": 36966,
-      "sha256": "35d054955e0173868396c3f0c2f404732e7350722c0ff0e01b846e712685f262"
+      "bytes": 36970,
+      "sha256": "360c118cd578b2af51373c8706310ceb0bbb86bbdf36e45f55df37e85847010e"
     },
     {
       "path": "zh-Hans/omamori.html",
@@ -11245,8 +11245,8 @@
     {
       "path": "zh-Hant/oden.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/oden.html",
-      "bytes": 37831,
-      "sha256": "0e0f767edbc9b717c488c25bb8185a7ee87038b856ecd871ce43792984e7df0f"
+      "bytes": 37835,
+      "sha256": "fc760941f68ca9b1e3a97faa28a269fb948bac33a23c1ea11ca49a8d71e6238d"
     },
     {
       "path": "zh-Hant/omamori.html",

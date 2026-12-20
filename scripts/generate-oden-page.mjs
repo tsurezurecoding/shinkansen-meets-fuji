@@ -32,7 +32,7 @@ function buildMain(copy, lang, prefix) {
   const pl = copy.places;
   const nt = copy.notes;
 
-  const heroHTML = `<header class="food-hero"><div class="food-hero-inner"><div class="food-hero-copy"><p class="food-hub-back"><a href="${backHref}">← ${e(copy.backLabel)}</a></p><p class="don-eyebrow">${e(h.eyebrow)} <span>ODEN</span></p><h1>${chunks(h.titleChunks, lang)}</h1><p class="don-lead">${chunks(h.leadChunks, lang)}</p><p class="don-intro">${e(h.intro)}</p><a class="don-primary" href="#what">${e(h.cta)} <span aria-hidden="true">↓</span></a></div><figure><button class="don-photo" type="button" data-photo="${img('hero-oden.webp')}" data-photo-id="hero-oden" aria-label="${e(h.photoAria)}"><img src="${img('hero-oden.webp')}" width="760" height="507" alt="${e(h.photoAlt)}" fetchpriority="high" decoding="async"></button><figcaption>${e(h.photoCaption)}</figcaption></figure></div></header>`;
+  const heroHTML = `<header class="food-hero"><div class="food-hero-inner"><div class="food-hero-copy"><p class="food-hub-back"><a href="${backHref}">← ${e(copy.backLabel)}</a></p><p class="don-eyebrow">${e(h.eyebrow)} <span>ODEN</span></p><h1>${chunks(h.titleChunks, lang)}</h1><p class="don-lead">${chunks(h.leadChunks, lang)}</p><p class="don-intro">${e(h.intro)}</p><a class="don-primary" href="#what">${e(h.cta)} <span aria-hidden="true">↓</span></a></div><figure><button class="don-photo" type="button" data-photo="${img('hero-oden.webp')}" data-photo-id="hero-oden" aria-label="${e(h.photoAria)}"><img src="${img('hero-oden.webp')}" width="1200" height="800" alt="${e(h.photoAlt)}" fetchpriority="high" decoding="async"></button><figcaption>${e(h.photoCaption)}</figcaption></figure></div></header>`;
 
   const embeddedData = JSON.stringify({
     labels: gd.labels,
