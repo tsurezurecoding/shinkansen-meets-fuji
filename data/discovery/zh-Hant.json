@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "oden-guide",
+      "date": "2026-12-20",
+      "kind": "feature",
+      "title": "日本關東煮指南：9種經典食材、東西湯頭、各地特色與飲食注意",
+      "path": "/zh-Hant/oden.html"
+    },
+    {
       "id": "tonkatsu-guide",
       "date": "2026-12-19",
       "kind": "feature",
@@ -267,6 +274,7 @@
     }
   ],
   "newsBaseline": [
+    "oden-guide",
     "kakegawa-city-hall-added",
     "tonkatsu-guide",
     "kanto-kansai-divide",

@@ -1,0 +1,220 @@
+{
+  "lang": "it",
+  "metaTitle": "Oden giapponese: cos'è, 9 ingredienti, stili regionali e guida all'ordine | Finestra dello Shinkansen",
+  "description": "Cos'è l'oden giapponese? Impara a riconoscere 9 ingredienti classici dal daikon al chikuwabu e gyusuji, confronta gli stili di Tokyo, Osaka, Shizuoka, Nagoya, Himeji e Kanazawa, scopri izakaya e konbini e leggi le note halal, vegetariane e allergie.",
+  "skipLink": "Vai al contenuto principale",
+  "closePhoto": "Chiudi foto",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Indice",
+  "aiCredit": "Immagine generata da IA",
+  "entry": {
+    "label": "WINTER SIMMERED",
+    "title": "Oden: brodo, ingredienti e stili regionali",
+    "note": "Riconoscere 9 ingredienti nella pentola e scoprire gli stili di Tokyo, Osaka, Shizuoka, Nagoya, Himeji e Kanazawa.",
+    "read": "Leggi l'articolo"
+  },
+  "hero": {
+    "eyebrow": "CUCINA INVERNALE GIAPPONESE",
+    "titleChunks": ["Oden giapponese.", "Brodo dashi e", "ingredienti sobbolliti."],
+    "leadChunks": ["Cos'è l'oden,", "come riconoscere 9 ingredienti", "e gli stili regionali."],
+    "intro": "Nelle sere d'inverno in Giappone, il vapore sale da pentole rettangolari a scomparti negli izakaya e nei konbini. L'oden si ordina un pezzo alla volta: ecco come riconoscere ogni ingrediente, ordinare facilmente e verificare note religiose e allergie.",
+    "cta": "Inizia dalle basi",
+    "photoAria": "Ingrandisci la foto della ciotola di oden giapponese",
+    "photoAlt": "Ciotola scura di oden giapponese con daikon, uovo sodo, konnyaku triangolare, chikuwa, mochi kinchaku, spiedino di tendine di manzo e senape karashi.",
+    "photoCaption": "Daikon, uovo, konnyaku, chikuwa, mochi kinchaku e tendine di manzo sobbolliti con senape karashi."
+  },
+  "chapters": [
+    { "id": "what", "label": "Cos'è l'oden?" },
+    { "id": "pick", "label": "Primi 3 pezzi" },
+    { "id": "guide", "label": "9 ingredienti" },
+    { "id": "regional", "label": "Stili regionali" },
+    { "id": "places", "label": "Dove mangiare" },
+    { "id": "notes", "label": "Religione & allergie" }
+  ],
+  "what": {
+    "eyebrow": "WHAT IS ODEN?",
+    "titleChunks": ["Cos'è l'oden?", "L'essenziale in breve."],
+    "paragraphs": [
+      "In inverno in Giappone, dietro i banconi degli izakaya fuma dolcemente una pentola quadrata a scomparti: contiene l'<strong>oden</strong>, uno dei comfort food invernali più amati del Paese.",
+      "In breve, è un <strong>piatto di daikon, uova sode, konnyaku, polpette di pesce (nerimono) e tofu sobbolliti a lungo in un brodo dashi leggero</strong> di alga kombu e bonito essiccato.",
+      "A differenza del <em>nabe</em> (pentola condivisa in gruppo), <strong>l'oden si ordina pezzo per pezzo</strong>: ideale anche per chi viaggia da solo e vuole assaggiare tre o quattro pezzi."
+    ],
+    "steps": [
+      { "title": "Scegli un pezzo alla volta", "body": "Nessun menu fisso: ordina i singoli ingredienti dalla pentola. Tre o quattro pezzi sono un ottimo inizio." },
+      { "title": "Gustalo con il brodo", "body": "I pezzi vengono serviti nel loro brodo dashi caldo, ricco dell'umami di tutta la pentola." },
+      { "title": "Un tocco di condimento", "body": "Aggiungi una punta di senape karashi o yuzu kosho su ogni boccone invece di scioglierla nel brodo." }
+    ]
+  },
+  "pick": {
+    "eyebrow": "YOUR FIRST THREE",
+    "title": "Di cosa hai voglia stasera?",
+    "leadChunks": ["Scegli una preferenza per vedere", "tre pezzi consigliati", "e la frase pronta in giapponese."],
+    "groupAria": "Scegli la selezione di oden",
+    "slipEyebrow": "AL BANCONE",
+    "presets": [
+      {
+        "label": "Trio classico",
+        "ids": [0, 1, 2],
+        "yakumis": ["Karashi", "Karashi", "Miso dolce"],
+        "phrase": "Daikon to, tamago to, konnyaku o, hitotsu-zutsu onegaishimasu. (Un daikon, un uovo e un konnyaku, per favore.)",
+        "hint": "Il trio classico per apprezzare al meglio il brodo e le consistenze."
+      },
+      {
+        "label": "Pieni di brodo",
+        "ids": [0, 5, 4],
+        "yakumis": ["Karashi", "Soia zenzero", "Al naturale"],
+        "phrase": "Daikon to, atsuage to, hanpen o, hitotsu-zutsu onegaishimasu. (Daikon, tofu fritto e hanpen, per favore.)",
+        "hint": "Tre ingredienti che assorbono molto brodo bollente: assaggia con calma."
+      },
+      {
+        "label": "Morbidi & elastici",
+        "ids": [6, 7, 2],
+        "yakumis": ["Yuzu kosho", "Karashi", "Miso dolce"],
+        "phrase": "Mochi-kinchaku to, chikuwabu to, konnyaku o, hitotsu-zutsu onegaishimasu. (Mochi kinchaku, chikuwabu e konnyaku.)",
+        "hint": "Un trio sostanzioso con mochi filante e chikuwabu di grano."
+      },
+      {
+        "label": "Pesce e tofu",
+        "ids": [3, 4, 5],
+        "yakumis": ["Karashi", "Al naturale", "Yuzu kosho"],
+        "phrase": "Chikuwa to, hanpen to, atsuage o, hitotsu-zutsu onegaishimasu. (Chikuwa, hanpen e tofu fritto, per favore.)",
+        "hint": "L'umami del surimi grigliato abbinato alla cremosità del tofu."
+      },
+      {
+        "label": "Est vs. Ovest",
+        "ids": [0, 7, 8],
+        "yakumis": ["Karashi", "Classico Kanto", "Classico Kansai"],
+        "phrase": "Daikon to, chikuwabu to, gyusuji o, hitotsu-zutsu onegaishimasu. (Daikon, chikuwabu e tendine di manzo.)",
+        "hint": "Confronta il chikuwabu di Tokyo e il gyusuji di Osaka nella stessa ciotola."
+      }
+    ]
+  },
+  "guide": {
+    "eyebrow": "INSIDE THE POT",
+    "titleChunks": ["9 ingredienti classici", "riconoscibili per forma e consistenza."],
+    "lead": "Triangoli bianchi e tubi scanalati non svelano subito cosa siano: conoscerli rende l'ordine semplicissimo.",
+    "filterAria": "Filtra gli ingredienti",
+    "aiNote": "Le immagini di hanpen e chikuwabu sono generate da IA.",
+    "labels": { "material": "Base", "yakumi": "Ideale con" },
+    "filters": [
+      { "key": "all", "label": "Tutti (9)" },
+      { "key": "veg", "label": "Verdura, uovo, konnyaku" },
+      { "key": "nerimono", "label": "Surimi & tofu" },
+      { "key": "special", "label": "Mochi, grano & manzo" }
+    ],
+    "items": [
+      { "name": "Daikon", "reading": "大根 · Ravanello bianco", "category": "veg", "shortNote": "Così tenero da tagliarsi con le bacchette", "detail": "Fette spesse di daikon sobbollite per ore fino a diventare traslucide e succose.", "material": "Ravanello", "yakumi": "Karashi" },
+      { "name": "Tamago", "reading": "玉子 · Uovo sodo", "category": "veg", "shortNote": "Sciogli leggermente il tuorlo nel brodo", "detail": "Uovo sodo ambrato dal dashi; molti mescolano il tuorlo nel brodo rimasto.", "material": "Uovo", "yakumi": "Karashi" },
+      { "name": "Konnyaku", "reading": "こんにゃく · Konjac", "category": "veg", "shortNote": "Elastico, leggero e inciso in superficie", "detail": "Triangolo grigio di radice konjac con incisioni che trattengono il brodo.", "material": "Konjac", "yakumi": "Miso dolce" },
+      { "name": "Chikuwa", "reading": "ちくわ · Tubo di surimi", "category": "nerimono", "shortNote": "Aroma grigliato e centro cavo", "detail": "Pasta di pesce grigliata a tubo cavo attraverso cui scorre il brodo caldo.", "material": "Surimi", "yakumi": "Karashi" },
+      { "name": "Hanpen", "reading": "はんぺん · Triangolo soffice", "category": "nerimono", "shortNote": "Soffice come una nuvola (classico di Tokyo)", "detail": "Surimi montato con igname e albume in un triangolo bianco leggerissimo.", "material": "Pesce e igname", "yakumi": "Al naturale" },
+      { "name": "Atsuage", "reading": "厚揚げ · Tofu fritto spesso", "category": "nerimono", "shortNote": "Crosta dorata e interno setoso", "detail": "Tofu intero fritto: la pelle assorbe il dashi, l'interno resta cremoso.", "material": "Soia (tofu)", "yakumi": "Soia zenzero" },
+      { "name": "Mochi Kinchaku", "reading": "餅巾着 · Fagottino al mochi", "category": "special", "shortNote": "Mochi fuso in un fagottino di tofu fritto", "detail": "Sacchetto di tofu fritto legato con zucca essiccata che racchiude mochi morbido.", "material": "Tofu e mochi", "yakumi": "Yuzu kosho" },
+      { "name": "Chikuwabu", "reading": "ちくわぶ · Tubo di grano", "category": "special", "shortNote": "Forma a fiore e morso elastico (Tokyo)", "detail": "Non è pesce ma pasta di farina di grano bollita, amatissima nella regione del Kanto.", "material": "Farina di grano", "yakumi": "Karashi" },
+      { "name": "Gyusuji", "reading": "牛すじ · Tendine di manzo", "category": "special", "shortNote": "Si scioglie in bocca (classico del Kansai)", "detail": "Spiedino di tendine di manzo stracotto che arricchisce anche tutto il brodo.", "material": "Manzo", "yakumi": "Yuzu kosho" }
+    ]
+  },
+  "regional": {
+    "eyebrow": "EAST TO WEST",
+    "titleChunks": ["Brodo e ingredienti", "cambiano lungo il Giappone."],
+    "lead": "Proprio come per {{UDON_LINK}}, il brodo dell'oden cambia viaggiando verso ovest sullo Shinkansen Tokaido.",
+    "udonLinkText": "udon e soba",
+    "kanto": {
+      "title": "Stile Kanto (Tokyo)",
+      "body": "Brodo ambrato di bonito e salsa di soia scura. Chikuwabu e hanpen sono protagonisti in locali storici come Otako a Ginza e Shinbashi."
+    },
+    "kansai": {
+      "title": "Stile Kansai (Osaka e Kyoto)",
+      "body": "Brodo dorato e limpido di kombu e soia chiara, delicato da bere fino in fondo. Gyusuji e polpo brillano a Osaka da Hanakujira e Takoume."
+    },
+    "nightAria": "Ingrandisci la scena notturna del vicolo dell'oden",
+    "nightAlt": "Stretto vicolo giapponese d'inverno illuminato da lanterne rosse con vapore da un piccolo bancone di oden.",
+    "nightCaption": "Un bancone fumante sotto le lanterne rosse in una notte d'inverno.",
+    "regions": [
+      {
+        "id": "shizuoka",
+        "img": "regional-shizuoka.webp",
+        "aria": "Ingrandisci la foto dell'oden di Shizuoka",
+        "alt": "Oden di Shizuoka su spiedini di bambù con kuro-hanpen nero, daikon, uovo e tendine di manzo spolverati con polvere di pesce e alga verde.",
+        "caption": "Kuro-hanpen su spiedino con polvere di pesce e alga aonori.",
+        "eyebrow": "SHIZUOKA / 60 MIN IN SHINKANSEN",
+        "title": "Oden di Shizuoka (Aoba Oden Street)",
+        "body": "Sobbollito in un brodo scurissimo di tendine di manzo, tutto servito su spiedini. Prova il kuro-hanpen (sardine) con polvere di pesce e alga verde."
+      },
+      {
+        "id": "nagoya",
+        "img": "regional-nagoya.webp",
+        "aria": "Ingrandisci la foto dell'oden al miso di Nagoya",
+        "alt": "Oden al miso di Nagoya glassato con salsa di miso rosso Hatcho, daikon, uovo, konnyaku e tendine di manzo.",
+        "caption": "Glassa intensa al miso rosso Hatcho, specialità di Nagoya.",
+        "eyebrow": "NAGOYA / 97 MIN IN SHINKANSEN",
+        "title": "Oden al miso di Nagoya",
+        "body": "Sobbollito nel miso rosso Hatcho dolce-sapido o servito con salsa densa al miso. Ottimo su uovo, konnyaku e tendine di manzo."
+      },
+      {
+        "id": "himeji",
+        "img": "regional-himeji.webp",
+        "aria": "Ingrandisci la foto dell'oden di Himeji",
+        "alt": "Oden di Himeji in brodo chiaro guarnito con zenzero fresco grattugiato e salsa di soia.",
+        "caption": "Oden stile Kansai ravvivato da salsa di soia allo zenzero.",
+        "eyebrow": "HIMEJI / SHINKANSEN SANYO",
+        "title": "Oden di Himeji",
+        "body": "Sembra un classico oden del Kansai, ma si gusta con salsa di soia e zenzero fresco grattugiato: perfetto per scaldarsi."
+      },
+      {
+        "id": "kanazawa",
+        "img": "regional-kanazawa.webp",
+        "aria": "Ingrandisci la foto dell'oden di Kanazawa",
+        "alt": "Oden di Kanazawa in brodo dorato con kurumafu a ruota, akamaki rosso e bianco, daikon e granchio kanimen.",
+        "caption": "Kurumafu, akamaki a spirale e granchio invernale kanimen.",
+        "eyebrow": "KANAZAWA / INVERNO IN HOKURIKU",
+        "title": "Oden di Kanazawa",
+        "body": "Brodo limpido raffinato con grandi ruote di glutine di grano (kurumafu), surimi a spirale rossa (akamaki) e, in inverno, il granchio farcito kanimen."
+      }
+    ]
+  },
+  "places": {
+    "eyebrow": "WHERE & HOW TO EAT",
+    "titleChunks": ["Al bancone,", "o al konbini."],
+    "tips": [
+      {
+        "title": "Chiedere tre consigli funziona sempre",
+        "body": "Nei bar di oden basta indicare nella pentola o dire «Osusume o san-pin onegaishimasu» (tre pezzi consigliati, per favore)."
+      },
+      {
+        "title": "Varia i condimenti a ogni boccone",
+        "body": "Senape karashi per i classici, yuzu kosho per gyusuji e mochi kinchaku, miso dolce per il konnyaku."
+      }
+    ],
+    "konbiniTitle": "L'oden nei konbini oggi",
+    "konbiniBody": "Non tutti i konbini hanno ancora una pentola aperta vicino alla cassa. Oltre ai <strong>negozi con pentola fumante</strong>, molti vendono oggi <strong>confezioni refrigerate di oden</strong> da scaldare al microonde in negozio o in hotel."
+  },
+  "notes": {
+    "eyebrow": "RELIGIOUS & DIETARY NOTES",
+    "titleChunks": ["Note religiose,", "diete e allergie."],
+    "lead": "Poiché <strong>tutti gli ingredienti cuociono insieme nello stesso brodo</strong>, la composizione del dashi conta quanto il singolo pezzo.",
+    "cards": [
+      {
+        "eyebrow": "HALAL / VIAGGIATORI MUSULMANI",
+        "title": "Mirin, sake da cucina e carni nella stessa pentola",
+        "body": "Il brodo tradizionale contiene quasi sempre <strong>mirin e sake da cucina (alcol)</strong> e spesso cuoce anche <strong>tendine di manzo non halal</strong> o, in alcuni locali, frattaglie o salsicce di maiale. Per una dieta halal rigorosa è bene cercare ristoranti certificati."
+      },
+      {
+        "eyebrow": "SENZA MANZO / INDUISMO E ALTRI",
+        "title": "Attenzione al tendine di manzo (gyusuji) nella pentola",
+        "body": "Nel Kansai, a Shizuoka e in molti konbini, il <strong>tendine di manzo</strong> cuoce insieme alle verdure. Se eviti il manzo, chiedi prima di ordinare."
+      },
+      {
+        "eyebrow": "VEGETARIANI E VEGANI",
+        "title": "Le verdure cuociono in brodo di pesce",
+        "body": "Anche daikon e konnyaku sobbollono nel dashi di <strong>bonito o sardine essiccate</strong>. Per un oden 100 % vegetale occorre un locale vegano con brodo di kombu e shiitake."
+      },
+      {
+        "eyebrow": "ALLERGIE ALIMENTARI",
+        "title": "Pesce, grano, uovo, soia e igname",
+        "body": "I surimi contengono <strong>pesce</strong> e spesso <strong>albume o grano</strong>. Il <strong>chikuwabu è pura farina di grano</strong>, la salsa di soia contiene grano e soia, e l'hanpen contiene <strong>igname (yamaimo)</strong>."
+      }
+    ],
+    "againLabel": "Scegli altri tre pezzi"
+  }
+}

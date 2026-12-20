@@ -219,5 +219,41 @@
       "yabaton-hq"
     ],
     "clientScript": true
+  },
+  "oden": {
+    "sitemapDate": "2026-12-20",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai",
+      "tonkatsu"
+    ],
+    "companionArticles": [
+      "donburi",
+      "ramen",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "tonkatsu"
+    ],
+    "photos": [
+      "hero-oden",
+      "oden-grid",
+      "oden-night",
+      "regional-shizuoka",
+      "regional-nagoya",
+      "regional-himeji",
+      "regional-kanazawa"
+    ],
+    "clientScript": true
   }
 }

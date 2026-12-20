@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "oden-guide",
+      "date": "2026-12-20",
+      "kind": "feature",
+      "title": "A guide to Japanese oden: 9 ingredients, regional broths & dietary notes",
+      "path": "/en/oden.html"
+    },
+    {
       "id": "kakegawa-city-hall-added",
       "date": "2026-12-19",
       "kind": "spot",
@@ -310,6 +317,7 @@
     }
   ],
   "newsBaseline": [
+    "oden-guide",
     "kakegawa-city-hall-added",
     "tonkatsu-guide",
     "kanto-kansai-divide",

@@ -1568,7 +1568,7 @@ function discoveryScope(changes, options) {
   const routes = ['index.html', 'zukan.html'];
   const articles = [];
   if (everydayHub) {
-    tests.push('scripts/yokai-page.test.mjs', 'scripts/udon-soba-page.test.mjs', 'scripts/tonkatsu-page.test.mjs', 'scripts/omamori-page.test.mjs');
+    tests.push('scripts/yokai-page.test.mjs', 'scripts/udon-soba-page.test.mjs', 'scripts/tonkatsu-page.test.mjs', 'scripts/oden-page.test.mjs', 'scripts/omamori-page.test.mjs');
     routes.push('everyday-japan.html');
     articles.push(
       node('scripts/generate-everyday-page.mjs', '--check'),

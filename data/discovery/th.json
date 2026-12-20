@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "oden-guide",
+      "date": "2026-12-20",
+      "kind": "feature",
+      "title": "คู่มือโอเด้งญี่ปุ่น: 9 วัตถุดิบ น้ำซุปท้องถิ่น และข้อควรระวังด้านอาหาร",
+      "path": "/th/oden.html"
+    },
+    {
       "id": "tonkatsu-guide",
       "date": "2026-12-19",
       "kind": "feature",
@@ -267,6 +274,7 @@
     }
   ],
   "newsBaseline": [
+    "oden-guide",
     "kakegawa-city-hall-added",
     "tonkatsu-guide",
     "kanto-kansai-divide",
