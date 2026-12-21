@@ -1,3 +1,4 @@
+import {yakitoriStoryCard} from './yakitori-entry.mjs';
 import {omamoriStoryCard,omamoriPhotoCredit} from './omamori-entry.mjs';
 import {donburiStoryCard} from './donburi-entry.mjs';
 import {ramenStoryCard} from './ramen-entry.mjs';
@@ -168,6 +169,7 @@ export function tonkatsuRelatedHTML(lang='en') {
   const grid=doc.querySelector('.everyday-related-grid');
   grid.querySelector('[data-cta-id="tonkatsu"]')?.remove();
   grid.insertAdjacentHTML('beforeend',donburiStoryCard(edition,lang==='ja'?'':'../'));
+  if(lang!=='ja') grid.insertAdjacentHTML('beforeend',yakitoriStoryCard(lang));
   if(lang==='ja'){
     const card=grid.querySelector('[data-cta-id="donburi"]');
     card.lang='en';
@@ -181,6 +183,7 @@ export function odenRelatedHTML(lang='en') {
   const grid=doc.querySelector('.everyday-related-grid');
   grid.querySelector('[data-cta-id="oden"]')?.remove();
   grid.insertAdjacentHTML('beforeend',donburiStoryCard(edition,lang==='ja'?'':'../'));
+  if(lang!=='ja') grid.insertAdjacentHTML('beforeend',yakitoriStoryCard(lang));
   if(lang==='ja'){
     const card=grid.querySelector('[data-cta-id="donburi"]');
     card.lang='en';

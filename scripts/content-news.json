@@ -1,5 +1,22 @@
 [
   {
+    "id": "yakitori-guide",
+    "date": "2026-12-21",
+    "kind": "feature",
+    "route": "yakitori.html",
+    "titles": {
+      "en": "New to yakitori? Pick three skewers and see how to order them in Japanese.",
+      "zh-Hant": "日本燒鳥怎麼點？從九種串燒挑出喜歡的三串",
+      "fr": "Yakitori au Japon : choisissez vos trois premières brochettes et commandez en japonais",
+      "de": "Yakitori entdecken, drei Spieße auswählen und auf Japanisch bestellen",
+      "es": "Yakitori en Japón: elige tus tres primeras brochetas y pídelas en japonés",
+      "zh-Hans": "日本烧鸟怎么点？从九种串烧挑出喜欢的三串",
+      "ko": "일본 야키토리 주문법과 취향에 맞는 첫 세 꼬치 고르기",
+      "it": "Yakitori in Giappone: scegli i tuoi primi tre spiedini e ordinali in giapponese",
+      "th": "รู้จักยากิโทริ เลือกสามไม้แรกตามใจชอบ พร้อมวิธีสั่งเป็นภาษาญี่ปุ่น"
+    }
+  },
+  {
     "id": "oden-guide",
     "date": "2026-12-20",
     "kind": "feature",

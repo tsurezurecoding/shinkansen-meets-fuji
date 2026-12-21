@@ -255,5 +255,35 @@
       "regional-kanazawa"
     ],
     "clientScript": true
+  },
+  "yakitori": {
+    "sitemapDate": "2026-12-21",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai",
+      "tonkatsu",
+      "oden"
+    ],
+    "companionArticles": [
+      "tonkatsu",
+      "oden"
+    ],
+    "photos": [
+      "hero-yakitori",
+      "tsukune",
+      "scallions",
+      "menu",
+      "night"
+    ],
+    "clientScript": true
   }
 }

@@ -1,0 +1,148 @@
+{
+  "lang": "fr",
+  "metaTitle": "Yakitori au Japon : neuf brochettes de poulet et comment les commander | Fenêtre du Shinkansen",
+  "description": "Découvrez les yakitori japonais, du poulet au poireau aux boulettes tsukune. Choisissez trois brochettes selon vos goûts et montrez votre commande en japonais.",
+  "skipLink": "Aller au contenu principal",
+  "closePhoto": "Fermer la photo",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Sommaire",
+  "entry": {
+    "label": "AU GRIL",
+    "title": "Yakitori, vos trois premières brochettes",
+    "note": "Comparez neuf brochettes de poulet et composez votre première commande en japonais.",
+    "read": "Lire l’article"
+  },
+  "news": "Yakitori au Japon : choisissez vos trois premières brochettes et commandez en japonais",
+  "chapters": [
+    "Vos trois choix",
+    "Neuf brochettes",
+    "Sel ou sauce",
+    "Commander",
+    "En soirée"
+  ],
+  "photos": [
+    "Poulet grillé à gauche et trois brochettes de boulettes de poulet sur le plat noir à droite",
+    "Trois brochettes sous un dôme de ciboule émincée",
+    "Petit comptoir autour du gril sous une lanterne rouge dans une ruelle"
+  ],
+  "heroCaption": "À droite, trois brochettes de tsukune, les boulettes de poulet.",
+  "zoom": "Agrandir la photo",
+  "credit": "Photo",
+  "ai": "Illustration générée par IA",
+  "mixed": "Photo des tsukune par michikusa · Autres brochettes illustrées par IA",
+  "otherName": "Autre nom",
+  "group": "Vos préférences",
+  "salt": "Sel",
+  "sauce": "Sauce",
+  "text": {
+    ".food-hero-copy": [
+      "UN SOIR AU JAPON",
+      "Les yakitori, c’est quoi ?",
+      "Au Japon, on enfile de petits morceaux de poulet sur des brochettes avant de les faire griller.",
+      "Les boulettes sur la photo sont aussi des yakitori. On les appelle tsukune et on les prépare avec du poulet haché. De la cuisse à la peau en passant par le cœur, ou hatsu, la texture change à chaque brochette.",
+      "Si on vous demande « Shio ? Tare ? », c’est le moment de choisir entre sel et sauce. Par quelles brochettes allez-vous commencer ?",
+      "Choisir trois brochettes"
+    ],
+    "#pick": [
+      "01 / VOTRE SÉLECTION",
+      "Qu’est-ce qui vous tente ce soir ?",
+      "Choisissez une envie pour découvrir trois suggestions et la phrase à montrer au restaurant.",
+      "Les classiques",
+      "Tout en légèreté",
+      "Du gras fondant",
+      "Du croquant",
+      "Goûter aux abats",
+      "À montrer pour commander",
+      "Cette phrase demande une brochette de chaque sorte. Vérifiez si la maison les vend à l’unité et si vous pouvez choisir l’assaisonnement."
+    ],
+    "#guide": [
+      "02 / LES BROCHETTES",
+      "Neuf goûts et textures à découvrir",
+      "Momo désigne un morceau, la cuisse. Negima évoque le duo poulet et poireau, et tsukune une préparation de viande hachée. Les noms varient d’une adresse à l’autre.",
+      "Sur [[la carte de Yakitori Daikichi]] (en japonais), on lit hasami, mi et kokoro. Pour retenir hasami, pensez au poireau pris entre deux morceaux de poulet."
+    ],
+    "#taste": [
+      "03 / SHIO & TARE",
+      "Au sel ou à la sauce ?",
+      "Au sel",
+      "D’abord le sel sur la peau croustillante, puis la douceur du jus de cuisson. Essayez le sel sur la cuisse ou le gésier.",
+      "À la sauce",
+      "La sauce sucrée-salée à base de soja caramélise sur le gril. Elle se niche dans les creux des boulettes et entre les plis de la peau.",
+      "À deux, commandez deux negima, l’une au sel et l’autre à la sauce. Quel assaisonnement fait le mieux ressortir la douceur du poireau ?",
+      "La ciboule cache presque les brochettes.",
+      "Dans le negima, le poireau grille avec le poulet. Ici, on ajoute une généreuse poignée de ciboule émincée après la cuisson. Plutôt douceur du poireau grillé ou croquant de la ciboule fraîche ?"
+    ],
+    "#order": [
+      "04 / AU COMPTOIR",
+      "Trois phrases à garder sous la main",
+      "Combien de brochettes par assiette ?　「一皿に何本ですか？」",
+      "À côté du prix, 一本 indique une brochette et 二本一組 une paire. Commander trois variétés peut donc vous valoir six brochettes.",
+      "Je vous laisse choisir l’assaisonnement.　「おすすめの焼き方でお願いします」",
+      "Vous hésitez entre sel et sauce ? Fiez-vous à la maison. Certains restaurants ont déjà prévu un assaisonnement pour chaque brochette.",
+      "L’assortiment contient-il des abats ?　「盛り合わせに内臓は入りますか？」",
+      "Un assortiment permet de goûter plusieurs morceaux. Si vous préférez en éviter certains, demandez ce qu’il contient avant de commander.",
+      "Avant de partir, cherchez vos brochettes sur [[la carte de Torikizoku]] (en japonais). Vous verrez que les noms changent selon les restaurants."
+    ],
+    "#night": [
+      "05 / APRÈS LE TRAJET",
+      "Une soirée en ville à la descente du Shinkansen",
+      "Près du gril, en attendant la prochaine brochette.",
+      "Tokyo · Au comptoir dans une ruelle",
+      "À la sortie ouest de la gare de Shinjuku, suivez les ruelles d’[[Omoide Yokocho]] (en anglais). Les échoppes sont si petites que vous pouvez voir les mains du cuisinier retourner les brochettes.",
+      "Nagoya · Avec les doigts",
+      "Encore un peu de poulet ? Goûtez aux [[ailes de poulet de Nagoya]] (en japonais). Croquez dans la peau frite et savourez la viande jusqu’à l’os.",
+      "Kyoto · Une pincée de shichimi",
+      "Pour essayer le mélange de sept épices acheté à Kyoto, prenez une brochette à emporter. Goûtez-la nature, puis saupoudrez la deuxième bouchée de shichimi. Son parfum se mêle à la douceur de la sauce.",
+      "Osaka · Que veut dire zuri ?",
+      "Sur la carte, sunazuri et zuri désignent le gésier, ou sunagimo. Vous reconnaîtrez son croquant dès la première bouchée.",
+      "Recomposer ma sélection"
+    ]
+  },
+  "skewers": [
+    [
+      "Poulet et poireau",
+      "Poireau fondant",
+      "Le poulet alterne avec des tronçons de negi, le poireau japonais. Sous les marques du gril, le poireau fondant s’imprègne du jus de la viande."
+    ],
+    [
+      "Boulettes de poulet",
+      "Moelleuses à cœur",
+      "Chaque maison a sa recette de boulettes de poulet haché. Certaines sont aériennes, d’autres un peu croquantes grâce à de petits éclats de cartilage."
+    ],
+    [
+      "Haut de cuisse",
+      "Tendre et juteux",
+      "La chair du haut de cuisse, ferme et rebondie, libère son jus à chaque bouchée."
+    ],
+    [
+      "Peau",
+      "Bords croustillants",
+      "La peau du poulet est pliée en accordéon sur la brochette. Les bords croustillent et le cœur reste souple."
+    ],
+    [
+      "Gésier",
+      "Ferme et croquant",
+      "Le gésier est la partie de l’estomac qui broie les aliments. Peu gras, il croque sous la dent."
+    ],
+    [
+      "Croupion",
+      "Gras fondant",
+      "Ce petit morceau à la base de la queue, le croupion, a une surface bien grillée. Sa graisse fond en bouche et laisse une note douce et riche."
+    ],
+    [
+      "Aiguillette",
+      "Fine et légère",
+      "Ce fin morceau sous le blanc se détache en fibres tendres. Un soupçon de wasabi relève sa saveur délicate."
+    ],
+    [
+      "Cartilage",
+      "Sous la dent, ça croque",
+      "Le cartilage du bréchet ou du genou offre une résistance telle qu’on l’entend presque craquer sous la dent."
+    ],
+    [
+      "Cœur",
+      "Texture élastique",
+      "Le cœur du poulet a une saveur intense. Plus souple que le gésier, il reprend sa forme sous la dent."
+    ]
+  ]
+}

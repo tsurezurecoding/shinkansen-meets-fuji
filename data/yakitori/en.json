@@ -1,0 +1,148 @@
+{
+  "lang": "en",
+  "metaTitle": "What Is Yakitori? 9 Japanese Chicken Skewers and How to Order | Window to Japan",
+  "description": "Find your first three yakitori skewers, from chicken thigh to tsukune meatballs. Compare shio and tare, read Japanese menu names and show your order in Japanese.",
+  "skipLink": "Skip to main content",
+  "closePhoto": "Close photo",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Table of contents",
+  "entry": {
+    "label": "ON THE GRILL",
+    "title": "Yakitori: Your First Three Skewers",
+    "note": "Explore nine kinds of grilled chicken and pick three to order in Japanese.",
+    "read": "Read the story"
+  },
+  "news": "New to yakitori? Pick three skewers and see how to order them in Japanese.",
+  "chapters": [
+    "First three",
+    "9 skewers",
+    "Salt or sauce",
+    "Ordering",
+    "After dark"
+  ],
+  "photos": [
+    "Grilled chicken at the back left and three skewers of round chicken meatballs on a black plate at right",
+    "Three chicken skewers piled high with chopped green onions",
+    "A small alleyway counter around a grill under a red lantern"
+  ],
+  "heroCaption": "The plate on the right holds three skewers of tsukune, Japanese chicken meatballs.",
+  "zoom": "Enlarge photo",
+  "credit": "Photo",
+  "ai": "AI-generated image",
+  "mixed": "Tsukune photo by michikusa. The other skewer images are AI-generated.",
+  "otherName": "Also called",
+  "group": "What you like in a skewer",
+  "salt": "Salt",
+  "sauce": "Sauce",
+  "text": {
+    ".food-hero-copy": [
+      "DINNER IN JAPAN",
+      "What is yakitori?",
+      "Yakitori is a Japanese dish of bite-sized pieces of chicken grilled on skewers.",
+      "Even the round meatballs in the photo count as yakitori. They’re called tsukune, made with ground chicken. Try juicy thigh, crisp skin or even hearts (hatsu) and you’ll get a different texture with every skewer.",
+      "When the cook asks “Shio? Tare?” you get to choose the seasoning. Will it be salt or a sweet soy glaze?",
+      "Pick my first three"
+    ],
+    "#pick": [
+      "01 / YOUR FIRST THREE",
+      "What are you in the mood for?",
+      "Choose a preference to see three suggestions and a Japanese order to show the staff.",
+      "The classics",
+      "Something light",
+      "Rich and fatty",
+      "Lots of crunch",
+      "Try offal",
+      "Show this to the staff",
+      "This asks for one of each. Some places serve skewers in pairs or choose the seasoning for you."
+    ],
+    "#guide": [
+      "02 / THE SKEWERS",
+      "Nine skewers, nine different bites",
+      "Momo is a cut of meat, negima pairs chicken with leek, and tsukune tells you the meat has been minced and shaped. The very same skewer may have a different name at the next restaurant.",
+      "Look for hasami, mi and kokoro on [[Yakitori Daikichi’s menu (Japanese)]]. To remember hasami, picture a piece of leek sandwiched between two bites of chicken."
+    ],
+    "#taste": [
+      "03 / SHIO & TARE",
+      "Salt or sauce?",
+      "Salt",
+      "First you taste the salt on the crisp skin, then the sweetness of the meat juices comes through. Try salt on thigh or gizzard.",
+      "Sauce",
+      "The heat brings out the aroma of this sweet and savory soy glaze. It catches in the little crevices of meatballs and between folds of chicken skin.",
+      "Dining with a friend? Order two negima, one each way. Compare notes on which brings out the sweetness of the leek.",
+      "A mound of chopped green onions almost hides the skewers.",
+      "On negima, the leek cooks alongside the chicken. Here, a generous handful of chopped green onions goes on after grilling. Which do you prefer, the sweetness of grilled leek or the fresh crunch of green onions?"
+    ],
+    "#order": [
+      "04 / AT THE COUNTER",
+      "Three phrases for ordering yakitori",
+      "How many skewers come on a plate? 一皿に何本ですか？",
+      "Look for 一本 (one skewer) or 二本一組 (a pair) next to the price. Three choices could mean six skewers.",
+      "Please cook them the way you recommend. おすすめの焼き方でお願いします",
+      "If you can’t decide between salt and sauce, leave it to the cook. Some restaurants pair each cut with a specific seasoning.",
+      "Does the assortment include offal? 盛り合わせに内臓は入りますか？",
+      "A mixed plate is a great way to sample different cuts. Ask what’s included if there’s anything you’d rather skip.",
+      "Before your trip, try finding your three choices on [[Torikizoku’s yakitori menu (Japanese)]]. Notice how the names vary from place to place."
+    ],
+    "#night": [
+      "05 / AFTER THE RIDE",
+      "After the Shinkansen, a night on the town",
+      "Waiting for the next skewer by the grill.",
+      "Tokyo • A seat in the alley",
+      "Near the west exit of Shinjuku Station, tiny restaurants line the lanes of [[Omoide Yokocho]]. Take a counter seat close enough to watch the cook turn the skewers.",
+      "Nagoya • Eat with your hands",
+      "Still hungry? Try [[Nagoya’s famous chicken wings (Japanese)]], called tebasaki. Bite through the crisp fried skin and enjoy the meat right down to the bone.",
+      "Kyoto • A pinch of spice",
+      "If you bought shichimi, a Japanese seven-spice blend, in Kyoto, try it with a takeaway skewer. Taste it plain first, then sprinkle a little on the next bite. The aroma rises through the sweet glaze.",
+      "Osaka • What’s zuri?",
+      "If the menu says sunazuri (砂ずり) or zuri (ずり), that’s the gizzard called sunagimo in the guide. Listen for the same satisfying crunch.",
+      "Pick three more skewers"
+    ]
+  },
+  "skewers": [
+    [
+      "Chicken and leek",
+      "Sweet, tender leeks",
+      "Chicken alternates with thick pieces of Japanese leek. Beneath the charred edges the leek turns soft and sweet as it soaks up the juices."
+    ],
+    [
+      "Chicken meatballs",
+      "Light, fluffy meatballs",
+      "Cooks shape seasoned ground chicken into balls or patties. Some are pillowy, others have tiny bits of cartilage for crunch."
+    ],
+    [
+      "Thigh",
+      "Juicy thigh meat",
+      "Chicken thigh has a satisfying bounce. Each bite releases a little more juice."
+    ],
+    [
+      "Skin",
+      "Crisp edges",
+      "Thin folds of chicken skin turn crisp at the edges and stay chewy in the middle."
+    ],
+    [
+      "Gizzard",
+      "Lean with a clean crunch",
+      "The gizzard is the muscular part of the stomach that grinds food. It’s lean and has a distinctive snap."
+    ],
+    [
+      "Tail",
+      "Rich, melting fat",
+      "These small pieces come from the base of the tail. The smoky surface gives way to a rich, almost sweet layer of fat."
+    ],
+    [
+      "Tenderloin",
+      "Mild and tender",
+      "This narrow strip under the breast comes apart easily along the grain. Try it with a dab of wasabi."
+    ],
+    [
+      "Cartilage",
+      "Crunch in every bite",
+      "This is cartilage from the breastbone or knee. It’s firm enough that you can hear the crunch."
+    ],
+    [
+      "Heart",
+      "Firm and springy",
+      "Chicken hearts have a deep, meaty flavor. They spring back as you bite, in contrast to the crisp snap of gizzards."
+    ]
+  ]
+}

@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "yakitori-guide",
+      "date": "2026-12-21",
+      "kind": "feature",
+      "title": "New to yakitori? Pick three skewers and see how to order them in Japanese.",
+      "path": "/en/yakitori.html"
+    },
+    {
       "id": "oden-guide",
       "date": "2026-12-20",
       "kind": "feature",
@@ -317,6 +324,7 @@
     }
   ],
   "newsBaseline": [
+    "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",
     "tonkatsu-guide",

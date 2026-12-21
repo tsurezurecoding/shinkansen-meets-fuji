@@ -1,3 +1,4 @@
+import {yakitoriStoryCard} from './shared/yakitori-entry.mjs';
 import { EXPANSION_ROUTES, localizeExpansionRuntime } from './shared/expansion-localization.mjs';
 import {withPageAndroidAppInvite} from './shared/android-app-invite.mjs';
 // Source of truth: the overseas-traveler English edition plus reviewed translations.
@@ -226,7 +227,7 @@ for (const lang of requestedLang ? [requestedLang] : CASTLE_LOCALE_LANGS) {
     appendArticleEditorialNote(doc, lang, route);
     if(route==='everyday-japan.html'){
       doc.querySelector('.everyday-more').insertAdjacentHTML('beforebegin',omamoriEverydaySection(lang));
-      doc.querySelector('[data-article="foods"]').insertAdjacentHTML('afterend',donburiStoryCard(lang,'../',true)+ramenStoryCard(lang,'../',true)+konamonoStoryCard(lang,'../',true)+ankoStoryCard(lang,'../',true)+udonSobaStoryCard(lang,'../',true)+tonkatsuStoryCard(lang,'../',true)+odenStoryCard(lang,'../',true));
+      doc.querySelector('[data-article="foods"]').insertAdjacentHTML('afterend',donburiStoryCard(lang,'../',true)+ramenStoryCard(lang,'../',true)+konamonoStoryCard(lang,'../',true)+ankoStoryCard(lang,'../',true)+udonSobaStoryCard(lang,'../',true)+tonkatsuStoryCard(lang,'../',true)+odenStoryCard(lang,'../',true)+yakitoriStoryCard(lang,'../',true));
       doc.querySelector('#taste').insertAdjacentHTML('beforeend',konamonoPhotoCredit(lang)+ankoPhotoCredit(lang)+udonSobaPhotoCredit(lang));
       doc.querySelector('[data-article="omamori"]').insertAdjacentHTML('afterend',yokaiStoryCard(lang,'../',true));
       doc.querySelector('#small-wishes').insertAdjacentHTML('beforeend',yokaiPhotoCredit(lang));

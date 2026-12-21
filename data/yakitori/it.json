@@ -1,0 +1,148 @@
+{
+  "lang": "it",
+  "metaTitle": "Yakitori in Giappone: nove spiedini di pollo e come ordinarli | Finestra dello Shinkansen",
+  "description": "Scopri gli yakitori giapponesi, dal pollo con porro alle polpette tsukune. Scegli i primi tre spiedini secondo i tuoi gusti e mostra l’ordine in giapponese.",
+  "skipLink": "Vai al contenuto principale",
+  "closePhoto": "Chiudi foto",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Indice",
+  "entry": {
+    "label": "ALLA GRIGLIA",
+    "title": "Yakitori, i tuoi primi tre spiedini",
+    "note": "Confronta nove tipi di spiedini di pollo e prepara il tuo ordine in giapponese.",
+    "read": "Leggi l’articolo"
+  },
+  "news": "Yakitori in Giappone: scegli i tuoi primi tre spiedini e ordinali in giapponese",
+  "chapters": [
+    "I primi tre",
+    "Nove spiedini",
+    "Sale o salsa",
+    "Come ordinare",
+    "Dopo il viaggio"
+  ],
+  "photos": [
+    "Pollo alla griglia sul fondo a sinistra e tre spiedini di polpette nel piatto nero a destra",
+    "Tre spiedini di pollo coperti di cipollotto affettato",
+    "Il bancone accanto alla griglia, sotto una lanterna rossa in un vicolo"
+  ],
+  "heroCaption": "Nel piatto a destra, tre spiedini di tsukune, le polpette di pollo.",
+  "zoom": "Ingrandisci foto",
+  "credit": "Foto",
+  "ai": "Immagine generata con IA",
+  "mixed": "Foto delle tsukune di michikusa · Immagini degli altri spiedini generate con IA",
+  "otherName": "Altro nome",
+  "group": "Preferenze per gli spiedini",
+  "salt": "Sale",
+  "sauce": "Salsa",
+  "text": {
+    ".food-hero-copy": [
+      "UNA CENA IN GIAPPONE",
+      "Cosa sono gli yakitori?",
+      "Sono spiedini giapponesi di bocconcini di pollo cotti alla griglia.",
+      "Anche le polpette nella foto sono yakitori. Si chiamano tsukune e si preparano con carne di pollo macinata. Dalla sovracoscia alla pelle, fino al cuore, detto hatsu, ogni spiedino ha una consistenza diversa.",
+      "Se ti chiedono «Shio? Tare?», è il momento di scegliere tra sale e salsa. Con quali tre spiedini comincerai stasera?",
+      "Scegli tre spiedini"
+    ],
+    "#pick": [
+      "01 / I PRIMI TRE",
+      "Di cosa hai voglia stasera?",
+      "Scegli in base ai tuoi gusti. Vedrai tre spiedini consigliati e la frase da mostrare per ordinarli.",
+      "I classici",
+      "Sapori leggeri",
+      "Grasso fondente",
+      "Qualcosa di croccante",
+      "Provo le frattaglie",
+      "Da mostrare al ristorante",
+      "Con questa frase ordini uno spiedino per tipo. Verifica se il locale li vende singolarmente e se puoi scegliere il condimento."
+    ],
+    "#guide": [
+      "02 / GLI SPIEDINI",
+      "Nove sapori e consistenze da scoprire",
+      "Momo indica un taglio di carne, negima l’abbinamento di pollo e porro, tsukune le polpette di carne macinata. Lo stesso spiedino può cambiare nome da un locale all’altro.",
+      "Nel [[menù di Yakitori Daikichi]] (in giapponese) trovi hasami, mi e kokoro. Per ricordare hasami, immagina il porro stretto fra due bocconcini di pollo."
+    ],
+    "#taste": [
+      "03 / SHIO & TARE",
+      "Sale o salsa?",
+      "Sale",
+      "Al primo morso senti il sale sulla pelle croccante. Poi affiora la dolcezza dei succhi della carne. Prova la sovracoscia o il ventriglio con il sale.",
+      "Salsa",
+      "La salsa dolce e sapida a base di soia si caramella sulla griglia. Cercala nelle piccole cavità delle polpette e tra le pieghe della pelle.",
+      "Se siete in due, ordinate due negima, uno con il sale e uno con la salsa. Quale dei due esalta di più la dolcezza del porro?",
+      "Il cipollotto nasconde quasi gli spiedini.",
+      "Nel negima, il porro cuoce sulla griglia insieme al pollo. Qui si aggiunge una montagna di cipollotto affettato dopo la cottura. Preferisci il gusto dolce del porro grigliato o la freschezza croccante del cipollotto?"
+    ],
+    "#order": [
+      "04 / AL BANCONE",
+      "Tre frasi per ordinare",
+      "Quanti spiedini ci sono in un piatto?　「一皿に何本ですか？」",
+      "Accanto al prezzo, 一本 indica uno spiedino e 二本一組 una coppia. Se ordini tre tipi diversi, potrebbero arrivartene sei.",
+      "Per il condimento mi affido a voi.　「おすすめの焼き方でお願いします」",
+      "Hai dubbi tra sale e salsa? Chiedi consiglio a chi cucina. In alcuni locali il condimento è già stabilito per ogni spiedino.",
+      "Il piatto misto comprende frattaglie?　「盛り合わせに内臓は入りますか？」",
+      "Un assortimento permette di assaggiare tagli diversi. Se vuoi evitarne qualcuno, chiedi cosa comprende prima di ordinare.",
+      "Prima di partire, cerca gli spiedini che hai scelto nel [[menù di Torikizoku]] (in giapponese). Noterai che i nomi cambiano da un locale all’altro."
+    ],
+    "#night": [
+      "05 / DOPO IL VIAGGIO",
+      "Una serata in città appena scesi dallo Shinkansen",
+      "Accanto alla griglia, in attesa del prossimo spiedino.",
+      "Tokyo · Al bancone in un vicolo",
+      "Dall’uscita ovest della stazione di Shinjuku raggiungi i vicoli di [[Omoide Yokocho]] (in inglese). I locali sono così piccoli che dal bancone vedi le mani di chi gira gli spiedini sulla griglia.",
+      "Nagoya · Si mangia con le mani",
+      "Hai ancora voglia di pollo? Prova le [[alette di pollo di Nagoya]] (in giapponese). Addenta la pelle croccante della frittura e gusta la carne fino all’osso.",
+      "Kyoto · Un pizzico di shichimi",
+      "Per provare la miscela di sette spezie che hai comprato a Kyoto, prendi uno spiedino da asporto. Dai un primo morso, poi aggiungi un pizzico di shichimi. Il suo profumo emerge dalla dolcezza della salsa.",
+      "Osaka · Cosa significa zuri?",
+      "Se sul menù leggi sunazuri o zuri, pensa al ventriglio, il sunagimo. Lo riconoscerai dal caratteristico scricchiolio sotto i denti.",
+      "Scegli di nuovo i tre spiedini"
+    ]
+  },
+  "skewers": [
+    [
+      "Pollo e porro",
+      "Porro dolce e tenero",
+      "Bocconcini di pollo si alternano a pezzi di negi, il porro giapponese. Sotto la superficie abbrustolita, il porro diventa tenero e assorbe i succhi della carne."
+    ],
+    [
+      "Polpette di pollo",
+      "Soffici e leggere",
+      "Ogni locale prepara a modo suo le polpette di pollo macinato. Alcune sono soffici, altre racchiudono piccoli pezzi croccanti di cartilagine."
+    ],
+    [
+      "Sovracoscia",
+      "Succosa a ogni morso",
+      "La carne della parte alta della coscia è soda e sprigiona i suoi succhi a ogni morso."
+    ],
+    [
+      "Pelle",
+      "Bordi croccanti",
+      "La pelle sottile del pollo viene infilzata a fisarmonica. I bordi sono croccanti e le pieghe interne restano morbide ed elastiche."
+    ],
+    [
+      "Ventriglio",
+      "Sodo e croccante",
+      "Il ventriglio è la parte dello stomaco che tritura il cibo. Ha pochi grassi e una consistenza piacevolmente croccante."
+    ],
+    [
+      "Coda",
+      "Grasso fondente",
+      "È il piccolo boccone alla base della coda. Al gusto tostato della superficie segue la dolcezza del grasso che si scioglie in bocca."
+    ],
+    [
+      "Filettino",
+      "Tenero e leggero",
+      "Questa striscia sottile all’interno del petto si divide in fibre tenere. Il suo sapore delicato si sposa bene con una punta di wasabi."
+    ],
+    [
+      "Cartilagine",
+      "Croccante a ogni morso",
+      "La cartilagine del petto o del ginocchio è così soda che la senti quasi scrocchiare sotto i denti."
+    ],
+    [
+      "Cuore",
+      "Sodo ed elastico",
+      "Il cuore del pollo ha un sapore intenso. A differenza del ventriglio, cede sotto i denti e poi riprende la forma."
+    ]
+  ]
+}

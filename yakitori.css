@@ -1,0 +1,83 @@
+.yk-page {
+  --tk-accent: #8c4b1f;
+  --tk-accent-deep: #5a2c0e;
+  --tk-tint: #f8f3ec;
+  --tk-border: #dfd0bf;
+  --tk-slate: #355068;
+  --tk-slate-tint: #f1f5f7;
+  --tk-slate-border: #cdd7df;
+}
+.yk-page .food-hero h1 { line-height: 1.45; }
+.yk-page .food-hero figure { min-width: 0; }
+.yk-page .food-hero figure img { aspect-ratio: 912/536; object-fit: cover; object-position: 50% 50%; }
+.yk-page .don-intro { margin-bottom: 25px; }
+.yk-page .don-article a { color: var(--tk-accent); }
+.yk-page .don-article a:hover { color: var(--ink); }
+.yk-page .don-article > .don-section { padding-top: 58px; }
+.yk-page .don-section-heading,
+.yk-page #tips > .don-eyebrow,
+.yk-page #tips > h2,
+.yk-page .don-ending > .don-eyebrow,
+.yk-page .don-ending > h2 { text-align: center; }
+.yk-page .don-eyebrow { color: var(--tk-accent); }
+.yk-page .don-romaji { color: var(--tk-accent); }
+.yk-page .don-prose h3 { margin: 30px 0 14px; font: 700 22px/1.6 var(--font-serif); }
+.yk-page .food-chapters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.yk-page .copy-chunk {display:inline-block}
+.yk-page .don-section-heading p:not(.don-eyebrow),.yk-page .don-section .don-prose {
+  max-width: 38em; margin: 16px auto; line-height:2; font-size:16px;
+}
+.choices,.again {display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0}
+.choices button,.again a {
+  font: inherit; font-size:14px; font-weight:700; padding:10px 16px; min-height:44px;
+  cursor:pointer; background:white; color:var(--tk-accent-deep); border:1px solid var(--tk-border);
+  border-radius:30px; text-decoration:none;
+}
+.choices button:hover,.again a:hover {background:var(--tk-tint)}
+.choices button[aria-pressed=true] {background:var(--tk-accent);color:white;border-color:var(--tk-accent)}
+.trio,#catalog,.pair {display:grid;grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,26px);margin:25px auto}
+.dish {display:block;aspect-ratio:1;background:url(images/yakitori/menu.webp) no-repeat;background-size:302% 302%;border-radius:14px}
+.trio {text-align:center}
+.trio b,#catalog h3,.pair b,.say dt {font:700 21px/1.55 var(--font-serif)}
+.trio b {display:inline-block;margin:12px 0 0}
+.trio em {font:700 12px/1.5 sans-serif;background:var(--tk-tint);padding:4px 8px;margin-left:8px;border-radius:8px;color:var(--tk-accent)}
+.trio p,#catalog p,.pair p,.say dd {font-size:15px;line-height:1.9;margin:5px 0 0}
+.slip,.pair>div {background:var(--tk-tint);border:1px solid var(--tk-border);border-radius:16px;padding:22px}
+.slip {text-align:center}
+#phrase {font:700 clamp(17px,2vw,22px)/1.9 var(--font-serif);margin:10px auto;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.credit,.slip small {font-size:12px;color:#60554b}
+#catalog h3 {margin:14px 0 4px}
+#catalog .menu-names {color:var(--tk-accent);font-size:14px;font-weight:700;line-height:1.6;margin:4px 0}
+#catalog small,.pair small {font:700 12px sans-serif;color:var(--tk-accent);letter-spacing:.06em}
+.pair {grid-template-columns:1fr 1fr}
+.pair>div:first-child {background:var(--tk-slate-tint);border-color:var(--tk-slate-border)}
+.say {max-width:640px;margin:22px auto}
+.say dt {margin-top:18px;padding-top:18px;border-top:1px solid var(--tk-border);scroll-margin-top:105px}
+.yk-page .don-section {scroll-margin-top:62px}
+#night figure {margin:24px 0}
+@media(max-width:760px){
+  .yk-page .food-chapters {grid-template-columns:repeat(3,1fr)}
+  .yk-page .don-article>.don-section {padding-top:38px}
+  .choices button {padding:8px 11px;font-size:13px}
+  #catalog,.pair,.trio {grid-template-columns:1fr}
+  .trio>div,#catalog>div {display:grid;grid-template-columns:30% 1fr;align-items:center;text-align:left;gap:14px}
+  .trio b,#catalog h3 {margin:0;font-size:19px}
+  .trio p,#catalog p {font-size:14px;line-height:1.7}
+  #catalog>div {align-items:start;margin-top:10px}
+  .slip {padding:16px}
+  .yk-page .don-section-heading h2 {font-size:clamp(21px,5.7vw,30px)}
+}
+
+img.dish {width:100%;height:auto;background:none}
+#taste .topping {margin:30px auto 14px;max-width:640px}
+#taste .topping img {width:100%;height:auto;aspect-ratio:auto}
+#pick .credit {text-align:center;margin:0 0 18px}
+
+.yk-page .don-article,.yk-page .food-hero-copy {overflow-wrap:anywhere}
+.yk-page .food-chapters a {min-width:0}
+#catalog h3 small {display:block}
+.yk-page .trio em {display:inline-block}
+.yk-page .don-article .credit {text-align:center}
+.yk-page .trio>div {min-width:0}
+.yk-page .don-photo img {max-width:100%}

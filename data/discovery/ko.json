@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "yakitori-guide",
+      "date": "2026-12-21",
+      "kind": "feature",
+      "title": "일본 야키토리 주문법과 취향에 맞는 첫 세 꼬치 고르기",
+      "path": "/ko/yakitori.html"
+    },
+    {
       "id": "oden-guide",
       "date": "2026-12-20",
       "kind": "feature",
@@ -274,6 +281,7 @@
     }
   ],
   "newsBaseline": [
+    "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",
     "tonkatsu-guide",

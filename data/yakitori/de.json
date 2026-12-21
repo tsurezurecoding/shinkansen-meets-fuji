@@ -1,0 +1,148 @@
+{
+  "lang": "de",
+  "metaTitle": "Was ist Yakitori? Neun japanische Hähnchenspieße und wie man sie bestellt | Fenster des Shinkansen",
+  "description": "Lerne neun Yakitori-Spieße kennen, vergleiche Salz und Soße und wähle deine ersten drei Spieße. Die Bestellung auf Japanisch kannst du im Restaurant vorzeigen.",
+  "skipLink": "Zum Hauptinhalt springen",
+  "closePhoto": "Foto schließen",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Inhaltsverzeichnis",
+  "entry": {
+    "label": "VOM GRILL",
+    "title": "Yakitori: die ersten drei Spieße",
+    "note": "Welche der neun Sorten magst du? Wähle drei und zeige deine Bestellung auf Japanisch vor.",
+    "read": "Artikel lesen"
+  },
+  "news": "Yakitori entdecken, drei Spieße auswählen und auf Japanisch bestellen",
+  "chapters": [
+    "Erste Auswahl",
+    "Neun Spieße",
+    "Salz oder Soße",
+    "Bestellen",
+    "Am Abend"
+  ],
+  "photos": [
+    "Links hinten gegrilltes Hähnchen, rechts drei Spieße mit runden Fleischbällchen auf einem schwarzen Teller",
+    "Drei Hähnchenspieße unter einem Berg fein geschnittener Frühlingszwiebeln",
+    "Kleine Theke am Grill unter einer roten Laterne in einer Seitengasse"
+  ],
+  "heroCaption": "Rechts liegen drei Spieße mit Tsukune, kleinen Bällchen aus Hähnchenhack.",
+  "zoom": "Foto vergrößern",
+  "credit": "Foto",
+  "ai": "KI-generiertes Bild",
+  "mixed": "Tsukune-Foto von michikusa. Die übrigen Spießbilder sind KI-generiert.",
+  "otherName": "Auch",
+  "group": "Vorlieben bei Yakitori",
+  "salt": "Salz",
+  "sauce": "Soße",
+  "text": {
+    ".food-hero-copy": [
+      "ABENDESSEN IN JAPAN",
+      "Was ist Yakitori?",
+      "Für Yakitori werden mundgerechte Hähnchenstücke auf Spieße gesteckt und gegrillt.",
+      "Auch die runden Fleischbällchen auf dem Foto gehören dazu. Sie heißen Tsukune und bestehen aus Hähnchenhack. Vom saftigen Keulenfleisch über knusprige Haut bis hin zu Herzen (Hatsu) hat jeder Spieß seinen eigenen Biss.",
+      "Wenn du „Shio? Tare?“ hörst, kannst du die Würze wählen. Lieber Salz oder eine süßliche Sojasoße?",
+      "Drei Spieße auswählen"
+    ],
+    "#pick": [
+      "01 / DIE ERSTEN DREI",
+      "Worauf hast du heute Lust?",
+      "Wähle eine Vorliebe aus. Du bekommst drei Empfehlungen und eine Bestellung auf Japanisch zum Vorzeigen.",
+      "Klassiker",
+      "Etwas Leichtes",
+      "Schön fettreich",
+      "Viel Biss",
+      "Innereien",
+      "Zum Vorzeigen im Restaurant",
+      "So bestellst du von jeder Sorte einen Spieß. Manche Lokale servieren zwei pro Portion oder legen die Würzung fest."
+    ],
+    "#guide": [
+      "02 / VOM GRILL",
+      "Neun Spieße zum Probieren",
+      "Momo ist ein Fleischstück, Negima kombiniert Hähnchen mit Lauch und Tsukune besteht aus geformtem Hackfleisch. Je nach Lokal kann derselbe Spieß anders heißen.",
+      "Auf der [[Speisekarte von Yakitori Daikichi (Japanisch)]] findest du Hasami, Mi und Kokoro. Als Merkhilfe für Hasami stell dir den Lauch vor, der zwischen zwei Hähnchenstücken steckt."
+    ],
+    "#taste": [
+      "03 / SHIO & TARE",
+      "Salz oder Soße?",
+      "Salz",
+      "Zuerst schmeckst du das Salz auf der knusprigen Haut, dann die feine Süße des Fleischsafts. Probier Salz zu Keulenfleisch oder Muskelmagen.",
+      "Soße",
+      "Über der Glut duftet die süßwürzige Sojaglasur besonders intensiv. Sie sammelt sich in den kleinen Vertiefungen der Fleischbällchen und in den Falten der Haut.",
+      "Zu zweit könnt ihr Negima einmal mit Salz und einmal mit Soße bestellen. Bei welcher Variante kommt die Süße des Lauchs besser zur Geltung?",
+      "Die Spieße verschwinden fast unter den Frühlingszwiebeln.",
+      "Bei Negima gart der Lauch zusammen mit dem Fleisch. Hier kommen erst nach dem Grillen reichlich fein geschnittene Frühlingszwiebeln dazu. Magst du lieber die Süße des gegrillten Lauchs oder die knackige Frische der Frühlingszwiebeln?"
+    ],
+    "#order": [
+      "04 / AN DER THEKE",
+      "Drei Sätze zum Bestellen",
+      "Wie viele Spieße sind auf einem Teller? 一皿に何本ですか？",
+      "Neben dem Preis steht oft 一本 (ein Spieß) oder 二本一組 (zwei zusammen). So können aus drei Sorten sechs Spieße werden.",
+      "Bitte so zubereiten, wie Sie es empfehlen. おすすめの焼き方でお願いします",
+      "Du kannst die Wahl zwischen Salz und Soße der Küche überlassen. Manchmal steht die Würzung für jede Sorte schon fest.",
+      "Sind auf der gemischten Platte Innereien? 盛り合わせに内臓は入りますか？",
+      "Mit einer gemischten Platte kannst du mehrere Sorten probieren. Frag vorher nach der Auswahl, wenn du etwas meiden möchtest.",
+      "Such deine drei Spieße vor der Reise auf der [[Yakitori-Karte von Torikizoku (Japanisch)]]. Welche Namen kennst du schon?"
+    ],
+    "#night": [
+      "05 / NACH DER FAHRT",
+      "Vom Shinkansen ins Abendleben",
+      "Direkt am Grill auf den nächsten Spieß warten.",
+      "Tokio • Ein Platz in der Gasse",
+      "Nahe dem Westausgang des Bahnhofs Shinjuku reihen sich in den Gassen von [[Omoide Yokocho (Englisch)]] kleine Lokale aneinander. Von der Theke aus siehst du aus nächster Nähe, wie die Spieße gewendet werden.",
+      "Nagoya • Mit den Händen essen",
+      "Noch Hunger? Probier [[Nagoyas berühmte Hähnchenflügel (Japanisch)]], die Tebasaki. Beiß durch die knusprig frittierte Haut und knabbere das Fleisch bis zum Knochen ab.",
+      "Kyoto • Eine Prise Gewürz",
+      "In Kyoto Shichimi gekauft? Probier die japanische Sieben-Gewürze-Mischung auf einem Spieß zum Mitnehmen. Nimm den ersten Bissen pur und streu etwas davon auf den zweiten. Durch die süße Glasur zieht ein würziger Duft.",
+      "Osaka • Was ist Zuri?",
+      "Hinter Sunazuri (砂ずり) oder Zuri (ずり) steckt der Muskelmagen, den du oben als Sunagimo kennengelernt hast. Der knackige Biss bleibt gleich.",
+      "Noch einmal drei Spieße wählen"
+    ]
+  },
+  "skewers": [
+    [
+      "Huhn mit Lauch",
+      "Süßer, zarter Lauch",
+      "Hähnchenstücke und japanischer Lauch wechseln sich ab. Unter den dunklen Röststellen wird der Lauch weich und nimmt den Fleischsaft auf."
+    ],
+    [
+      "Fleischbällchen",
+      "Lockere Fleischbällchen",
+      "Für Tsukune wird gewürztes Hähnchenhack zu Bällchen geformt. Manche sind besonders locker, andere haben durch kleine Knorpelstückchen mehr Biss."
+    ],
+    [
+      "Keule",
+      "Saftiges Keulenfleisch",
+      "Das Fleisch vom Hähnchenoberschenkel gibt beim Kauen leicht nach und wird mit jedem Bissen saftiger."
+    ],
+    [
+      "Haut",
+      "Knusprige Ränder",
+      "Die dünne Hähnchenhaut kommt in Falten auf den Spieß. Die Ränder werden knusprig, während die inneren Schichten schön bissfest bleiben."
+    ],
+    [
+      "Muskelmagen",
+      "Mager mit Biss",
+      "Der Muskelmagen zerkleinert das Futter. Sein Fleisch ist fettarm und beim Hineinbeißen überraschend knackig."
+    ],
+    [
+      "Bürzel",
+      "Zart schmelzendes Fett",
+      "Die kleinen Stückchen sitzen am Bürzel, dem Ansatz des Schwanzes. Nach den Röstaromen schmeckt man die feine Süße des Fetts."
+    ],
+    [
+      "Innenfilet",
+      "Mild und zart",
+      "Das schmale Innenfilet unter der Brust zerfällt leicht entlang der Fasern. Ein Tupfer Wasabi passt gut dazu."
+    ],
+    [
+      "Knorpel",
+      "Hörbar knackig",
+      "Knorpel vom Brustbein oder Knie. Der Biss ist so fest, dass man es beim Kauen knacken hört."
+    ],
+    [
+      "Herz",
+      "Fest und elastisch",
+      "Hühnerherzen schmecken kräftig nach Fleisch. Während der Muskelmagen knackig ist, federt das Herz beim Kauen leicht zurück."
+    ]
+  ]
+}
