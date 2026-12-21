@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'ut
 
 test('Italian and Thai share every regular translated route and leave limited editions behind', () => {
   const routes = [...new Set([...locales.routes, ...Object.keys(locales.episodes)])];
-  assert.equal(routes.length, 89, '88 canonical pages including Anko, Ukiyo-e, Yokai, Udon & Soba, Kanto-Kansai, Tonkatsu and Oden, and the Ibuki A-seat alias');
+  assert.equal(routes.length, 90, '89 canonical pages including Anko, Ukiyo-e, Yokai, Udon & Soba, Kanto-Kansai, Tonkatsu, Oden and Yakitori, and the Ibuki A-seat alias');
   assert.deepEqual(locales.starter, []);
   for (const lang of ['it', 'th']) {
     assert.ok(locales.coreLanguages.includes(lang));

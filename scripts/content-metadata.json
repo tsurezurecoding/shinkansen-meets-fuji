@@ -3974,5 +3974,115 @@
     "imageEvidence": "data/oden-photo-sources.json: hero-oden; user-supplied free photograph (no credit required)",
     "imageAlt": "โอเด้งญี่ปุ่นในชามเซรามิกสีเข้ม ประกอบด้วยหัวไชเท้า ไข่ต้ม บุกสามเหลี่ยม ชิคุวะ โมจิคินฉะคุ และเอ็นเนื้อเสียบไม้ พร้อมมัสตาร์ดคาราชิที่ขอบชาม",
     "imageCredit": ""
+  },
+  "yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "左奥には焼き目のついた鶏肉の串。右の黒い皿には丸いつくねが三本",
+    "imageCredit": "michikusa"
+  },
+  "en/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "Grilled chicken at the back left and three skewers of round chicken meatballs on a black plate at right",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hant/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "左後方是烤得微焦的雞肉串，右邊的黑盤上有三串圓滾滾的雞肉丸。",
+    "imageCredit": "michikusa"
+  },
+  "fr/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "Poulet grillé à gauche et trois brochettes de boulettes de poulet sur le plat noir à droite",
+    "imageCredit": "michikusa"
+  },
+  "de/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "Links hinten gegrilltes Hähnchen, rechts drei Spieße mit runden Fleischbällchen auf einem schwarzen Teller",
+    "imageCredit": "michikusa"
+  },
+  "es/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "Pollo a la parrilla al fondo a la izquierda y tres brochetas de albóndigas en el plato negro de la derecha",
+    "imageCredit": "michikusa"
+  },
+  "zh-Hans/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "左后方是烤得微焦的鸡肉串，右边的黑盘上有三串圆滚滚的鸡肉丸。",
+    "imageCredit": "michikusa"
+  },
+  "ko/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "왼쪽 뒤에는 노릇하게 구운 닭꼬치, 오른쪽 검은 접시에는 동그란 닭고기 완자 꼬치 세 개가 놓여 있어요.",
+    "imageCredit": "michikusa"
+  },
+  "it/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "Pollo alla griglia sul fondo a sinistra e tre spiedini di polpette nel piatto nero a destra",
+    "imageCredit": "michikusa"
+  },
+  "th/yakitori.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-21",
+    "modifiedEvidence": "2026-12-21: Everyday Japan yakitori guide",
+    "image": "images/yakitori/hero-yakitori.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
+    "imageAlt": "ไก่ย่างเกรียมด้านซ้ายหลัง และไก่บดปั้นกลมสามไม้ในจานสีดำทางขวา",
+    "imageCredit": "michikusa"
   }
 }

@@ -1,0 +1,51 @@
+{
+  "slug": "yakitori",
+  "updatedAt": "2026-12-21",
+  "photos": [
+    {
+      "id": "hero-yakitori",
+      "file": "images/yakitori/hero-yakitori.webp",
+      "width": 1200,
+      "height": 705,
+      "source": "PXL_20251018_092739688.MP.jpg",
+      "credit": "michikusa",
+      "creditRequired": true
+    },
+    {
+      "id": "tsukune",
+      "file": "images/yakitori/tsukune.webp",
+      "width": 322,
+      "height": 322,
+      "source": "PXL_20251018_092739688.MP.jpg",
+      "credit": "michikusa",
+      "creditRequired": true
+    },
+    {
+      "id": "scallions",
+      "file": "images/yakitori/scallions.webp",
+      "width": 935,
+      "height": 552,
+      "source": "PXL_20231104_093931994.jpg",
+      "credit": "michikusa",
+      "creditRequired": true
+    },
+    {
+      "id": "menu",
+      "file": "images/yakitori/menu.webp",
+      "width": 1254,
+      "height": 1254,
+      "source": "AI-generated skewer illustrations",
+      "credit": "AI",
+      "creditRequired": true
+    },
+    {
+      "id": "night",
+      "file": "images/yakitori/night.webp",
+      "width": 1672,
+      "height": 941,
+      "source": "AI-generated alley illustration",
+      "credit": "AI",
+      "creditRequired": true
+    }
+  ]
+}

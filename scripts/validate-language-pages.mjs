@@ -41,6 +41,7 @@ const pairs = [
   ["/kanto-kansai.html", "/en/kanto-kansai.html"],
   ["/tonkatsu.html", "/en/tonkatsu.html"],
   ["/oden.html", "/en/oden.html"],
+  ["/yakitori.html", "/en/yakitori.html"],
   ["/factories.html", "/en/factories.html"],
   ["/iga-ueno.html", "/en/iga-ueno.html"],
   ["/countryside.html", "/en/countryside.html"],

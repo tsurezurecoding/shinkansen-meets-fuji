@@ -1,0 +1,148 @@
+{
+  "lang": "es",
+  "metaTitle": "Yakitori en Japón: nueve brochetas de pollo y cómo pedirlas | Ventana del Shinkansen",
+  "description": "Descubre el yakitori japonés, desde el pollo con negi hasta las albóndigas tsukune. Elige tus tres primeras brochetas y muestra tu pedido en japonés.",
+  "skipLink": "Ir al contenido principal",
+  "closePhoto": "Cerrar foto",
+  "backLabel": "Everyday Japan",
+  "tocAria": "Índice",
+  "entry": {
+    "label": "A LA PARRILLA",
+    "title": "Yakitori, tus tres primeras brochetas",
+    "note": "Compara nueve brochetas de pollo y prepara tu pedido en japonés.",
+    "read": "Leer el artículo"
+  },
+  "news": "Yakitori en Japón: elige tus tres primeras brochetas y pídelas en japonés",
+  "chapters": [
+    "Tus tres primeras",
+    "Las nueve brochetas",
+    "Sal o salsa",
+    "Cómo pedir",
+    "Al anochecer"
+  ],
+  "photos": [
+    "Pollo a la parrilla al fondo a la izquierda y tres brochetas de albóndigas en el plato negro de la derecha",
+    "Tres brochetas de pollo cubiertas de cebolleta picada",
+    "Una pequeña barra junto a la parrilla bajo un farol rojo en un callejón"
+  ],
+  "heroCaption": "En el plato de la derecha, tres brochetas de tsukune, las albóndigas de pollo.",
+  "zoom": "Ampliar foto",
+  "credit": "Foto",
+  "ai": "Imagen generada con IA",
+  "mixed": "Foto de las tsukune de michikusa · Imágenes de las demás brochetas generadas con IA",
+  "otherName": "Otro nombre",
+  "group": "Preferencias de yakitori",
+  "salt": "Sal",
+  "sauce": "Salsa",
+  "text": {
+    ".food-hero-copy": [
+      "UNA CENA EN JAPÓN",
+      "¿Qué es el yakitori?",
+      "Es un plato japonés de pequeños trozos de pollo ensartados en brochetas y asados a la parrilla.",
+      "Las albóndigas de la foto también son yakitori. Se llaman tsukune y se preparan con carne de pollo picada. Desde el contramuslo hasta la piel y el corazón, llamado hatsu, cada brocheta tiene su propia textura.",
+      "Si te preguntan «¿Shio? ¿Tare?», es el momento de elegir entre sal y salsa. ¿Con qué tres brochetas empezarás esta noche?",
+      "Elegir tres brochetas"
+    ],
+    "#pick": [
+      "01 / TU SELECCIÓN",
+      "¿Qué te apetece esta noche?",
+      "Elige lo que más te guste para ver tres recomendaciones y la frase en japonés para pedirlas.",
+      "Las clásicas",
+      "Algo ligero",
+      "Sabor intenso",
+      "Algo crujiente",
+      "Probar vísceras",
+      "Para mostrar al pedir",
+      "Con esta frase pides una brocheta de cada tipo. Comprueba si el local las vende por unidad y si puedes elegir el condimento."
+    ],
+    "#guide": [
+      "02 / LAS BROCHETAS",
+      "Nueve sabores y texturas por descubrir",
+      "Momo designa un corte de carne, negima la combinación de pollo y negi, y tsukune las albóndigas de carne picada. Una misma brocheta puede tener nombres distintos según el local.",
+      "En la [[carta de Yakitori Daikichi]] (en japonés), por ejemplo, aparecen hasami, mi y kokoro. Para recordar hasami, imagina un trozo de negi entre dos bocados de pollo."
+    ],
+    "#taste": [
+      "03 / SHIO & TARE",
+      "¿Con sal o con salsa?",
+      "Sal",
+      "Al primer bocado notas la sal sobre la piel crujiente. Al masticar aparece el dulzor de los jugos de la carne. Prueba el contramuslo o la molleja con sal.",
+      "Salsa",
+      "La salsa de soja, dulce y salada a la vez, se carameliza al fuego. Saborea la que se queda en los pequeños huecos de las albóndigas y entre los pliegues de la piel.",
+      "Si vas con alguien, pide dos negima, una con sal y otra con salsa. ¿Cuál de los dos condimentos realza más el dulzor del negi?",
+      "Tanta cebolleta que apenas se ven las brochetas.",
+      "En la negima, el negi se asa junto con el pollo. Aquí se añade un montón de cebolleta picada después de asar la carne. ¿Prefieres el dulzor del negi asado o el toque crujiente de la cebolleta fresca?"
+    ],
+    "#order": [
+      "04 / EN LA BARRA",
+      "Tres frases para pedir",
+      "¿Cuántas brochetas vienen en cada plato?　「一皿に何本ですか？」",
+      "Junto al precio, 一本 indica una brocheta y 二本一組 un par. Si pides tres variedades, es posible que te traigan seis brochetas.",
+      "Elijan ustedes el condimento, por favor.　「おすすめの焼き方でお願いします」",
+      "¿Dudas entre sal y salsa? Déjate aconsejar. En algunos locales cada brocheta ya lleva un condimento concreto.",
+      "¿El surtido incluye vísceras?　「盛り合わせに内臓は入りますか？」",
+      "Un surtido te permite probar cortes distintos. Si prefieres evitar alguno, pregunta qué incluye antes de pedir.",
+      "Antes del viaje, busca las brochetas que elegiste en la [[carta de Torikizoku]] (en japonés). Verás cómo cambian los nombres según el local."
+    ],
+    "#night": [
+      "05 / DESPUÉS DEL VIAJE",
+      "Una noche en la ciudad al bajar del Shinkansen",
+      "Junto a la parrilla, esperando la próxima brocheta.",
+      "Tokio · A la barra en un callejón",
+      "Desde la salida oeste de la estación de Shinjuku, acércate a las callejuelas de [[Omoide Yokocho]] (en inglés). Los locales son tan pequeños que desde tu asiento puedes ver las manos de quien da la vuelta a las brochetas.",
+      "Nagoya · Con las manos",
+      "¿Te apetece un poco más de pollo? Prueba las [[alitas de pollo de Nagoya]] (en japonés). Muerde la piel crujiente de las alitas fritas y saborea la carne hasta el hueso.",
+      "Kioto · Una pizca de shichimi",
+      "Para estrenar la mezcla de siete especias que compraste en Kioto, pide una brocheta para llevar. Dale un bocado y luego añade una pizca de shichimi. Su aroma se abre paso entre el dulzor de la salsa.",
+      "Osaka · ¿Qué significa zuri?",
+      "Si ves sunazuri o zuri en la carta, se trata de la molleja, también llamada sunagimo. Reconocerás su textura crujiente al primer bocado.",
+      "Volver a elegir tres brochetas"
+    ]
+  },
+  "skewers": [
+    [
+      "Pollo y negi",
+      "Negi tierno y dulce",
+      "Se alternan trozos de pollo y de negi, un tipo de puerro japonés. Bajo la superficie tostada, el negi queda tierno y se empapa del jugo del pollo."
+    ],
+    [
+      "Albóndigas de pollo",
+      "Tiernas y esponjosas",
+      "Cada local prepara a su manera estas albóndigas de pollo picado. Algunas son esponjosas y otras llevan trocitos de cartílago que crujen al morder."
+    ],
+    [
+      "Contramuslo",
+      "Jugoso al morder",
+      "La carne de la parte alta del muslo es firme y suelta su jugo con cada bocado."
+    ],
+    [
+      "Piel",
+      "Bordes crujientes",
+      "La piel fina del pollo se ensarta en varios pliegues. Los bordes crujen y el interior queda elástico."
+    ],
+    [
+      "Molleja",
+      "Firme y crujiente",
+      "La molleja es la parte del estómago que tritura el alimento. Tiene poca grasa y una textura firme y crujiente."
+    ],
+    [
+      "Rabadilla",
+      "Grasa que se funde",
+      "Es la pequeña porción de carne que hay en la base de la cola. Tras el sabor tostado de la superficie llega el dulzor de la grasa fundida."
+    ],
+    [
+      "Solomillo",
+      "Tierno y ligero",
+      "Esta tira fina de la cara interna de la pechuga se deshace en hebras tiernas. Su sabor delicado combina muy bien con un toque de wasabi."
+    ],
+    [
+      "Cartílago",
+      "Cruje al morder",
+      "El cartílago del pecho o de la rodilla es tan firme que casi se oye el crujido con cada bocado."
+    ],
+    [
+      "Corazón",
+      "Textura elástica",
+      "El corazón de pollo tiene un sabor intenso y una textura elástica, muy distinta al crujido de la molleja."
+    ]
+  ]
+}
