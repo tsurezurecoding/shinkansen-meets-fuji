@@ -99,9 +99,9 @@ test('edition registry loads before synchronous routing and after the base URL',
     assert.equal(withLocaleRegistry(html, '../'), html);
   }
 });
-test('new editions match the 45 active pages and Arabic stays guide-only', () => {
-  assert.equal(locales.routes.length, 45);
-  assert.equal(new Set(locales.routes).size, 45);
+test('new editions match the 46 active pages and Arabic stays guide-only', () => {
+  assert.equal(locales.routes.length, 46);
+  assert.equal(new Set(locales.routes).size, 46);
   assert.deepEqual(locales.supported('factories.html'),locales.languages);
   assert.deepEqual(locales.supported('iga-ueno.html'),locales.languages);
   assert.deepEqual(locales.supported('omamori.html'),locales.languages);

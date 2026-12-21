@@ -1,3 +1,4 @@
+import {expandDeliveredSiteChromeHTML} from './shared/site-runtime-validation.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -17,7 +18,7 @@ test('Yakitori is a registered ten-edition article',()=>{
 for(const lang of languages) test(route(lang)+' entry, photos, menu aliases and ordering',()=>{
   const file=route(lang), url=origin+file, ja=lang==='ja';
   const copy=JSON.parse(read('data/yakitori/'+lang+'.json'));
-  const dom=new JSDOM(read(file),{url,runScripts:'outside-only'});
+  const dom=new JSDOM(expandDeliveredSiteChromeHTML({appDir:process.cwd(),html:read(file),relative:file}),{url,runScripts:'outside-only'});
   const doc=dom.window.document;
   try {
     assert.equal(doc.documentElement.lang,lang);
