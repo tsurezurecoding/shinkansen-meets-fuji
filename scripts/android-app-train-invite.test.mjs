@@ -21,7 +21,7 @@ async function fixture({language='ja',selected=false,apps=[],api=true,agent=ua,n
  if(api)w.navigator.getInstalledRelatedApps=typeof apps==='function'?apps:async()=>apps;
  if(state)w.localStorage.setItem(key,JSON.stringify(state));
  const view=w.document.getElementById('sp-view'),section=w.document.getElementById('timelineSection'),answer=w.document.getElementById('fujiTrainAnswer');
- if(language!=='ja')view.replaceWith(...view.childNodes);
+ if(language!=='ja'&&context==='train_search')view.replaceWith(...view.childNodes);
  function select(value,fuji=true){w.journey=value?{mode:'train',preview:false}:null;view.dataset.state=value?'selected':'sample';section.hidden=!value;answer.hidden=!value||!fuji;}
  select(selected);
  const config=w.document.createElement('script');config.id='mado-android-invite-config';config.type='application/json';config.textContent=JSON.stringify({language,pageContext:context,assetPrefix:prefix?'../':'',general:false});w.document.body.append(config);
