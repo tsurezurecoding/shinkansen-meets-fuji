@@ -43,14 +43,22 @@
   let status = 'checking', generation = 0, localClosed = false, pageAway = false, detectionTimer, timer, frame, lastFocus, ratio = 0, viewSent = false;
   const card = document.createElement('aside'); card.id='android-app-invite';card.hidden=true;card.setAttribute('aria-labelledby','android-app-invite-title');
   const asset = path => new URL(config.assetPrefix+path,document.baseURI).href;
-  const c = config.copy;
+  const hero = config.pageContext==='fuji_guide' && (en || config.language==='ja')
+    ? document.querySelector('.guide-fuji-hero') : null;
+  const narrow = hero && window.matchMedia('(max-width: 800px)');
+  const c = !hero ? config.copy : {...config.copy, ...(en
+    ? {title:'Get a Mt. Fuji alert',body:'Set an alert in the app and put your phone away. We’ll let you know when a viewing spot is near.'}
+    : {title:'富士山が近づいたら通知',body:'アプリで通知を設定すれば、画面を消しても見どころの手前でお知らせします。'})};
   const escape = value => String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const floatingHTML='<button id="android-app-invite-close" type="button" aria-label="'+escape(c.close)+'" title="'+escape(c.close)+'"><span aria-hidden="true">×</span></button><div class="context-heading"><img class="context-app-icon" width="32" height="32" alt=""><div><span class="context-label">'+escape(c.label)+'</span><h2 id="android-app-invite-title">'+escape(c.title)+'</h2></div></div><p>'+escape(c.body)+' <span>'+escape(c.free)+'</span></p><a class="context-play" aria-label="'+escape(c.playLabel||c.play)+' ↗" href="https://play.google.com/store/apps/details?id='+pkg+'&amp;utm_source=shinkansen_window_web&amp;utm_medium=android_browser_floating&amp;utm_campaign=android_app_invite" target="_blank" rel="noopener noreferrer"><img class="context-play-badge" width="646" height="250" alt=""><span class="context-play-fallback">'+escape(c.play)+' ↗</span></a>';
   const title = config.language==='ja' ? '<span class="copy-chunk">画面を消しても</span><span class="copy-chunk">車窓案内</span>' : escape(c.title);
   const trainHTML = inline ? '<div class="context-heading"><img class="context-app-icon" width="40" height="40" alt=""><div><span class="context-label">'+escape(c.label)+'</span><h3 id="android-app-invite-title">'+title+'</h3></div></div><p>'+escape(c.body)+' <span class="context-free">'+escape(c.free)+'</span></p>'+(c.notice?'<p class="context-notice">'+escape(c.notice)+'</p>':'')+'<div class="context-actions"><a class="context-play" aria-label="'+escape(c.playLabel)+'" href="https://play.google.com/store/apps/details?id='+pkg+'&amp;utm_source=shinkansen_window_web&amp;utm_medium='+entrySource+'&amp;utm_campaign=android_app_invite" target="_blank" rel="noopener noreferrer">'+escape(c.play)+' <span aria-hidden="true">↗</span></a><a class="context-learn" hreflang="'+(config.language==='ja'?'ja':'en')+'" href="'+asset((config.language==='ja'?'':'en/')+'android-app.html#eaWhyTitle')+'">'+escape(c.learn)+' <span aria-hidden="true">›</span></a></div>' : '';
   card.classList.toggle('android-app-invite-inline',inline);
   card.innerHTML=inline?trainHTML:floatingHTML;
-  document.body.append(card);
+  if(hero){
+    card.classList.add('fuji-invite');
+    hero.after(card);
+  }else document.body.append(card);
   const live=document.createElement('div');live.id='android-app-invite-announcement';live.setAttribute('role','status');live.setAttribute('aria-live','polite');live.setAttribute('aria-atomic','true');document.body.append(live);
   function track(name) {
     // Recheck shared storage before every event, even before its storage event arrives.
@@ -61,7 +69,8 @@
       }
     } catch(e) { return false; }
     if (window.MADO_ANALYTICS_DISABLED !== false || typeof window.gtag !== 'function') return false;
-    try { window.gtag('event',name,{entry_source:entrySource,language:config.language,page_context:config.pageContext,variant:inline?'train_inline_v1':'floating_v2_14d',cta_id:'android_app_invite',install_status:status}); return true; } catch(e) { return false; }
+    const variant=hero?(narrow.matches?'fuji_inline_v1':'fuji_floating_v1'):(inline?'train_inline_v1':'floating_v2_14d');
+    try { window.gtag('event',name,{entry_source:entrySource,language:config.language,page_context:config.pageContext,variant,cta_id:'android_app_invite',install_status:status}); return true; } catch(e) { return false; }
   }
   function viewed() {
     if(!viewSent&&!card.hidden&&!card.inert&&ratio>=0.5&&document.visibilityState==='visible'&&getComputedStyle(card).visibility==='visible')viewSent=track('android_app_invite_view');
@@ -88,6 +97,9 @@
   }
   function place(){
     if(card.hidden)return;
+    if(narrow?.matches){
+      card.style.maxWidth='';card.style.visibility='visible';card.inert=false;viewed();return;
+    }
     if(inline){card.style.visibility='visible';card.inert=false;viewed();return;}
     const vv=window.visualViewport,vw=vv?vv.width:innerWidth,vh=vv?vv.height:innerHeight,ox=vv?vv.offsetLeft:0,oy=vv?vv.offsetTop:0;
     if(interactionBusy()||(document.activeElement&&!card.contains(document.activeElement)&&document.activeElement.matches('input,select,textarea,[contenteditable=true],.train-chip'))){card.style.visibility='hidden';card.inert=true;return;}
@@ -95,7 +107,7 @@
     card.style.maxWidth=Math.max(0,vw-24-inset('left')-inset('right'))+'px';
     const r=card.getBoundingClientRect();
     const protectedRects=[];
-    for(const el of controls()){
+    for(const el of hero?[hero,...controls()]:controls()){
       const t=el.getBoundingClientRect();
       if(t.width&&t.height&&t.right>ox&&t.left<ox+vw&&t.bottom>oy&&t.top<oy+vh&&(el.checkVisibility?el.checkVisibility({checkVisibilityCSS:true,checkOpacity:true}):getComputedStyle(el).visibility!=='hidden'))protectedRects.push(t);
     }

@@ -21,14 +21,25 @@ async function fixture({language='ja',selected=false,apps=[],api=true,agent=ua,n
  if(api)w.navigator.getInstalledRelatedApps=typeof apps==='function'?apps:async()=>apps;
  if(state)w.localStorage.setItem(key,JSON.stringify(state));
  const view=w.document.getElementById('sp-view'),section=w.document.getElementById('timelineSection'),answer=w.document.getElementById('fujiTrainAnswer');
- if(language!=='ja')view.replaceWith(...view.childNodes);
+ if(language!=='ja'&&context==='train_search')view.replaceWith(...view.childNodes);
  function select(value,fuji=true){w.journey=value?{mode:'train',preview:false}:null;view.dataset.state=value?'selected':'sample';section.hidden=!value;answer.hidden=!value||!fuji;}
  select(selected);
  const config=w.document.createElement('script');config.id='mado-android-invite-config';config.type='application/json';config.textContent=JSON.stringify({language,pageContext:context,assetPrefix:prefix?'../':'',general:false});w.document.body.append(config);
  w.document.addEventListener('click',event=>event.preventDefault());
+ if(context==='fuji_guide')view.className='guide-fuji-hero';
  w.eval(runtime);await tick();
  return {w,events,view,section,answer,select,card:w.document.getElementById('android-app-invite'),seen:(ratio=1)=>seen([{isIntersecting:ratio>0,intersectionRatio:ratio}]),close:()=>w.close()};
 }
+
+test('only JA and EN Fuji guides place the invitation after the hero',async()=>{
+ for(const language of ['ja','en','fr']){
+  const f=await fixture({language,context:'fuji_guide'});
+  try{
+   assert.equal(f.view.nextElementSibling===f.card,language!=='fr');
+   if(language!=='fr')assert.equal(f.card.querySelector('h2').textContent,language==='ja'?'富士山が近づいたら通知':'Get a Mt. Fuji alert');
+  }finally{f.close();}
+ }
+});
 
 test('all ten train editions show localized inline guidance and correct store/help destinations',async()=>{
  assert.equal(Object.keys(TRAIN_INVITE_COPY).length,10);
