@@ -1,0 +1,56 @@
+
+#tsubasa{margin:0 auto 52px;padding-inline:16px;overflow-wrap:anywhere}
+#tsubasa{color:#16374a;line-height:1.95;font-size:16px}
+#tsubasa :is(h1,h2,p,figure){margin:0}
+#tsubasa h2{font-size:clamp(21px,3vw,28px);margin:4px 0 16px}
+#tsubasa .copy-chunk{display:inline-block}
+#tsubasa .tag{text-align:center;color:#206e69;font-size:12px;font-weight:700;letter-spacing:.12em}
+#tsubasa img{width:100%;display:block;border-radius:14px}
+#tsubasa figcaption{font-size:12px;color:#526877;margin:6px 0 16px}
+#tsubasa section{margin:36px auto;max-width:640px}
+#tsubasa p+p{margin-top:12px}
+#tsubasa .names{padding:20px clamp(10px,3vw,24px);background:#edf5f2;border-radius:16px}
+#tsubasa .switch{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:6px}
+#tsubasa button{background:white;border:1px solid #a3bdb9;color:#174846;min-height:44px;border-radius:9px;cursor:pointer;font:600 14px system-ui}
+#tsubasa button[aria-pressed=true]{color:white;background:#115951;border-color:#115951}
+#series{text-align:center;font-weight:bold;font-size:21px;padding:16px 0 8px;line-height:1.4}
+#tsubasa dl{margin:0 0 10px}
+#tsubasa dl div{display:flex;align-items:baseline;justify-content:space-between;gap:4px;flex-wrap:wrap;padding:8px 0;border-top:1px solid #c3d7d2}
+#tsubasa dd{font-weight:bold;margin:0}
+#tsubasa small,#tsubasa details{font-size:13px;color:#425e68}
+#tsubasa summary{cursor:pointer;padding:12px 0}
+#tsubasa a{color:#155e70;text-decoration:underline;text-underline-offset:3px}
+#tsubasa details a{display:block;padding:5px 0}
+#tsubasa .lead,#tsubasa .end{text-align:center;font-weight:650;line-height:1.8;margin:24px 0;font-size:clamp(17px,4vw,22px)}
+#tsubasa .names{margin:22px auto}#tsubasa .names button{display:flex;align-items:center;justify-content:center;gap:6px;padding:6px 2px}
+#tsubasa .switch{grid-template-columns:repeat(2,1fr)}@media(min-width:620px){#tsubasa .switch{grid-template-columns:repeat(4,1fr)}}
+#tsubasa .flag{width:22px;height:14px;box-shadow:0 0 0 1px #0002;border-radius:2px}
+.jp{background:radial-gradient(circle,#bc002d 0 32%,white 34%)}.es{background:linear-gradient(#aa151b 25%,#f1bf00 25% 75%,#aa151b 75%)}.fr{background:linear-gradient(90deg,#002395 33%,white 33% 67%,#ed2939 67%)}.it{background:linear-gradient(90deg,#009246 33%,white 33% 67%,#ce2b37 67%)}
+#tsubasa .stop{margin:18px 0;padding:12px 16px;border-left:3px solid #29766b;background:#edf5f2;font-size:15px}
+#tsubasa .route{margin:20px 0;padding-left:16px;list-style:none}
+#tsubasa .route li{position:relative;padding:0 0 18px 20px;border-left:2px solid #80aca2;font-size:15px}
+#tsubasa .route li:last-child{border-color:transparent;padding-bottom:0}
+#tsubasa .route li:before{content:"";position:absolute;left:-7px;top:7px;border:3px solid #206e69;background:white;width:8px;height:8px;border-radius:50%;box-sizing:content-box}
+#tsubasa .route strong{display:block;color:#206e69}
+#tsubasa .years{margin:20px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#tsubasa .years div{background:#edf5f2;padding:14px 6px;text-align:center;border-radius:12px;font-weight:600}
+#tsubasa .years b{display:block;font:700 clamp(22px,5vw,32px)/1.4 Georgia,serif;color:#176759}
+#tsubasa .years small{display:block;font-weight:400}
+#tsubasa .question{padding:14px 0;text-align:center;font-weight:bold}
+#tsubasa section:last-of-type{text-align:center}#tsubasa summary{font-weight:600}
+
+#tsubasa>.lead{margin-block-start:0}
+#tsubasa>p,#tsubasa details,#tsubasa section{max-width:700px;margin-inline:auto}
+#tsubasa section{border-top:1px solid var(--line);padding-top:32px;scroll-margin-top:90px;margin-block:52px}
+#tsubasa h2{font-size:clamp(22px,3vw,32px);margin:8px auto 24px}
+.stage-tsubasa{--feature-accent:#1c6455;background:linear-gradient(110deg,#f3f8f5,#e0f0e8);border-block:3px solid #26705a;color:#153c33;padding-block:clamp(16px,2vw,28px);margin-block:12px 18px}
+.stage-tsubasa .stage-copy h1{font-size:clamp(2rem,4vw,3.65rem)}
+.stage-tsubasa .stage-video{min-width:0;margin:0}
+.stage-tsubasa figcaption{font-size:12px;line-height:1.6;margin-top:6px}
+.stage-tsubasa figcaption a{display:inline-block;color:inherit}
+@media(max-width:760px){.stage-tsubasa .stage-jump{margin-top:0}.stage-tsubasa .stage-deck{line-height:1.65}}
+
+#tsubasa h2{text-align:center;line-height:1.45;text-wrap:balance}
+#tsubasa .switch button{overflow-wrap:anywhere;min-width:0}
+#tsubasa .names{max-width:700px}
+@media(min-width:1100px){#tsubasa{padding-inline:0}}

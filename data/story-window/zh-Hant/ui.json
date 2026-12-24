@@ -29,7 +29,7 @@
   },
   "zukan": {
     "title": "車窗外相連的故事",
-    "description": "哥吉拉、SHŌGUN、搖曳露營△、七龍珠與新幹線變形機器人：從故事走進日本的土地。"
+    "description": "哥吉拉、SHŌGUN、搖曳露營△、七龍珠、新幹線變形機器人與足球小將：從故事走進日本的土地。"
   },
   "stories": {
     "godzilla": {
@@ -106,6 +106,21 @@
       "searchTitle": "新幹線變形機器人與新幹線｜從N700A、N700S走訪鐵道博物館",
       "searchDescription": "《新幹線變形機器人》讓真實新幹線變身為機器人。從N700A、N700S官方影片與真車出發，串連名古屋和京都的鐵道博物館。",
       "cardMarkup": "<li class=\"story-card\" data-theme=\"mecha\">\n          <a class=\"story-card-link\" href=\"shinkalion.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/display/20260712_n700a_michikusa-480.webp\" width=\"1600\" height=\"900\" alt=\"\" loading=\"lazy\" decoding=\"async\" srcset=\"assets/display/20260712_n700a_michikusa-160.webp 160w, assets/display/20260712_n700a_michikusa-480.webp 480w, assets/display/20260712_n700a_michikusa-960.webp 960w, assets/display/20260712_n700a_michikusa-1440.webp 1440w\" sizes=\"(max-width: 520px) 320px, (max-width: 1000px) 45vw, 280px\"><span class=\"story-card-category\">05 / 機器人動畫</span><span class=\"story-card-work\">新幹線變形機器人</span></div>\n\n            <div class=\"story-card-copy\">\n              <p class=\"story-place\">名古屋・京都</p>\n              <h3>去看看真正的列車</h3>\n              <p>看過變形之後，展開一趟拜訪真車的旅程。</p>\n              <span class=\"story-card-arrow\" aria-hidden=\"true\">→</span>\n            </div>\n          </a>\n          <p class=\"story-card-credit\">攝影：michikusa</p>\n        </li>"
+    },
+    "captain-tsubasa": {
+      "label": "足球小將",
+      "place": "富士川・清水",
+      "relation": "漫畫",
+      "title": "大空翼長大的靜岡",
+      "hook": "小時候，你都怎麼叫他？",
+      "deck": "奧利佛、霍利，還是大空翼？搭新幹線走進《足球小將》的世界。",
+      "route": "富士川・清水",
+      "alt": "富士川・清水",
+      "credit": "攝影：michikusa",
+      "spotLink": "大空翼長大的靜岡",
+      "searchTitle": "大空翼長大的靜岡 | 足球小將",
+      "searchDescription": "小時候，你都怎麼叫他？ 奧利佛、霍利，還是大空翼？搭新幹線走進《足球小將》的世界。",
+      "cardMarkup": "<li class=\"story-card\" data-theme=\"football\"><a class=\"story-card-link\" href=\"captain-tsubasa.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/images/kanto-kansai/hero-fujikawa.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"story-card-category\">06 / 漫畫</span><span class=\"story-card-work\">足球小將</span></div><div class=\"story-card-copy\"><p class=\"story-place\">富士川・清水</p><h3>大空翼長大的靜岡</h3><p>小時候，你都怎麼叫他？</p><span class=\"story-card-arrow\" aria-hidden=\"true\">→</span></div></a><p class=\"story-card-credit\">攝影：michikusa</p></li>"
     }
   },
   "map": {

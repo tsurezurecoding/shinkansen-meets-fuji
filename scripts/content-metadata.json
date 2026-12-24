@@ -1735,6 +1735,14 @@
     "modified": "2026-11-05",
     "modifiedEvidence": "STORY-LOCALES-1105: user-requested localization of the existing English Maruko Bridge page, with a localized Godzilla article connection."
   },
+  "stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,
@@ -1742,6 +1750,14 @@
     "modifiedEvidence": "STORY-EDITORIAL-1112: approved editorial layout and content in ten editions, with source-media covers, photo navigation/cards and responsive images.",
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
+  },
+  "en/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
   },
   "en/stories/shinkalion.html": {
     "kind": "editorial article",
@@ -1751,6 +1767,14 @@
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
   },
+  "fr/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "fr/stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,
@@ -1758,6 +1782,14 @@
     "modifiedEvidence": "STORY-EDITORIAL-1112: approved editorial layout and content in ten editions, with source-media covers, photo navigation/cards and responsive images.",
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
+  },
+  "de/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
   },
   "de/stories/shinkalion.html": {
     "kind": "editorial article",
@@ -1767,6 +1799,14 @@
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
   },
+  "es/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "es/stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,
@@ -1774,6 +1814,14 @@
     "modifiedEvidence": "STORY-EDITORIAL-1112: approved editorial layout and content in ten editions, with source-media covers, photo navigation/cards and responsive images.",
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
+  },
+  "it/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
   },
   "it/stories/shinkalion.html": {
     "kind": "editorial article",
@@ -1783,6 +1831,14 @@
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
   },
+  "ko/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "ko/stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,
@@ -1790,6 +1846,14 @@
     "modifiedEvidence": "STORY-EDITORIAL-1112: approved editorial layout and content in ten editions, with source-media covers, photo navigation/cards and responsive images.",
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
+  },
+  "th/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
   },
   "th/stories/shinkalion.html": {
     "kind": "editorial article",
@@ -1799,6 +1863,14 @@
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
   },
+  "zh-Hant/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "zh-Hant/stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,
@@ -1806,6 +1878,14 @@
     "modifiedEvidence": "STORY-EDITORIAL-1112: approved editorial layout and content in ten editions, with source-media covers, photo navigation/cards and responsive images.",
     "representativeImage": false,
     "imageReview": "Generic series banner. Official videos remain embedded; photographed real trains and museums retain provenance and credits."
+  },
+  "zh-Hans/stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
   },
   "zh-Hans/stories/shinkalion.html": {
     "kind": "editorial article",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "story-captain-tsubasa",
+    "date": "2026-12-23",
+    "kind": "story",
+    "route": "stories/captain-tsubasa.html",
+    "titles": {
+      "ja": ["オリバーが育った静岡", "｜新幹線でたどる", "『キャプテン翼』の世界"],
+      "en": "Captain Tsubasa’s Shizuoka from the Shinkansen window",
+      "zh-Hant": "搭新幹線走進《足球小將翼》的世界，看看大空翼長大的靜岡",
+      "fr": "Sur les traces d’Olive et Tom en Shinkansen, à travers Shizuoka",
+      "de": "Auf den Spuren von Captain Tsubasa im Shinkansen durch Shizuoka",
+      "es": "Tras los pasos de Oliver y Benji en Shinkansen por Shizuoka",
+      "zh-Hans": "坐新干线去看看《足球小将》中大空翼长大的静冈",
+      "ko": "신칸센으로 만나는 《캡틴 츠바사》의 무대, 츠바사가 자란 시즈오카",
+      "it": "Sulle tracce di Holly e Benji in Shinkansen tra i paesaggi di Shizuoka",
+      "th": "นั่งชินคันเซ็นผ่านชิซูโอกะ ดินแดนที่กัปตันซึบาสะเติบโต"
+    }
+  },
+  {
     "id": "yakitori-guide",
     "date": "2026-12-21",
     "kind": "feature",

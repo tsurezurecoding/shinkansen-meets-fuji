@@ -1,6 +1,25 @@
 'use strict';
 (() => {
   const script=document.currentScript;
+  const names=document.querySelector('#tsubasa .switch');
+  if(names){
+    const versions=[
+      ['キャプテン翼','大空 翼','若林 源三','岬 太郎','日向 小次郎','ja'],
+      ['Campeones: Oliver y Benji','Oliver Atom','Benji Price','Tom Baker','Mark Lenders','es'],
+      ['Olive et Tom','Olivier Atton','Thomas Price','Ben Becker','Mark Landers','fr'],
+      ['Holly e Benji','Oliver Hutton (Holly)','Benji Price','Tom Becker','Mark Lenders','it']
+    ];
+    const buttons=names.querySelectorAll('button');
+    function selectEdition(i){
+      buttons.forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
+      document.querySelectorAll('#tsubasa #series,#tsubasa dd').forEach((el,j)=>{
+        el.textContent=versions[i][j];
+        el.lang=versions[i][5];
+      });
+    }
+    buttons.forEach((button,i)=>button.addEventListener('click',()=>selectEdition(i)));
+    selectEdition(({fr:2,it:3})[document.documentElement.lang]??1);
+  }
   const photoLabel=script?.dataset.photoLabel||'';
   const trailerLabel=script?.dataset.trailerLabel||'';
   const dialog=document.querySelector('#photo-dialog');
@@ -22,20 +41,4 @@
     frame.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;player.replaceChildren(frame);
   });
   for(const link of document.querySelectorAll('a[href^="#source-"]'))link.addEventListener('click',()=>{const sources=document.getElementById(link.hash.slice(1))?.closest('details');if(sources)sources.open=true;});
-})();
-
-'use strict';
-(() => {
-  const rail = document.querySelector('.picker-list');
-  const selected = rail?.querySelector('[aria-current="page"]');
-  if (!rail || !selected) return;
-  const media = window.matchMedia('(max-width: 760px)');
-  const revealSelected = () => {
-    if (!media.matches) return;
-    const railRect = rail.getBoundingClientRect();
-    const selectedRect = selected.getBoundingClientRect();
-    rail.scrollLeft += selectedRect.left - railRect.left - (rail.clientWidth - selectedRect.width) / 2;
-  };
-  revealSelected();
-  media.addEventListener('change', revealSelected);
 })();

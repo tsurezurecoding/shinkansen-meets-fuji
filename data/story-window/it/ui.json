@@ -1,7 +1,7 @@
 {
   "series": {
     "name": "Storie oltre il finestrino",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball e Shinkalion: segui storie familiari tra i paesaggi e le città lungo le ferrovie del Giappone.",
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion e Holly e Benji: segui storie familiari tra i paesaggi e le città lungo le ferrovie del Giappone.",
     "kicker": "Da film, serie e manga ai luoghi del Giappone",
     "hook": "Una storia familiare. Un altro sguardo sul Giappone.",
     "lead": "Un fiume di un film. Un lago dei viaggi di Rin. Un luogo in cui la storia cambiò corso, una città in cui visse un mangaka e treni che diventano robot. Porta una storia con te: anche il viaggio tra Tokyo, Nagoya e Kyoto diventa parte della scoperta.",
@@ -29,7 +29,7 @@
   },
   "zukan": {
     "title": "Storie oltre il finestrino",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball e Shinkalion: storie che conducono ai luoghi del Giappone."
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion e Holly e Benji: storie che conducono ai luoghi del Giappone."
   },
   "stories": {
     "godzilla": {
@@ -106,6 +106,21 @@
       "searchTitle": "Shinkalion e lo Shinkansen | Dall'N700A e dall'N700S ai musei ferroviari",
       "searchDescription": "In Shinkalion, gli Shinkansen reali si trasformano in robot. Dai video ufficiali e dai treni N700A e N700S ai musei ferroviari di Nagoya e Kyoto.",
       "cardMarkup": "<li class=\"story-card\" data-theme=\"mecha\">\n          <a class=\"story-card-link\" href=\"shinkalion.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/display/20260712_n700a_michikusa-480.webp\" width=\"1600\" height=\"900\" alt=\"\" loading=\"lazy\" decoding=\"async\" srcset=\"assets/display/20260712_n700a_michikusa-160.webp 160w, assets/display/20260712_n700a_michikusa-480.webp 480w, assets/display/20260712_n700a_michikusa-960.webp 960w, assets/display/20260712_n700a_michikusa-1440.webp 1440w\" sizes=\"(max-width: 520px) 320px, (max-width: 1000px) 45vw, 280px\"><span class=\"story-card-category\">05 / Anime di robot</span><span class=\"story-card-work\">Shinkalion</span></div>\n\n            <div class=\"story-card-copy\">\n              <p class=\"story-place\">Nagoya e Kyoto</p>\n              <h3>Incontra il treno reale</h3>\n              <p>Dopo la trasformazione, parti per incontrare il treno reale. </p>\n              <span class=\"story-card-arrow\" aria-hidden=\"true\">→</span>\n            </div>\n          </a>\n          <p class=\"story-card-credit\">Foto: michikusa</p>\n        </li>"
+    },
+    "captain-tsubasa": {
+      "label": "Holly e Benji",
+      "place": "Fiume Fuji・Shimizu",
+      "relation": "Manga",
+      "title": "Shizuoka, dove è cresciuto Holly",
+      "hook": "Come lo chiamavi da bambino?",
+      "deck": "Holly, Oliver o Tsubasa? In Shinkansen nei luoghi dell’infanzia del protagonista di Captain Tsubasa.",
+      "route": "Fiume Fuji・Shimizu",
+      "alt": "Fiume Fuji・Shimizu",
+      "credit": "Foto: michikusa",
+      "spotLink": "Shizuoka, dove è cresciuto Holly",
+      "searchTitle": "Shizuoka, dove è cresciuto Holly | Holly e Benji",
+      "searchDescription": "Come lo chiamavi da bambino? Holly, Oliver o Tsubasa? In Shinkansen nei luoghi dell’infanzia del protagonista di Captain Tsubasa.",
+      "cardMarkup": "<li class=\"story-card\" data-theme=\"football\"><a class=\"story-card-link\" href=\"captain-tsubasa.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/images/kanto-kansai/hero-fujikawa.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"story-card-category\">06 / Manga</span><span class=\"story-card-work\">Holly e Benji</span></div><div class=\"story-card-copy\"><p class=\"story-place\">Fiume Fuji・Shimizu</p><h3>Shizuoka, dove è cresciuto Holly</h3><p>Come lo chiamavi da bambino?</p><span class=\"story-card-arrow\" aria-hidden=\"true\">→</span></div></a><p class=\"story-card-credit\">Foto: michikusa</p></li>"
     }
   },
   "map": {

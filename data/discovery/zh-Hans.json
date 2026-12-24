@@ -109,7 +109,7 @@
     {
       "id": "story_window",
       "title": "车窗外相连的故事",
-      "description": "哥斯拉、SHŌGUN、摇曳露营△、龙珠与新干线变形机器人：从故事走进日本的土地。",
+      "description": "哥斯拉、SHŌGUN、摇曳露营△、龙珠、新干线变形机器人与足球小将：从故事走进日本的土地。",
       "path": "/zh-Hans/stories/index.html",
       "image": "/images/20261103_sekigahara-landscape_michikusa_45599.jpg",
       "label": "STORIES"
@@ -132,6 +132,13 @@
     }
   ],
   "news": [
+    {
+      "id": "story-captain-tsubasa",
+      "date": "2026-12-23",
+      "kind": "story",
+      "title": "坐新干线去看看《足球小将》中大空翼长大的静冈",
+      "path": "/zh-Hans/stories/captain-tsubasa.html"
+    },
     {
       "id": "yakitori-guide",
       "date": "2026-12-21",
@@ -281,6 +288,7 @@
     }
   ],
   "newsBaseline": [
+    "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",
