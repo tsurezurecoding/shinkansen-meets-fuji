@@ -1,7 +1,7 @@
 {
   "series": {
     "name": "Histoires au fil de la fenêtre",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball et Shinkalion : suivez des histoires familières dans les paysages et les villes des chemins de fer japonais.",
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion et Olive et Tom : suivez des histoires familières dans les paysages et les villes des chemins de fer japonais.",
     "kicker": "Du cinéma, des séries et des mangas aux lieux du Japon",
     "hook": "Une histoire familière. Un autre regard sur le Japon.",
     "lead": "Un fleuve de cinéma, un lac sur les traces de Rin, un lieu où l’histoire a basculé, une ville où vivait un mangaka et des Shinkansen devenus héros. Emportez une histoire avec vous : entre Tokyo, Nagoya et Kyoto, le trajet devient lui aussi une découverte.",
@@ -29,7 +29,7 @@
   },
   "zukan": {
     "title": "Histoires au fil de la fenêtre",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball et Shinkalion : des histoires qui mènent à des lieux du Japon."
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion et Olive et Tom : des histoires qui mènent à des lieux du Japon."
   },
   "stories": {
     "godzilla": {
@@ -106,6 +106,21 @@
       "searchTitle": "Shinkalion et Shinkansen | Des N700A et N700S aux musées ferroviaires",
       "searchDescription": "Dans Shinkalion, de vrais trains à grande vitesse japonais se transforment en robots. Des vidéos officielles des N700A et N700S aux trains réels, poursuivez le voyage dans les musées ferroviaires de Nagoya et Kyoto.",
       "cardMarkup": "<li class=\"story-card\" data-theme=\"mecha\">\n          <a class=\"story-card-link\" href=\"shinkalion.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/display/20260712_n700a_michikusa-480.webp\" width=\"1600\" height=\"900\" alt=\"\" loading=\"lazy\" decoding=\"async\" srcset=\"assets/display/20260712_n700a_michikusa-160.webp 160w, assets/display/20260712_n700a_michikusa-480.webp 480w, assets/display/20260712_n700a_michikusa-960.webp 960w, assets/display/20260712_n700a_michikusa-1440.webp 1440w\" sizes=\"(max-width: 520px) 320px, (max-width: 1000px) 45vw, 280px\"><span class=\"story-card-category\">05 / ANIME DE ROBOTS</span><span class=\"story-card-work\">Shinkalion</span></div>\n\n            <div class=\"story-card-copy\">\n              <p class=\"story-place\">Nagoya et Kyoto</p>\n              <h3>Rencontrer les vrais trains</h3>\n              <p>Après la transformation, partez à la rencontre des vrais trains. </p>\n              <span class=\"story-card-arrow\" aria-hidden=\"true\">→</span>\n            </div>\n          </a>\n          <p class=\"story-card-credit\">Photo : michikusa</p>\n        </li>"
+    },
+    "captain-tsubasa": {
+      "label": "Olive et Tom",
+      "place": "Fleuve Fuji・Shimizu",
+      "relation": "Manga",
+      "title": "Le Shizuoka où a grandi Olivier",
+      "hook": "Comment l’appeliez-vous chez vous ?",
+      "deck": "Olivier, Holly ou Tsubasa ? En Shinkansen sur les traces du jeune footballeur de Captain Tsubasa.",
+      "route": "Fleuve Fuji・Shimizu",
+      "alt": "Fleuve Fuji・Shimizu",
+      "credit": "Photo : michikusa",
+      "spotLink": "Le Shizuoka où a grandi Olivier",
+      "searchTitle": "Le Shizuoka où a grandi Olivier | Olive et Tom",
+      "searchDescription": "Comment l’appeliez-vous chez vous ? Olivier, Holly ou Tsubasa ? En Shinkansen sur les traces du jeune footballeur de Captain Tsubasa.",
+      "cardMarkup": "<li class=\"story-card\" data-theme=\"football\"><a class=\"story-card-link\" href=\"captain-tsubasa.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/images/kanto-kansai/hero-fujikawa.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"story-card-category\">06 / Manga</span><span class=\"story-card-work\">Olive et Tom</span></div><div class=\"story-card-copy\"><p class=\"story-place\">Fleuve Fuji・Shimizu</p><h3>Le Shizuoka où a grandi Olivier</h3><p>Comment l’appeliez-vous chez vous ?</p><span class=\"story-card-arrow\" aria-hidden=\"true\">→</span></div></a><p class=\"story-card-credit\">Photo : michikusa</p></li>"
     }
   },
   "map": {

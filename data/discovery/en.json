@@ -117,7 +117,7 @@
     {
       "id": "story_window",
       "title": "Stories Beyond the Window",
-      "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball and Shinkalion: stories that lead to places in Japan.",
+      "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion and Captain Tsubasa: stories that lead to places in Japan.",
       "path": "/en/stories/index.html",
       "image": "/images/20261103_sekigahara-landscape_michikusa_45599.jpg",
       "label": "STORIES"
@@ -140,6 +140,13 @@
     }
   ],
   "news": [
+    {
+      "id": "story-captain-tsubasa",
+      "date": "2026-12-23",
+      "kind": "story",
+      "title": "Captain Tsubasa’s Shizuoka from the Shinkansen window",
+      "path": "/en/stories/captain-tsubasa.html"
+    },
     {
       "id": "yakitori-guide",
       "date": "2026-12-21",
@@ -324,6 +331,7 @@
     }
   ],
   "newsBaseline": [
+    "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",

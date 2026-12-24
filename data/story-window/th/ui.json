@@ -1,7 +1,7 @@
 {
   "series": {
     "name": "เรื่องราวที่เชื่อมต่อผ่านหน้าต่าง",
-    "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล และชินคาเลียน ตามเรื่องราวคุ้นเคยไปพบภูมิทัศน์และเมืองตามเส้นทางรถไฟญี่ปุ่น",
+    "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล ชินคาเลียน และกัปตันซึบาสะ ตามเรื่องราวคุ้นเคยไปพบภูมิทัศน์และเมืองตามเส้นทางรถไฟญี่ปุ่น",
     "kicker": "จากภาพยนตร์ ซีรีส์ และมังงะ สู่สถานที่ในญี่ปุ่น",
     "hook": "เรื่องราวคุ้นเคย มุมมองใหม่ของญี่ปุ่น",
     "lead": "แม่น้ำจากภาพยนตร์ ทะเลสาบในทริปของริน ดินแดนที่ประวัติศาสตร์เปลี่ยนทิศ เมืองที่นักวาดมังงะเคยอยู่ และชินคันเซ็นของจริงที่แปลงร่างเป็นหุ่นยนต์ พกเรื่องราวสักเรื่องไปด้วย แล้วการเดินทางระหว่างโตเกียว นาโกย่า และเกียวโตก็กลายเป็นส่วนหนึ่งของการค้นพบ",
@@ -29,7 +29,7 @@
   },
   "zukan": {
     "title": "เรื่องราวที่เชื่อมต่อผ่านหน้าต่าง",
-    "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล และชินคาเลียน เรื่องราวที่พาไปพบสถานที่ต่าง ๆ ในญี่ปุ่น"
+    "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล ชินคาเลียน และกัปตันซึบาสะ เรื่องราวที่พาไปพบสถานที่ต่าง ๆ ในญี่ปุ่น"
   },
   "stories": {
     "godzilla": {
@@ -106,6 +106,21 @@
       "searchTitle": "ชินคาเลียนกับชินคันเซ็น｜จาก N700A และ N700S สู่พิพิธภัณฑ์รถไฟ",
       "searchDescription": "Shinkalion คือเรื่องราวที่ชินคันเซ็นจริงแปลงร่างเป็นหุ่นยนต์ จากวิดีโอทางการและรถไฟ N700A・N700S ของจริง เชื่อมต่อไปยังพิพิธภัณฑ์รถไฟในนาโกย่าและเกียวโต",
       "cardMarkup": "<li class=\"story-card\" data-theme=\"mecha\">\n          <a class=\"story-card-link\" href=\"shinkalion.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/display/20260712_n700a_michikusa-480.webp\" width=\"1600\" height=\"900\" alt=\"\" loading=\"lazy\" decoding=\"async\" srcset=\"assets/display/20260712_n700a_michikusa-160.webp 160w, assets/display/20260712_n700a_michikusa-480.webp 480w, assets/display/20260712_n700a_michikusa-960.webp 960w, assets/display/20260712_n700a_michikusa-1440.webp 1440w\" sizes=\"(max-width: 520px) 320px, (max-width: 1000px) 45vw, 280px\"><span class=\"story-card-category\">05 / แอนิเมชันหุ่นยนต์</span><span class=\"story-card-work\">ชินคาเลียน (Shinkalion)</span></div>\n\n            <div class=\"story-card-copy\">\n              <p class=\"story-place\">นาโกย่าและเกียวโต</p>\n              <h3>ไปพบรถไฟของจริง</h3>\n              <p>หลังจากเห็นการแปลงร่างแล้ว ออกเดินทางไปพบรถไฟจริง </p>\n              <span class=\"story-card-arrow\" aria-hidden=\"true\">→</span>\n            </div>\n          </a>\n          <p class=\"story-card-credit\">ถ่ายภาพ: michikusa</p>\n        </li>"
+    },
+    "captain-tsubasa": {
+      "label": "กัปตันซึบาสะ",
+      "place": "แม่น้ำฟูจิ・ชิมิซุ",
+      "relation": "มังงะ",
+      "title": "ชิซูโอกะที่ซึบาสะเติบโต",
+      "hook": "ตอนเด็ก ๆ คุณเรียกเขาว่าอะไร",
+      "deck": "โอลิเวอร์ ฮอลลี หรือซึบาสะ นั่งชินคันเซ็นตามรอยวัยเด็กของนักฟุตบอลคนโปรด",
+      "route": "แม่น้ำฟูจิ・ชิมิซุ",
+      "alt": "แม่น้ำฟูจิ・ชิมิซุ",
+      "credit": "ถ่ายภาพ: michikusa",
+      "spotLink": "ชิซูโอกะที่ซึบาสะเติบโต",
+      "searchTitle": "ชิซูโอกะที่ซึบาสะเติบโต | กัปตันซึบาสะ",
+      "searchDescription": "ตอนเด็ก ๆ คุณเรียกเขาว่าอะไร โอลิเวอร์ ฮอลลี หรือซึบาสะ นั่งชินคันเซ็นตามรอยวัยเด็กของนักฟุตบอลคนโปรด",
+      "cardMarkup": "<li class=\"story-card\" data-theme=\"football\"><a class=\"story-card-link\" href=\"captain-tsubasa.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/images/kanto-kansai/hero-fujikawa.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"story-card-category\">06 / มังงะ</span><span class=\"story-card-work\">กัปตันซึบาสะ</span></div><div class=\"story-card-copy\"><p class=\"story-place\">แม่น้ำฟูจิ・ชิมิซุ</p><h3>ชิซูโอกะที่ซึบาสะเติบโต</h3><p>ตอนเด็ก ๆ คุณเรียกเขาว่าอะไร</p><span class=\"story-card-arrow\" aria-hidden=\"true\">→</span></div></a><p class=\"story-card-credit\">ถ่ายภาพ: michikusa</p></li>"
     }
   },
   "map": {

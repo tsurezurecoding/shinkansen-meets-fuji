@@ -109,7 +109,7 @@
     {
       "id": "story_window",
       "title": "เรื่องราวที่เชื่อมต่อผ่านหน้าต่าง",
-      "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล และชินคาเลียน เรื่องราวที่พาไปพบสถานที่ต่าง ๆ ในญี่ปุ่น",
+      "description": "ก็อดซิลล่า SHŌGUN ยูรุแคมป์△ ดราก้อนบอล ชินคาเลียน และกัปตันซึบาสะ เรื่องราวที่พาไปพบสถานที่ต่าง ๆ ในญี่ปุ่น",
       "path": "/th/stories/index.html",
       "image": "/images/20261103_sekigahara-landscape_michikusa_45599.jpg",
       "label": "STORIES"
@@ -132,6 +132,13 @@
     }
   ],
   "news": [
+    {
+      "id": "story-captain-tsubasa",
+      "date": "2026-12-23",
+      "kind": "story",
+      "title": "นั่งชินคันเซ็นผ่านชิซูโอกะ ดินแดนที่กัปตันซึบาสะเติบโต",
+      "path": "/th/stories/captain-tsubasa.html"
+    },
     {
       "id": "yakitori-guide",
       "date": "2026-12-21",
@@ -281,6 +288,7 @@
     }
   ],
   "newsBaseline": [
+    "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",

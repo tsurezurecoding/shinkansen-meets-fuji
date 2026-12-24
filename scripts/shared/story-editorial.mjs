@@ -26,10 +26,6 @@ export function resolveStoryMarkup(markup,lang,prefix) {
 }
 
 const thumb={godzilla:'display/hibiya-square-20250912-160.webp',shogun:'display/20261103_sekigahara-landscape_michikusa_45599-160.webp',yurucamp:'display/yuru-benten-sunset-aimaimyi-160.webp',dragonball:'db-title-logo.svg',shinkalion:'display/20260712_n700a_michikusa-160.webp'};
-export function editorialPicker(copy,slug,prefix){
-  return `<nav class="story-picker feature-shell" aria-label="${e(copy.ui.seriesNav)}"><div class="picker-heading"><p>${e(copy.series.name)}</p><a href="index.html">${e(copy.ui.allStories)} →</a></div><ol class="picker-list">${STORY_SLUGS.map(id=>`<li><a href="${id}.html"${id===slug?' aria-current="page"':''}><img class="picker-thumb${id==='dragonball'?' picker-thumb-logo':''}" src="${prefix}${storyAsset(thumb[id])}" width="40" height="38" alt="" decoding="async"><span><strong class="picker-name">${e(copy.stories[id].label)}</strong><small class="picker-place">${e(copy.stories[id].place)}</small></span></a></li>`).join('')}</ol><p class="picker-hint">${e(copy.ui.swipeHint)} →</p></nav>`;
-}
-export function editorialContents(copy,chapters){return `<nav class="feature-contents feature-shell contents-simple" aria-label="${e(copy.ui.onThisPage)}"><div class="contents-group"><p>${e(copy.ui.onThisPage)}</p><ol>${chapters.map((chapter,i)=>`<li><a href="#${chapter.id}"><span aria-hidden="true">${String(i+1).padStart(2,'0')}</span>${e(chapter.title)}</a></li>`).join('')}</ol></div></nav>`;}
 export function editorialRelated(copy,slug,lang,prefix){
   return `<section class="more-stories photo-stories" aria-labelledby="more-title"><div class="more-heading"><h2 id="more-title">${e(copy.ui.moreTitle)}</h2><a href="index.html">${e(copy.ui.exploreAll)} →</a></div><ul class="more-grid">${STORY_SLUGS.filter(id=>id!==slug).map(id=>resolveStoryMarkup(copy.stories[id].cardMarkup,lang,prefix)).join('')}</ul></section>`;
 }

@@ -109,7 +109,7 @@
     {
       "id": "story_window",
       "title": "Historias al otro lado de la ventana",
-      "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball y Shinkalion: historias que llevan a lugares de Japón.",
+      "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion y Oliver y Benji: historias que llevan a lugares de Japón.",
       "path": "/es/stories/index.html",
       "image": "/images/20261103_sekigahara-landscape_michikusa_45599.jpg",
       "label": "STORIES"
@@ -132,6 +132,13 @@
     }
   ],
   "news": [
+    {
+      "id": "story-captain-tsubasa",
+      "date": "2026-12-23",
+      "kind": "story",
+      "title": "Tras los pasos de Oliver y Benji en Shinkansen por Shizuoka",
+      "path": "/es/stories/captain-tsubasa.html"
+    },
     {
       "id": "yakitori-guide",
       "date": "2026-12-21",
@@ -281,6 +288,7 @@
     }
   ],
   "newsBaseline": [
+    "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",

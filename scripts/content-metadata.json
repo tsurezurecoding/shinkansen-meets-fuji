@@ -1735,6 +1735,14 @@
     "modified": "2026-11-05",
     "modifiedEvidence": "STORY-LOCALES-1105: user-requested localization of the existing English Maruko Bridge page, with a localized Godzilla article connection."
   },
+  "stories/captain-tsubasa.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-23",
+    "modifiedEvidence": "First edition of the Captain Tsubasa rail journey in ten languages.",
+    "representativeImage": false,
+    "imageReview": "Official video embedded on YouTube. Landscape photos retain their own credits."
+  },
   "stories/shinkalion.html": {
     "kind": "editorial article",
     "article": true,

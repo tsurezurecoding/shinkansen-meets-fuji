@@ -53,19 +53,24 @@ for(const lang of langs){
     if(url.origin===new URL(origin).origin)expect(fs.existsSync(path.join(root,decodeURI(url.pathname.slice(1)))),file+': missing responsive image '+url.pathname);
     expect(+image.getAttribute('width')>0&&+image.getAttribute('height')>0,file+': responsive image reserves dimensions');
   }
-  if(slug==='index')expect(doc.querySelectorAll('.story-card').length===STORY_SLUGS.length,file+': article cards must match the story inventory');
-  else{
+  if(slug==='index'){
+   const cards=[...doc.querySelectorAll('.shelf .index-story-grid .story-card a.poster')];
+   expect(!!doc.querySelector('.cover h1'),file+': series cover title');
+   expect(cards.length===STORY_SLUGS.length,file+': article cards must match the story inventory');
+   for(const id of STORY_SLUGS)expect(cards.some(a=>a.href===origin+storyFile(lang,id)&&a.querySelector('img[src]')),file+': missing illustrated local story link '+id);
+  }else{
    expect(!!doc.querySelector('.feature-story'),file+': article body');
+   expect(doc.querySelector('.story-stage .story-back')?.href===origin+storyFile(lang),file+': hero must link back to the localized story index');
    for(const section of doc.querySelectorAll('.feature-story section'))if(section.querySelector('h2'))expect(!!section.id,file+': chapter id');
-   expect(doc.querySelectorAll('.picker-list a').length===5,file+': five photo navigation links');
-   expect(doc.querySelectorAll('.photo-stories .story-card').length===4,file+': four related photo cards');
+   expect(!doc.querySelector('.story-picker, .picker-list') && !!doc.querySelector('main > .feature-story + .more-stories'),file+': related stories only after the article');
+   expect(doc.querySelectorAll('.photo-stories .story-card').length===STORY_SLUGS.length-1,file+': one card for each other story');
    if(lang!=='ja')expect(!doc.querySelector('.copy-chunk'),file+': Japanese wrapping marker');
    if(slug==='shinkalion'){
     const frames=[...doc.querySelectorAll('.trailer-player iframe')];
     expect(frames.length===2,file+': two approved official videos');
     for(const id of ['DZn2SFhCsRc','OWXJC2-Ar0Q'])expect(frames.some(frame=>frame.src.startsWith('https://www.youtube-nocookie.com/embed/'+id+'?')&&frame.getAttribute('referrerpolicy')==='strict-origin-when-cross-origin'&&frame.title),file+': approved video/referrer/title '+id);
    }else {
-    const expected=slug==='shogun'?['VQfAzBXL1JY']:slug==='godzilla'?['F_1FnUxXk8E']:[];
+    const expected=slug==='captain-tsubasa'?['K6zQ1qs2hLY']:slug==='shogun'?['VQfAzBXL1JY']:slug==='godzilla'?['F_1FnUxXk8E']:[];
     const frames=[...doc.querySelectorAll('.trailer-player iframe')];
     expect(frames.length===expected.length,file+': discoverable official videos');
     for(const id of expected)expect(frames.some(frame=>frame.src.startsWith('https://www.youtube-nocookie.com/embed/'+id+'?')&&frame.getAttribute('referrerpolicy')==='strict-origin-when-cross-origin'&&frame.title),file+': approved video/referrer/title '+id);

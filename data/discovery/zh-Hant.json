@@ -109,7 +109,7 @@
     {
       "id": "story_window",
       "title": "車窗外相連的故事",
-      "description": "哥吉拉、SHŌGUN、搖曳露營△、七龍珠與新幹線變形機器人：從故事走進日本的土地。",
+      "description": "哥吉拉、SHŌGUN、搖曳露營△、七龍珠、新幹線變形機器人與足球小將：從故事走進日本的土地。",
       "path": "/zh-Hant/stories/index.html",
       "image": "/images/20261103_sekigahara-landscape_michikusa_45599.jpg",
       "label": "STORIES"
@@ -132,6 +132,13 @@
     }
   ],
   "news": [
+    {
+      "id": "story-captain-tsubasa",
+      "date": "2026-12-23",
+      "kind": "story",
+      "title": "搭新幹線走進《足球小將翼》的世界，看看大空翼長大的靜岡",
+      "path": "/zh-Hant/stories/captain-tsubasa.html"
+    },
     {
       "id": "yakitori-guide",
       "date": "2026-12-21",
@@ -281,6 +288,7 @@
     }
   ],
   "newsBaseline": [
+    "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",
     "kakegawa-city-hall-added",

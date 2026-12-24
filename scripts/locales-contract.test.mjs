@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'ut
 
 test('Italian and Thai share every regular translated route and leave limited editions behind', () => {
   const routes = [...new Set([...locales.routes, ...Object.keys(locales.episodes)])];
-  assert.equal(routes.length, 90, '89 canonical pages including Anko, Ukiyo-e, Yokai, Udon & Soba, Kanto-Kansai, Tonkatsu, Oden and Yakitori, and the Ibuki A-seat alias');
+  assert.equal(routes.length, 91, '90 canonical pages including Captain Tsubasa, Anko, Ukiyo-e, Yokai, Udon & Soba, Kanto-Kansai, Tonkatsu, Oden and Yakitori, and the Ibuki A-seat alias');
   assert.deepEqual(locales.starter, []);
   for (const lang of ['it', 'th']) {
     assert.ok(locales.coreLanguages.includes(lang));
@@ -99,9 +99,10 @@ test('edition registry loads before synchronous routing and after the base URL',
     assert.equal(withLocaleRegistry(html, '../'), html);
   }
 });
-test('new editions match the 46 active pages and Arabic stays guide-only', () => {
-  assert.equal(locales.routes.length, 46);
-  assert.equal(new Set(locales.routes).size, 46);
+test('new editions match the 47 active pages and Arabic stays guide-only', () => {
+  assert.ok(locales.routes.includes('stories/captain-tsubasa.html'));
+  assert.equal(locales.routes.length, 47);
+  assert.equal(new Set(locales.routes).size, 47);
   assert.deepEqual(locales.supported('factories.html'),locales.languages);
   assert.deepEqual(locales.supported('iga-ueno.html'),locales.languages);
   assert.deepEqual(locales.supported('omamori.html'),locales.languages);

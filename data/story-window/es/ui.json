@@ -1,7 +1,7 @@
 {
   "series": {
     "name": "Historias al otro lado de la ventana",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball y Shinkalion: sigue historias conocidas hasta los paisajes y las ciudades de los ferrocarriles de Japón.",
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion y Oliver y Benji: sigue historias conocidas hasta los paisajes y las ciudades de los ferrocarriles de Japón.",
     "kicker": "Del cine, las series y el manga a lugares de Japón",
     "hook": "Una historia conocida. Otra forma de ver Japón.",
     "lead": "Un río de una película. Un lago de los viajes de Rin. Un lugar donde cambió la historia, la ciudad donde vivió un mangaka y trenes que se convierten en robots. Lleva una historia contigo y el trayecto entre Tokyo, Nagoya y Kyoto también será parte del descubrimiento.",
@@ -29,7 +29,7 @@
   },
   "zukan": {
     "title": "Historias al otro lado de la ventana",
-    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball y Shinkalion: historias que llevan a lugares de Japón."
+    "description": "Godzilla, SHŌGUN, Laid-Back Camp, Dragon Ball, Shinkalion y Oliver y Benji: historias que llevan a lugares de Japón."
   },
   "stories": {
     "godzilla": {
@@ -106,6 +106,21 @@
       "searchTitle": "Shinkalion y el Shinkansen | Del N700A y el N700S a los museos ferroviarios",
       "searchDescription": "En Shinkalion, trenes Shinkansen reales se transforman en robots. De los vídeos oficiales y los trenes N700A y N700S a los museos ferroviarios de Nagoya y Kyoto.",
       "cardMarkup": "<li class=\"story-card\" data-theme=\"mecha\">\n          <a class=\"story-card-link\" href=\"shinkalion.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/display/20260712_n700a_michikusa-480.webp\" width=\"1600\" height=\"900\" alt=\"\" loading=\"lazy\" decoding=\"async\" srcset=\"assets/display/20260712_n700a_michikusa-160.webp 160w, assets/display/20260712_n700a_michikusa-480.webp 480w, assets/display/20260712_n700a_michikusa-960.webp 960w, assets/display/20260712_n700a_michikusa-1440.webp 1440w\" sizes=\"(max-width: 520px) 320px, (max-width: 1000px) 45vw, 280px\"><span class=\"story-card-category\">05 / Anime de robots</span><span class=\"story-card-work\">Shinkalion</span></div>\n\n            <div class=\"story-card-copy\">\n              <p class=\"story-place\">Nagoya y Kyoto</p>\n              <h3>Conoce el tren real</h3>\n              <p>Tras ver la transformación, viaja para conocer el tren real. </p>\n              <span class=\"story-card-arrow\" aria-hidden=\"true\">→</span>\n            </div>\n          </a>\n          <p class=\"story-card-credit\">Foto: michikusa</p>\n        </li>"
+    },
+    "captain-tsubasa": {
+      "label": "Oliver y Benji",
+      "place": "Río Fuji・Shimizu",
+      "relation": "Manga",
+      "title": "Shizuoka, donde creció Oliver",
+      "hook": "¿Cómo lo llamabas de pequeño?",
+      "deck": "¿Oliver, Holly o Tsubasa? Recorre en Shinkansen la tierra del protagonista de Captain Tsubasa.",
+      "route": "Río Fuji・Shimizu",
+      "alt": "Río Fuji・Shimizu",
+      "credit": "Foto: michikusa",
+      "spotLink": "Shizuoka, donde creció Oliver",
+      "searchTitle": "Shizuoka, donde creció Oliver | Oliver y Benji",
+      "searchDescription": "¿Cómo lo llamabas de pequeño? ¿Oliver, Holly o Tsubasa? Recorre en Shinkansen la tierra del protagonista de Captain Tsubasa.",
+      "cardMarkup": "<li class=\"story-card\" data-theme=\"football\"><a class=\"story-card-link\" href=\"captain-tsubasa.html\"><div class=\"story-card-visual\"><img class=\"story-card-image\" src=\"assets/images/kanto-kansai/hero-fujikawa.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"story-card-category\">06 / Manga</span><span class=\"story-card-work\">Oliver y Benji</span></div><div class=\"story-card-copy\"><p class=\"story-place\">Río Fuji・Shimizu</p><h3>Shizuoka, donde creció Oliver</h3><p>¿Cómo lo llamabas de pequeño?</p><span class=\"story-card-arrow\" aria-hidden=\"true\">→</span></div></a><p class=\"story-card-credit\">Foto: michikusa</p></li>"
     }
   },
   "map": {

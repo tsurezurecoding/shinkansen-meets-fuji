@@ -982,7 +982,10 @@ function selectExistingScope(changes, options = {}) {
     'scripts/content-metadata.json','scripts/templates/site-source/zukan.html.tpl','scripts/validate-site-navigation.mjs','scripts/validate-language-pages.mjs','scripts/validate-castle-locales.mjs','scripts/validate-utility-locales.mjs','scripts/audit-site.mjs',
     'scripts/release-scope.mjs','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs','scripts/editorial-notes.test.mjs','scripts/shared/site-chrome.mjs','scripts/generate-site-chrome.test.mjs',
   ]);
-  const storyPage = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?(?:stories\/(?:index|godzilla|shogun|yurucamp|dragonball)\.html|zukan\.html|spots\/(?:kiyosu|sekigahara-battlefield|hamanako|maruko-bridge)\.html)$/;
+  storyIntegrationFiles.add('scripts/shared/story-editorial.mjs');
+  storyIntegrationFiles.add('scripts/content-news.test.mjs');
+  const storyNews = files.includes("scripts/content-news.json");
+  const storyPage = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?(?:stories\/(?:index|godzilla|shogun|yurucamp|dragonball|shinkalion|captain-tsubasa)\.html|zukan\.html|spots\/(?:kiyosu|sekigahara-battlefield|hamanako|maruko-bridge)\.html)$/;
   const storyInput = /^(?:data\/story-window\/|images\/story-window\/|story-window(?:-[a-z]+)?\.(?:js|css)$)/;
   // The new pages reuse ten shell payloads. The four translated spot hosts
   // share one new rail variant whose Maruko destination now has a local edition.
@@ -996,10 +999,10 @@ function selectExistingScope(changes, options = {}) {
     const allowed = new Set(['build:pages','check:stories','check:site']);
     storyPackage = isDeepStrictEqual(oldRest,newRest) && [...new Set([...Object.keys(oldScripts),...Object.keys(newScripts)])].every(key=>allowed.has(key)||oldScripts[key]===newScripts[key]);
   }
-  if (storyChange && storyPackage && changes.every(({path:file,status}) => status !== 'D' && (storyIntegrationFiles.has(file) || storyPage.test(file) || storyInput.test(file) || storyShells.has(file) || /^(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/utility-data\.js$/.test(file) || /\.(?:html|tpl)$/.test(file) && versionOnly(file) || marukoLinkOnly(file) || menuReferenceOnly(file) || chromeExtractionOnly(file)))) return {
+  if (storyChange && storyPackage && changes.every(({path:file,status}) => status !== 'D' && (storyIntegrationFiles.has(file) || storyNews && (file === "scripts/content-news.json" || file === "data/discovery/local-news.js" || discoveryFeed.test(file) || /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?index\.html$/.test(file)) || storyPage.test(file) || storyInput.test(file) || storyShells.has(file) || /^(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/utility-data\.js$/.test(file) || /\.(?:html|tpl)$/.test(file) && versionOnly(file) || marukoLinkOnly(file) || menuReferenceOnly(file) || chromeExtractionOnly(file)))) return {
     scope:'story-window', needsDependencies:true, pagesCandidate:true,
     reason:'Localized story pages and four existing spot connections; shared asset-version consumers are checked without rerendering unrelated content',
-    commands:[...syntax,node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs'),node('--test','--test-name-pattern=native Maruko','scripts/generate-site-chrome.test.mjs'),
+    commands:[...syntax,...(storyNews?[node('--test','scripts/content-news.test.mjs'),node('scripts/generate-discovery.mjs','--check')]:[]),node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs'),node('--test','--test-name-pattern=native Maruko','scripts/generate-site-chrome.test.mjs'),
       node('scripts/generate-story-window-pages.mjs','--check'),node('scripts/validate-story-window.mjs'),
       ...['kiyosu','sekigahara-battlefield','hamanako','maruko-bridge'].map(id=>node('scripts/generate-castle-locales.mjs','--route',`spots/${id}.html`,'--check')),
       node('scripts/generate-utility-locales.mjs','--route','zukan.html','--check'),
