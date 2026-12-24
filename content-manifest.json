@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "957f6d3a53b1ba6e",
+  "contentVersion": "a76d36c9ab064c8e",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -2149,8 +2149,8 @@
     {
       "path": "de/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/de/stories/captain-tsubasa.html",
-      "bytes": 24437,
-      "sha256": "b47da91fc382d862c0f31e6a41d16e5650ee21453fbd265531c7a2e508b62520"
+      "bytes": 24813,
+      "sha256": "9afa8fba7803aea3d9d104d792d5cd84b6c7ce36d53aa1f798128e1a08b3553e"
     },
     {
       "path": "de/stories/dragonball.html",
@@ -2521,8 +2521,8 @@
     {
       "path": "en/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/en/stories/captain-tsubasa.html",
-      "bytes": 24246,
-      "sha256": "7616931dff363c881e8936335917643ff778fb43e0523ee9e3a0d07316287b72"
+      "bytes": 24622,
+      "sha256": "f2c37ee64213fe4eba79202a8a3d6f2a5ee2485393402c8518eda2c7f73a81db"
     },
     {
       "path": "en/stories/dragonball.html",
@@ -3079,8 +3079,8 @@
     {
       "path": "es/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/es/stories/captain-tsubasa.html",
-      "bytes": 24435,
-      "sha256": "3df99c7c948f6b9b96b600f4cf0fb64f49f8ab479b1ac5a51370e92988d7d94d"
+      "bytes": 24811,
+      "sha256": "97b09312b7201c3e5b390cd67dcab0c2d58266d342e329b965c40f5c8be9d2ec"
     },
     {
       "path": "es/stories/dragonball.html",
@@ -3709,8 +3709,8 @@
     {
       "path": "fr/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/fr/stories/captain-tsubasa.html",
-      "bytes": 24581,
-      "sha256": "0265ec764bb9c31e3526296e5853b869764b8c3f854e99c4cf175afe7e6ac383"
+      "bytes": 24957,
+      "sha256": "412e78fe00c54a11a1af7995e5a4d1fd2fc9c636b2bcfddcdae53834ac87e4a4"
     },
     {
       "path": "fr/stories/dragonball.html",
@@ -7489,8 +7489,8 @@
     {
       "path": "it/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/it/stories/captain-tsubasa.html",
-      "bytes": 24361,
-      "sha256": "3dfeb86bb7b3a81fd23315189d50e6eb7f2e9d1ef5d54b65576ba1501dd75e42"
+      "bytes": 24737,
+      "sha256": "0cba57819094b893acd08b46e8eeb48ec71c34c2cf3959213c972684c5a4ce61"
     },
     {
       "path": "it/stories/dragonball.html",
@@ -8089,8 +8089,8 @@
     {
       "path": "ko/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/ko/stories/captain-tsubasa.html",
-      "bytes": 25380,
-      "sha256": "42b0818c87069db53236bed4acb4897dba97e07dac28df8685ddbc4502d83c45"
+      "bytes": 25756,
+      "sha256": "815bde47c7ec0485ec244645c58f8789229fc9751ae703b6b1fded221bfec3e0"
     },
     {
       "path": "ko/stories/dragonball.html",
@@ -10303,8 +10303,8 @@
     {
       "path": "th/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/th/stories/captain-tsubasa.html",
-      "bytes": 31475,
-      "sha256": "5895bcc0c7fccc329255fe2a38315622e1784276c6bee1da49f09bbcc6737e76"
+      "bytes": 31851,
+      "sha256": "09dec220f6b76651c0e5126d4e1719bce6e268bdbd41f344ddd69936e2b58f03"
     },
     {
       "path": "th/stories/dragonball.html",
@@ -11155,8 +11155,8 @@
     {
       "path": "zh-Hans/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/captain-tsubasa.html",
-      "bytes": 24237,
-      "sha256": "e644755cdf23419e9631eef3dbb3d4c69e9d8bb7be7b6e584a88b66c27d63f12"
+      "bytes": 24618,
+      "sha256": "7a5f38e5528f749afe5c64caad250e3987bb74abcf2bebbe3dfe99cb761fdef2"
     },
     {
       "path": "zh-Hans/stories/dragonball.html",
@@ -11713,8 +11713,8 @@
     {
       "path": "zh-Hant/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/captain-tsubasa.html",
-      "bytes": 24200,
-      "sha256": "331e784a2fa27b1c0856d8858285fcd212bfe67cf7ceab3f568f534153650ef9"
+      "bytes": 24581,
+      "sha256": "ef9da6c5904a3f655e6d85100ec414a8359971337c0b0a2cd7a028b59c15af19"
     },
     {
       "path": "zh-Hant/stories/dragonball.html",
