@@ -180,6 +180,9 @@
     picker = window.MADO_TRAIN_PICKER.mount(pickerHost, {
       route: RT, timetable: timetable, lang: lang, direction: STATE.dir, boardId: STATE.board, time: STATE.time,
       includeTerminal: true,
+      rideDate: function() {
+        return forecastDates[STATE.day] || new Date(Date.now() + (9 + STATE.day * 24) * 3600000).toISOString().slice(0, 10);
+      },
       onChange: function(journey) {
         updateJourney(journey);
         STATE.selectedTrain = null;
@@ -327,6 +330,7 @@
     button.addEventListener("click", function() {
       STATE.day = Number(button.dataset.day);
       renderCharts();
+      if (picker) picker.dateChanged();
       renderRide();
     });
   });

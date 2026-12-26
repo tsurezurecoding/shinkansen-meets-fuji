@@ -1,15 +1,15 @@
 window.SHINKANSEN_TIMETABLE = {
   "schemaVersion": 1,
-  "datasetId": "tokaido-sanyo-shinkansen-basic-2026-03-14-january-2027",
+  "datasetId": "tokaido-sanyo-shinkansen-operating-days-2026-12-21-2027-03-12",
   "updatedAt": "2026-12-26",
   "validFrom": "2026-03-14",
   "snapshotMonth": "2027-01",
-  "scope": "MVP subset of Tokaido/Sanyo Shinkansen trains used by Shinkansen Meets Fuji",
+  "scope": "Tokaido/Sanyo Shinkansen trains calling at Shinagawa or Shin-Yokohama, with operating days",
   "notes": [
     "This dataset is a reusable static snapshot for the MVP.",
     "Times are based on public timetable references and should be treated as scheduled/basic timetable data.",
-    "This subset does not cover every seasonal or extra train. Operating dates, platform changes, and delays are not modeled.",
-    "All retained train entries were checked against the JR East January 2027 train pages reached from Shinagawa and Shin-Yokohama station timetables. This is a static scheduled-time snapshot.",
+    "Extra trains and operating days are included for operatingPeriod. Trains that never call at Shinagawa or Shin-Yokohama, platform changes, and delays are not modeled.",
+    "All train entries and operating calendars come from the JR East January 2027 train pages reached from Shinagawa and Shin-Yokohama station timetables. The same train number has one entry per timetable variant; days tells them apart.",
     "The Tokaido Shinkansen timetable revision announced for March 13, 2027 is not reflected."
   ],
   "sources": [
@@ -252,6 +252,16 @@ window.SHINKANSEN_TIMETABLE = {
       "Kokura": 250
     }
   },
+  "arrivalsSource": {
+    "name": "JR East timetable (English), train pages reached from the Shinagawa and Shin-Yokohama Tokaido Shinkansen station timetables",
+    "url": "https://timetables.jreast.co.jp/en/timetable/list0788.html",
+    "edition": "2701",
+    "fetchedAt": "2026-12-26"
+  },
+  "operatingPeriod": {
+    "from": "2026-12-21",
+    "to": "2027-03-12"
+  },
   "trains": [
     {
       "type": "Nozomi",
@@ -439,6 +449,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:08",
         "Shinagawa": "08:19"
       },
+      "days": "ffc713cf9f3e78fc70000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021591.html"
     },
     {
@@ -459,6 +470,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "07:54",
         "Shinagawa": "08:05"
       },
+      "days": "8407122850a14a8448000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177051.html"
     },
     {
@@ -481,6 +493,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:15",
         "Shinagawa": "08:26"
       },
+      "days": "000400000000002000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021601.html"
     },
     {
@@ -709,6 +722,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:30",
         "Shinagawa": "08:41"
       },
+      "days": "880400018000003040000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021611.html"
     },
     {
@@ -823,7 +837,45 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:11",
         "Shinagawa": "09:22"
       },
+      "days": "fffffffffffffffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177061.html"
+    },
+    {
+      "type": "Kodama",
+      "number": 800,
+      "direction": "east",
+      "originStation": "Nagoya",
+      "destination": "Tokyo",
+      "times": {
+        "Nagoya": "06:42",
+        "Mikawa-Anjo": "07:00",
+        "Toyohashi": "07:15",
+        "Hamamatsu": "07:30",
+        "Kakegawa": "07:45",
+        "Shizuoka": "08:06",
+        "Shin-Fuji": "08:22",
+        "Mishima": "08:36",
+        "Atami": "08:44",
+        "Odawara": "08:56",
+        "Shin-Yokohama": "09:12",
+        "Shinagawa": "09:23",
+        "Tokyo": "09:30"
+      },
+      "arrivals": {
+        "Mikawa-Anjo": "06:52",
+        "Toyohashi": "07:12",
+        "Hamamatsu": "07:27",
+        "Kakegawa": "07:40",
+        "Shizuoka": "07:58",
+        "Shin-Fuji": "08:17",
+        "Mishima": "08:31",
+        "Atami": "08:43",
+        "Odawara": "08:51",
+        "Shin-Yokohama": "09:11",
+        "Shinagawa": "09:22"
+      },
+      "days": "000000000000000003ffc",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129101.html"
     },
     {
       "type": "Kodama",
@@ -845,6 +897,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "07:05",
         "Shinagawa": "07:17"
       },
+      "days": "f983e3cf9f3e74f973e7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129031.html"
     },
     {
@@ -901,6 +954,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:47",
         "Shinagawa": "08:59"
       },
+      "days": "fc07f3efcfbf7efe78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021632.html"
     },
     {
@@ -932,44 +986,6 @@ window.SHINKANSEN_TIMETABLE = {
         "Shinagawa": "09:35"
       },
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062311.html"
-    },
-    {
-      "type": "Kodama",
-      "number": 800,
-      "direction": "east",
-      "originStation": "Gifu-Hashima",
-      "destination": "Tokyo",
-      "times": {
-        "Gifu-Hashima": "06:30",
-        "Nagoya": "06:42",
-        "Mikawa-Anjo": "07:00",
-        "Toyohashi": "07:15",
-        "Hamamatsu": "07:30",
-        "Kakegawa": "07:45",
-        "Shizuoka": "08:06",
-        "Shin-Fuji": "08:22",
-        "Mishima": "08:36",
-        "Atami": "08:44",
-        "Odawara": "08:56",
-        "Shin-Yokohama": "09:12",
-        "Shinagawa": "09:23",
-        "Tokyo": "09:30"
-      },
-      "arrivals": {
-        "Nagoya": "06:40",
-        "Mikawa-Anjo": "06:52",
-        "Toyohashi": "07:12",
-        "Hamamatsu": "07:27",
-        "Kakegawa": "07:40",
-        "Shizuoka": "07:58",
-        "Shin-Fuji": "08:17",
-        "Mishima": "08:31",
-        "Atami": "08:43",
-        "Odawara": "08:51",
-        "Shin-Yokohama": "09:11",
-        "Shinagawa": "09:22"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177061.html"
     },
     {
       "type": "Kodama",
@@ -1089,6 +1105,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:26",
         "Shinagawa": "11:38"
       },
+      "days": "06e0102400010a0400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089541.html"
     },
     {
@@ -1111,6 +1128,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:54",
         "Shinagawa": "09:05"
       },
+      "days": "a00603e38304007460000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021641.html"
     },
     {
@@ -1163,6 +1181,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "07:29",
         "Shinagawa": "07:40"
       },
+      "days": "f983e3cf9f3e74f973e7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129041.html"
     },
     {
@@ -1185,6 +1204,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:06",
         "Shinagawa": "09:17"
       },
+      "days": "fd8ffbffdfbf7fff7bf7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/033651.html"
     },
     {
@@ -1207,6 +1227,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:08",
         "Shinagawa": "09:20"
       },
+      "days": "0fc610000000001000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021651.html"
     },
     {
@@ -1255,6 +1276,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:14",
         "Shinagawa": "09:25"
       },
+      "days": "200600008402003c00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021661.html"
     },
     {
@@ -1277,6 +1299,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "07:49",
         "Shinagawa": "08:01"
       },
+      "days": "f983e3cf9f3e74f973e7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129051.html"
     },
     {
@@ -1413,6 +1436,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:32",
         "Shinagawa": "09:43"
       },
+      "days": "ffe613efdf0f5afc78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021671.html"
     },
     {
@@ -1589,6 +1613,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:17",
         "Shinagawa": "08:29"
       },
+      "days": "f983e3cf9f3e74f973e7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129061.html"
     },
     {
@@ -1623,7 +1648,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:26",
         "Shinagawa": "12:38"
       },
+      "days": "0fe6102040800a0608000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176981.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 118,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "08:53",
+        "Okayama": "09:29",
+        "Shin-Kobe": "10:01",
+        "Shin-Osaka": "10:15",
+        "Kyoto": "10:30",
+        "Nagoya": "11:06",
+        "Shin-Yokohama": "12:27",
+        "Shinagawa": "12:39",
+        "Tokyo": "12:45"
+      },
+      "arrivals": {
+        "Okayama": "09:28",
+        "Shin-Kobe": "10:00",
+        "Shin-Osaka": "10:13",
+        "Kyoto": "10:29",
+        "Nagoya": "11:04",
+        "Shin-Yokohama": "12:26",
+        "Shinagawa": "12:38"
+      },
+      "days": "000000000800000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177141.html"
     },
     {
       "type": "Nozomi",
@@ -1645,6 +1700,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "09:56",
         "Shinagawa": "10:08"
       },
+      "days": "f90febefdfff7ffbfff7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026411.html"
     },
     {
@@ -1667,6 +1723,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:02",
         "Shinagawa": "10:13"
       },
+      "days": "a6ee11e7c78f1a7c78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021701.html"
     },
     {
@@ -1839,6 +1896,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:47",
         "Shinagawa": "12:58"
       },
+      "days": "0fe110800201080408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176991.html"
     },
     {
@@ -1919,6 +1977,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "08:44",
         "Shinagawa": "08:55"
       },
+      "days": "f983e3cf9f3e74f973e7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/129071.html"
     },
     {
@@ -1941,6 +2000,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:16",
         "Shinagawa": "10:28"
       },
+      "days": "306e1021c0810a3c08000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027691.html"
     },
     {
@@ -2025,6 +2085,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:32",
         "Shinagawa": "10:43"
       },
+      "days": "f80e63efdf8f5b7a78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027681.html"
     },
     {
@@ -2047,6 +2108,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:34",
         "Shinagawa": "10:46"
       },
+      "days": "048e00000001000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027671.html"
     },
     {
@@ -2069,6 +2131,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:45",
         "Shinagawa": "10:56"
       },
+      "days": "080e00000000080400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027661.html"
     },
     {
@@ -2161,6 +2224,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "10:47",
         "Shinagawa": "10:58"
       },
+      "days": "ffeffbffdfff7ffefc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128281.html"
     },
     {
@@ -2221,6 +2285,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:02",
         "Shinagawa": "11:13"
       },
+      "days": "a4ee10e3cb8f1afc78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027641.html"
     },
     {
@@ -2321,6 +2386,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:45",
         "Shinagawa": "13:56"
       },
+      "days": "0fee102000800a0c88000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089551.html"
     },
     {
@@ -2343,6 +2409,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:08",
         "Shinagawa": "11:20"
       },
+      "days": "17ee102000010a0408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027631.html"
     },
     {
@@ -2405,6 +2472,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:47",
         "Shinagawa": "13:58"
       },
+      "days": "040910000004080000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089561.html"
     },
     {
@@ -2427,6 +2495,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:16",
         "Shinagawa": "11:28"
       },
+      "days": "06ee102441811a3c08000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027621.html"
     },
     {
@@ -2483,6 +2552,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:26",
         "Shinagawa": "11:38"
       },
+      "days": "f91fefdbfffef5fbffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026391.html"
     },
     {
@@ -2533,6 +2603,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:32",
         "Shinagawa": "11:43"
       },
+      "days": "fc0e73ebcf9f5ffe78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027612.html"
     },
     {
@@ -2567,7 +2638,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:06",
         "Shinagawa": "14:17"
       },
+      "days": "0fe910206080080600000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075852.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 132,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "10:29",
+        "Okayama": "11:05",
+        "Himeji": "11:26",
+        "Shin-Kobe": "11:42",
+        "Shin-Osaka": "11:57",
+        "Kyoto": "12:13",
+        "Nagoya": "12:49",
+        "Shin-Yokohama": "14:07",
+        "Shinagawa": "14:18",
+        "Tokyo": "14:24"
+      },
+      "arrivals": {
+        "Okayama": "11:04",
+        "Himeji": "11:25",
+        "Shin-Kobe": "11:41",
+        "Shin-Osaka": "11:55",
+        "Kyoto": "12:11",
+        "Nagoya": "12:47",
+        "Shin-Yokohama": "14:06",
+        "Shinagawa": "14:17"
+      },
+      "days": "000600800000000008000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176931.html"
     },
     {
       "type": "Nozomi",
@@ -2597,6 +2700,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:06",
         "Shinagawa": "13:17"
       },
+      "days": "0fef122440800a0608000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176921.html"
     },
     {
@@ -2727,6 +2831,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "11:47",
         "Shinagawa": "11:58"
       },
+      "days": "04ee002040010a0c08000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027581.html"
     },
     {
@@ -2749,6 +2854,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:02",
         "Shinagawa": "12:13"
       },
+      "days": "8eef1060c1831bbc58000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027571.html"
     },
     {
@@ -2815,6 +2921,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:08",
         "Shinagawa": "12:20"
       },
+      "days": "07ee00000000000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027561.html"
     },
     {
@@ -2879,7 +2986,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:47",
         "Shinagawa": "14:58"
       },
+      "days": "000f000040c0080288000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089582.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 138,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "11:12",
+        "Fukuyama": "11:35",
+        "Okayama": "11:52",
+        "Shin-Kobe": "12:24",
+        "Shin-Osaka": "12:39",
+        "Kyoto": "12:54",
+        "Nagoya": "13:29",
+        "Shin-Yokohama": "14:48",
+        "Shinagawa": "14:59",
+        "Tokyo": "15:06"
+      },
+      "arrivals": {
+        "Fukuyama": "11:34",
+        "Okayama": "11:51",
+        "Shin-Kobe": "12:23",
+        "Shin-Osaka": "12:37",
+        "Kyoto": "12:53",
+        "Nagoya": "13:28",
+        "Shin-Yokohama": "14:47",
+        "Shinagawa": "14:58"
+      },
+      "days": "000000000001000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062921.html"
     },
     {
       "type": "Nozomi",
@@ -2935,6 +3074,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:26",
         "Shinagawa": "12:38"
       },
+      "days": "f009efdfb77ff5f9f7f7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089311.html"
     },
     {
@@ -2985,6 +3125,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:32",
         "Shinagawa": "12:43"
       },
+      "days": "ffeff3e7c58f5ffef8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027541.html"
     },
     {
@@ -3115,6 +3256,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "12:47",
         "Shinagawa": "12:58"
       },
+      "days": "b01e8471e182d7bbf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027501.html"
     },
     {
@@ -3137,6 +3279,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:02",
         "Shinagawa": "13:13"
       },
+      "days": "04ef00000000000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027491.html"
     },
     {
@@ -3203,6 +3346,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:06",
         "Shinagawa": "13:17"
       },
+      "days": "f010ed5bbd7ff5f9f4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027481.html"
     },
     {
@@ -3267,7 +3411,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:47",
         "Shinagawa": "15:58"
       },
+      "days": "06cf00000000800400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062961.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 146,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "12:12",
+        "Fukuyama": "12:35",
+        "Okayama": "12:52",
+        "Shin-Kobe": "13:24",
+        "Shin-Osaka": "13:39",
+        "Kyoto": "13:54",
+        "Nagoya": "14:29",
+        "Shin-Yokohama": "15:48",
+        "Shinagawa": "15:59",
+        "Tokyo": "16:06"
+      },
+      "arrivals": {
+        "Fukuyama": "12:34",
+        "Okayama": "12:51",
+        "Shin-Kobe": "13:23",
+        "Shin-Osaka": "13:37",
+        "Kyoto": "13:53",
+        "Nagoya": "14:28",
+        "Shin-Yokohama": "15:47",
+        "Shinagawa": "15:58"
+      },
+      "days": "002034000000000a80000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062941.html"
     },
     {
       "type": "Nozomi",
@@ -3323,6 +3499,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:26",
         "Shinagawa": "13:38"
       },
+      "days": "f01feddefb7ef7f9f7ffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075821.html"
     },
     {
@@ -3373,6 +3550,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:34",
         "Shinagawa": "13:46"
       },
+      "days": "0fee00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027411.html"
     },
     {
@@ -3501,6 +3679,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "13:47",
         "Shinagawa": "13:58"
       },
+      "days": "f076a652fbcbd5b7f4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027401.html"
     },
     {
@@ -3535,6 +3714,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:26",
         "Shinagawa": "16:38"
       },
+      "days": "0bff04000000000080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062981.html"
     },
     {
@@ -3557,6 +3737,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:02",
         "Shinagawa": "14:13"
       },
+      "days": "00ff04000000010000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027381.html"
     },
     {
@@ -3623,6 +3804,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:06",
         "Shinagawa": "14:17"
       },
+      "days": "f000eb5f9f7ff7f9f4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027372.html"
     },
     {
@@ -3687,37 +3869,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:48",
         "Shinagawa": "16:59"
       },
+      "days": "0fff00000100010e80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062991.html"
-    },
-    {
-      "type": "Nozomi",
-      "number": 146,
-      "direction": "east",
-      "originStation": "Hiroshima",
-      "destination": "Tokyo",
-      "times": {
-        "Hiroshima": "12:12",
-        "Fukuyama": "12:35",
-        "Okayama": "12:52",
-        "Shin-Kobe": "13:24",
-        "Shin-Osaka": "13:39",
-        "Kyoto": "13:54",
-        "Nagoya": "14:29",
-        "Shin-Yokohama": "15:48",
-        "Shinagawa": "15:59",
-        "Tokyo": "16:06"
-      },
-      "arrivals": {
-        "Fukuyama": "12:34",
-        "Okayama": "12:51",
-        "Shin-Kobe": "13:23",
-        "Shin-Osaka": "13:37",
-        "Kyoto": "13:53",
-        "Nagoya": "14:28",
-        "Shin-Yokohama": "15:47",
-        "Shinagawa": "15:58"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062941.html"
     },
     {
       "type": "Nozomi",
@@ -3823,6 +3976,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:34",
         "Shinagawa": "14:46"
       },
+      "days": "0fef00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027331.html"
     },
     {
@@ -3953,6 +4107,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "14:47",
         "Shinagawa": "14:58"
       },
+      "days": "f0a0e67fab0ed5f974000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027311.html"
     },
     {
@@ -3987,7 +4142,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:26",
         "Shinagawa": "17:38"
       },
+      "days": "193e04008000810a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063001.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 158,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "13:49",
+        "Okayama": "14:28",
+        "Shin-Kobe": "15:01",
+        "Shin-Osaka": "15:15",
+        "Kyoto": "15:30",
+        "Nagoya": "16:06",
+        "Shin-Yokohama": "17:27",
+        "Shinagawa": "17:39",
+        "Tokyo": "17:45"
+      },
+      "arrivals": {
+        "Okayama": "14:27",
+        "Shin-Kobe": "15:00",
+        "Shin-Osaka": "15:13",
+        "Kyoto": "15:29",
+        "Nagoya": "16:04",
+        "Shin-Yokohama": "17:26",
+        "Shinagawa": "17:38"
+      },
+      "days": "000100000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032571.html"
     },
     {
       "type": "Nozomi",
@@ -4009,6 +4194,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:02",
         "Shinagawa": "15:13"
       },
+      "days": "06ff04008000018080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027301.html"
     },
     {
@@ -4075,6 +4261,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:06",
         "Shinagawa": "15:17"
       },
+      "days": "f810fbff7ffff67bf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027291.html"
     },
     {
@@ -4139,7 +4326,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:48",
         "Shinagawa": "17:59"
       },
+      "days": "0fff00002002500c04000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063011.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 162,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "14:14",
+        "Okayama": "14:52",
+        "Shin-Kobe": "15:24",
+        "Shin-Osaka": "15:39",
+        "Kyoto": "15:54",
+        "Nagoya": "16:29",
+        "Shin-Yokohama": "17:49",
+        "Shinagawa": "18:00",
+        "Tokyo": "18:06"
+      },
+      "arrivals": {
+        "Okayama": "14:51",
+        "Shin-Kobe": "15:23",
+        "Shin-Osaka": "15:37",
+        "Kyoto": "15:52",
+        "Nagoya": "16:28",
+        "Shin-Yokohama": "17:48",
+        "Shinagawa": "17:59"
+      },
+      "days": "000004000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176951.html"
     },
     {
       "type": "Nozomi",
@@ -4161,6 +4378,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:16",
         "Shinagawa": "15:28"
       },
+      "days": "03ff04000000030c80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027271.html"
     },
     {
@@ -4217,6 +4435,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:26",
         "Shinagawa": "15:38"
       },
+      "days": "fff0ffffffffffffffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110791.html"
     },
     {
@@ -4267,6 +4486,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:32",
         "Shinagawa": "15:43"
       },
+      "days": "9fff8450a142b19ed4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027262.html"
     },
     {
@@ -4289,6 +4509,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:34",
         "Shinagawa": "15:46"
       },
+      "days": "00ee00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027251.html"
     },
     {
@@ -4319,7 +4540,43 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:06",
         "Shinagawa": "17:17"
       },
+      "days": "0ffe00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/030961.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 156,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "12:27",
+        "Kokura": "12:43",
+        "Hiroshima": "13:29",
+        "Okayama": "14:05",
+        "Himeji": "14:26",
+        "Shin-Kobe": "14:42",
+        "Shin-Osaka": "14:57",
+        "Kyoto": "15:14",
+        "Nagoya": "15:49",
+        "Shin-Yokohama": "17:07",
+        "Shinagawa": "17:18",
+        "Tokyo": "17:24"
+      },
+      "arrivals": {
+        "Kokura": "12:42",
+        "Hiroshima": "13:28",
+        "Okayama": "14:04",
+        "Himeji": "14:25",
+        "Shin-Kobe": "14:41",
+        "Shin-Osaka": "14:55",
+        "Kyoto": "15:12",
+        "Nagoya": "15:48",
+        "Shin-Yokohama": "17:06",
+        "Shinagawa": "17:17"
+      },
+      "days": "000104000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027651.html"
     },
     {
       "type": "Hikari",
@@ -4447,6 +4704,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "15:47",
         "Shinagawa": "15:58"
       },
+      "days": "f110c2f3f3ef77f174000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027231.html"
     },
     {
@@ -4481,7 +4739,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:26",
         "Shinagawa": "18:38"
       },
+      "days": "07ff04000140830c80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027471.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 168,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "14:49",
+        "Okayama": "15:28",
+        "Shin-Kobe": "16:01",
+        "Shin-Osaka": "16:15",
+        "Kyoto": "16:30",
+        "Nagoya": "17:06",
+        "Shin-Yokohama": "18:27",
+        "Shinagawa": "18:39",
+        "Tokyo": "18:45"
+      },
+      "arrivals": {
+        "Okayama": "15:27",
+        "Shin-Kobe": "16:00",
+        "Shin-Osaka": "16:13",
+        "Kyoto": "16:29",
+        "Nagoya": "17:04",
+        "Shin-Yokohama": "18:26",
+        "Shinagawa": "18:38"
+      },
+      "days": "000000000002000004000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031651.html"
     },
     {
       "type": "Nozomi",
@@ -4503,6 +4791,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:02",
         "Shinagawa": "16:13"
       },
+      "days": "0bff0410a800010080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027221.html"
     },
     {
@@ -4569,6 +4858,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:06",
         "Shinagawa": "16:17"
       },
+      "days": "f010ef6e5ffff7fbfc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027211.html"
     },
     {
@@ -4603,7 +4893,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:40",
         "Shinagawa": "18:52"
       },
+      "days": "037f00000000000004000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027451.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 170,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "15:08",
+        "Okayama": "15:46",
+        "Shin-Kobe": "16:19",
+        "Shin-Osaka": "16:33",
+        "Kyoto": "16:48",
+        "Nagoya": "17:22",
+        "Shin-Yokohama": "18:41",
+        "Shinagawa": "18:53",
+        "Tokyo": "19:00"
+      },
+      "arrivals": {
+        "Okayama": "15:45",
+        "Shin-Kobe": "16:18",
+        "Shin-Osaka": "16:31",
+        "Kyoto": "16:46",
+        "Nagoya": "17:21",
+        "Shin-Yokohama": "18:40",
+        "Shinagawa": "18:52"
+      },
+      "days": "000000008000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031661.html"
     },
     {
       "type": "Nozomi",
@@ -4625,6 +4945,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:08",
         "Shinagawa": "16:20"
       },
+      "days": "00ff0410a000010280000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027201.html"
     },
     {
@@ -4689,7 +5010,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:48",
         "Shinagawa": "18:59"
       },
+      "days": "0fef04502100860fb4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027421.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 172,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "15:12",
+        "Fukuyama": "15:35",
+        "Okayama": "15:52",
+        "Shin-Kobe": "16:24",
+        "Shin-Osaka": "16:39",
+        "Kyoto": "16:54",
+        "Nagoya": "17:29",
+        "Shin-Yokohama": "18:49",
+        "Shinagawa": "19:00",
+        "Tokyo": "19:06"
+      },
+      "arrivals": {
+        "Fukuyama": "15:34",
+        "Okayama": "15:51",
+        "Shin-Kobe": "16:23",
+        "Shin-Osaka": "16:37",
+        "Kyoto": "16:52",
+        "Nagoya": "17:28",
+        "Shin-Yokohama": "18:48",
+        "Shinagawa": "18:59"
+      },
+      "days": "101000000200510000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176961.html"
     },
     {
       "type": "Nozomi",
@@ -4711,6 +5064,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:16",
         "Shinagawa": "16:28"
       },
+      "days": "02ff04000040830a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034381.html"
     },
     {
@@ -4767,6 +5121,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:26",
         "Shinagawa": "16:38"
       },
+      "days": "f400fbffffffffff7fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110801.html"
     },
     {
@@ -4817,6 +5172,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:34",
         "Shinagawa": "16:46"
       },
+      "days": "056e00000000010080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034361.html"
     },
     {
@@ -4839,6 +5195,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:40",
         "Shinagawa": "16:52"
       },
+      "days": "011004000000010080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034351.html"
     },
     {
@@ -4969,7 +5326,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "16:48",
         "Shinagawa": "16:59"
       },
+      "days": "b00024d0a042deb134000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034341.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 178,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "15:49",
+        "Okayama": "16:28",
+        "Shin-Kobe": "17:01",
+        "Shin-Osaka": "17:15",
+        "Kyoto": "17:30",
+        "Nagoya": "18:06",
+        "Shin-Yokohama": "19:27",
+        "Shinagawa": "19:39",
+        "Tokyo": "19:45"
+      },
+      "arrivals": {
+        "Okayama": "16:27",
+        "Shin-Kobe": "17:00",
+        "Shin-Osaka": "17:13",
+        "Kyoto": "17:29",
+        "Nagoya": "18:04",
+        "Shin-Yokohama": "19:26",
+        "Shinagawa": "19:38"
+      },
+      "days": "07ef00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031681.html"
     },
     {
       "type": "Nozomi",
@@ -5003,6 +5390,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:26",
         "Shinagawa": "19:38"
       },
+      "days": "001020002042110000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177001.html"
     },
     {
@@ -5025,6 +5413,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:02",
         "Shinagawa": "17:13"
       },
+      "days": "f9ffffffbf5ffffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034321.html"
     },
     {
@@ -5091,6 +5480,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:06",
         "Shinagawa": "17:17"
       },
+      "days": "000000000040810a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034311.html"
     },
     {
@@ -5183,6 +5573,37 @@ window.SHINKANSEN_TIMETABLE = {
       "type": "Nozomi",
       "number": 102,
       "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "16:12",
+        "Fukuyama": "16:35",
+        "Okayama": "16:52",
+        "Shin-Kobe": "17:24",
+        "Shin-Osaka": "17:39",
+        "Kyoto": "17:54",
+        "Nagoya": "18:29",
+        "Shin-Yokohama": "19:49",
+        "Shinagawa": "20:00",
+        "Tokyo": "20:06"
+      },
+      "arrivals": {
+        "Fukuyama": "16:34",
+        "Okayama": "16:51",
+        "Shin-Kobe": "17:23",
+        "Shin-Osaka": "17:37",
+        "Kyoto": "17:52",
+        "Nagoya": "18:28",
+        "Shin-Yokohama": "19:48",
+        "Shinagawa": "19:59"
+      },
+      "days": "f000fbbf7ffffef1ebffc",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089251.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 102,
+      "direction": "east",
       "originStation": "Hakata",
       "destination": "Tokyo",
       "times": {
@@ -5211,37 +5632,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:48",
         "Shinagawa": "19:59"
       },
+      "days": "0fff04408000010e14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089601.html"
-    },
-    {
-      "type": "Nozomi",
-      "number": 172,
-      "direction": "east",
-      "originStation": "Hiroshima",
-      "destination": "Tokyo",
-      "times": {
-        "Hiroshima": "15:12",
-        "Fukuyama": "15:35",
-        "Okayama": "15:52",
-        "Shin-Kobe": "16:24",
-        "Shin-Osaka": "16:39",
-        "Kyoto": "16:54",
-        "Nagoya": "17:29",
-        "Shin-Yokohama": "18:49",
-        "Shinagawa": "19:00",
-        "Tokyo": "19:06"
-      },
-      "arrivals": {
-        "Fukuyama": "15:34",
-        "Okayama": "15:51",
-        "Shin-Kobe": "16:23",
-        "Shin-Osaka": "16:37",
-        "Kyoto": "16:52",
-        "Nagoya": "17:28",
-        "Shin-Yokohama": "18:48",
-        "Shinagawa": "18:59"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176961.html"
     },
     {
       "type": "Nozomi",
@@ -5297,6 +5689,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:26",
         "Shinagawa": "17:38"
       },
+      "days": "e6c0fbff7fff7ef57bffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110821.html"
     },
     {
@@ -5347,6 +5740,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:34",
         "Shinagawa": "17:46"
       },
+      "days": "80ff04502140938f94000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/050/054481.html"
     },
     {
@@ -5381,7 +5775,74 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:06",
         "Shinagawa": "20:17"
       },
+      "days": "018e04100000800a80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114661.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 182,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "16:29",
+        "Okayama": "17:05",
+        "Himeji": "17:26",
+        "Shin-Kobe": "17:42",
+        "Shin-Osaka": "17:57",
+        "Kyoto": "18:14",
+        "Nagoya": "18:49",
+        "Shin-Yokohama": "20:07",
+        "Shinagawa": "20:18",
+        "Tokyo": "20:24"
+      },
+      "arrivals": {
+        "Okayama": "17:04",
+        "Himeji": "17:25",
+        "Shin-Kobe": "17:41",
+        "Shin-Osaka": "17:55",
+        "Kyoto": "18:12",
+        "Nagoya": "18:48",
+        "Shin-Yokohama": "20:06",
+        "Shinagawa": "20:17"
+      },
+      "days": "040000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067911.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 176,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "14:27",
+        "Kokura": "14:43",
+        "Hiroshima": "15:29",
+        "Okayama": "16:07",
+        "Himeji": "16:27",
+        "Shin-Kobe": "16:43",
+        "Shin-Osaka": "16:57",
+        "Kyoto": "17:14",
+        "Nagoya": "17:49",
+        "Shin-Yokohama": "19:07",
+        "Shinagawa": "19:18",
+        "Tokyo": "19:24"
+      },
+      "arrivals": {
+        "Kokura": "14:42",
+        "Hiroshima": "15:28",
+        "Okayama": "16:06",
+        "Himeji": "16:26",
+        "Shin-Kobe": "16:42",
+        "Shin-Osaka": "16:55",
+        "Kyoto": "17:12",
+        "Nagoya": "17:48",
+        "Shin-Yokohama": "19:06",
+        "Shinagawa": "19:17"
+      },
+      "days": "0fef04000000800204000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027391.html"
     },
     {
       "type": "Nozomi",
@@ -5411,6 +5872,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:06",
         "Shinagawa": "19:17"
       },
+      "days": "000000000000000080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031671.html"
     },
     {
@@ -5541,6 +6003,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "17:48",
         "Shinagawa": "17:59"
       },
+      "days": "f000fbffdffdaff3fbffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110831.html"
     },
     {
@@ -5575,7 +6038,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:26",
         "Shinagawa": "20:38"
       },
+      "days": "9fef00000002150010000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177011.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 184,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "16:49",
+        "Okayama": "17:28",
+        "Shin-Kobe": "18:01",
+        "Shin-Osaka": "18:15",
+        "Kyoto": "18:30",
+        "Nagoya": "19:06",
+        "Shin-Yokohama": "20:27",
+        "Shinagawa": "20:39",
+        "Tokyo": "20:45"
+      },
+      "arrivals": {
+        "Okayama": "17:27",
+        "Shin-Kobe": "18:00",
+        "Shin-Osaka": "18:13",
+        "Kyoto": "18:29",
+        "Nagoya": "19:04",
+        "Shin-Yokohama": "20:26",
+        "Shinagawa": "20:38"
+      },
+      "days": "000000000000000020000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075831.html"
     },
     {
       "type": "Nozomi",
@@ -5597,6 +6090,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:02",
         "Shinagawa": "18:13"
       },
+      "days": "81112cd2a14e9ffab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063041.html"
     },
     {
@@ -5663,6 +6157,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:06",
         "Shinagawa": "18:17"
       },
+      "days": "080004102042010294000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063051.html"
     },
     {
@@ -5725,6 +6220,37 @@ window.SHINKANSEN_TIMETABLE = {
       "type": "Nozomi",
       "number": 104,
       "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "17:12",
+        "Fukuyama": "17:35",
+        "Okayama": "17:52",
+        "Shin-Kobe": "18:24",
+        "Shin-Osaka": "18:39",
+        "Kyoto": "18:54",
+        "Nagoya": "19:29",
+        "Shin-Yokohama": "20:48",
+        "Shinagawa": "21:00",
+        "Tokyo": "21:06"
+      },
+      "arrivals": {
+        "Fukuyama": "17:34",
+        "Okayama": "17:51",
+        "Shin-Kobe": "18:23",
+        "Shin-Osaka": "18:37",
+        "Kyoto": "18:52",
+        "Nagoya": "19:27",
+        "Shin-Yokohama": "20:47",
+        "Shinagawa": "20:59"
+      },
+      "days": "f010fbffdfbf7ef57bffc",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062401.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 104,
+      "direction": "east",
       "originStation": "Hakata",
       "destination": "Tokyo",
       "times": {
@@ -5753,6 +6279,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:47",
         "Shinagawa": "20:59"
       },
+      "days": "0fef04002040810a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075871.html"
     },
     {
@@ -5781,6 +6308,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:40",
         "Shinagawa": "19:52"
       },
+      "days": "0fff04408000010e14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/029531.html"
     },
     {
@@ -5803,37 +6331,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:16",
         "Shinagawa": "18:28"
       },
+      "days": "405e04d0a342971ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063061.html"
-    },
-    {
-      "type": "Nozomi",
-      "number": 102,
-      "direction": "east",
-      "originStation": "Hiroshima",
-      "destination": "Tokyo",
-      "times": {
-        "Hiroshima": "16:12",
-        "Fukuyama": "16:35",
-        "Okayama": "16:52",
-        "Shin-Kobe": "17:24",
-        "Shin-Osaka": "17:39",
-        "Kyoto": "17:54",
-        "Nagoya": "18:29",
-        "Shin-Yokohama": "19:49",
-        "Shinagawa": "20:00",
-        "Tokyo": "20:06"
-      },
-      "arrivals": {
-        "Fukuyama": "16:34",
-        "Okayama": "16:51",
-        "Shin-Kobe": "17:23",
-        "Shin-Osaka": "17:37",
-        "Kyoto": "17:52",
-        "Nagoya": "18:28",
-        "Shin-Yokohama": "19:48",
-        "Shinagawa": "19:59"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089251.html"
     },
     {
       "type": "Nozomi",
@@ -5889,6 +6388,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:26",
         "Shinagawa": "18:38"
       },
+      "days": "f800fbfffebd7cf37bffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128291.html"
     },
     {
@@ -5939,6 +6439,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:32",
         "Shinagawa": "18:43"
       },
+      "days": "b0dfad533d5cfbeefc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063071.html"
     },
     {
@@ -5961,6 +6462,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:40",
         "Shinagawa": "18:52"
       },
+      "days": "000004000040010a80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063091.html"
     },
     {
@@ -6091,6 +6593,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "18:48",
         "Shinagawa": "18:59"
       },
+      "days": "00002800c04228b000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063101.html"
     },
     {
@@ -6125,6 +6628,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:24",
         "Shinagawa": "21:35"
       },
+      "days": "0fff00000142110c84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177022.html"
     },
     {
@@ -6147,6 +6651,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:02",
         "Shinagawa": "19:13"
       },
+      "days": "f012ffdfbfffbffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063121.html"
     },
     {
@@ -6213,6 +6718,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:06",
         "Shinagawa": "19:17"
       },
+      "days": "000000102042110810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063131.html"
     },
     {
@@ -6303,6 +6809,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:48",
         "Shinagawa": "21:59"
       },
+      "days": "0fef04500004800ec4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177031.html"
     },
     {
@@ -6331,6 +6838,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:41",
         "Shinagawa": "20:52"
       },
+      "days": "0fef04002040810a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089631.html"
     },
     {
@@ -6353,37 +6861,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:17",
         "Shinagawa": "19:28"
       },
+      "days": "08ce04502142911ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063141.html"
-    },
-    {
-      "type": "Nozomi",
-      "number": 104,
-      "direction": "east",
-      "originStation": "Hiroshima",
-      "destination": "Tokyo",
-      "times": {
-        "Hiroshima": "17:12",
-        "Fukuyama": "17:35",
-        "Okayama": "17:52",
-        "Shin-Kobe": "18:24",
-        "Shin-Osaka": "18:39",
-        "Kyoto": "18:54",
-        "Nagoya": "19:29",
-        "Shin-Yokohama": "20:48",
-        "Shinagawa": "21:00",
-        "Tokyo": "21:06"
-      },
-      "arrivals": {
-        "Fukuyama": "17:34",
-        "Okayama": "17:51",
-        "Shin-Kobe": "18:23",
-        "Shin-Osaka": "18:37",
-        "Kyoto": "18:52",
-        "Nagoya": "19:27",
-        "Shin-Yokohama": "20:47",
-        "Shinagawa": "20:59"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062401.html"
     },
     {
       "type": "Nozomi",
@@ -6439,6 +6918,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:26",
         "Shinagawa": "19:38"
       },
+      "days": "f800dfffdfbdeeffffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128301.html"
     },
     {
@@ -6489,6 +6969,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "19:32",
         "Shinagawa": "19:43"
       },
+      "days": "a0df2cd7ad4ebffaf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063151.html"
     },
     {
@@ -6519,6 +7000,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:06",
         "Shinagawa": "21:17"
       },
+      "days": "0c0f04100000000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114591.html"
     },
     {
@@ -6659,6 +7141,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:24",
         "Shinagawa": "22:35"
       },
+      "days": "0ecf04008100010800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089611.html"
     },
     {
@@ -6681,6 +7164,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:02",
         "Shinagawa": "20:13"
       },
+      "days": "0a0e2c50a346b73fb4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063191.html"
     },
     {
@@ -6747,6 +7231,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:06",
         "Shinagawa": "20:17"
       },
+      "days": "00402040a142171034000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089671.html"
     },
     {
@@ -6769,6 +7254,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:08",
         "Shinagawa": "20:20"
       },
+      "days": "fbffefdfbf7ffffbffefc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128231.html"
     },
     {
@@ -6837,6 +7323,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:45",
         "Shinagawa": "22:56"
       },
+      "days": "0fee20400042900ed4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114671.html"
     },
     {
@@ -6865,6 +7352,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:41",
         "Shinagawa": "21:52"
       },
+      "days": "0bee0000a002841a10000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176972.html"
     },
     {
@@ -6887,6 +7375,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:16",
         "Shinagawa": "20:28"
       },
+      "days": "000e04008142910ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089651.html"
     },
     {
@@ -6909,6 +7398,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:26",
         "Shinagawa": "20:38"
       },
+      "days": "6010fffffffdeaffcfffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128241.html"
     },
     {
@@ -6993,6 +7483,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:32",
         "Shinagawa": "20:43"
       },
+      "days": "f0de3dd3bf4efffbf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089681.html"
     },
     {
@@ -7015,6 +7506,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "20:34",
         "Shinagawa": "20:46"
       },
+      "days": "080e00000000110890000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089661.html"
     },
     {
@@ -7045,6 +7537,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:06",
         "Shinagawa": "22:17"
       },
+      "days": "0bce20000040110200000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089641.html"
     },
     {
@@ -7079,7 +7572,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:08",
         "Shinagawa": "23:20"
       },
+      "days": "07ee00100000010800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114681.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 202,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "19:36",
+        "Okayama": "20:13",
+        "Shin-Kobe": "20:45",
+        "Shin-Osaka": "21:00",
+        "Kyoto": "21:15",
+        "Nagoya": "21:50",
+        "Shin-Yokohama": "23:09",
+        "Shinagawa": "23:21",
+        "Tokyo": "23:27"
+      },
+      "arrivals": {
+        "Okayama": "20:12",
+        "Shin-Kobe": "20:44",
+        "Shin-Osaka": "20:58",
+        "Kyoto": "21:13",
+        "Nagoya": "21:48",
+        "Shin-Yokohama": "23:08",
+        "Shinagawa": "23:20"
+      },
+      "days": "080000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114741.html"
     },
     {
       "type": "Hikari",
@@ -7219,6 +7742,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:21",
         "Shinagawa": "23:32"
       },
+      "days": "0fee04100000010800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177041.html"
     },
     {
@@ -7241,6 +7765,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:02",
         "Shinagawa": "21:13"
       },
+      "days": "000e00000000010810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089701.html"
     },
     {
@@ -7307,6 +7832,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:06",
         "Shinagawa": "21:17"
       },
+      "days": "001028c0834fbfb3b4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102821.html"
     },
     {
@@ -7361,6 +7887,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:08",
         "Shinagawa": "21:20"
       },
+      "days": "fbffefdfbf7effffffefc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128251.html"
     },
     {
@@ -7383,6 +7910,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:24",
         "Shinagawa": "21:35"
       },
+      "days": "f000fffffebdeef37bffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128311.html"
     },
     {
@@ -7405,6 +7933,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:26",
         "Shinagawa": "21:38"
       },
+      "days": "000e344081021308b4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102831.html"
     },
     {
@@ -7455,6 +7984,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:32",
         "Shinagawa": "21:43"
       },
+      "days": "004e2c508142b71eb4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102851.html"
     },
     {
@@ -7477,6 +8007,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:41",
         "Shinagawa": "21:52"
       },
+      "days": "000004400000110080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177231.html"
     },
     {
@@ -7535,6 +8066,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "21:48",
         "Shinagawa": "21:59"
       },
+      "days": "000020002042130010000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177241.html"
     },
     {
@@ -7557,6 +8089,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:02",
         "Shinagawa": "22:14"
       },
+      "days": "0b1e7c50a142bfbfbc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177171.html"
     },
     {
@@ -7579,6 +8112,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:06",
         "Shinagawa": "22:17"
       },
+      "days": "f431dfffffbfeefdffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128261.html"
     },
     {
@@ -7601,6 +8135,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:16",
         "Shinagawa": "22:28"
       },
+      "days": "034e04000000010a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177091.html"
     },
     {
@@ -7623,6 +8158,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:24",
         "Shinagawa": "22:35"
       },
+      "days": "f130fbff7efffef7ffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128271.html"
     },
     {
@@ -7645,6 +8181,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:26",
         "Shinagawa": "22:38"
       },
+      "days": "000e04000000010800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177181.html"
     },
     {
@@ -7693,6 +8230,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:35",
         "Shinagawa": "22:47"
       },
+      "days": "03ce2c10a142970ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177191.html"
     },
     {
@@ -7715,6 +8253,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "22:45",
         "Shinagawa": "22:56"
       },
+      "days": "00110c10e100070000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177261.html"
     },
     {
@@ -7801,6 +8340,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:03",
         "Shinagawa": "23:14"
       },
+      "days": "030e04102042930a94000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177201.html"
     },
     {
@@ -7823,6 +8363,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:08",
         "Shinagawa": "23:20"
       },
+      "days": "d0117ce7f7cfbef7bc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177271.html"
     },
     {
@@ -7845,6 +8386,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:17",
         "Shinagawa": "23:28"
       },
+      "days": "000e0c102040010804000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177211.html"
     },
     {
@@ -7867,6 +8409,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:21",
         "Shinagawa": "23:32"
       },
+      "days": "10115860f1c39e02bc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177281.html"
     },
     {
@@ -7889,6 +8432,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yokohama": "23:33",
         "Shinagawa": "23:44"
       },
+      "days": "000e00002000010000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177221.html"
     },
     {
@@ -7911,7 +8455,6 @@ window.SHINKANSEN_TIMETABLE = {
         "Fukuyama": "09:31",
         "Hiroshima": "09:56"
       },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128081.html",
       "arrivals": {
         "Odawara": "06:14",
         "Shizuoka": "06:41",
@@ -7923,7 +8466,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Himeji": "08:49",
         "Okayama": "09:13",
         "Fukuyama": "09:30"
-      }
+      },
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128081.html"
     },
     {
       "type": "Nozomi",
@@ -8003,11 +8547,12 @@ window.SHINKANSEN_TIMETABLE = {
         "Kyoto": "07:53",
         "Shin-Osaka": "08:06"
       },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176881.html",
       "arrivals": {
         "Nagoya": "07:18",
         "Kyoto": "07:52"
-      }
+      },
+      "days": "800002204081028048000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176881.html"
     },
     {
       "type": "Nozomi",
@@ -8041,6 +8586,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "09:58",
         "Kokura": "10:46"
       },
+      "days": "07ef00204001000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089321.html"
     },
     {
@@ -8063,6 +8609,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "07:40",
         "Kyoto": "08:15"
       },
+      "days": "0000000000000a0280000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021471.html"
     },
     {
@@ -8161,7 +8708,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "10:45",
         "Kokura": "11:04"
       },
+      "days": "02ef000000000a0480000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176671.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 113,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "06:24",
+        "Shinagawa": "06:31",
+        "Shin-Yokohama": "06:42",
+        "Nagoya": "08:00",
+        "Kyoto": "08:34",
+        "Shin-Osaka": "08:50",
+        "Shin-Kobe": "09:03",
+        "Okayama": "09:35",
+        "Hiroshima": "10:13"
+      },
+      "arrivals": {
+        "Shinagawa": "06:30",
+        "Shin-Yokohama": "06:41",
+        "Nagoya": "07:58",
+        "Kyoto": "08:33",
+        "Shin-Osaka": "08:48",
+        "Shin-Kobe": "09:02",
+        "Okayama": "09:34"
+      },
+      "days": "050000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089331.html"
     },
     {
       "type": "Nozomi",
@@ -8183,6 +8760,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "07:58",
         "Kyoto": "08:33"
       },
+      "days": "80001008100055ba60000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021501.html"
     },
     {
@@ -8287,6 +8865,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "10:36",
         "Kokura": "11:22"
       },
+      "days": "0fef100000800c0e08000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089341.html"
     },
     {
@@ -8309,6 +8888,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "08:16",
         "Kyoto": "08:51"
       },
+      "days": "f010ebefdf3f72f173f7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026361.html"
     },
     {
@@ -8417,6 +8997,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Himeji": "09:57",
         "Okayama": "10:18"
       },
+      "days": "07ff102400035a0688000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089351.html"
     },
     {
@@ -8439,6 +9020,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "08:38",
         "Kyoto": "09:12"
       },
+      "days": "f800efdbfffca5f977ffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026351.html"
     },
     {
@@ -8497,6 +9079,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "08:45",
         "Kyoto": "09:21"
       },
+      "days": "86e0100000010a0408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021541.html"
     },
     {
@@ -8553,6 +9136,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "08:54",
         "Kyoto": "09:29"
       },
+      "days": "bff013efda9f7efe78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021551.html"
     },
     {
@@ -8587,7 +9171,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Tokuyama": "11:33",
         "Kokura": "12:02"
       },
+      "days": "0fef102444800a04c8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089371.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 119,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "07:21",
+        "Shinagawa": "07:28",
+        "Shin-Yokohama": "07:39",
+        "Nagoya": "08:58",
+        "Kyoto": "09:33",
+        "Shin-Osaka": "09:50",
+        "Shin-Kobe": "10:03",
+        "Okayama": "10:37",
+        "Hiroshima": "11:11"
+      },
+      "arrivals": {
+        "Shinagawa": "07:27",
+        "Shin-Yokohama": "07:38",
+        "Nagoya": "08:56",
+        "Kyoto": "09:32",
+        "Shin-Osaka": "09:48",
+        "Shin-Kobe": "10:02",
+        "Okayama": "10:36"
+      },
+      "days": "000000000800001020000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089361.html"
     },
     {
       "type": "Nozomi",
@@ -8609,6 +9223,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "08:56",
         "Kyoto": "09:32"
       },
+      "days": "f000ebdbb37f75eb17f7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026341.html"
     },
     {
@@ -8741,7 +9356,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "11:33",
         "Kokura": "12:22"
       },
+      "days": "0fff12000001000408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067851.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 121,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "07:39",
+        "Shinagawa": "07:46",
+        "Shin-Yokohama": "07:58",
+        "Nagoya": "09:17",
+        "Kyoto": "09:52",
+        "Shin-Osaka": "10:08",
+        "Shin-Kobe": "10:21",
+        "Okayama": "10:54",
+        "Fukuyama": "11:10",
+        "Hiroshima": "11:33"
+      },
+      "arrivals": {
+        "Shinagawa": "07:45",
+        "Shin-Yokohama": "07:57",
+        "Nagoya": "09:15",
+        "Kyoto": "09:50",
+        "Shin-Osaka": "10:06",
+        "Shin-Kobe": "10:20",
+        "Okayama": "10:53",
+        "Fukuyama": "11:09"
+      },
+      "days": "000000000000040000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089381.html"
     },
     {
       "type": "Nozomi",
@@ -8763,6 +9410,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:15",
         "Kyoto": "09:50"
       },
+      "days": "f000edfffffefbfbf7ffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026331.html"
     },
     {
@@ -8785,6 +9433,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:23",
         "Kyoto": "09:57"
       },
+      "days": "00000a20208103b8f4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021581.html"
     },
     {
@@ -8841,6 +9490,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:32",
         "Kyoto": "10:06"
       },
+      "days": "47e0108082020e1400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027041.html"
     },
     {
@@ -8863,6 +9513,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:34",
         "Kyoto": "10:09"
       },
+      "days": "b8001b6f55bd1aeff8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027031.html"
     },
     {
@@ -8995,6 +9646,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:45",
         "Kyoto": "10:21"
       },
+      "days": "bff09affff9f5ffefc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027021.html"
     },
     {
@@ -9051,37 +9703,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:54",
         "Kyoto": "10:29"
       },
+      "days": "0fe819a0c0871efef8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026471.html"
-    },
-    {
-      "type": "Nozomi",
-      "number": 127,
-      "direction": "west",
-      "originStation": "Tokyo",
-      "destination": "Hiroshima",
-      "times": {
-        "Tokyo": "08:21",
-        "Shinagawa": "08:28",
-        "Shin-Yokohama": "08:39",
-        "Nagoya": "09:58",
-        "Kyoto": "10:33",
-        "Shin-Osaka": "10:50",
-        "Shin-Kobe": "11:03",
-        "Himeji": "11:19",
-        "Okayama": "11:40",
-        "Hiroshima": "12:15"
-      },
-      "arrivals": {
-        "Shinagawa": "08:27",
-        "Shin-Yokohama": "08:38",
-        "Nagoya": "09:56",
-        "Kyoto": "10:32",
-        "Shin-Osaka": "10:48",
-        "Shin-Kobe": "11:02",
-        "Himeji": "11:18",
-        "Okayama": "11:39"
-      },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067861.html"
     },
     {
       "type": "Nozomi",
@@ -9115,7 +9738,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "12:15",
         "Kokura": "13:02"
       },
+      "days": "0fee102400800a0088000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067871.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 127,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "08:21",
+        "Shinagawa": "08:28",
+        "Shin-Yokohama": "08:39",
+        "Nagoya": "09:58",
+        "Kyoto": "10:33",
+        "Shin-Osaka": "10:50",
+        "Shin-Kobe": "11:03",
+        "Himeji": "11:19",
+        "Okayama": "11:40",
+        "Hiroshima": "12:15"
+      },
+      "arrivals": {
+        "Shinagawa": "08:27",
+        "Shin-Yokohama": "08:38",
+        "Nagoya": "09:56",
+        "Kyoto": "10:32",
+        "Shin-Osaka": "10:48",
+        "Shin-Kobe": "11:02",
+        "Himeji": "11:18",
+        "Okayama": "11:39"
+      },
+      "days": "000000010000000c00000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067861.html"
     },
     {
       "type": "Nozomi",
@@ -9137,6 +9792,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "09:56",
         "Kyoto": "10:32"
       },
+      "days": "f011efdaff7ff5f377ffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026321.html"
     },
     {
@@ -9159,6 +9815,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:04",
         "Kyoto": "10:39"
       },
+      "days": "87e0122148014b0408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027011.html"
     },
     {
@@ -9291,7 +9948,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "12:33",
         "Kokura": "13:22"
       },
+      "days": "1fff000040030006a0000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089411.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 129,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "08:39",
+        "Shinagawa": "08:46",
+        "Shin-Yokohama": "08:58",
+        "Nagoya": "10:16",
+        "Kyoto": "10:52",
+        "Shin-Osaka": "11:08",
+        "Shin-Kobe": "11:21",
+        "Okayama": "11:54",
+        "Fukuyama": "12:10",
+        "Hiroshima": "12:33"
+      },
+      "arrivals": {
+        "Shinagawa": "08:45",
+        "Shin-Yokohama": "08:57",
+        "Nagoya": "10:15",
+        "Kyoto": "10:50",
+        "Shin-Osaka": "11:06",
+        "Shin-Kobe": "11:20",
+        "Okayama": "11:53",
+        "Fukuyama": "12:09"
+      },
+      "days": "000000000000008000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089401.html"
     },
     {
       "type": "Nozomi",
@@ -9313,6 +10002,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:15",
         "Kyoto": "10:50"
       },
+      "days": "e000ffffbffcff795fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026311.html"
     },
     {
@@ -9347,6 +10037,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "13:09",
         "Kokura": "13:28"
       },
+      "days": "07ef10000000080408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062741.html"
     },
     {
@@ -9369,6 +10060,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:23",
         "Kyoto": "10:57"
       },
+      "days": "080000204081029a30000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026981.html"
     },
     {
@@ -9421,6 +10113,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:32",
         "Kyoto": "11:06"
       },
+      "days": "fff0fffffffffffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026971.html"
     },
     {
@@ -9443,6 +10136,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:34",
         "Kyoto": "11:09"
       },
+      "days": "0100100000010a0408000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026961.html"
     },
     {
@@ -9509,7 +10203,6 @@ window.SHINKANSEN_TIMETABLE = {
         "Kokura": "13:47",
         "Hakata": "14:03"
       },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067891.html",
       "arrivals": {
         "Shinagawa": "09:06",
         "Shin-Yokohama": "09:17",
@@ -9521,7 +10214,9 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "12:56",
         "Tokuyama": "13:18",
         "Kokura": "13:46"
-      }
+      },
+      "days": "0fef02600080060dc0000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067891.html"
     },
     {
       "type": "Nozomi",
@@ -9543,6 +10238,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:39",
         "Kyoto": "11:15"
       },
+      "days": "f010fd9fff7ff9f23fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026301.html"
     },
     {
@@ -9603,6 +10299,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:45",
         "Kyoto": "11:21"
       },
+      "days": "fffffbffffff7ffffff7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026291.html"
     },
     {
@@ -9659,6 +10356,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:54",
         "Kyoto": "11:29"
       },
+      "days": "aff01ae6d1875ffe78000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026951.html"
     },
     {
@@ -9681,6 +10379,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "10:56",
         "Kyoto": "11:32"
       },
+      "days": "f000effffffff5fbf7ffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026281.html"
     },
     {
@@ -9703,6 +10402,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:04",
         "Kyoto": "11:39"
       },
+      "days": "07f0102040810a1e3c000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026941.html"
     },
     {
@@ -9795,6 +10495,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:13",
         "Kyoto": "11:48"
       },
+      "days": "07e010000000080400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026921.html"
     },
     {
@@ -9857,6 +10558,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "13:33",
         "Kokura": "14:22"
       },
+      "days": "9fff10800204080e00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067901.html"
     },
     {
@@ -9879,6 +10581,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:15",
         "Kyoto": "11:50"
       },
+      "days": "6000ef7ffdfbf7f1ffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026271.html"
     },
     {
@@ -9901,6 +10604,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:23",
         "Kyoto": "11:57"
       },
+      "days": "0810100000010a84d8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026911.html"
     },
     {
@@ -9953,6 +10657,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:34",
         "Kyoto": "12:09"
       },
+      "days": "fff89ff7df9ffffff8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026891.html"
     },
     {
@@ -10031,7 +10736,37 @@ window.SHINKANSEN_TIMETABLE = {
         "Tokuyama": "14:18",
         "Kokura": "14:46"
       },
+      "days": "0d3100000080020080000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062791.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 143,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "10:00",
+        "Shinagawa": "10:07",
+        "Shin-Yokohama": "10:18",
+        "Nagoya": "11:41",
+        "Kyoto": "12:16",
+        "Shin-Osaka": "12:32",
+        "Shin-Kobe": "12:45",
+        "Okayama": "13:18",
+        "Hiroshima": "13:55"
+      },
+      "arrivals": {
+        "Shinagawa": "10:06",
+        "Shin-Yokohama": "10:17",
+        "Nagoya": "11:39",
+        "Kyoto": "12:15",
+        "Shin-Osaka": "12:30",
+        "Shin-Kobe": "12:44",
+        "Okayama": "13:17"
+      },
+      "days": "02ce00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062781.html"
     },
     {
       "type": "Nozomi",
@@ -10053,6 +10788,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:39",
         "Kyoto": "12:15"
       },
+      "days": "f000ffffff7ffdff7fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/033641.html"
     },
     {
@@ -10113,6 +10849,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:45",
         "Kyoto": "12:21"
       },
+      "days": "9ffe18e0c9a35ffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026881.html"
     },
     {
@@ -10169,6 +10906,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:54",
         "Kyoto": "12:29"
       },
+      "days": "07f0100000010a0c00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026871.html"
     },
     {
@@ -10191,6 +10929,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "11:56",
         "Kyoto": "12:32"
       },
+      "days": "f000fffffffff7fbffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032531.html"
     },
     {
@@ -10323,7 +11062,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "14:33",
         "Kokura": "15:22"
       },
+      "days": "0fff10200106000e80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062831.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 147,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "10:39",
+        "Shinagawa": "10:46",
+        "Shin-Yokohama": "10:58",
+        "Nagoya": "12:16",
+        "Kyoto": "12:52",
+        "Shin-Osaka": "13:08",
+        "Shin-Kobe": "13:21",
+        "Okayama": "13:54",
+        "Fukuyama": "14:10",
+        "Hiroshima": "14:33"
+      },
+      "arrivals": {
+        "Shinagawa": "10:45",
+        "Shin-Yokohama": "10:57",
+        "Nagoya": "12:15",
+        "Kyoto": "12:50",
+        "Shin-Osaka": "13:06",
+        "Shin-Kobe": "13:20",
+        "Okayama": "13:53",
+        "Fukuyama": "14:09"
+      },
+      "days": "000000800200000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062821.html"
     },
     {
       "type": "Nozomi",
@@ -10345,6 +11116,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:15",
         "Kyoto": "12:50"
       },
+      "days": "f000ef5ffcf9fff17c000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026851.html"
     },
     {
@@ -10367,6 +11139,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:23",
         "Kyoto": "12:57"
       },
+      "days": "001010000000020000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026831.html"
     },
     {
@@ -10419,6 +11192,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:34",
         "Kyoto": "13:09"
       },
+      "days": "07e010000000080400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026811.html"
     },
     {
@@ -10485,6 +11259,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:39",
         "Kyoto": "13:15"
       },
+      "days": "f811fffefffffefb7fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026261.html"
     },
     {
@@ -10545,6 +11320,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:45",
         "Kyoto": "13:21"
       },
+      "days": "1fff106001011a0e18000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026801.html"
     },
     {
@@ -10601,6 +11377,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:54",
         "Kyoto": "13:29"
       },
+      "days": "fffeb7fef943dffffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026791.html"
     },
     {
@@ -10623,6 +11400,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "12:56",
         "Kyoto": "13:32"
       },
+      "days": "000000000000000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026781.html"
     },
     {
@@ -10755,6 +11533,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "15:33",
         "Kokura": "16:22"
       },
+      "days": "0fff04000000800e00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114601.html"
     },
     {
@@ -10777,6 +11556,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "13:16",
         "Kyoto": "13:51"
       },
+      "days": "f000fbffffff7ff1fc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026761.html"
     },
     {
@@ -10829,6 +11609,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "13:31",
         "Kyoto": "14:06"
       },
+      "days": "8ff4100000000b87c0000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026741.html"
     },
     {
@@ -10851,6 +11632,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "13:33",
         "Kyoto": "14:09"
       },
+      "days": "07e800000000000400000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026721.html"
     },
     {
@@ -10917,6 +11699,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "13:39",
         "Kyoto": "14:15"
       },
+      "days": "f111fffffffffeff7fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/035/038101.html"
     },
     {
@@ -11009,6 +11792,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "13:54",
         "Kyoto": "14:29"
       },
+      "days": "8fff040000408b04c4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026681.html"
     },
     {
@@ -11031,6 +11815,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:04",
         "Kyoto": "14:39"
       },
+      "days": "effe10f2e183dfbff8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026651.html"
     },
     {
@@ -11163,7 +11948,39 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "16:33",
         "Kokura": "17:22"
       },
+      "days": "0fef00000000000004000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034231.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 163,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "12:39",
+        "Shinagawa": "12:46",
+        "Shin-Yokohama": "12:58",
+        "Nagoya": "14:17",
+        "Kyoto": "14:52",
+        "Shin-Osaka": "15:08",
+        "Shin-Kobe": "15:21",
+        "Okayama": "15:54",
+        "Fukuyama": "16:10",
+        "Hiroshima": "16:33"
+      },
+      "arrivals": {
+        "Shinagawa": "12:45",
+        "Shin-Yokohama": "12:57",
+        "Nagoya": "14:16",
+        "Kyoto": "14:51",
+        "Shin-Osaka": "15:06",
+        "Shin-Kobe": "15:20",
+        "Okayama": "15:53",
+        "Fukuyama": "16:09"
+      },
+      "days": "000034400040010a00000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/030951.html"
     },
     {
       "type": "Nozomi",
@@ -11185,6 +12002,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:22",
         "Kyoto": "14:57"
       },
+      "days": "f800cbbfffbf7ef5f8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026631.html"
     },
     {
@@ -11237,6 +12055,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:31",
         "Kyoto": "15:06"
       },
+      "days": "0fff14400000090e00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026541.html"
     },
     {
@@ -11303,6 +12122,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:39",
         "Kyoto": "15:15"
       },
+      "days": "f811ffffdffffeff7fffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026241.html"
     },
     {
@@ -11363,6 +12183,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:45",
         "Kyoto": "15:21"
       },
+      "days": "0fff04008000998c84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026521.html"
     },
     {
@@ -11425,6 +12246,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "16:02",
         "Okayama": "16:35"
       },
+      "days": "0fff00008000000404000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031611.html"
     },
     {
@@ -11447,6 +12269,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "14:56",
         "Kyoto": "15:32"
       },
+      "days": "f000ffff7feffffbf8000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026501.html"
     },
     {
@@ -11552,6 +12375,41 @@ window.SHINKANSEN_TIMETABLE = {
       "number": 173,
       "direction": "west",
       "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "13:42",
+        "Shinagawa": "13:49",
+        "Shin-Yokohama": "14:00",
+        "Nagoya": "15:23",
+        "Kyoto": "15:59",
+        "Shin-Osaka": "16:14",
+        "Shin-Kobe": "16:27",
+        "Okayama": "16:59",
+        "Hiroshima": "17:38",
+        "Shin-Yamaguchi": "18:09",
+        "Kokura": "18:29",
+        "Hakata": "18:45"
+      },
+      "arrivals": {
+        "Shinagawa": "13:48",
+        "Shin-Yokohama": "13:59",
+        "Nagoya": "15:22",
+        "Kyoto": "15:57",
+        "Shin-Osaka": "16:12",
+        "Shin-Kobe": "16:26",
+        "Okayama": "16:58",
+        "Hiroshima": "17:37",
+        "Shin-Yamaguchi": "18:08",
+        "Kokura": "18:28"
+      },
+      "days": "066c04000000800284000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026931.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 173,
+      "direction": "west",
+      "originStation": "Tokyo",
       "destination": "Hiroshima",
       "times": {
         "Tokyo": "13:42",
@@ -11573,6 +12431,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "16:26",
         "Okayama": "16:58"
       },
+      "days": "098300000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047731.html"
     },
     {
@@ -11595,6 +12454,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "15:22",
         "Kyoto": "15:57"
       },
+      "days": "f0101060e1021f9d70000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031631.html"
     },
     {
@@ -11647,6 +12507,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "15:33",
         "Kyoto": "16:09"
       },
+      "days": "07ee00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032561.html"
     },
     {
@@ -11713,6 +12574,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "15:39",
         "Kyoto": "16:15"
       },
+      "days": "ffd1ffffdfbfeeffffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026231.html"
     },
     {
@@ -11771,6 +12633,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "15:45",
         "Kyoto": "16:21"
       },
+      "days": "06ec04008000010000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032551.html"
     },
     {
@@ -11827,6 +12690,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "15:54",
         "Kyoto": "16:29"
       },
+      "days": "1fe4001021428b01c0000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032541.html"
     },
     {
@@ -11861,6 +12725,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "18:42",
         "Kokura": "19:02"
       },
+      "days": "03df04408000010e14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062891.html"
     },
     {
@@ -11889,6 +12754,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "17:02",
         "Okayama": "17:35"
       },
+      "days": "0c2000000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114711.html"
     },
     {
@@ -11911,6 +12777,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:04",
         "Kyoto": "16:39"
       },
+      "days": "8ffe200121429c98a0000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034181.html"
     },
     {
@@ -12043,6 +12910,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "18:33",
         "Kokura": "19:22"
       },
+      "days": "024000000002010000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047711.html"
     },
     {
@@ -12065,6 +12933,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:16",
         "Kyoto": "16:51"
       },
+      "days": "fdbffdffffeddefffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034171.html"
     },
     {
@@ -12099,6 +12968,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "19:08",
         "Kokura": "19:28"
       },
+      "days": "058e04100000800a80000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062901.html"
     },
     {
@@ -12121,6 +12991,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:22",
         "Kyoto": "16:57"
       },
+      "days": "0a6000000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034161.html"
     },
     {
@@ -12175,6 +13046,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:31",
         "Kyoto": "17:06"
       },
+      "days": "0ff700000000010084000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/035/038091.html"
     },
     {
@@ -12241,6 +13113,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:39",
         "Kyoto": "17:15"
       },
+      "days": "f911ffffffbfeeffebffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026221.html"
     },
     {
@@ -12301,6 +13174,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:45",
         "Kyoto": "17:21"
       },
+      "days": "0fee0451a1429d9e94000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062721.html"
     },
     {
@@ -12357,6 +13231,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:54",
         "Kyoto": "17:29"
       },
+      "days": "0fe400000000800000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062711.html"
     },
     {
@@ -12391,6 +13266,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "19:15",
         "Kokura": "20:02"
       },
+      "days": "090100002040810a84000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062911.html"
     },
     {
@@ -12421,6 +13297,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Himeji": "18:18",
         "Okayama": "18:39"
       },
+      "days": "06ee04000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114721.html"
     },
     {
@@ -12443,6 +13320,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "16:56",
         "Kyoto": "17:32"
       },
+      "days": "f010205f970e7ef570000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062701.html"
     },
     {
@@ -12465,6 +13343,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:04",
         "Kyoto": "17:39"
       },
+      "days": "07c400000000010000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062691.html"
     },
     {
@@ -12597,6 +13476,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "19:33",
         "Kokura": "20:22"
       },
+      "days": "000000008102000104000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176691.html"
     },
     {
@@ -12619,6 +13499,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:16",
         "Kyoto": "17:51"
       },
+      "days": "ffffffff7efdfffefbffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110741.html"
     },
     {
@@ -12653,6 +13534,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "20:08",
         "Kokura": "20:28"
       },
+      "days": "0c0f04100000000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026701.html"
     },
     {
@@ -12707,6 +13589,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:33",
         "Kyoto": "18:09"
       },
+      "days": "06c000000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062661.html"
     },
     {
@@ -12785,6 +13668,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Tokuyama": "20:18",
         "Kokura": "20:46"
       },
+      "days": "010120000000110204000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089461.html"
     },
     {
@@ -12807,6 +13691,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:39",
         "Kyoto": "18:15"
       },
+      "days": "fefedfffffffeefdfbffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110751.html"
     },
     {
@@ -12867,6 +13752,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:45",
         "Kyoto": "18:21"
       },
+      "days": "afcf2451a34695bab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062651.html"
     },
     {
@@ -12923,6 +13809,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:54",
         "Kyoto": "18:29"
       },
+      "days": "0dc400000000011000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062641.html"
     },
     {
@@ -12951,6 +13838,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "19:02",
         "Okayama": "19:36"
       },
+      "days": "02cf04000000800800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114731.html"
     },
     {
@@ -12985,6 +13873,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "20:43",
         "Kokura": "21:02"
       },
+      "days": "000000402040010280000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089471.html"
     },
     {
@@ -13007,6 +13896,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "17:56",
         "Kyoto": "18:32"
       },
+      "days": "fd30e3979f2e7ef174000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062631.html"
     },
     {
@@ -13029,7 +13919,8 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:04",
         "Kyoto": "18:39"
       },
-      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062622.html"
+      "days": "04c400000000010800000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062621.html"
     },
     {
       "type": "Kodama",
@@ -13161,6 +14052,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "20:33",
         "Kokura": "21:22"
       },
+      "days": "080104100000800814000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089481.html"
     },
     {
@@ -13183,6 +14075,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:16",
         "Kyoto": "18:51"
       },
+      "days": "f7fefbefffff7ff7ebffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110761.html"
     },
     {
@@ -13205,6 +14098,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:22",
         "Kyoto": "18:57"
       },
+      "days": "06ce1410a140890e04000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062611.html"
     },
     {
@@ -13261,6 +14155,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:31",
         "Kyoto": "19:06"
       },
+      "days": "0fc42453a142931ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062601.html"
     },
     {
@@ -13331,6 +14226,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Tokuyama": "21:18",
         "Kokura": "21:46"
       },
+      "days": "0ecf04008100010800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114621.html"
     },
     {
@@ -13353,6 +14249,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:39",
         "Kyoto": "19:15"
       },
+      "days": "f130fbff7efffef7ffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110771.html"
     },
     {
@@ -13413,6 +14310,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:45",
         "Kyoto": "19:21"
       },
+      "days": "bfcf65d7af4eb5fab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062581.html"
     },
     {
@@ -13469,6 +14367,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:54",
         "Kyoto": "19:29"
       },
+      "days": "0bc42051a142913a14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062571.html"
     },
     {
@@ -13497,7 +14396,41 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "20:02",
         "Okayama": "20:36"
       },
+      "days": "02ce20000002100200000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176641.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 201,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "17:21",
+        "Shinagawa": "17:28",
+        "Shin-Yokohama": "17:39",
+        "Nagoya": "18:58",
+        "Kyoto": "19:33",
+        "Shin-Osaka": "19:50",
+        "Shin-Kobe": "20:03",
+        "Okayama": "20:37",
+        "Hiroshima": "21:12",
+        "Kokura": "21:59",
+        "Hakata": "22:14"
+      },
+      "arrivals": {
+        "Shinagawa": "17:27",
+        "Shin-Yokohama": "17:38",
+        "Nagoya": "18:56",
+        "Kyoto": "19:32",
+        "Shin-Osaka": "19:48",
+        "Shin-Kobe": "20:02",
+        "Okayama": "20:36",
+        "Hiroshima": "21:11",
+        "Kokura": "21:58"
+      },
+      "days": "090004002040810800000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114631.html"
     },
     {
       "type": "Nozomi",
@@ -13519,6 +14452,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "18:56",
         "Kyoto": "19:32"
       },
+      "days": "f431cbdf9f3d6ef5f7efc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/110781.html"
     },
     {
@@ -13541,6 +14475,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:04",
         "Kyoto": "19:39"
       },
+      "days": "08c000408102110a90000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062561.html"
     },
     {
@@ -13646,6 +14581,37 @@ window.SHINKANSEN_TIMETABLE = {
       "number": 203,
       "direction": "west",
       "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "17:39",
+        "Shinagawa": "17:46",
+        "Shin-Yokohama": "17:58",
+        "Nagoya": "19:17",
+        "Kyoto": "19:52",
+        "Shin-Osaka": "20:08",
+        "Shin-Kobe": "20:21",
+        "Okayama": "20:54",
+        "Fukuyama": "21:10",
+        "Hiroshima": "21:33"
+      },
+      "arrivals": {
+        "Shinagawa": "17:45",
+        "Shin-Yokohama": "17:57",
+        "Nagoya": "19:16",
+        "Kyoto": "19:51",
+        "Shin-Osaka": "20:06",
+        "Shin-Kobe": "20:20",
+        "Okayama": "20:53",
+        "Fukuyama": "21:09"
+      },
+      "days": "000100108000000010000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176651.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 203,
+      "direction": "west",
+      "originStation": "Tokyo",
       "destination": "Hakata",
       "times": {
         "Tokyo": "17:39",
@@ -13673,6 +14639,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "21:33",
         "Kokura": "22:22"
       },
+      "days": "000004000000000204000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114641.html"
     },
     {
@@ -13695,6 +14662,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:16",
         "Kyoto": "19:51"
       },
+      "days": "fffefbef7ffffffdebffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/127981.html"
     },
     {
@@ -13729,6 +14697,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "22:08",
         "Kokura": "22:28"
       },
+      "days": "080004000000800000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176701.html"
     },
     {
@@ -13751,6 +14720,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:22",
         "Kyoto": "19:57"
       },
+      "days": "00c400000002110800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062552.html"
     },
     {
@@ -13805,6 +14775,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:31",
         "Kyoto": "20:06"
       },
+      "days": "00c000000000000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062541.html"
     },
     {
@@ -13827,6 +14798,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:33",
         "Kyoto": "20:09"
       },
+      "days": "0fcc24d3a346913ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062531.html"
     },
     {
@@ -13897,6 +14869,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Tokuyama": "22:18",
         "Kokura": "22:46"
       },
+      "days": "080124400102110810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176711.html"
     },
     {
@@ -13919,6 +14892,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:39",
         "Kyoto": "20:15"
       },
+      "days": "f7fedbbffefdeef7efffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/127991.html"
     },
     {
@@ -13973,6 +14947,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:45",
         "Kyoto": "20:21"
       },
+      "days": "ffceedd7af4ef5fbf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089491.html"
     },
     {
@@ -14029,6 +15004,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:54",
         "Kyoto": "20:29"
       },
+      "days": "09c02041a306313834000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089501.html"
     },
     {
@@ -14063,6 +15039,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "22:15",
         "Kokura": "23:01"
       },
+      "days": "088004102000900a04000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176721.html"
     },
     {
@@ -14085,6 +15062,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "19:56",
         "Kyoto": "20:32"
       },
+      "days": "f77febcf9f7f6ff5fbefc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128001.html"
     },
     {
@@ -14107,6 +15085,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:04",
         "Kyoto": "20:39"
       },
+      "days": "09c420508142111830000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089511.html"
     },
     {
@@ -14283,6 +15262,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Yamaguchi": "23:06",
         "Kokura": "23:25"
       },
+      "days": "080000000100800a00000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176731.html"
     },
     {
@@ -14305,6 +15285,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:22",
         "Kyoto": "20:57"
       },
+      "days": "00c020408002111010000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089521.html"
     },
     {
@@ -14327,6 +15308,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:25",
         "Kyoto": "21:00"
       },
+      "days": "3fc4205ba746306810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089531.html"
     },
     {
@@ -14383,6 +15365,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:33",
         "Kyoto": "21:09"
       },
+      "days": "084024c08102951ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102801.html"
     },
     {
@@ -14453,6 +15436,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hiroshima": "22:56",
         "Kokura": "23:43"
       },
+      "days": "080000000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176741.html"
     },
     {
@@ -14475,6 +15459,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:39",
         "Kyoto": "21:15"
       },
+      "days": "f7ffffffffffffffffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128021.html"
     },
     {
@@ -14561,6 +15546,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:48",
         "Kyoto": "21:23"
       },
+      "days": "09802050a102910810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102811.html"
     },
     {
@@ -14583,6 +15569,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "20:54",
         "Kyoto": "21:29"
       },
+      "days": "09442450a146913a34000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114691.html"
     },
     {
@@ -14633,6 +15620,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:03",
         "Kyoto": "21:39"
       },
+      "days": "090020008102110810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114701.html"
     },
     {
@@ -14721,6 +15709,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:09",
         "Kyoto": "21:45"
       },
+      "days": "ff8f6dd7af4ef7faf4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176751.html"
     },
     {
@@ -14743,6 +15732,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Odawara": "20:09",
         "Atami": "20:21"
       },
+      "days": "fd83f3efdfbf76fd7bf7c",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128621.html"
     },
     {
@@ -14795,6 +15785,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:22",
         "Kyoto": "21:58"
       },
+      "days": "08042010a002100800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176761.html"
     },
     {
@@ -14839,6 +15830,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:31",
         "Kyoto": "22:06"
       },
+      "days": "088000000002000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177101.html"
     },
     {
@@ -14861,6 +15853,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:33",
         "Kyoto": "22:09"
       },
+      "days": "0b402cd0a346b53ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177081.html"
     },
     {
@@ -14957,6 +15950,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:42",
         "Kyoto": "22:16"
       },
+      "days": "09000050a042110810000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176781.html"
     },
     {
@@ -14985,6 +15979,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shin-Kobe": "22:50",
         "Okayama": "23:23"
       },
+      "days": "080000000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176661.html"
     },
     {
@@ -15007,6 +16002,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:46",
         "Kyoto": "22:21"
       },
+      "days": "f7ffffffffffffffffffc",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128041.html"
     },
     {
@@ -15061,6 +16057,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "21:53",
         "Kyoto": "22:28"
       },
+      "days": "09002050a142913a14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176791.html"
     },
     {
@@ -15111,6 +16108,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:01",
         "Kyoto": "22:36"
       },
+      "days": "080000000002810800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176801.html"
     },
     {
@@ -15169,6 +16167,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:06",
         "Kyoto": "22:42"
       },
+      "days": "ffce6c72e7cfbf7abc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176811.html"
     },
     {
@@ -15217,6 +16216,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:17",
         "Kyoto": "22:52"
       },
+      "days": "090000000000000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176821.html"
     },
     {
@@ -15239,6 +16239,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:23",
         "Kyoto": "22:58"
       },
+      "days": "0b002c70a342b13ab4000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176831.html"
     },
     {
@@ -15311,6 +16312,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:31",
         "Kyoto": "23:06"
       },
+      "days": "3c0400000000000800000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176841.html"
     },
     {
@@ -15379,6 +16381,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:45",
         "Kyoto": "23:20"
       },
+      "days": "3d0004608142913a14000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176851.html"
     },
     {
@@ -15449,6 +16452,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "22:54",
         "Kyoto": "23:29"
       },
+      "days": "ffcfe672ffdfbbfffc000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176861.html"
     },
     {
@@ -15493,6 +16497,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Nagoya": "23:06",
         "Kyoto": "23:41"
       },
+      "days": "080000000040000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176871.html"
     },
     {
@@ -15517,6 +16522,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Hamamatsu": "22:50",
         "Toyohashi": "23:02"
       },
+      "days": "1e043cf0e1c39f1e9c000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102841.html"
     },
     {
@@ -15565,6 +16571,7 @@ window.SHINKANSEN_TIMETABLE = {
         "Shinagawa": "22:06",
         "Shin-Yokohama": "22:17"
       },
+      "days": "0a042c50a142950a94000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176891.html"
     },
     {
@@ -15638,12 +16645,2836 @@ window.SHINKANSEN_TIMETABLE = {
         "Atami": "23:31"
       },
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128691.html"
+    },
+    {
+      "type": "Kodama",
+      "number": 901,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Mishima",
+      "times": {
+        "Tokyo": "17:36",
+        "Shinagawa": "17:43",
+        "Shin-Yokohama": "17:55",
+        "Odawara": "18:14",
+        "Atami": "18:22",
+        "Mishima": "18:29"
+      },
+      "arrivals": {
+        "Shinagawa": "17:42",
+        "Shin-Yokohama": "17:54",
+        "Odawara": "18:09",
+        "Atami": "18:21"
+      },
+      "days": "027c0c102040890284000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/125/128561.html"
+    },
+    {
+      "type": "Kodama",
+      "number": 924,
+      "direction": "east",
+      "originStation": "Mishima",
+      "destination": "Tokyo",
+      "times": {
+        "Mishima": "10:15",
+        "Atami": "10:23",
+        "Odawara": "10:35",
+        "Shin-Yokohama": "10:51",
+        "Shinagawa": "11:02",
+        "Tokyo": "11:09"
+      },
+      "arrivals": {
+        "Atami": "10:22",
+        "Odawara": "10:30",
+        "Shin-Yokohama": "10:50",
+        "Shinagawa": "11:01"
+      },
+      "days": "06ce182040810a0408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177071.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 97,
+      "direction": "west",
+      "originStation": "Shin-Yokohama",
+      "destination": "Hakata",
+      "times": {
+        "Shin-Yokohama": "06:03",
+        "Nagoya": "07:19",
+        "Kyoto": "07:53",
+        "Shin-Osaka": "08:09",
+        "Shin-Kobe": "08:22",
+        "Okayama": "08:56",
+        "Hiroshima": "09:33",
+        "Shin-Yamaguchi": "10:05",
+        "Kokura": "10:24",
+        "Hakata": "10:40"
+      },
+      "arrivals": {
+        "Nagoya": "07:18",
+        "Kyoto": "07:52",
+        "Shin-Osaka": "08:06",
+        "Shin-Kobe": "08:21",
+        "Okayama": "08:55",
+        "Hiroshima": "09:32",
+        "Shin-Yamaguchi": "10:04",
+        "Kokura": "10:23"
+      },
+      "days": "06ce10000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/100/102861.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 110,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "06:15",
+        "Okayama": "06:54",
+        "Himeji": "07:14",
+        "Shin-Kobe": "07:30",
+        "Shin-Osaka": "07:45",
+        "Kyoto": "08:01",
+        "Nagoya": "08:36",
+        "Shin-Yokohama": "09:57",
+        "Shinagawa": "10:09",
+        "Tokyo": "10:15"
+      },
+      "arrivals": {
+        "Okayama": "06:53",
+        "Himeji": "07:13",
+        "Shin-Kobe": "07:29",
+        "Shin-Osaka": "07:43",
+        "Kyoto": "07:59",
+        "Nagoya": "08:34",
+        "Shin-Yokohama": "09:56",
+        "Shinagawa": "10:08"
+      },
+      "days": "06c010000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089621.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 112,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "06:54",
+        "Fukuyama": "07:17",
+        "Okayama": "07:34",
+        "Shin-Kobe": "08:06",
+        "Shin-Osaka": "08:22",
+        "Kyoto": "08:36",
+        "Nagoya": "09:12",
+        "Shin-Yokohama": "10:33",
+        "Shinagawa": "10:44",
+        "Tokyo": "10:51"
+      },
+      "arrivals": {
+        "Fukuyama": "07:17",
+        "Okayama": "07:33",
+        "Shin-Kobe": "08:05",
+        "Shin-Osaka": "08:19",
+        "Kyoto": "08:35",
+        "Nagoya": "09:10",
+        "Shin-Yokohama": "10:32",
+        "Shinagawa": "10:43"
+      },
+      "days": "07e010000000008400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176901.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 120,
+      "direction": "east",
+      "originStation": "Okayama",
+      "destination": "Tokyo",
+      "times": {
+        "Okayama": "09:46",
+        "Shin-Kobe": "10:19",
+        "Shin-Osaka": "10:33",
+        "Kyoto": "10:48",
+        "Nagoya": "11:23",
+        "Shin-Yokohama": "12:46",
+        "Shinagawa": "12:57",
+        "Tokyo": "13:03"
+      },
+      "arrivals": {
+        "Shin-Kobe": "10:18",
+        "Shin-Osaka": "10:31",
+        "Kyoto": "10:46",
+        "Nagoya": "11:22",
+        "Shin-Yokohama": "12:45",
+        "Shinagawa": "12:56"
+      },
+      "days": "06c000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176911.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 123,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "07:45",
+        "Shinagawa": "07:53",
+        "Shin-Yokohama": "08:05",
+        "Nagoya": "09:24",
+        "Kyoto": "09:59",
+        "Shin-Osaka": "10:14",
+        "Shin-Kobe": "10:27",
+        "Okayama": "10:59",
+        "Hiroshima": "11:36"
+      },
+      "arrivals": {
+        "Shinagawa": "07:52",
+        "Shin-Yokohama": "08:04",
+        "Nagoya": "09:23",
+        "Kyoto": "09:57",
+        "Shin-Osaka": "10:12",
+        "Shin-Kobe": "10:26",
+        "Okayama": "10:58"
+      },
+      "days": "07ef10004000080608000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176631.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 125,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "07:54",
+        "Shinagawa": "08:01",
+        "Shin-Yokohama": "08:13",
+        "Nagoya": "09:35",
+        "Kyoto": "10:11",
+        "Shin-Osaka": "10:26",
+        "Shin-Kobe": "10:39",
+        "Okayama": "11:14",
+        "Hiroshima": "11:50",
+        "Kokura": "12:39",
+        "Hakata": "12:55"
+      },
+      "arrivals": {
+        "Shinagawa": "08:00",
+        "Shin-Yokohama": "08:12",
+        "Nagoya": "09:34",
+        "Kyoto": "10:09",
+        "Shin-Osaka": "10:24",
+        "Shin-Kobe": "10:38",
+        "Okayama": "11:13",
+        "Hiroshima": "11:49",
+        "Kokura": "12:38"
+      },
+      "days": "07e000000000400000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089391.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 126,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "08:45",
+        "Kokura": "09:01",
+        "Shin-Yamaguchi": "09:21",
+        "Hiroshima": "09:53",
+        "Okayama": "10:29",
+        "Shin-Kobe": "11:01",
+        "Shin-Osaka": "11:15",
+        "Kyoto": "11:30",
+        "Nagoya": "12:06",
+        "Shin-Yokohama": "13:27",
+        "Shinagawa": "13:39",
+        "Tokyo": "13:45"
+      },
+      "arrivals": {
+        "Kokura": "09:00",
+        "Shin-Yamaguchi": "09:20",
+        "Hiroshima": "09:52",
+        "Okayama": "10:28",
+        "Shin-Kobe": "11:00",
+        "Shin-Osaka": "11:13",
+        "Kyoto": "11:29",
+        "Nagoya": "12:04",
+        "Shin-Yokohama": "13:26",
+        "Shinagawa": "13:38"
+      },
+      "days": "0fe012210481080608000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075861.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 133,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "08:54",
+        "Shinagawa": "09:01",
+        "Shin-Yokohama": "09:13",
+        "Nagoya": "10:35",
+        "Kyoto": "11:11",
+        "Shin-Osaka": "11:26",
+        "Shin-Kobe": "11:39",
+        "Okayama": "12:14",
+        "Hiroshima": "12:50",
+        "Kokura": "13:39",
+        "Hakata": "13:55"
+      },
+      "arrivals": {
+        "Shinagawa": "09:00",
+        "Shin-Yokohama": "09:12",
+        "Nagoya": "10:34",
+        "Kyoto": "11:09",
+        "Shin-Osaka": "11:24",
+        "Shin-Kobe": "11:38",
+        "Okayama": "12:13",
+        "Hiroshima": "12:49",
+        "Kokura": "13:38"
+      },
+      "days": "06e000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/065/067881.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 136,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "10:00",
+        "Kokura": "10:16",
+        "Shin-Yamaguchi": "10:36",
+        "Hiroshima": "11:08",
+        "Okayama": "11:46",
+        "Shin-Kobe": "12:19",
+        "Shin-Osaka": "12:33",
+        "Kyoto": "12:48",
+        "Nagoya": "13:23",
+        "Shin-Yokohama": "14:46",
+        "Shinagawa": "14:57",
+        "Tokyo": "15:03"
+      },
+      "arrivals": {
+        "Kokura": "10:15",
+        "Shin-Yamaguchi": "10:35",
+        "Hiroshima": "11:07",
+        "Okayama": "11:45",
+        "Shin-Kobe": "12:18",
+        "Shin-Osaka": "12:31",
+        "Kyoto": "12:46",
+        "Nagoya": "13:22",
+        "Shin-Yokohama": "14:45",
+        "Shinagawa": "14:56"
+      },
+      "days": "0fff100000000a0408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089571.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 137,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "09:21",
+        "Shinagawa": "09:28",
+        "Shin-Yokohama": "09:39",
+        "Nagoya": "10:58",
+        "Kyoto": "11:33",
+        "Shin-Osaka": "11:50",
+        "Shin-Kobe": "12:03",
+        "Himeji": "12:19",
+        "Okayama": "12:40",
+        "Hiroshima": "13:16",
+        "Kokura": "14:03",
+        "Hakata": "14:18"
+      },
+      "arrivals": {
+        "Shinagawa": "09:27",
+        "Shin-Yokohama": "09:38",
+        "Nagoya": "10:56",
+        "Kyoto": "11:32",
+        "Shin-Osaka": "11:48",
+        "Shin-Kobe": "12:02",
+        "Himeji": "12:18",
+        "Okayama": "12:39",
+        "Hiroshima": "13:15",
+        "Kokura": "14:02"
+      },
+      "days": "07cf000000000a0408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062761.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 137,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "09:21",
+        "Shinagawa": "09:28",
+        "Shin-Yokohama": "09:39",
+        "Nagoya": "10:58",
+        "Kyoto": "11:33",
+        "Shin-Osaka": "11:50",
+        "Shin-Kobe": "12:03",
+        "Himeji": "12:19",
+        "Okayama": "12:40",
+        "Hiroshima": "13:15"
+      },
+      "arrivals": {
+        "Shinagawa": "09:27",
+        "Shin-Yokohama": "09:38",
+        "Nagoya": "10:56",
+        "Kyoto": "11:32",
+        "Shin-Osaka": "11:48",
+        "Shin-Kobe": "12:02",
+        "Himeji": "12:18",
+        "Okayama": "12:39"
+      },
+      "days": "083010000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062751.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 140,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "11:29",
+        "Okayama": "12:05",
+        "Himeji": "12:26",
+        "Shin-Kobe": "12:42",
+        "Shin-Osaka": "12:57",
+        "Kyoto": "13:13",
+        "Nagoya": "13:49",
+        "Shin-Yokohama": "15:07",
+        "Shinagawa": "15:18",
+        "Tokyo": "15:24"
+      },
+      "arrivals": {
+        "Okayama": "12:04",
+        "Himeji": "12:25",
+        "Shin-Kobe": "12:41",
+        "Shin-Osaka": "12:55",
+        "Kyoto": "13:11",
+        "Nagoya": "13:47",
+        "Shin-Yokohama": "15:06",
+        "Shinagawa": "15:17"
+      },
+      "days": "002b00000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176941.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 140,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "10:27",
+        "Kokura": "10:43",
+        "Hiroshima": "11:29",
+        "Okayama": "12:05",
+        "Himeji": "12:26",
+        "Shin-Kobe": "12:42",
+        "Shin-Osaka": "12:57",
+        "Kyoto": "13:13",
+        "Nagoya": "13:49",
+        "Shin-Yokohama": "15:07",
+        "Shinagawa": "15:18",
+        "Tokyo": "15:24"
+      },
+      "arrivals": {
+        "Kokura": "10:42",
+        "Hiroshima": "11:28",
+        "Okayama": "12:04",
+        "Himeji": "12:25",
+        "Shin-Kobe": "12:41",
+        "Shin-Osaka": "12:55",
+        "Kyoto": "13:11",
+        "Nagoya": "13:47",
+        "Shin-Yokohama": "15:06",
+        "Shinagawa": "15:17"
+      },
+      "days": "07c400000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075882.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 141,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "09:45",
+        "Shinagawa": "09:53",
+        "Shin-Yokohama": "10:05",
+        "Nagoya": "11:24",
+        "Kyoto": "11:59",
+        "Shin-Osaka": "12:14",
+        "Shin-Kobe": "12:27",
+        "Okayama": "12:59",
+        "Hiroshima": "13:38",
+        "Shin-Yamaguchi": "14:09",
+        "Kokura": "14:29",
+        "Hakata": "14:45"
+      },
+      "arrivals": {
+        "Shinagawa": "09:52",
+        "Shin-Yokohama": "10:04",
+        "Nagoya": "11:23",
+        "Kyoto": "11:57",
+        "Shin-Osaka": "12:12",
+        "Shin-Kobe": "12:26",
+        "Okayama": "12:58",
+        "Hiroshima": "13:37",
+        "Shin-Yamaguchi": "14:08",
+        "Kokura": "14:28"
+      },
+      "days": "07ee00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062771.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 142,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "10:42",
+        "Kokura": "10:58",
+        "Tokuyama": "11:27",
+        "Hiroshima": "11:49",
+        "Okayama": "12:28",
+        "Shin-Kobe": "13:01",
+        "Shin-Osaka": "13:15",
+        "Kyoto": "13:30",
+        "Nagoya": "14:06",
+        "Shin-Yokohama": "15:27",
+        "Shinagawa": "15:39",
+        "Tokyo": "15:45"
+      },
+      "arrivals": {
+        "Kokura": "10:57",
+        "Tokuyama": "11:26",
+        "Hiroshima": "11:48",
+        "Okayama": "12:27",
+        "Shin-Kobe": "13:00",
+        "Shin-Osaka": "13:13",
+        "Kyoto": "13:29",
+        "Nagoya": "14:04",
+        "Shin-Yokohama": "15:26",
+        "Shinagawa": "15:38"
+      },
+      "days": "000f00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089591.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 144,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "11:00",
+        "Kokura": "11:16",
+        "Shin-Yamaguchi": "11:36",
+        "Hiroshima": "12:08",
+        "Okayama": "12:46",
+        "Shin-Kobe": "13:19",
+        "Shin-Osaka": "13:33",
+        "Kyoto": "13:48",
+        "Nagoya": "14:23",
+        "Shin-Yokohama": "15:46",
+        "Shinagawa": "15:57",
+        "Tokyo": "16:03"
+      },
+      "arrivals": {
+        "Kokura": "11:15",
+        "Shin-Yamaguchi": "11:35",
+        "Hiroshima": "12:07",
+        "Okayama": "12:45",
+        "Shin-Kobe": "13:18",
+        "Shin-Osaka": "13:31",
+        "Kyoto": "13:46",
+        "Nagoya": "14:22",
+        "Shin-Yokohama": "15:45",
+        "Shinagawa": "15:56"
+      },
+      "days": "0fff00000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062931.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 145,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "10:21",
+        "Shinagawa": "10:28",
+        "Shin-Yokohama": "10:39",
+        "Nagoya": "11:58",
+        "Kyoto": "12:33",
+        "Shin-Osaka": "12:50",
+        "Shin-Kobe": "13:03",
+        "Himeji": "13:19",
+        "Okayama": "13:40",
+        "Hiroshima": "14:16",
+        "Kokura": "15:03",
+        "Hakata": "15:18"
+      },
+      "arrivals": {
+        "Shinagawa": "10:27",
+        "Shin-Yokohama": "10:38",
+        "Nagoya": "11:56",
+        "Kyoto": "12:32",
+        "Shin-Osaka": "12:48",
+        "Shin-Kobe": "13:02",
+        "Himeji": "13:18",
+        "Okayama": "13:39",
+        "Hiroshima": "14:15",
+        "Kokura": "15:02"
+      },
+      "days": "02fe00000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062811.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 145,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "10:21",
+        "Shinagawa": "10:28",
+        "Shin-Yokohama": "10:39",
+        "Nagoya": "11:58",
+        "Kyoto": "12:33",
+        "Shin-Osaka": "12:50",
+        "Shin-Kobe": "13:03",
+        "Himeji": "13:19",
+        "Okayama": "13:40",
+        "Hiroshima": "14:15"
+      },
+      "arrivals": {
+        "Shinagawa": "10:27",
+        "Shin-Yokohama": "10:38",
+        "Nagoya": "11:56",
+        "Kyoto": "12:32",
+        "Shin-Osaka": "12:48",
+        "Shin-Kobe": "13:02",
+        "Himeji": "13:18",
+        "Okayama": "13:39"
+      },
+      "days": "0d0100000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062801.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 148,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "11:27",
+        "Kokura": "11:43",
+        "Hiroshima": "12:29",
+        "Okayama": "13:05",
+        "Himeji": "13:26",
+        "Shin-Kobe": "13:42",
+        "Shin-Osaka": "13:57",
+        "Kyoto": "14:13",
+        "Nagoya": "14:49",
+        "Shin-Yokohama": "16:07",
+        "Shinagawa": "16:18",
+        "Tokyo": "16:24"
+      },
+      "arrivals": {
+        "Kokura": "11:42",
+        "Hiroshima": "12:28",
+        "Okayama": "13:04",
+        "Himeji": "13:25",
+        "Shin-Kobe": "13:41",
+        "Shin-Osaka": "13:55",
+        "Kyoto": "14:11",
+        "Nagoya": "14:47",
+        "Shin-Yokohama": "16:06",
+        "Shinagawa": "16:17"
+      },
+      "days": "06ee00810000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062971.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 148,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "12:29",
+        "Okayama": "13:05",
+        "Himeji": "13:26",
+        "Shin-Kobe": "13:42",
+        "Shin-Osaka": "13:57",
+        "Kyoto": "14:13",
+        "Nagoya": "14:49",
+        "Shin-Yokohama": "16:07",
+        "Shinagawa": "16:18",
+        "Tokyo": "16:24"
+      },
+      "arrivals": {
+        "Okayama": "13:04",
+        "Himeji": "13:25",
+        "Shin-Kobe": "13:41",
+        "Shin-Osaka": "13:55",
+        "Kyoto": "14:11",
+        "Nagoya": "14:47",
+        "Shin-Yokohama": "16:06",
+        "Shinagawa": "16:17"
+      },
+      "days": "090100000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062951.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 149,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "10:45",
+        "Shinagawa": "10:53",
+        "Shin-Yokohama": "11:05",
+        "Nagoya": "12:24",
+        "Kyoto": "12:59",
+        "Shin-Osaka": "13:14",
+        "Shin-Kobe": "13:27",
+        "Okayama": "13:59",
+        "Hiroshima": "14:38",
+        "Shin-Yamaguchi": "15:09",
+        "Kokura": "15:29",
+        "Hakata": "15:45"
+      },
+      "arrivals": {
+        "Shinagawa": "10:52",
+        "Shin-Yokohama": "11:04",
+        "Nagoya": "12:23",
+        "Kyoto": "12:57",
+        "Shin-Osaka": "13:12",
+        "Shin-Kobe": "13:26",
+        "Okayama": "13:58",
+        "Hiroshima": "14:37",
+        "Shin-Yamaguchi": "15:08",
+        "Kokura": "15:28"
+      },
+      "days": "0dac00000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089421.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 149,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "10:45",
+        "Shinagawa": "10:53",
+        "Shin-Yokohama": "11:05",
+        "Nagoya": "12:24",
+        "Kyoto": "12:59",
+        "Shin-Osaka": "13:14",
+        "Shin-Kobe": "13:27",
+        "Okayama": "13:59",
+        "Hiroshima": "14:37"
+      },
+      "arrivals": {
+        "Shinagawa": "10:52",
+        "Shin-Yokohama": "11:04",
+        "Nagoya": "12:23",
+        "Kyoto": "12:57",
+        "Shin-Osaka": "13:12",
+        "Shin-Kobe": "13:26",
+        "Okayama": "13:58"
+      },
+      "days": "024200000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062841.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 151,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "11:00",
+        "Shinagawa": "11:07",
+        "Shin-Yokohama": "11:18",
+        "Nagoya": "12:41",
+        "Kyoto": "13:16",
+        "Shin-Osaka": "13:32",
+        "Shin-Kobe": "13:45",
+        "Okayama": "14:18",
+        "Hiroshima": "14:56",
+        "Tokuyama": "15:19",
+        "Kokura": "15:47",
+        "Hakata": "16:03"
+      },
+      "arrivals": {
+        "Shinagawa": "11:06",
+        "Shin-Yokohama": "11:17",
+        "Nagoya": "12:39",
+        "Kyoto": "13:15",
+        "Shin-Osaka": "13:30",
+        "Shin-Kobe": "13:44",
+        "Okayama": "14:17",
+        "Hiroshima": "14:55",
+        "Tokuyama": "15:18",
+        "Kokura": "15:46"
+      },
+      "days": "07ee00010000010480000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047681.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 152,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "12:00",
+        "Kokura": "12:16",
+        "Shin-Yamaguchi": "12:36",
+        "Hiroshima": "13:08",
+        "Okayama": "13:46",
+        "Shin-Kobe": "14:19",
+        "Shin-Osaka": "14:33",
+        "Kyoto": "14:48",
+        "Nagoya": "15:22",
+        "Shin-Yokohama": "16:41",
+        "Shinagawa": "16:53",
+        "Tokyo": "17:00"
+      },
+      "arrivals": {
+        "Kokura": "12:15",
+        "Shin-Yamaguchi": "12:35",
+        "Hiroshima": "13:07",
+        "Okayama": "13:45",
+        "Shin-Kobe": "14:18",
+        "Shin-Osaka": "14:31",
+        "Kyoto": "14:46",
+        "Nagoya": "15:21",
+        "Shin-Yokohama": "16:40",
+        "Shinagawa": "16:52"
+      },
+      "days": "02ef00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/050/054491.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 153,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "11:21",
+        "Shinagawa": "11:28",
+        "Shin-Yokohama": "11:39",
+        "Nagoya": "12:58",
+        "Kyoto": "13:33",
+        "Shin-Osaka": "13:50",
+        "Shin-Kobe": "14:03",
+        "Himeji": "14:19",
+        "Okayama": "14:40",
+        "Hiroshima": "15:16",
+        "Kokura": "16:03",
+        "Hakata": "16:18"
+      },
+      "arrivals": {
+        "Shinagawa": "11:27",
+        "Shin-Yokohama": "11:38",
+        "Nagoya": "12:56",
+        "Kyoto": "13:32",
+        "Shin-Osaka": "13:48",
+        "Shin-Kobe": "14:02",
+        "Himeji": "14:18",
+        "Okayama": "14:39",
+        "Hiroshima": "15:15",
+        "Kokura": "16:02"
+      },
+      "days": "02df00000000080000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062851.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 153,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "11:21",
+        "Shinagawa": "11:28",
+        "Shin-Yokohama": "11:39",
+        "Nagoya": "12:58",
+        "Kyoto": "13:33",
+        "Shin-Osaka": "13:50",
+        "Shin-Kobe": "14:03",
+        "Himeji": "14:19",
+        "Okayama": "14:40",
+        "Hiroshima": "15:15"
+      },
+      "arrivals": {
+        "Shinagawa": "11:27",
+        "Shin-Yokohama": "11:38",
+        "Nagoya": "12:56",
+        "Kyoto": "13:32",
+        "Shin-Osaka": "13:48",
+        "Shin-Kobe": "14:02",
+        "Himeji": "14:18",
+        "Okayama": "14:39"
+      },
+      "days": "052000000080000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047691.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 157,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "11:42",
+        "Shinagawa": "11:49",
+        "Shin-Yokohama": "12:00",
+        "Nagoya": "13:23",
+        "Kyoto": "13:59",
+        "Shin-Osaka": "14:14",
+        "Shin-Kobe": "14:27",
+        "Okayama": "14:59",
+        "Hiroshima": "15:38",
+        "Shin-Yamaguchi": "16:09",
+        "Kokura": "16:29",
+        "Hakata": "16:45"
+      },
+      "arrivals": {
+        "Shinagawa": "11:48",
+        "Shin-Yokohama": "11:59",
+        "Nagoya": "13:22",
+        "Kyoto": "13:57",
+        "Shin-Osaka": "14:12",
+        "Shin-Kobe": "14:26",
+        "Okayama": "14:58",
+        "Hiroshima": "15:37",
+        "Shin-Yamaguchi": "16:08",
+        "Kokura": "16:28"
+      },
+      "days": "07ee00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062871.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 159,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "12:00",
+        "Shinagawa": "12:07",
+        "Shin-Yokohama": "12:18",
+        "Nagoya": "13:41",
+        "Kyoto": "14:16",
+        "Shin-Osaka": "14:32",
+        "Shin-Kobe": "14:45",
+        "Okayama": "15:18",
+        "Hiroshima": "15:55"
+      },
+      "arrivals": {
+        "Shinagawa": "12:06",
+        "Shin-Yokohama": "12:17",
+        "Nagoya": "13:39",
+        "Kyoto": "14:15",
+        "Shin-Osaka": "14:30",
+        "Shin-Kobe": "14:44",
+        "Okayama": "15:17"
+      },
+      "days": "0acc00000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047701.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 159,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "12:00",
+        "Shinagawa": "12:07",
+        "Shin-Yokohama": "12:18",
+        "Nagoya": "13:41",
+        "Kyoto": "14:16",
+        "Shin-Osaka": "14:32",
+        "Shin-Kobe": "14:45",
+        "Okayama": "15:18",
+        "Hiroshima": "15:56",
+        "Tokuyama": "16:19",
+        "Kokura": "16:47",
+        "Hakata": "17:03"
+      },
+      "arrivals": {
+        "Shinagawa": "12:06",
+        "Shin-Yokohama": "12:17",
+        "Nagoya": "13:39",
+        "Kyoto": "14:15",
+        "Shin-Osaka": "14:30",
+        "Shin-Kobe": "14:44",
+        "Okayama": "15:17",
+        "Hiroshima": "15:55",
+        "Tokuyama": "16:18",
+        "Kokura": "16:46"
+      },
+      "days": "042200000000000080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/176681.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 160,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "13:00",
+        "Kokura": "13:16",
+        "Shin-Yamaguchi": "13:36",
+        "Hiroshima": "14:08",
+        "Okayama": "14:46",
+        "Shin-Kobe": "15:19",
+        "Shin-Osaka": "15:33",
+        "Kyoto": "15:48",
+        "Nagoya": "16:22",
+        "Shin-Yokohama": "17:41",
+        "Shinagawa": "17:53",
+        "Tokyo": "18:00"
+      },
+      "arrivals": {
+        "Kokura": "13:15",
+        "Shin-Yamaguchi": "13:35",
+        "Hiroshima": "14:07",
+        "Okayama": "14:45",
+        "Shin-Kobe": "15:18",
+        "Shin-Osaka": "15:31",
+        "Kyoto": "15:46",
+        "Nagoya": "16:21",
+        "Shin-Yokohama": "17:40",
+        "Shinagawa": "17:52"
+      },
+      "days": "0fee00000000010380000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027601.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 160,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "14:08",
+        "Okayama": "14:46",
+        "Shin-Kobe": "15:19",
+        "Shin-Osaka": "15:33",
+        "Kyoto": "15:48",
+        "Nagoya": "16:22",
+        "Shin-Yokohama": "17:41",
+        "Shinagawa": "17:53",
+        "Tokyo": "18:00"
+      },
+      "arrivals": {
+        "Okayama": "14:45",
+        "Shin-Kobe": "15:18",
+        "Shin-Osaka": "15:31",
+        "Kyoto": "15:46",
+        "Nagoya": "16:21",
+        "Shin-Yokohama": "17:40",
+        "Shinagawa": "17:52"
+      },
+      "days": "000000400000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/075/075841.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 161,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "12:21",
+        "Shinagawa": "12:28",
+        "Shin-Yokohama": "12:39",
+        "Nagoya": "13:58",
+        "Kyoto": "14:33",
+        "Shin-Osaka": "14:50",
+        "Shin-Kobe": "15:03",
+        "Himeji": "15:19",
+        "Okayama": "15:40",
+        "Hiroshima": "16:16",
+        "Kokura": "17:03",
+        "Hakata": "17:18"
+      },
+      "arrivals": {
+        "Shinagawa": "12:27",
+        "Shin-Yokohama": "12:38",
+        "Nagoya": "13:56",
+        "Kyoto": "14:32",
+        "Shin-Osaka": "14:48",
+        "Shin-Kobe": "15:02",
+        "Himeji": "15:18",
+        "Okayama": "15:39",
+        "Hiroshima": "16:15",
+        "Kokura": "17:02"
+      },
+      "days": "02d000000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089431.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 161,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "12:21",
+        "Shinagawa": "12:28",
+        "Shin-Yokohama": "12:39",
+        "Nagoya": "13:58",
+        "Kyoto": "14:33",
+        "Shin-Osaka": "14:50",
+        "Shin-Kobe": "15:03",
+        "Himeji": "15:19",
+        "Okayama": "15:40",
+        "Hiroshima": "16:15"
+      },
+      "arrivals": {
+        "Shinagawa": "12:27",
+        "Shin-Yokohama": "12:38",
+        "Nagoya": "13:56",
+        "Kyoto": "14:32",
+        "Shin-Osaka": "14:48",
+        "Shin-Kobe": "15:02",
+        "Himeji": "15:18",
+        "Okayama": "15:39"
+      },
+      "days": "152000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062881.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 164,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "13:18",
+        "Kokura": "13:35",
+        "Hiroshima": "14:22",
+        "Okayama": "15:02",
+        "Shin-Kobe": "15:37",
+        "Shin-Osaka": "15:51",
+        "Kyoto": "16:06",
+        "Nagoya": "16:41",
+        "Shin-Yokohama": "18:03",
+        "Shinagawa": "18:14",
+        "Tokyo": "18:21"
+      },
+      "arrivals": {
+        "Kokura": "13:34",
+        "Hiroshima": "14:21",
+        "Okayama": "15:01",
+        "Shin-Kobe": "15:36",
+        "Shin-Osaka": "15:49",
+        "Kyoto": "16:04",
+        "Nagoya": "16:40",
+        "Shin-Yokohama": "18:02",
+        "Shinagawa": "18:13"
+      },
+      "days": "000e00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027531.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 165,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "12:42",
+        "Shinagawa": "12:49",
+        "Shin-Yokohama": "13:00",
+        "Nagoya": "14:23",
+        "Kyoto": "14:59",
+        "Shin-Osaka": "15:14",
+        "Shin-Kobe": "15:27",
+        "Okayama": "15:59",
+        "Hiroshima": "16:38",
+        "Shin-Yamaguchi": "17:09",
+        "Kokura": "17:29",
+        "Hakata": "17:45"
+      },
+      "arrivals": {
+        "Shinagawa": "12:48",
+        "Shin-Yokohama": "12:59",
+        "Nagoya": "14:22",
+        "Kyoto": "14:57",
+        "Shin-Osaka": "15:12",
+        "Shin-Kobe": "15:26",
+        "Okayama": "15:58",
+        "Hiroshima": "16:37",
+        "Shin-Yamaguchi": "17:08",
+        "Kokura": "17:28"
+      },
+      "days": "07ff00000000800000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089441.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 166,
+      "direction": "east",
+      "originStation": "Hiroshima",
+      "destination": "Tokyo",
+      "times": {
+        "Hiroshima": "14:29",
+        "Fukuyama": "14:53",
+        "Okayama": "15:10",
+        "Shin-Kobe": "15:42",
+        "Shin-Osaka": "15:57",
+        "Kyoto": "16:14",
+        "Nagoya": "16:49",
+        "Shin-Yokohama": "18:07",
+        "Shinagawa": "18:18",
+        "Tokyo": "18:24"
+      },
+      "arrivals": {
+        "Fukuyama": "14:52",
+        "Okayama": "15:09",
+        "Shin-Kobe": "15:41",
+        "Shin-Osaka": "15:55",
+        "Kyoto": "16:12",
+        "Nagoya": "16:48",
+        "Shin-Yokohama": "18:06",
+        "Shinagawa": "18:17"
+      },
+      "days": "07ff00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/032581.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 166,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "13:27",
+        "Kokura": "13:43",
+        "Hiroshima": "14:29",
+        "Fukuyama": "14:53",
+        "Okayama": "15:10",
+        "Shin-Kobe": "15:42",
+        "Shin-Osaka": "15:57",
+        "Kyoto": "16:14",
+        "Nagoya": "16:49",
+        "Shin-Yokohama": "18:07",
+        "Shinagawa": "18:18",
+        "Tokyo": "18:24"
+      },
+      "arrivals": {
+        "Kokura": "13:42",
+        "Hiroshima": "14:28",
+        "Fukuyama": "14:52",
+        "Okayama": "15:09",
+        "Shin-Kobe": "15:41",
+        "Shin-Osaka": "15:55",
+        "Kyoto": "16:12",
+        "Nagoya": "16:48",
+        "Shin-Yokohama": "18:06",
+        "Shinagawa": "18:17"
+      },
+      "days": "000000000000800000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/029521.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 167,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "13:00",
+        "Shinagawa": "13:07",
+        "Shin-Yokohama": "13:18",
+        "Nagoya": "14:41",
+        "Kyoto": "15:16",
+        "Shin-Osaka": "15:32",
+        "Shin-Kobe": "15:45",
+        "Okayama": "16:18",
+        "Hiroshima": "16:56",
+        "Tokuyama": "17:19",
+        "Kokura": "17:47",
+        "Hakata": "18:03"
+      },
+      "arrivals": {
+        "Shinagawa": "13:06",
+        "Shin-Yokohama": "13:17",
+        "Nagoya": "14:39",
+        "Kyoto": "15:15",
+        "Shin-Osaka": "15:30",
+        "Shin-Kobe": "15:44",
+        "Okayama": "16:17",
+        "Hiroshima": "16:55",
+        "Tokuyama": "17:18",
+        "Kokura": "17:46"
+      },
+      "days": "07ee00000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/050/054471.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 167,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hiroshima",
+      "times": {
+        "Tokyo": "13:00",
+        "Shinagawa": "13:07",
+        "Shin-Yokohama": "13:18",
+        "Nagoya": "14:41",
+        "Kyoto": "15:16",
+        "Shin-Osaka": "15:32",
+        "Shin-Kobe": "15:45",
+        "Okayama": "16:18",
+        "Hiroshima": "16:55"
+      },
+      "arrivals": {
+        "Shinagawa": "13:06",
+        "Shin-Yokohama": "13:17",
+        "Nagoya": "14:39",
+        "Kyoto": "15:15",
+        "Shin-Osaka": "15:30",
+        "Shin-Kobe": "15:44",
+        "Okayama": "16:17"
+      },
+      "days": "000000002000000080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034191.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 171,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "13:39",
+        "Shinagawa": "13:46",
+        "Shin-Yokohama": "13:58",
+        "Nagoya": "15:17",
+        "Kyoto": "15:52",
+        "Shin-Osaka": "16:08",
+        "Shin-Kobe": "16:21",
+        "Okayama": "16:54",
+        "Fukuyama": "17:10",
+        "Hiroshima": "17:34",
+        "Kokura": "18:23",
+        "Hakata": "18:39"
+      },
+      "arrivals": {
+        "Shinagawa": "13:45",
+        "Shin-Yokohama": "13:57",
+        "Nagoya": "15:16",
+        "Kyoto": "15:51",
+        "Shin-Osaka": "16:06",
+        "Shin-Kobe": "16:20",
+        "Okayama": "16:53",
+        "Fukuyama": "17:09",
+        "Hiroshima": "17:33",
+        "Kokura": "18:22"
+      },
+      "days": "064000100040000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089451.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 174,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Tokyo",
+      "times": {
+        "Hakata": "14:18",
+        "Kokura": "14:35",
+        "Hiroshima": "15:22",
+        "Fukuyama": "15:46",
+        "Okayama": "16:02",
+        "Shin-Kobe": "16:37",
+        "Shin-Osaka": "16:51",
+        "Kyoto": "17:06",
+        "Nagoya": "17:41",
+        "Shin-Yokohama": "19:03",
+        "Shinagawa": "19:14",
+        "Tokyo": "19:21"
+      },
+      "arrivals": {
+        "Kokura": "14:34",
+        "Hiroshima": "15:21",
+        "Fukuyama": "15:45",
+        "Okayama": "16:01",
+        "Shin-Kobe": "16:36",
+        "Shin-Osaka": "16:49",
+        "Kyoto": "17:04",
+        "Nagoya": "17:40",
+        "Shin-Yokohama": "19:02",
+        "Shinagawa": "19:13"
+      },
+      "days": "000c00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114651.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 175,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "14:00",
+        "Shinagawa": "14:07",
+        "Shin-Yokohama": "14:18",
+        "Nagoya": "15:41",
+        "Kyoto": "16:16",
+        "Shin-Osaka": "16:32",
+        "Shin-Kobe": "16:45",
+        "Okayama": "17:18",
+        "Hiroshima": "17:56",
+        "Tokuyama": "18:19",
+        "Kokura": "18:47",
+        "Hakata": "19:03"
+      },
+      "arrivals": {
+        "Shinagawa": "14:06",
+        "Shin-Yokohama": "14:17",
+        "Nagoya": "15:39",
+        "Kyoto": "16:15",
+        "Shin-Osaka": "16:30",
+        "Shin-Kobe": "16:44",
+        "Okayama": "17:17",
+        "Hiroshima": "17:55",
+        "Tokuyama": "18:18",
+        "Kokura": "18:46"
+      },
+      "days": "002e00002040110000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/045/047721.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 183,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Hakata",
+      "times": {
+        "Tokyo": "15:00",
+        "Shinagawa": "15:07",
+        "Shin-Yokohama": "15:18",
+        "Nagoya": "16:41",
+        "Kyoto": "17:16",
+        "Shin-Osaka": "17:32",
+        "Shin-Kobe": "17:45",
+        "Okayama": "18:18",
+        "Hiroshima": "18:56",
+        "Tokuyama": "19:19",
+        "Kokura": "19:47",
+        "Hakata": "20:03"
+      },
+      "arrivals": {
+        "Shinagawa": "15:06",
+        "Shin-Yokohama": "15:17",
+        "Nagoya": "16:39",
+        "Kyoto": "17:15",
+        "Shin-Osaka": "17:30",
+        "Shin-Kobe": "17:44",
+        "Okayama": "18:17",
+        "Hiroshima": "18:55",
+        "Tokuyama": "19:18",
+        "Kokura": "19:46"
+      },
+      "days": "06ee00000040110014000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/110/114611.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 206,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Shinagawa",
+      "times": {
+        "Hakata": "19:18",
+        "Kokura": "19:35",
+        "Hiroshima": "20:21",
+        "Okayama": "20:57",
+        "Shin-Kobe": "21:30",
+        "Shin-Osaka": "21:45",
+        "Kyoto": "21:59",
+        "Nagoya": "22:33",
+        "Shin-Yokohama": "23:49",
+        "Shinagawa": "23:59"
+      },
+      "arrivals": {
+        "Kokura": "19:34",
+        "Hiroshima": "20:20",
+        "Okayama": "20:56",
+        "Shin-Kobe": "21:29",
+        "Shin-Osaka": "21:43",
+        "Kyoto": "21:58",
+        "Nagoya": "22:32",
+        "Shin-Yokohama": "23:48"
+      },
+      "days": "000e00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177131.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 303,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "06:09",
+        "Shinagawa": "06:16",
+        "Shin-Yokohama": "06:27",
+        "Nagoya": "07:46",
+        "Kyoto": "08:23",
+        "Shin-Osaka": "08:36"
+      },
+      "arrivals": {
+        "Shinagawa": "06:15",
+        "Shin-Yokohama": "06:26",
+        "Nagoya": "07:45",
+        "Kyoto": "08:21"
+      },
+      "days": "06c000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021481.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 305,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "06:18",
+        "Shinagawa": "06:25",
+        "Shin-Yokohama": "06:36",
+        "Nagoya": "07:58",
+        "Kyoto": "08:32",
+        "Shin-Osaka": "08:45"
+      },
+      "arrivals": {
+        "Shinagawa": "06:24",
+        "Shin-Yokohama": "06:35",
+        "Nagoya": "07:56",
+        "Kyoto": "08:31"
+      },
+      "days": "06c000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021491.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 306,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "06:36",
+        "Kyoto": "06:50",
+        "Nagoya": "07:24",
+        "Shin-Yokohama": "08:42",
+        "Shinagawa": "08:54",
+        "Tokyo": "09:00"
+      },
+      "arrivals": {
+        "Kyoto": "06:49",
+        "Nagoya": "07:23",
+        "Shin-Yokohama": "08:41",
+        "Shinagawa": "08:53"
+      },
+      "days": "000600000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021621.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 309,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "06:45",
+        "Shinagawa": "06:52",
+        "Shin-Yokohama": "07:03",
+        "Nagoya": "08:21",
+        "Kyoto": "08:56",
+        "Shin-Osaka": "09:09"
+      },
+      "arrivals": {
+        "Shinagawa": "06:51",
+        "Shin-Yokohama": "07:02",
+        "Nagoya": "08:20",
+        "Kyoto": "08:54"
+      },
+      "days": "06c000000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021511.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 311,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "06:51",
+        "Shinagawa": "06:58",
+        "Shin-Yokohama": "07:09",
+        "Nagoya": "08:29",
+        "Kyoto": "09:05",
+        "Shin-Osaka": "09:18"
+      },
+      "arrivals": {
+        "Shinagawa": "06:57",
+        "Shin-Yokohama": "07:08",
+        "Nagoya": "08:28",
+        "Kyoto": "09:03"
+      },
+      "days": "07c000000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021521.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 313,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "06:54",
+        "Shinagawa": "07:01",
+        "Shin-Yokohama": "07:12",
+        "Nagoya": "08:35",
+        "Kyoto": "09:11",
+        "Shin-Osaka": "09:24"
+      },
+      "arrivals": {
+        "Shinagawa": "07:00",
+        "Shin-Yokohama": "07:11",
+        "Nagoya": "08:34",
+        "Kyoto": "09:09"
+      },
+      "days": "06c000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021531.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 318,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "07:24",
+        "Kyoto": "07:39",
+        "Nagoya": "08:14",
+        "Shin-Yokohama": "09:35",
+        "Shinagawa": "09:47",
+        "Tokyo": "09:54"
+      },
+      "arrivals": {
+        "Kyoto": "07:38",
+        "Nagoya": "08:13",
+        "Shin-Yokohama": "09:34",
+        "Shinagawa": "09:46"
+      },
+      "days": "000600000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021681.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 319,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "07:24",
+        "Shinagawa": "07:31",
+        "Shin-Yokohama": "07:43",
+        "Nagoya": "09:05",
+        "Kyoto": "09:41",
+        "Shin-Osaka": "09:54"
+      },
+      "arrivals": {
+        "Shinagawa": "07:30",
+        "Shin-Yokohama": "07:42",
+        "Nagoya": "09:04",
+        "Kyoto": "09:39"
+      },
+      "days": "06e0100000800a0408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021561.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 320,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "07:33",
+        "Kyoto": "07:48",
+        "Nagoya": "08:23",
+        "Shin-Yokohama": "09:46",
+        "Shinagawa": "09:57",
+        "Tokyo": "10:03"
+      },
+      "arrivals": {
+        "Kyoto": "07:46",
+        "Nagoya": "08:22",
+        "Shin-Yokohama": "09:45",
+        "Shinagawa": "09:56"
+      },
+      "days": "000e10804000000408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021691.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 321,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "07:33",
+        "Shinagawa": "07:40",
+        "Shin-Yokohama": "07:51",
+        "Nagoya": "09:14",
+        "Kyoto": "09:49",
+        "Shin-Osaka": "10:03"
+      },
+      "arrivals": {
+        "Shinagawa": "07:39",
+        "Shin-Yokohama": "07:50",
+        "Nagoya": "09:13",
+        "Kyoto": "09:48"
+      },
+      "days": "06e000000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021571.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 324,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "08:00",
+        "Kyoto": "08:16",
+        "Nagoya": "08:51",
+        "Shin-Yokohama": "10:09",
+        "Shinagawa": "10:21",
+        "Tokyo": "10:27"
+      },
+      "arrivals": {
+        "Kyoto": "08:14",
+        "Nagoya": "08:50",
+        "Shin-Yokohama": "10:08",
+        "Shinagawa": "10:20"
+      },
+      "days": "000e00200000081400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/020/021711.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 335,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "08:42",
+        "Shinagawa": "08:49",
+        "Shin-Yokohama": "09:01",
+        "Nagoya": "10:19",
+        "Kyoto": "10:54",
+        "Shin-Osaka": "11:09"
+      },
+      "arrivals": {
+        "Shinagawa": "08:48",
+        "Shin-Yokohama": "09:00",
+        "Nagoya": "10:17",
+        "Kyoto": "10:53"
+      },
+      "days": "06e010000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027001.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 342,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "09:30",
+        "Kyoto": "09:45",
+        "Nagoya": "10:20",
+        "Shin-Yokohama": "11:38",
+        "Shinagawa": "11:50",
+        "Tokyo": "11:57"
+      },
+      "arrivals": {
+        "Kyoto": "09:43",
+        "Nagoya": "10:19",
+        "Shin-Yokohama": "11:37",
+        "Shinagawa": "11:49"
+      },
+      "days": "07ee10000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027591.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 350,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "10:09",
+        "Kyoto": "10:24",
+        "Nagoya": "10:59",
+        "Shin-Yokohama": "12:17",
+        "Shinagawa": "12:29",
+        "Tokyo": "12:36"
+      },
+      "arrivals": {
+        "Kyoto": "10:22",
+        "Nagoya": "10:58",
+        "Shin-Yokohama": "12:16",
+        "Shinagawa": "12:28"
+      },
+      "days": "006e10000001080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027552.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 351,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "09:51",
+        "Shinagawa": "09:59",
+        "Shin-Yokohama": "10:10",
+        "Nagoya": "11:33",
+        "Kyoto": "12:08",
+        "Shin-Osaka": "12:21"
+      },
+      "arrivals": {
+        "Shinagawa": "09:58",
+        "Shin-Yokohama": "10:09",
+        "Nagoya": "11:32",
+        "Kyoto": "12:06"
+      },
+      "days": "07e0100000000a0408000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026901.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 354,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "10:24",
+        "Kyoto": "10:39",
+        "Nagoya": "11:14",
+        "Shin-Yokohama": "12:35",
+        "Shinagawa": "12:47",
+        "Tokyo": "12:54"
+      },
+      "arrivals": {
+        "Kyoto": "10:38",
+        "Nagoya": "11:13",
+        "Shin-Yokohama": "12:34",
+        "Shinagawa": "12:46"
+      },
+      "days": "07ee00000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027521.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 356,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "10:33",
+        "Kyoto": "10:48",
+        "Nagoya": "11:23",
+        "Shin-Yokohama": "12:46",
+        "Shinagawa": "12:57",
+        "Tokyo": "13:03"
+      },
+      "arrivals": {
+        "Kyoto": "10:46",
+        "Nagoya": "11:22",
+        "Shin-Yokohama": "12:45",
+        "Shinagawa": "12:56"
+      },
+      "days": "002f00000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027511.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 359,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "10:24",
+        "Shinagawa": "10:31",
+        "Shin-Yokohama": "10:43",
+        "Nagoya": "12:05",
+        "Kyoto": "12:41",
+        "Shin-Osaka": "12:54"
+      },
+      "arrivals": {
+        "Shinagawa": "10:30",
+        "Shin-Yokohama": "10:42",
+        "Nagoya": "12:04",
+        "Kyoto": "12:39"
+      },
+      "days": "0ff810000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026861.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 363,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "10:42",
+        "Shinagawa": "10:49",
+        "Shin-Yokohama": "11:01",
+        "Nagoya": "12:19",
+        "Kyoto": "12:54",
+        "Shin-Osaka": "13:09"
+      },
+      "arrivals": {
+        "Shinagawa": "10:48",
+        "Shin-Yokohama": "11:00",
+        "Nagoya": "12:17",
+        "Kyoto": "12:53"
+      },
+      "days": "07e010000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026841.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 364,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "11:00",
+        "Kyoto": "11:16",
+        "Nagoya": "11:51",
+        "Shin-Yokohama": "13:09",
+        "Shinagawa": "13:21",
+        "Tokyo": "13:27"
+      },
+      "arrivals": {
+        "Kyoto": "11:14",
+        "Nagoya": "11:50",
+        "Shin-Yokohama": "13:08",
+        "Shinagawa": "13:20"
+      },
+      "days": "006e00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027461.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 366,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "11:09",
+        "Kyoto": "11:24",
+        "Nagoya": "11:59",
+        "Shin-Yokohama": "13:17",
+        "Shinagawa": "13:29",
+        "Tokyo": "13:36"
+      },
+      "arrivals": {
+        "Kyoto": "11:22",
+        "Nagoya": "11:58",
+        "Shin-Yokohama": "13:16",
+        "Shinagawa": "13:28"
+      },
+      "days": "0fef10200000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027441.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 367,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "10:51",
+        "Shinagawa": "10:59",
+        "Shin-Yokohama": "11:10",
+        "Nagoya": "12:33",
+        "Kyoto": "13:08",
+        "Shin-Osaka": "13:21"
+      },
+      "arrivals": {
+        "Shinagawa": "10:58",
+        "Shin-Yokohama": "11:09",
+        "Nagoya": "12:32",
+        "Kyoto": "13:06"
+      },
+      "days": "0fff1a6040850faed8000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026821.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 368,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "11:21",
+        "Kyoto": "11:36",
+        "Nagoya": "12:12",
+        "Shin-Yokohama": "13:33",
+        "Shinagawa": "13:44",
+        "Tokyo": "13:51"
+      },
+      "arrivals": {
+        "Kyoto": "11:35",
+        "Nagoya": "12:10",
+        "Shin-Yokohama": "13:32",
+        "Shinagawa": "13:43"
+      },
+      "days": "15ff342040810b0e88000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027431.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 377,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "11:24",
+        "Shinagawa": "11:31",
+        "Shin-Yokohama": "11:43",
+        "Nagoya": "13:05",
+        "Kyoto": "13:41",
+        "Shin-Osaka": "13:54"
+      },
+      "arrivals": {
+        "Shinagawa": "11:30",
+        "Shin-Yokohama": "11:42",
+        "Nagoya": "13:04",
+        "Kyoto": "13:39"
+      },
+      "days": "0ff0100000000a0400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026771.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 380,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "12:00",
+        "Kyoto": "12:16",
+        "Nagoya": "12:51",
+        "Shin-Yokohama": "14:09",
+        "Shinagawa": "14:21",
+        "Tokyo": "14:27"
+      },
+      "arrivals": {
+        "Kyoto": "12:14",
+        "Nagoya": "12:50",
+        "Shin-Yokohama": "14:08",
+        "Shinagawa": "14:20"
+      },
+      "days": "03ee00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027361.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 381,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "11:42",
+        "Shinagawa": "11:49",
+        "Shin-Yokohama": "12:00",
+        "Nagoya": "13:23",
+        "Kyoto": "13:59",
+        "Shin-Osaka": "14:12"
+      },
+      "arrivals": {
+        "Shinagawa": "11:48",
+        "Shin-Yokohama": "11:59",
+        "Nagoya": "13:22",
+        "Kyoto": "13:57"
+      },
+      "days": "001000000000080400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026751.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 382,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "12:09",
+        "Kyoto": "12:24",
+        "Nagoya": "12:59",
+        "Shin-Yokohama": "14:17",
+        "Shinagawa": "14:29",
+        "Tokyo": "14:36"
+      },
+      "arrivals": {
+        "Kyoto": "12:22",
+        "Nagoya": "12:58",
+        "Shin-Yokohama": "14:16",
+        "Shinagawa": "14:28"
+      },
+      "days": "0fff04040000030c80000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027351.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 384,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "12:21",
+        "Kyoto": "12:36",
+        "Nagoya": "13:12",
+        "Shin-Yokohama": "14:33",
+        "Shinagawa": "14:44",
+        "Tokyo": "14:51"
+      },
+      "arrivals": {
+        "Kyoto": "12:35",
+        "Nagoya": "13:10",
+        "Shin-Yokohama": "14:32",
+        "Shinagawa": "14:43"
+      },
+      "days": "97ff044081031186d0000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027341.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 387,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "12:09",
+        "Shinagawa": "12:17",
+        "Shin-Yokohama": "12:29",
+        "Nagoya": "13:47",
+        "Kyoto": "14:22",
+        "Shin-Osaka": "14:36"
+      },
+      "arrivals": {
+        "Shinagawa": "12:16",
+        "Shin-Yokohama": "12:28",
+        "Nagoya": "13:45",
+        "Kyoto": "14:21"
+      },
+      "days": "17ec00000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026691.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 388,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "12:33",
+        "Kyoto": "12:48",
+        "Nagoya": "13:23",
+        "Shin-Yokohama": "14:46",
+        "Shinagawa": "14:57",
+        "Tokyo": "15:03"
+      },
+      "arrivals": {
+        "Kyoto": "12:46",
+        "Nagoya": "13:22",
+        "Shin-Yokohama": "14:45",
+        "Shinagawa": "14:56"
+      },
+      "days": "000000000000010080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027321.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 391,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "12:21",
+        "Shinagawa": "12:28",
+        "Shin-Yokohama": "12:39",
+        "Nagoya": "13:58",
+        "Kyoto": "14:33",
+        "Shin-Osaka": "14:48"
+      },
+      "arrivals": {
+        "Shinagawa": "12:27",
+        "Shin-Yokohama": "12:38",
+        "Nagoya": "13:56",
+        "Kyoto": "14:32"
+      },
+      "days": "000600000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026661.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 395,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "12:39",
+        "Shinagawa": "12:46",
+        "Shin-Yokohama": "12:58",
+        "Nagoya": "14:17",
+        "Kyoto": "14:52",
+        "Shin-Osaka": "15:06"
+      },
+      "arrivals": {
+        "Shinagawa": "12:45",
+        "Shin-Yokohama": "12:57",
+        "Nagoya": "14:16",
+        "Kyoto": "14:51"
+      },
+      "days": "001000000000000400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026641.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 396,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "13:00",
+        "Kyoto": "13:16",
+        "Nagoya": "13:51",
+        "Shin-Yokohama": "15:09",
+        "Shinagawa": "15:21",
+        "Tokyo": "15:27"
+      },
+      "arrivals": {
+        "Kyoto": "13:14",
+        "Nagoya": "13:50",
+        "Shin-Yokohama": "15:08",
+        "Shinagawa": "15:20"
+      },
+      "days": "016f04008000018080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027281.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 401,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "12:54",
+        "Shinagawa": "13:01",
+        "Shin-Yokohama": "13:13",
+        "Nagoya": "14:35",
+        "Kyoto": "15:11",
+        "Shin-Osaka": "15:24"
+      },
+      "arrivals": {
+        "Shinagawa": "13:00",
+        "Shin-Yokohama": "13:12",
+        "Nagoya": "14:33",
+        "Kyoto": "15:09"
+      },
+      "days": "07e000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026531.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 404,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "13:33",
+        "Kyoto": "13:48",
+        "Nagoya": "14:23",
+        "Shin-Yokohama": "15:46",
+        "Shinagawa": "15:57",
+        "Tokyo": "16:03"
+      },
+      "arrivals": {
+        "Kyoto": "13:46",
+        "Nagoya": "14:22",
+        "Shin-Yokohama": "15:45",
+        "Shinagawa": "15:56"
+      },
+      "days": "000004000000010080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/027241.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 405,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "13:18",
+        "Shinagawa": "13:25",
+        "Shin-Yokohama": "13:37",
+        "Nagoya": "14:55",
+        "Kyoto": "15:31",
+        "Shin-Osaka": "15:45"
+      },
+      "arrivals": {
+        "Shinagawa": "13:24",
+        "Shin-Yokohama": "13:36",
+        "Nagoya": "14:54",
+        "Kyoto": "15:29"
+      },
+      "days": "0ffc00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026512.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 409,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "13:24",
+        "Shinagawa": "13:31",
+        "Shin-Yokohama": "13:43",
+        "Nagoya": "15:05",
+        "Kyoto": "15:41",
+        "Shin-Osaka": "15:54"
+      },
+      "arrivals": {
+        "Shinagawa": "13:30",
+        "Shin-Yokohama": "13:42",
+        "Nagoya": "15:04",
+        "Kyoto": "15:39"
+      },
+      "days": "07e400000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026491.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 411,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "13:39",
+        "Shinagawa": "13:46",
+        "Shin-Yokohama": "13:58",
+        "Nagoya": "15:17",
+        "Kyoto": "15:52",
+        "Shin-Osaka": "16:06"
+      },
+      "arrivals": {
+        "Shinagawa": "13:45",
+        "Shin-Yokohama": "13:57",
+        "Nagoya": "15:16",
+        "Kyoto": "15:51"
+      },
+      "days": "01a000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/025/026481.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 415,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "13:51",
+        "Shinagawa": "13:59",
+        "Shin-Yokohama": "14:10",
+        "Nagoya": "15:32",
+        "Kyoto": "16:07",
+        "Shin-Osaka": "16:21"
+      },
+      "arrivals": {
+        "Shinagawa": "13:58",
+        "Shin-Yokohama": "14:09",
+        "Nagoya": "15:31",
+        "Kyoto": "16:06"
+      },
+      "days": "0ffe00000000010400000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/031621.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 416,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "14:21",
+        "Kyoto": "14:36",
+        "Nagoya": "15:12",
+        "Shin-Yokohama": "16:33",
+        "Shinagawa": "16:44",
+        "Tokyo": "16:51"
+      },
+      "arrivals": {
+        "Kyoto": "14:35",
+        "Nagoya": "15:10",
+        "Shin-Yokohama": "16:32",
+        "Shinagawa": "16:43"
+      },
+      "days": "88ffb450a1429f9a94000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034372.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 424,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "14:42",
+        "Kyoto": "14:57",
+        "Nagoya": "15:32",
+        "Shin-Yokohama": "16:55",
+        "Shinagawa": "17:06",
+        "Tokyo": "17:12"
+      },
+      "arrivals": {
+        "Kyoto": "14:55",
+        "Nagoya": "15:30",
+        "Shin-Yokohama": "16:54",
+        "Shinagawa": "17:05"
+      },
+      "days": "044e00000000010080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034331.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 430,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "15:09",
+        "Kyoto": "15:24",
+        "Nagoya": "16:00",
+        "Shin-Yokohama": "17:17",
+        "Shinagawa": "17:29",
+        "Tokyo": "17:36"
+      },
+      "arrivals": {
+        "Kyoto": "15:23",
+        "Nagoya": "15:58",
+        "Shin-Yokohama": "17:16",
+        "Shinagawa": "17:28"
+      },
+      "days": "005f04102042910a84000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/030/034301.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 432,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "15:21",
+        "Kyoto": "15:36",
+        "Nagoya": "16:12",
+        "Shin-Yokohama": "17:33",
+        "Shinagawa": "17:44",
+        "Tokyo": "17:51"
+      },
+      "arrivals": {
+        "Kyoto": "15:35",
+        "Nagoya": "16:10",
+        "Shin-Yokohama": "17:32",
+        "Shinagawa": "17:43"
+      },
+      "days": "030e04000000010080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/040/044811.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 433,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "14:54",
+        "Shinagawa": "15:01",
+        "Shin-Yokohama": "15:13",
+        "Nagoya": "16:35",
+        "Kyoto": "17:11",
+        "Shin-Osaka": "17:24"
+      },
+      "arrivals": {
+        "Shinagawa": "15:00",
+        "Shin-Yokohama": "15:12",
+        "Nagoya": "16:33",
+        "Kyoto": "17:09"
+      },
+      "days": "07e000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062731.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 436,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "15:33",
+        "Kyoto": "15:48",
+        "Nagoya": "16:22",
+        "Shin-Yokohama": "17:41",
+        "Shinagawa": "17:53",
+        "Tokyo": "18:00"
+      },
+      "arrivals": {
+        "Kyoto": "15:46",
+        "Nagoya": "16:21",
+        "Shin-Yokohama": "17:40",
+        "Shinagawa": "17:52"
+      },
+      "days": "000104000040800804000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063021.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 438,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "15:36",
+        "Kyoto": "15:52",
+        "Nagoya": "16:27",
+        "Shin-Yokohama": "17:45",
+        "Shinagawa": "17:56",
+        "Tokyo": "18:03"
+      },
+      "arrivals": {
+        "Kyoto": "15:50",
+        "Nagoya": "16:26",
+        "Shin-Yokohama": "17:44",
+        "Shinagawa": "17:55"
+      },
+      "days": "000e00000000010080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063031.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 443,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "15:42",
+        "Shinagawa": "15:49",
+        "Shin-Yokohama": "16:00",
+        "Nagoya": "17:23",
+        "Kyoto": "17:59",
+        "Shin-Osaka": "18:12"
+      },
+      "arrivals": {
+        "Shinagawa": "15:48",
+        "Shin-Yokohama": "15:59",
+        "Nagoya": "17:22",
+        "Kyoto": "17:57"
+      },
+      "days": "02e000008000010284000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062681.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 445,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "15:51",
+        "Shinagawa": "15:59",
+        "Shin-Yokohama": "16:10",
+        "Nagoya": "17:32",
+        "Kyoto": "18:07",
+        "Shin-Osaka": "18:21"
+      },
+      "arrivals": {
+        "Shinagawa": "15:58",
+        "Shin-Yokohama": "16:09",
+        "Nagoya": "17:31",
+        "Kyoto": "18:06"
+      },
+      "days": "0fee0400a042910284000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062671.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 448,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "16:24",
+        "Kyoto": "16:39",
+        "Nagoya": "17:14",
+        "Shin-Yokohama": "18:35",
+        "Shinagawa": "18:47",
+        "Tokyo": "18:54"
+      },
+      "arrivals": {
+        "Kyoto": "16:37",
+        "Nagoya": "17:12",
+        "Shin-Yokohama": "18:34",
+        "Shinagawa": "18:46"
+      },
+      "days": "00ee04008202011080000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063081.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 454,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "16:42",
+        "Kyoto": "16:57",
+        "Nagoya": "17:32",
+        "Shin-Yokohama": "18:55",
+        "Shinagawa": "19:06",
+        "Tokyo": "19:12"
+      },
+      "arrivals": {
+        "Kyoto": "16:55",
+        "Nagoya": "17:30",
+        "Shin-Yokohama": "18:54",
+        "Shinagawa": "19:05"
+      },
+      "days": "000e00000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063111.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 461,
+      "direction": "west",
+      "originStation": "Tokyo",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Tokyo": "16:54",
+        "Shinagawa": "17:01",
+        "Shin-Yokohama": "17:13",
+        "Nagoya": "18:35",
+        "Kyoto": "19:11",
+        "Shin-Osaka": "19:24"
+      },
+      "arrivals": {
+        "Shinagawa": "17:00",
+        "Shin-Yokohama": "17:12",
+        "Nagoya": "18:33",
+        "Kyoto": "19:09"
+      },
+      "days": "04c000000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/062591.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 464,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "17:24",
+        "Kyoto": "17:39",
+        "Nagoya": "18:14",
+        "Shin-Yokohama": "19:35",
+        "Shinagawa": "19:47",
+        "Tokyo": "19:54"
+      },
+      "arrivals": {
+        "Kyoto": "17:37",
+        "Nagoya": "18:12",
+        "Shin-Yokohama": "19:34",
+        "Shinagawa": "19:46"
+      },
+      "days": "008e00000000010884000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063161.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 466,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "17:33",
+        "Kyoto": "17:48",
+        "Nagoya": "18:22",
+        "Shin-Yokohama": "19:41",
+        "Shinagawa": "19:53",
+        "Tokyo": "20:00"
+      },
+      "arrivals": {
+        "Kyoto": "17:46",
+        "Nagoya": "18:21",
+        "Shin-Yokohama": "19:40",
+        "Shinagawa": "19:52"
+      },
+      "days": "000020000002000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063171.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 468,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "17:36",
+        "Kyoto": "17:52",
+        "Nagoya": "18:27",
+        "Shin-Yokohama": "19:45",
+        "Shinagawa": "19:56",
+        "Tokyo": "20:03"
+      },
+      "arrivals": {
+        "Kyoto": "17:50",
+        "Nagoya": "18:26",
+        "Shin-Yokohama": "19:44",
+        "Shinagawa": "19:55"
+      },
+      "days": "000000000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/060/063181.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 480,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "18:33",
+        "Kyoto": "18:48",
+        "Nagoya": "19:23",
+        "Shin-Yokohama": "20:42",
+        "Shinagawa": "20:53",
+        "Tokyo": "21:00"
+      },
+      "arrivals": {
+        "Kyoto": "18:46",
+        "Nagoya": "19:21",
+        "Shin-Yokohama": "20:41",
+        "Shinagawa": "20:52"
+      },
+      "days": "000000008002100010000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/085/089691.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 494,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "19:42",
+        "Kyoto": "19:57",
+        "Nagoya": "20:33",
+        "Shin-Yokohama": "21:51",
+        "Shinagawa": "22:03",
+        "Tokyo": "22:09"
+      },
+      "arrivals": {
+        "Kyoto": "19:55",
+        "Nagoya": "20:31",
+        "Shin-Yokohama": "21:50",
+        "Shinagawa": "22:02"
+      },
+      "days": "000e00000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177161.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 502,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Tokyo",
+      "times": {
+        "Shin-Osaka": "20:24",
+        "Kyoto": "20:39",
+        "Nagoya": "21:14",
+        "Shin-Yokohama": "22:33",
+        "Shinagawa": "22:44",
+        "Tokyo": "22:51"
+      },
+      "arrivals": {
+        "Kyoto": "20:37",
+        "Nagoya": "21:13",
+        "Shin-Yokohama": "22:32",
+        "Shinagawa": "22:43"
+      },
+      "days": "020e00000000010000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177251.html"
+    },
+    {
+      "type": "Nozomi",
+      "number": 550,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Shinagawa",
+      "times": {
+        "Shin-Osaka": "17:36",
+        "Kyoto": "17:52",
+        "Nagoya": "18:27",
+        "Shin-Yokohama": "19:45",
+        "Shinagawa": "19:55"
+      },
+      "arrivals": {
+        "Kyoto": "17:50",
+        "Nagoya": "18:26",
+        "Shin-Yokohama": "19:44"
+      },
+      "days": "000e00000000000000000",
+      "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177151.html"
     }
-  ],
-  "arrivalsSource": {
-    "name": "JR East timetable (English), train pages reached from the Shinagawa and Shin-Yokohama Tokaido Shinkansen station timetables",
-    "url": "https://timetables.jreast.co.jp/en/timetable/list0788.html",
-    "edition": "2701",
-    "fetchedAt": "2026-12-26"
-  }
+  ]
 };

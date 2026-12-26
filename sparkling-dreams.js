@@ -99,7 +99,10 @@
     return `${service.type}-${service.number}-${service.direction}`;
   }
 
-  function findTrain(service) {
+  /* 同じ列車番号でも日によって時刻が違うため、日付があればその日の時刻を返す */
+  function findTrain(service, date) {
+    const dated = date && root.MADO_TRAIN_SELECT?.trainOn(timetable, service.type, service.number, date);
+    if (dated) return dated;
     return trains.find((train) => train.type === service.type && train.number === service.number && train.direction === service.direction) || null;
   }
 
@@ -203,9 +206,10 @@
   function calculate(date, direction, selectedKey, boardId) {
     const schedule = getScheduleState(date);
     if (schedule.status !== "known") return { ...schedule, direction, selectedKey };
-    const selectedTrain = trains.find((train) => serviceKey(train) === selectedKey && train.direction === direction) || null;
+    const listed = trains.find((train) => serviceKey(train) === selectedKey && train.direction === direction);
+    const selectedTrain = listed ? findTrain(listed, date) : null;
     if (!selectedTrain) return { ...schedule, status: "invalid-train", direction, selectedKey };
-    const specialServices = (PATTERN_SERVICES[schedule.pattern] || []).map(findTrain).filter(Boolean);
+    const specialServices = (PATTERN_SERVICES[schedule.pattern] || []).map((service) => findTrain(service, date)).filter(Boolean);
     const selfMatch = specialServices.find((train) => serviceKey(train) === serviceKey(selectedTrain));
     if (selfMatch) {
       return { ...schedule, status: "self-match", direction, selectedTrain, specialServices, matches: [] };
@@ -242,7 +246,7 @@
   function renderPatternLists() {
     document.querySelectorAll("[data-pattern-list]").forEach((list) => {
       const pattern = list.dataset.patternList;
-      const services = (PATTERN_SERVICES[pattern] || []).map(findTrain).filter(Boolean);
+      const services = (PATTERN_SERVICES[pattern] || []).map((service) => findTrain(service)).filter(Boolean);
       if (!services.length) return;
       list.innerHTML = services.map((train) => `<li><strong>${escapeHTML(trainName(train))}</strong><span>${escapeHTML(trainStaticLine(train, uiLanguage))}</span></li>`).join("");
     });
@@ -438,7 +442,6 @@
         run();
       },
     });
-    dateInput.addEventListener("change", run);
   }
   initEmbedLoading();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

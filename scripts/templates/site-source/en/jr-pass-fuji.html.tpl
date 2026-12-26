@@ -119,7 +119,7 @@
           "name": "Is the slower train worse for sightseeing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Several window views sit beside stations that only Kodama serves. Kakegawa Castle is the clearest case: 62 Kodama call at Kakegawa and no Hikari or Nozomi stop there at all."
+            "text": "No. Several window views sit beside stations that only Kodama serves. Kakegawa Castle is the clearest case: 61 Kodama call at Kakegawa and no Hikari or Nozomi stop there at all."
           }
         }
       ]
@@ -173,7 +173,7 @@
 
       <h2>The slow train is the one that stops where the views are</h2>
       <p>Several of the best window views sit right beside a station, and the faster your train, the less of them you get. On a Nozomi they are a blur measured in seconds. On a Kodama you are stationary in front of them.</p>
-      <p><b>Kakegawa Castle</b> is the clearest case. A white keep a short walk from Kakegawa Station, and in the current timetable <b>62 Kodama call at Kakegawa while no Hikari and no Nozomi stop there at all</b>. Passing at speed it is a little over ten seconds, split either side of the station. On a Kodama coming into Kakegawa the castle stays in the window for something like <b>half a minute</b>, slipping behind buildings and back out again, and then you are stopped. <b>Odawara Castle</b> works the same way, with Kodama and some Hikari calling at Odawara.</p>
+      <p><b>Kakegawa Castle</b> is the clearest case. A white keep a short walk from Kakegawa Station, and in the current timetable <b>61 Kodama call at Kakegawa while no Hikari and no Nozomi stop there at all</b>. Passing at speed it is a little over ten seconds, split either side of the station. On a Kodama coming into Kakegawa the castle stays in the window for something like <b>half a minute</b>, slipping behind buildings and back out again, and then you are stopped. <b>Odawara Castle</b> works the same way, with Kodama and some Hikari calling at Odawara.</p>
       <p>So the trade is not simply slower for cheaper. A Japan Rail Pass puts you on the only trains that stop where several of these views are.</p>
 
       <figure class="jp-seat-figure">

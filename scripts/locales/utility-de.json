@@ -1676,7 +1676,7 @@
   "Pick a direction, departure station, and train. The guide follows that service's timetable.": "Wählen Sie Richtung, Abfahrtsbahnhof und Zug. Der Guide folgt dem Fahrplan dieses Zuges.",
   "Pick a train for real timetable": "Zug für den echten Fahrplan wählen",
   "Pick a train to open a window timeline for your direction.": "Wählen Sie einen Zug, um eine Ausblick-Zeitübersicht für Ihre Richtung zu öffnen.",
-  "Pick your train (real timetable)": "Ihren Zug wählen (echter Fahrplan)",
+  "Trains scheduled for {0}. Pick your train.": "Züge laut Fahrplan am {0}. Wählen Sie Ihren Zug.",
   "Pick your train to make it yours.": "Wählen Sie Ihren Zug und machen Sie den Guide zu Ihrem eigenen.",
   "Place": "Ort",
   "Plan before you ride. Listen on board. Be ready when the next view comes into sight.": "Vorher planen, unterwegs zuhören. So sind Sie bereit, wenn der nächste Ausblick erscheint.",
@@ -2417,8 +2417,7 @@
   "View from the train near Shin-Fuji": "Blick aus dem Zug bei Shin-Fuji",
   "View on Google Play": "Bei Google Play ansehen",
   "Viewing times and seat sides listed for a chosen train": "Aussichtszeiten und Sitzseiten für einen ausgewählten Zug",
-  "Viewing times are estimates from the timetable. Operating dates and live delays are not reflected.": "Die Aussichtszeiten werden aus dem Fahrplan geschätzt. Verkehrstage und aktuelle Verspätungen werden nicht berücksichtigt.",
-  "Viewing times are timetable estimates. Operating dates and live delays are not reflected.": "Die Zeiten sind Fahrplanschätzungen. Verkehrstage und aktuelle Verspätungen sind nicht berücksichtigt.",
+  "Viewing times are timetable estimates. Same-day cancellations and delays are not reflected.": "Die Zeiten sind Fahrplanschätzungen. Kurzfristige Ausfälle und Verspätungen sind nicht berücksichtigt.",
   "Views like these": "Solche Ausblicke",
   "Views with a date are in other guides.": "Ausblicke mit festem Datum stehen in anderen Guides.",
   "Visibility chance, 06:00–19:00 Japan time": "Chance auf freie Sicht von 06:00 bis 19:00 Uhr (Japanzeit)",
@@ -2677,5 +2676,7 @@
   "Kakegawa → Hamamatsu (just west of Kakegawa Sta.)": "Kakegawa → Hamamatsu (kurz westlich des Bahnhofs Kakegawa)",
   "A silver dome atop a glass city hall.": "Silberkuppel über einem Glasrathaus.",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "Etwa 64,3 min ab Tokio ・ Platz E · rechts Richtung Shin-Osaka; links Richtung Tokio",
-  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "Kurz westlich des Bahnhofs Kakegawa zieht auf der Seite von Platz E ein Glasbau mit halbrunder Silberkuppel vorbei. Das 1996 von Nikken Sekkei unter Shoji Hayashi vollendete Rathaus beherbergt unter der Kuppel den Ratssaal im 6. Stock und hinter der Glasfassade ein terrassiertes Atrium nach dem Vorbild der Teefelder. 2023 erhielt es den JIA 25-Year Award."
+  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "Kurz westlich des Bahnhofs Kakegawa zieht auf der Seite von Platz E ein Glasbau mit halbrunder Silberkuppel vorbei. Das 1996 von Nikken Sekkei unter Shoji Hayashi vollendete Rathaus beherbergt unter der Kuppel den Ratssaal im 6. Stock und hinter der Glasfassade ein terrassiertes Atrium nach dem Vorbild der Teefelder. 2023 erhielt es den JIA 25-Year Award.",
+  "No operating-day data for this date. Some listed trains may not run.": "Für dieses Datum liegen keine Verkehrstage vor. Einige der Züge fahren möglicherweise nicht.",
+  "This train does not run on your travel date. The times shown are for another day.": "Dieser Zug fährt an Ihrem Reisetag nicht. Angezeigt werden die Zeiten eines anderen Tages."
 }

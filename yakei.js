@@ -216,7 +216,6 @@
       onChange: function () { picked = null; render(); },
       onSelect: function (choice, state) { picked = { tr: choice.tr, boardId: state.boardId }; render(); },
     });
-    dateInput.addEventListener("change", render);
     render();
   }
 

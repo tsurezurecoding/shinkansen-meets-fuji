@@ -249,6 +249,20 @@ test('timetable changes check schedule consumers and reject unrelated edits', ()
   assert.equal(chooseReleaseScope([...files, change('style.css')], options).scope, 'unmapped');
 });
 
+test('operating-day releases check date-aware selection and reject unrelated edits', () => {
+  const files = [...['data/timetable.js', 'train-select.js', 'train-picker.js', 'app.js', 'it/start.html', 'en/zukan.html'].map(change),
+    { path: 'scripts/operating-days.test.mjs', status: 'A' }];
+  const options = { assetVersionOnly: file => file === 'en/zukan.html' };
+  const plan = chooseReleaseScope(files, options);
+  assert.equal(plan.scope, 'train-operating-days');
+  for (const file of ['operating-days.test', 'validate-timetable', 'validate-train-select', 'validate-mieru', 'validate-utility-locales']) {
+    assert(plan.commands.some(args => args.includes('scripts/' + file + '.mjs')), file);
+  }
+  assert.notEqual(chooseReleaseScope(files).scope, 'train-operating-days');
+  assert.notEqual(chooseReleaseScope([...files, change('style.css')], options).scope, 'train-operating-days');
+  assert.notEqual(chooseReleaseScope(files.slice(0, -1), options).scope, 'train-operating-days');
+});
+
 test('ride runtime plans verify only their consumers and reject unrelated app, page and package edits', () => {
   const app = 'function nowMin() { return 10; }\nfunction renderTimeline() { renderFujiTrainAnswer(range); }\n' +
     'function renderFujiTrainAnswer(range) { showAnswer(range); }\nfunction otherFeature() { return 7; }\n';

@@ -1439,6 +1439,47 @@ function timetableScope(changes, options) {
   };
 }
 
+/* 臨時列車と運転日。時刻表と、乗車日で列車を選ぶ共通部品・各ページをまとめて検証する。 */
+function operatingDaysScope(changes, options) {
+  const sources = new Set([
+    'data/timetable.js', 'train-select.js', 'train-picker.js', 'app.js', 'mieru.js', 'yakei.js', 'sparkling-dreams.js',
+    'journey-light-model.js', 'journey-light-events.js', 'content-manifest.json',
+    'scripts/generate-inbound-tables.mjs', 'scripts/generate-spot-pages.mjs', 'scripts/shared/mieru-runtime.js',
+    'scripts/sync-jreast-timetable.mjs', 'scripts/operating-days.test.mjs', 'scripts/validate-timetable.mjs',
+    'scripts/templates/site-source/start.html.tpl', 'scripts/templates/site-source/en/jr-pass-fuji.html.tpl',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
+  ]);
+  const required = ['data/timetable.js', 'train-select.js', 'train-picker.js', 'scripts/operating-days.test.mjs'];
+  const changed = new Set(changes.map(change => change.path));
+  if (!required.every(file => changed.has(file))) return null;
+  const translation = /^(?:scripts\/locales\/(?:utility|expansion)-(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)\.json|(?:de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/utility-data\.js)$/;
+  const page = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?(?:start|jr-pass-fuji)\.html$/;
+  const added = new Set(['scripts/sync-jreast-timetable.mjs', 'scripts/operating-days.test.mjs']);
+  if (!changes.every(({ path: file, status }) => status === 'A' ? added.has(file)
+    : status === 'M' && (sources.has(file) || translation.test(file) || page.test(file)
+      || file === 'package.json' && options.packageAfter?.replace(' scripts/operating-days.test.mjs', '') === options.packageBefore
+      || file.endsWith('.html') && options.assetVersionOnly?.(file)))) return null;
+  return {
+    scope: 'train-operating-days', needsDependencies: true, pagesCandidate: true,
+    reason: 'Validate extra trains, operating days, date-aware train selection and every localized page that uses them.',
+    commands: [
+      ...[...changed].filter(file => /\.m?js$/.test(file)).map(file => node('--check', file)),
+      node('--test', 'scripts/operating-days.test.mjs', 'scripts/release-scope.test.mjs', 'scripts/journey-light-events.test.mjs',
+        'scripts/train-search-tables.test.mjs', 'scripts/train-result.test.mjs', 'scripts/yakei-locales.test.mjs'),
+      node('scripts/validate-timetable.mjs'), node('scripts/validate-train-select.mjs'), node('scripts/validate-mieru.mjs'),
+      node('scripts/generate-mieru-page.mjs', '--check'), node('scripts/generate-yakei-page.mjs', '--check'),
+      node('scripts/generate-sparkling-dreams-page.mjs', '--check'),
+      node('scripts/validate-sparkling-dreams.mjs'), node('scripts/validate-sparkling-locales.mjs'),
+      node('scripts/generate-inbound-tables.mjs', '--check'), node('scripts/validate-spot-counts.mjs'),
+      node('scripts/generate-utility-locales.mjs', '--route', 'start.html', '--check'),
+      node('scripts/generate-castle-locales.mjs', '--route', 'jr-pass-fuji.html', '--check'),
+      node('scripts/validate-utility-locales.mjs'),
+      node('scripts/validate-site-navigation.mjs', '--route', 'start.html'),
+      node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs'),
+    ],
+  };
+}
+
 function solarArkSectionScope(changes, { fileContents, assetVersionOnly }) {
   const route = 'spots/solar-ark.html';
   if (!fileContents || !['data.js', 'data/spot-pages/solar-ark.en.js']
@@ -2006,7 +2047,7 @@ function igaUenoScope(changes, {factoryAssetVersionOnly = () => false} = {}) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };

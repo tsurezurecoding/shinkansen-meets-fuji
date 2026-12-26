@@ -25,6 +25,14 @@ if (!Array.isArray(timetable.trains) || !timetable.trains.length) {
   throw new Error("trains must be a non-empty array");
 }
 
+const period = timetable.operatingPeriod;
+const periodDays = (Date.parse(period?.to) - Date.parse(period?.from)) / 86400000 + 1;
+if (!(periodDays > 0)) throw new Error("operatingPeriod must have valid from/to dates");
+const bitsOf = (train) => (train.days
+  ? [...train.days].map((hex) => parseInt(hex, 16).toString(2).padStart(4, "0")).join("").slice(0, periodDays)
+  : "1".repeat(periodDays));
+const runningBits = new Map();
+
 const stationIds = new Set(timetable.stations.map((station) => station.id));
 
 for (const train of timetable.trains) {
@@ -33,6 +41,19 @@ for (const train of timetable.trains) {
       throw new Error(`Train is missing ${field}: ${JSON.stringify(train)}`);
     }
   }
+
+  // days: 運転日。長さは期間と一致し、同じ列車番号が同じ日に2通りの時刻を持たない
+  const trainKey = `${train.type} ${train.number}`;
+  if (train.days !== undefined && (!/^[0-9a-f]+$/.test(train.days) || train.days.length !== Math.ceil(periodDays / 4))) {
+    throw new Error(`${trainKey} has invalid days: ${train.days}`);
+  }
+  const bits = bitsOf(train);
+  if (!bits.includes("1")) throw new Error(`${trainKey} never runs`);
+  const others = runningBits.get(trainKey) || [];
+  if (others.some((other) => [...other].some((bit, i) => bit === "1" && bits[i] === "1"))) {
+    throw new Error(`${trainKey} has two timetables on the same day`);
+  }
+  runningBits.set(trainKey, [...others, bits]);
 
   if (!stationIds.has(train.originStation)) {
     throw new Error(`${train.type} ${train.number} has unknown originStation ${train.originStation}`);

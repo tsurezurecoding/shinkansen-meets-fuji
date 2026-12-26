@@ -1676,7 +1676,7 @@
   "Pick a direction, departure station, and train. The guide follows that service's timetable.": "選擇方向、出發車站和列車，導覽就會依照該班次的時刻表進行。",
   "Pick a train for real timetable": "選擇列車，使用實際時刻表",
   "Pick a train to open a window timeline for your direction.": "選擇列車，開啟符合行進方向的車窗時間軸。",
-  "Pick your train (real timetable)": "選擇列車（實際時刻表）",
+  "Trains scheduled for {0}. Pick your train.": "{0}行駛的列車，請選擇您搭乘的車次。",
   "Pick your train to make it yours.": "選擇你的列車，建立專屬旅程。",
   "Place": "地點",
   "Plan before you ride. Listen on board. Be ready when the next view comes into sight.": "搭車前先規劃，車上聆聽，下一處風景映入眼簾時準備好欣賞。",
@@ -2417,8 +2417,7 @@
   "View from the train near Shin-Fuji": "新富士附近的車窗風景",
   "View on Google Play": "在 Google Play 查看",
   "Viewing times and seat sides listed for a chosen train": "為所選列車列出的觀景時間與座位側",
-  "Viewing times are estimates from the timetable. Operating dates and live delays are not reflected.": "觀景時間依時刻表估算，未反映運行日期與即時誤點。",
-  "Viewing times are timetable estimates. Operating dates and live delays are not reflected.": "車窗景點時間依時刻表估算，未反映行駛日期與當天延誤。",
+  "Viewing times are timetable estimates. Same-day cancellations and delays are not reflected.": "車窗景點時間依時刻表估算，未反映當天停駛與延誤。",
   "Views like these": "像這樣的景色",
   "Views with a date are in other guides.": "有日期可循的景色，在其他指南裡。",
   "Visibility chance, 06:00–19:00 Japan time": "看見富士山的機率 · 06:00–19:00（日本時間）",
@@ -2677,5 +2676,7 @@
   "Kakegawa → Hamamatsu (just west of Kakegawa Sta.)": "掛川 → 濱松（掛川站西側不遠處）",
   "A silver dome atop a glass city hall.": "屋頂銀色圓頂的玻璃市廳舍。",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "東京出發後約64.3分鐘 ・ E座・往新大阪方向右側，往東京方向左側",
-  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "過了掛川站西側不久，在E座窗外會閃過一座屋頂帶有半圓形銀色圓頂的玻璃建築。這是1996年由日建設計（林昌二構想）竣工的掛川市役所，屋頂圓頂為6樓市議會議場，玻璃立面內則是呼應茶園梯田的6層挑高中庭，曾獲2023年度JIA25年賞。"
+  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "過了掛川站西側不久，在E座窗外會閃過一座屋頂帶有半圓形銀色圓頂的玻璃建築。這是1996年由日建設計（林昌二構想）竣工的掛川市役所，屋頂圓頂為6樓市議會議場，玻璃立面內則是呼應茶園梯田的6層挑高中庭，曾獲2023年度JIA25年賞。",
+  "No operating-day data for this date. Some listed trains may not run.": "沒有該日期的行駛日資料，清單中可能包含不行駛的列車。",
+  "This train does not run on your travel date. The times shown are for another day.": "該列車在所選乘車日不行駛，顯示的是其他日期的時刻。"
 }
