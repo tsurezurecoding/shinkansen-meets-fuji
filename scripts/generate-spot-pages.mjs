@@ -1668,7 +1668,7 @@ function englishAppIndexHTML() {
   const title = "Tokaido Shinkansen Viewing Times for Your Train";
   const description = "Travelling between Tokyo and Kyoto or Osaka? Find estimated viewing times and seat sides for Mt. Fuji, castles and lakes on your Nozomi, Hikari or Kodama.";
   const selectorCopy = [
-    ["車窓の時刻はダイヤから計算した目安です。運転日・当日の遅延は反映しません。", "Viewing times are timetable estimates. Operating dates and live delays are not reflected."],
+    ["車窓の時刻はダイヤから計算した目安です。当日の運休・遅延は反映しません。", "Viewing times are timetable estimates. Same-day cancellations and delays are not reflected."],
     ['<span class="copy-chunk">富士山も湖も、</span><span class="copy-chunk">見える時間を</span><span class="copy-chunk">乗る列車に合わせて</span>', "Mt. Fuji, lakes and more. Find viewing times for your train."],
     ['<span class="copy-chunk">方向・乗車駅・出発時刻から、</span><span class="copy-chunk">乗る列車を選んでください。</span>', "Travelling between Tokyo and Kyoto or Osaka? Choose your direction, boarding station and departure time."],
     ["乗る列車の車窓時刻を調べる", "Find viewing times for your train"],
@@ -1774,7 +1774,7 @@ function englishAppIndexHTML() {
   selectorCopy.push(["車窓の作品集", "Window Artworks"], ["条件をクリア", "Clear filters"], ["すべての見どころを見る", "See all views"], ["タイムラインフィルタ", "Train Search filters"], ["カテゴリ", "Categories"]);
   selectorCopy.sort((a, b) => b[0].length - a[0].length).forEach(([from, to]) => { html = html.replaceAll(from, to); });
   html = html.replace(/<!-- TRAIN-ENTRY-HELP:START -->[\s\S]*?<!-- TRAIN-ENTRY-HELP:END -->/, `<!-- TRAIN-ENTRY-HELP:START -->
-    <div class="train-entry-help"><p>Viewing times are estimates from the timetable. Operating dates and live delays are not reflected.</p><a href="en/guide.html#seat">Which seat for Mt. Fuji? →</a><p>For today’s clouds and haze, <a href="en/mieru.html">check the visibility forecast</a>. A passing time is not a promise of a clear view.</p><noscript><p>Enable JavaScript to choose your train.</p></noscript></div>
+    <div class="train-entry-help"><p>Viewing times are timetable estimates. Same-day cancellations and delays are not reflected.</p><a href="en/guide.html#seat">Which seat for Mt. Fuji? →</a><p>For today’s clouds and haze, <a href="en/mieru.html">check the visibility forecast</a>. A passing time is not a promise of a clear view.</p><noscript><p>Enable JavaScript to choose your train.</p></noscript></div>
     <!-- TRAIN-ENTRY-HELP:END -->`);
   html = html.replace(/<!-- TRAIN-SEARCH-TABLE:START -->[\s\S]*?<!-- TRAIN-SEARCH-TABLE:END -->/, `<!-- TRAIN-SEARCH-TABLE:START -->\n\n<!-- TRAIN-SEARCH-TABLE:END -->`);
   html = html.replace('<link rel="canonical" href="https://www.michikusa-travel.com/start.html">', '<link rel="canonical" href="https://www.michikusa-travel.com/en/start.html">').replace('<meta property="og:url" content="https://www.michikusa-travel.com/start.html">', '<meta property="og:url" content="https://www.michikusa-travel.com/en/start.html">');

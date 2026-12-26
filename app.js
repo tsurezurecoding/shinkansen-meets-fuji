@@ -22,6 +22,7 @@ const MSG = {
     quickModalClose: "閉じる",
     setupEyebrow: "YOUR JOURNEY", setupTitle: '<span class="copy-chunk">富士山も湖も、</span><span class="copy-chunk">見える時間を</span><span class="copy-chunk">乗る列車に合わせて</span>',
     setupSub: '<span class="copy-chunk">方向・乗車駅・出発時刻から、</span><span class="copy-chunk">乗る列車を選んでください。</span>',
+    trainNotRunning: "この列車は、選んだ乗車日には運転しません。別の日の時刻を表示しています。",
     trainLinkInvalid: "リンクの列車を確認できませんでした。方向・乗車駅・出発時刻から、乗る列車を選び直してください。",
     fujiAnswerTitle: "富士山の通過目安",
     fujiAnswerTime: (time) => `${time}頃 · 新富士付近`,
@@ -39,7 +40,6 @@ const MSG = {
     trainPrev: "前のページ",
     trainNext: "次のページ",
     trainNone: "この条件の列車が見つかりませんでした。時刻を変えるか、目安タイムラインをどうぞ。",
-    trainPickNote: "乗る列車をえらんでください（実ダイヤ基準）",
     showEyebrow: "WHAT YOU'LL SEE", showTitle: "たとえば、こんな景色",
     intentFamilyLabel: "FAMILY TRIP",
     intentCloudyLabel: "CLOUDY DAY",
@@ -226,6 +226,7 @@ const MSG = {
     quickModalClose: "Close",
     setupEyebrow: "YOUR JOURNEY", setupTitle: "Mt. Fuji, lakes and more. Find viewing times for your train.",
     setupSub: "Travelling between Tokyo and Kyoto or Osaka? Choose your direction, boarding station and departure time.",
+    trainNotRunning: "This train does not run on your travel date. The times shown are for another day.",
     trainLinkInvalid: "We could not find the train in this link. Choose your direction, boarding station, and departure time to select the right train.",
     fujiAnswerTitle: "Mt. Fuji passing time",
     fujiAnswerTime: (time) => `Around ${time} · near Shin-Fuji`,
@@ -243,7 +244,6 @@ const MSG = {
     trainPrev: "Previous",
     trainNext: "Next",
     trainNone: "No trains found for this time. Try another time, or use the estimate timeline.",
-    trainPickNote: "Pick your train (real timetable)",
     showEyebrow: "WHAT YOU'LL SEE", showTitle: "Views like these",
     intentFamilyLabel: "FAMILY TRIP",
     intentCloudyLabel: "CLOUDY DAY",
@@ -484,6 +484,7 @@ let direction = "west";
 let boardId = "Tokyo";        // 乗車駅
 let journey = null;           // 生成済みタイムライン {mode, train, stops, spots}
 let invalidTrainLink = false;
+let trainNotRunning = false;  // 表示中の列車が、選んだ乗車日には運転しない
 const BASE_PAGE_TITLE = document.title;
 const PREVIEW_DEP_MIN = 0;
 let boardCollectionExpanded = false;
@@ -710,8 +711,32 @@ function timelinePoint(sp, spotClock, dirSign, boardRef, depMin) {
 }
 
 /* 列車検索: 方向・乗車駅に合う列車を出発時刻順に並べる */
-function trainCandidates() {
-  return MTS.trainCandidates(window.SHINKANSEN_TIMETABLE, ROUTE, direction, boardId);
+function trainCandidates(date = selectedRideDate()) {
+  return MTS.trainCandidates(window.SHINKANSEN_TIMETABLE, ROUTE, direction, boardId, date);
+}
+
+/* 乗車日。入力欄は journey-light-events.js が後から足すので、それまではURL、無ければ今日 */
+function selectedRideDate() {
+  return $("#nd-date")?.value || new URLSearchParams(location.search).get("rideDate") || MTS.jstParts().date;
+}
+
+/* リンク・保存値の列車を探す。乗車日に走らない列車は、別の日の時刻で見せて注意書きを出す */
+function findTrainCandidate(type, number) {
+  const same = (x) => x.tr.type === type && x.tr.number === number;
+  const today = trainCandidates().find(same);
+  const match = today || trainCandidates(null).find(same);
+  if (match) trainNotRunning = !today;
+  return match;
+}
+
+/* 乗車日が変わったとき、表示中の列車をその日の時刻へ差し替える（描画は呼び出し側） */
+function applyRideDate() {
+  if (journey?.mode === "train" && !journey.preview) {
+    const match = findTrainCandidate(journey.train.type, journey.train.number);
+    if (match && match.tr !== journey.train) journey = { ...computeJourney(match.tr, match.dep), preview: false };
+  }
+  trainPicker?.refresh();
+  renderTrainLinkNotice();
 }
 
 
@@ -791,7 +816,7 @@ function restoreLastJourney() {
     const prevBoardId = boardId;
     direction = saved.direction;
     boardId = saved.boardId;
-    match = trainCandidates().find((x) => x.tr.type === saved.trainType && x.tr.number === saved.trainNumber);
+    match = findTrainCandidate(saved.trainType, saved.trainNumber);
     if (!match) {
       direction = prevDirection;
       boardId = prevBoardId;
@@ -808,6 +833,7 @@ function restoreLastJourney() {
   trainPicker.showTrain(direction, boardId, match.tr);
   invalidateJourneyForInputChange();
   buildTimeline(match.tr, match.dep, { initial: true });
+  renderTrainLinkNotice();
   track("journey_restored", { direction, board_station: boardId, train_type: match.tr.type, train_number: match.tr.number });
   return true;
 }
@@ -848,7 +874,7 @@ function selectTrainFromLink() {
   const prevBoardId = boardId;
   direction = wantDir;
   boardId = wantBoard;
-  const match = trainCandidates().find((x) => x.tr.type === wantType && x.tr.number === wantNumber);
+  const match = findTrainCandidate(wantType, wantNumber);
   if (!match) {
     direction = prevDirection;
     boardId = prevBoardId;
@@ -857,6 +883,7 @@ function selectTrainFromLink() {
   trainPicker.showTrain(direction, boardId, match.tr);
   invalidateJourneyForInputChange();
   buildTimeline(match.tr, match.dep, { initial: true });
+  renderTrainLinkNotice();
   track("journey_from_link", { direction, board_station: boardId, train_type: match.tr.type, train_number: match.tr.number });
   return "selected";
 }
@@ -890,7 +917,7 @@ function syncJourneyUrl() {
 
 function renderTrainLinkNotice() {
   let notice = $("#trainLinkNotice");
-  if (!notice && invalidTrainLink) {
+  if (!notice && (invalidTrainLink || trainNotRunning)) {
     const picker = $("[data-train-picker]");
     if (!picker) return;
     notice = document.createElement("p");
@@ -900,8 +927,8 @@ function renderTrainLinkNotice() {
     picker.before(notice);
   }
   if (!notice) return;
-  notice.hidden = !invalidTrainLink;
-  notice.textContent = invalidTrainLink ? t("trainLinkInvalid") : "";
+  notice.hidden = !invalidTrainLink && !trainNotRunning;
+  notice.textContent = invalidTrainLink ? t("trainLinkInvalid") : trainNotRunning ? t("trainNotRunning") : "";
 }
 function collectionTimelineSpots(board = boardCollectionExpanded) {
   if (!journey) return [];
@@ -1575,6 +1602,7 @@ function mountTrainPicker() {
     lang,
     route: ROUTE,
     timetable: window.SHINKANSEN_TIMETABLE,
+    rideDate: selectedRideDate,
     direction,
     boardId,
     messages: Object.fromEntries(Object.entries(MSG).map(([code, messages]) => [code, { trainNone: messages.trainNone }])),
@@ -1582,6 +1610,8 @@ function mountTrainPicker() {
       const directionChanged = state.direction !== direction;
       direction = state.direction;
       boardId = state.boardId;
+      trainNotRunning = false;
+      renderTrainLinkNotice();
       invalidateJourneyForInputChange();
       syncJourneyUrl();
       if (directionChanged && $("#timelineSection")?.classList.contains("timeline-preview")) renderInitialTimelinePreview();
@@ -1595,6 +1625,7 @@ function mountTrainPicker() {
     onSelect({ tr, dep }) {
       track("train_selected", { direction, board_station: boardId, train_type: tr.type, train_number: tr.number });
       invalidTrainLink = false;
+      trainNotRunning = false;
       renderTrainLinkNotice();
       saveLastJourney(tr);
       buildTimeline(tr, dep);

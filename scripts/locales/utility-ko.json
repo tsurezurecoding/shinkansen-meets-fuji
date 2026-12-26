@@ -1676,7 +1676,7 @@
   "Pick a direction, departure station, and train. The guide follows that service's timetable.": "방향과 출발역, 열차를 고르세요. 해당 열차의 시간표에 따라 안내합니다.",
   "Pick a train for real timetable": "열차를 골라 실제 시간표로 보기",
   "Pick a train to open a window timeline for your direction.": "열차를 고르면 선택한 방향의 차창 시간순 목록이 열립니다.",
-  "Pick your train (real timetable)": "내 열차 선택 (실제 시간표)",
+  "Trains scheduled for {0}. Pick your train.": "{0} 운행 예정 열차입니다. 탈 열차를 선택하세요.",
   "Pick your train to make it yours.": "내 열차를 골라 나만의 안내를 만들어 보세요.",
   "Place": "장소",
   "Plan before you ride. Listen on board. Be ready when the next view comes into sight.": "타기 전에 계획하고, 열차 안에서 듣고, 다음 풍경이 보일 때를 준비하세요.",
@@ -2417,8 +2417,7 @@
   "View from the train near Shin-Fuji": "신후지 부근의 차창 풍경",
   "View on Google Play": "Google Play에서 보기",
   "Viewing times and seat sides listed for a chosen train": "선택한 열차에 맞춰 나열된 관람 시간과 좌석 방향",
-  "Viewing times are estimates from the timetable. Operating dates and live delays are not reflected.": "관람 시간은 시간표를 기준으로 한 예상치입니다. 운행일과 실시간 지연은 반영하지 않습니다.",
-  "Viewing times are timetable estimates. Operating dates and live delays are not reflected.": "차창 풍경 시각은 시간표를 바탕으로 한 추정치입니다. 운행일과 당일 지연은 반영하지 않습니다.",
+  "Viewing times are timetable estimates. Same-day cancellations and delays are not reflected.": "차창 풍경 시각은 시간표를 바탕으로 한 추정치입니다. 당일 운휴와 지연은 반영하지 않습니다.",
   "Views like these": "이런 풍경들",
   "Views with a date are in other guides.": "날짜로 찾는 풍경은 다른 안내에 있습니다.",
   "Visibility chance, 06:00–19:00 Japan time": "후지산이 보일 확률 · 06:00~19:00 (일본 시간)",
@@ -2677,5 +2676,7 @@
   "Kakegawa → Hamamatsu (just west of Kakegawa Sta.)": "가케가와 → 하마마쓰(가케가와역 바로 서쪽)",
   "A silver dome atop a glass city hall.": "은빛 돔이 얹힌 유리 시청사.",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "도쿄에서 약 64.3분 ・ E석 · 신오사카 방향 오른쪽, 도쿄 방향 왼쪽",
-  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "가케가와역 바로 서쪽 E석 창밖으로 반원형 은빛 돔을 얹은 유리 건물이 스쳐 지나갑니다. 건축가 하야시 쇼지가 이끈 닛켄설계가 1996년 완공한 가케가와 시청으로, 옥상 돔은 6층 시의회 의사당이며 유리 외벽 안쪽에는 차밭 다랑논을 본뜬 6층 아트리움이 펼쳐집니다. 2023년 JIA 25년상을 받았습니다."
+  "Just west of Kakegawa Station on the Seat E side, a glass building topped with a semicircular silver dome flashes past. Completed in 1996 by Nikken Sekkei under architect Shoji Hayashi, the rooftop dome houses the sixth-floor city council chamber, while the glass facade opens onto a six-story terraced atrium inspired by local tea fields. It received the JIA 25-Year Award in 2023.": "가케가와역 바로 서쪽 E석 창밖으로 반원형 은빛 돔을 얹은 유리 건물이 스쳐 지나갑니다. 건축가 하야시 쇼지가 이끈 닛켄설계가 1996년 완공한 가케가와 시청으로, 옥상 돔은 6층 시의회 의사당이며 유리 외벽 안쪽에는 차밭 다랑논을 본뜬 6층 아트리움이 펼쳐집니다. 2023년 JIA 25년상을 받았습니다.",
+  "No operating-day data for this date. Some listed trains may not run.": "이 날짜의 운행일 데이터가 없습니다. 운행하지 않는 열차가 포함될 수 있습니다.",
+  "This train does not run on your travel date. The times shown are for another day.": "이 열차는 선택한 승차일에 운행하지 않습니다. 다른 날의 시각을 표시하고 있습니다."
 }

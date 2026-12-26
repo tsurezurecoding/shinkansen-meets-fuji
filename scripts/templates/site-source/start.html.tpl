@@ -236,7 +236,7 @@
             <p></p><button type="button" data-i18n="tlSeeAll">すべての見どころを見る</button>
           </div>
           <!-- TIMELINE-CLASSICS:END -->
-<div id="timeline-calculation-note" class="train-entry-help"><p>車窓の時刻はダイヤから計算した目安です。運転日・当日の遅延は反映しません。</p></div>
+<div id="timeline-calculation-note" class="train-entry-help"><p>車窓の時刻はダイヤから計算した目安です。当日の運休・遅延は反映しません。</p></div>
         </section>
       </div>
     </div>

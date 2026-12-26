@@ -166,7 +166,7 @@ var MADO_MIERU_COPY={"ja":{"visible":"見える","probable":"たぶん見える"
   }
 
   async function loadTimetable() {
-    if (!window.SHINKANSEN_TIMETABLE) await loadScript("data/timetable.js?v=46d094d5");
+    if (!window.SHINKANSEN_TIMETABLE) await loadScript("data/timetable.js?v=3b6e5dc9");
     var timetable = window.SHINKANSEN_TIMETABLE;
     if (!timetable || !Array.isArray(timetable.trains)) throw Error("Missing timetable");
     return timetable;
@@ -182,6 +182,9 @@ var MADO_MIERU_COPY={"ja":{"visible":"見える","probable":"たぶん見える"
     picker = window.MADO_TRAIN_PICKER.mount(pickerHost, {
       route: RT, timetable: timetable, lang: lang, direction: STATE.dir, boardId: STATE.board, time: STATE.time,
       includeTerminal: true,
+      rideDate: function() {
+        return forecastDates[STATE.day] || new Date(Date.now() + (9 + STATE.day * 24) * 3600000).toISOString().slice(0, 10);
+      },
       onChange: function(journey) {
         updateJourney(journey);
         STATE.selectedTrain = null;
@@ -213,7 +216,7 @@ var MADO_MIERU_COPY={"ja":{"visible":"見える","probable":"たぶん見える"
   function openPicker() {
     if (!ride.open || picker || pickerLoading) return;
     pickerStatus.textContent = C.loadingTrains;
-    var script = window.MADO_TRAIN_PICKER ? Promise.resolve() : loadScript("train-picker.js?v=bc6aa299");
+    var script = window.MADO_TRAIN_PICKER ? Promise.resolve() : loadScript("train-picker.js?v=59027d8e");
     pickerLoading = Promise.all([script, loadTimetable().catch(function() { return null; })])
       .then(function(loaded) { mountPicker(loaded[1]); })
       .catch(function() {
@@ -329,6 +332,7 @@ var MADO_MIERU_COPY={"ja":{"visible":"見える","probable":"たぶん見える"
     button.addEventListener("click", function() {
       STATE.day = Number(button.dataset.day);
       renderCharts();
+      if (picker) picker.dateChanged();
       renderRide();
     });
   });

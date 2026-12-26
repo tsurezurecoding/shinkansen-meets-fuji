@@ -103,25 +103,50 @@
     return d < 0 ? -1 : 1;
   }
 
-  /* 列車検索: 方向・乗車駅に合う列車を出発時刻順に並べる */
-  function trainCandidates(timetable, route, direction, boardId) {
+  /* その日の運転日データがあるか。範囲は時刻表の operatingPeriod（公式カレンダーの掲載期間）。 */
+  function coversDate(timetable, date) {
+    var period = timetable && timetable.operatingPeriod;
+    return !!period && !!date && date >= period.from && date <= period.to;
+  }
+
+  /* 列車がその日に運転するか。days は operatingPeriod.from を先頭ビットとする16進数で、
+   * 毎日運転する列車には無い（作成は scripts/sync-jreast-timetable.mjs）。
+   * 運転日データの範囲外は判断できないので true。 */
+  function runsOn(timetable, train, date) {
+    if (!train.days || !coversDate(timetable, date)) return true;
+    var day = Math.round((Date.parse(date) - Date.parse(timetable.operatingPeriod.from)) / 86400000);
+    return ((parseInt(train.days.charAt(day >> 2), 16) >> (3 - (day % 4))) & 1) === 1;
+  }
+
+  /* 同じ列車番号でも日によって時刻や行き先が違う。その日に走る方の列車を返す。
+   * その日は運転しなければ null。日付が範囲外なら代表（運転日が最も多い時刻）を返す。 */
+  function trainOn(timetable, type, number, date) {
+    return (timetable && timetable.trains || []).find(function (tr) {
+      return tr.type === type && tr.number === number && runsOn(timetable, tr, date);
+    }) || null;
+  }
+
+  /* 列車検索: 乗車日・方向・乗車駅に合う列車を出発時刻順に並べる。
+   * 日付が無い・運転日データの範囲外のときは、列車番号ごとの代表を並べる。 */
+  function trainCandidates(timetable, route, direction, boardId, date) {
     if (!timetable) return [];
+    var seen = {};
     return timetable.trains
       .filter(function (tr) {
-        if (tr.direction !== direction || !tr.times[boardId]) return false;
+        if (tr.direction !== direction || !tr.times[boardId] || !runsOn(timetable, tr, date)) return false;
         // 乗車駅より先に東海道区間の停車駅があること
         var stops = tokaidoStops(route, tr);
         var idx = stops.findIndex(function (s) { return s.id === boardId; });
         return idx >= 0 && idx < stops.length - 1;
       })
+      // 同じ列車番号は1本だけ（日付が決まれば元から1本、決まらなければ先頭の代表）
+      .filter(function (tr) {
+        var key = tr.type + "-" + tr.number;
+        if (seen[key]) return false;
+        return (seen[key] = true);
+      })
       .map(function (tr) { return { tr: tr, dep: toMin(tr.times[boardId]) }; })
-      .sort(function (a, b) { return a.dep - b.dep; })
-      // データセット内の重複列車（同番号・同時刻）を除去
-      .filter(function (x, i, arr) {
-        return i === arr.findIndex(function (y) {
-          return y.tr.type === x.tr.type && y.tr.number === x.tr.number && y.dep === x.dep;
-        });
-      });
+      .sort(function (a, b) { return a.dep - b.dep; });
   }
 
   root.MADO_TRAIN_SELECT = {
@@ -131,6 +156,9 @@
     interpolateSpot: interpolateSpot,
     spotStationSide: spotStationSide,
     positionAt: positionAt,
+    coversDate: coversDate,
+    runsOn: runsOn,
+    trainOn: trainOn,
     trainCandidates: trainCandidates,
   };
 })(typeof window !== "undefined" ? window : this);

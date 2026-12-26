@@ -44,6 +44,17 @@ const { SPOTS, ROUTE } = vm.runInNewContext(
   { filename: "data.js" },
 );
 
+// These tables are not tied to a travel date, so list each train once and leave out
+// extras that run on fewer than a quarter of the days in the operating calendar.
+const { from: PERIOD_FROM, to: PERIOD_TO } = TIMETABLE.operatingPeriod;
+const PERIOD_DAYS = (Date.parse(PERIOD_TO) - Date.parse(PERIOD_FROM)) / 86400000 + 1;
+const runDays = (train) => train.days
+  ? [...train.days].reduce((sum, hex) => sum + parseInt(hex, 16).toString(2).replaceAll("0", "").length, 0)
+  : PERIOD_DAYS;
+const REGULAR_TRAINS = TIMETABLE.trains.filter((train, index, all) =>
+  index === all.findIndex((other) => other.type === train.type && other.number === train.number)
+  && runDays(train) * 4 >= PERIOD_DAYS);
+
 const TOKAIDO_STATION_IDS = new Set(ROUTE.refStations.map((station) => station.id));
 
 // Through-services may originate outside the Tokaido section (Hakata, Hiroshima,
@@ -124,7 +135,7 @@ const toMinutes = (hhmm) => {
 };
 
 function rowsFor(direction) {
-  const rows = TIMETABLE.trains
+  const rows = REGULAR_TRAINS
     .filter((train) => train.direction === direction)
     .filter((train) => train.type === "Hikari" || train.type === "Kodama")
     .filter((train) => train.times["Shin-Fuji"])
@@ -195,7 +206,7 @@ function tableHTML(caption, seatNote, rows) {
    interpolateSpot が、その列車自身の停車時刻から算出する。 */
 function hikariListHTML() {
   const byDirection = { west: [], east: [] };
-  for (const train of TIMETABLE.trains) {
+  for (const train of REGULAR_TRAINS) {
     if (train.type !== "Hikari") continue;
     if (!train.originStation || !train.direction) continue;
     if (!byDirection[train.direction]) continue;
@@ -465,7 +476,7 @@ function validateInboundPageContracts() {
   void enUrl; void zhUrl;
 }
 
-const KAKEGAWA_KODAMA = TIMETABLE.trains.filter(
+const KAKEGAWA_KODAMA = REGULAR_TRAINS.filter(
   (train) => train.type === "Kodama" && train.times.Kakegawa,
 ).length;
 
