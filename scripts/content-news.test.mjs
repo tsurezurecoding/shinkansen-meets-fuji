@@ -50,10 +50,11 @@ for (const language of languages) {
       ]
       : ['kakegawa-city-hall-added', 'kanto-kansai-divide', 'ukiyoe-tokaido', 'trackside-billboards', 'iga-ueno-ninja-train'];
     latest.unshift('story-captain-tsubasa');
+    if (visitorEdition) latest.unshift('tenugui-furoshiki-guide');
     assert.deepEqual(feed.news.slice(0, latest.length).map(item => item.id), latest);
-    assert.equal(feed.news[0].path, '/' + prefix + 'stories/captain-tsubasa.html');
+    assert.equal(feed.news[0].path, '/' + prefix + (visitorEdition ? 'tenugui-furoshiki.html' : 'stories/captain-tsubasa.html'));
     assert.equal(feed.news.some(item => item.id === 'trackside-billboards'), billboardEdition);
-    for (const id of ['yakitori-guide', 'oden-guide', 'tonkatsu-guide', 'udon-soba-guide', 'yokai-guide', 'anko-guide', 'konamono-guide', 'donburi-guide']) {
+    for (const id of ['tenugui-furoshiki-guide', 'yakitori-guide', 'oden-guide', 'tonkatsu-guide', 'udon-soba-guide', 'yokai-guide', 'anko-guide', 'konamono-guide', 'donburi-guide']) {
       assert.equal(feed.news.some(item => item.id === id), visitorEdition, id);
     }
     if (visitorEdition) assert.equal(feed.news.find(item => item.id === 'konamono-guide').path, '/' + prefix + 'konamono.html');

@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "tenugui-furoshiki-guide",
+      "date": "2026-12-26",
+      "kind": "feature",
+      "title": "Tenugui and furoshiki in everyday Japan",
+      "path": "/en/tenugui-furoshiki.html"
+    },
+    {
       "id": "story-captain-tsubasa",
       "date": "2026-12-23",
       "kind": "story",
@@ -331,6 +338,7 @@
     }
   ],
   "newsBaseline": [
+    "tenugui-furoshiki-guide",
     "story-captain-tsubasa",
     "yakitori-guide",
     "oden-guide",

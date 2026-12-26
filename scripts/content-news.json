@@ -1,5 +1,22 @@
 [
   {
+    "id": "tenugui-furoshiki-guide",
+    "date": "2026-12-26",
+    "kind": "feature",
+    "route": "tenugui-furoshiki.html",
+    "titles": {
+      "en": "Tenugui and furoshiki in everyday Japan",
+      "zh-Hant": "手拭巾與風呂敷：日本日常生活中的一方布",
+      "fr": "Tenugui et furoshiki, les tissus du quotidien au Japon",
+      "de": "Tenugui und Furoshiki im japanischen Alltag",
+      "es": "Tenugui y furoshiki, telas del Japón cotidiano",
+      "zh-Hans": "手拭巾与风吕敷：日本日常生活中的一方布",
+      "ko": "데누구이와 후로시키, 일본의 일상을 담은 천 한 장",
+      "it": "Tenugui e furoshiki nella vita quotidiana in Giappone",
+      "th": "เทนุกุยและฟุโรชิกิในชีวิตญี่ปุ่น"
+    }
+  },
+  {
     "id": "story-captain-tsubasa",
     "date": "2026-12-23",
     "kind": "story",

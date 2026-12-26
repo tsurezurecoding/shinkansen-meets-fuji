@@ -285,5 +285,40 @@
       "night"
     ],
     "clientScript": true
+  },
+  "tenugui-furoshiki": {
+    "sitemapDate": "2026-12-25",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai",
+      "tonkatsu",
+      "oden",
+      "yakitori"
+    ],
+    "photos": [
+      "hero",
+      "edge",
+      "box",
+      "bag",
+      "dye",
+      "fuji",
+      "s0",
+      "s1",
+      "ten",
+      "furo",
+      "wrap",
+      "gift"
+    ],
+    "companionArticles": [],
+    "clientScript": true
   }
 }
