@@ -140,6 +140,13 @@
       "path": "/ko/spots/solar-ark.html"
     },
     {
+      "id": "holiday-trains-1227",
+      "date": "2026-12-27",
+      "kind": "function",
+      "title": "연말연시 임시열차 시간표 추가",
+      "path": "/ko/start.html"
+    },
+    {
       "id": "tenugui-furoshiki-guide",
       "date": "2026-12-26",
       "kind": "feature",
@@ -303,6 +310,7 @@
   ],
   "newsBaseline": [
     "solar-ark-dismantling-1226",
+    "holiday-trains-1227",
     "tenugui-furoshiki-guide",
     "story-captain-tsubasa",
     "yakitori-guide",

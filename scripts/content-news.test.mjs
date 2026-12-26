@@ -51,10 +51,11 @@ for (const language of languages) {
       : ['kakegawa-city-hall-added', 'kanto-kansai-divide', 'ukiyoe-tokaido', 'trackside-billboards', 'iga-ueno-ninja-train'];
     latest.unshift('story-captain-tsubasa');
     if (visitorEdition) latest.unshift('tenugui-furoshiki-guide');
-    latest.unshift('solar-ark-dismantling-1226');
+    latest.unshift('solar-ark-dismantling-1226', 'holiday-trains-1227');
     assert.deepEqual(feed.news.slice(0, latest.length).map(item => item.id), latest);
     assert.equal(feed.news[0].path, '/' + prefix + 'spots/solar-ark.html');
-    assert.equal(feed.news[1].path, '/' + prefix + (visitorEdition ? 'tenugui-furoshiki.html' : 'stories/captain-tsubasa.html'));
+    assert.equal(feed.news[1].path, '/' + prefix + 'start.html');
+    assert.equal(feed.news[2].path, '/' + prefix + (visitorEdition ? 'tenugui-furoshiki.html' : 'stories/captain-tsubasa.html'));
     assert.equal(feed.news.some(item => item.id === 'trackside-billboards'), billboardEdition);
     for (const id of ['tenugui-furoshiki-guide', 'yakitori-guide', 'oden-guide', 'tonkatsu-guide', 'udon-soba-guide', 'yokai-guide', 'anko-guide', 'konamono-guide', 'donburi-guide']) {
       assert.equal(feed.news.some(item => item.id === id), visitorEdition, id);
@@ -150,8 +151,8 @@ test('the header updates its dated inbox after reading one item or all updates',
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-27', '2026-12-23', '2026-12-19', '2026-12-15', '2026-12-12']);
-    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['スポット更新','読み物','新スポット','特集','特集']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-27', '2026-12-23', '2026-12-19', '2026-12-15']);
+    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['スポット更新','機能','読み物','新スポット','特集']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
     assert.equal(badge.textContent, '1');

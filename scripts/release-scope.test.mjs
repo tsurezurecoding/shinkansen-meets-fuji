@@ -1429,3 +1429,13 @@ test('editorial search indexing ships only the declared updates, not changes to 
   assert.equal(plan.pagesCandidate, true);
   assert.notEqual(chooseReleaseScope([...files, 'scripts/content-news.json'].map(change)).scope, plan.scope);
 });
+
+test('supplemental timetable with localized news checks both paths', () => {
+  const files = ['data/timetable.js','scripts/content-news.json','index.html','data/discovery/en.json'].map(change);
+  files.push({path:'scripts/tokaido-supplement.json',status:'A'});
+  const plan = chooseReleaseScope(files);
+  assert.equal(plan.scope,'train-timetable');
+  for (const name of ['sync-jreast-timetable','operating-days.test','content-news.test','validate-timetable'])
+    assert.ok(plan.commands.some(c => c.includes('scripts/'+name+'.mjs')), name);
+  assert.notEqual(chooseReleaseScope([...files,change('unrelated.js')]).scope,'train-timetable');
+});

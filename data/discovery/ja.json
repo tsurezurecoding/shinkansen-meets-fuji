@@ -148,6 +148,13 @@
       "path": "/spots/solar-ark.html"
     },
     {
+      "id": "holiday-trains-1227",
+      "date": "2026-12-27",
+      "kind": "function",
+      "title": "年末年始の臨時列車の時刻表に対応",
+      "path": "/start.html"
+    },
+    {
       "id": "story-captain-tsubasa",
       "date": "2026-12-23",
       "kind": "story",
@@ -276,6 +283,7 @@
   ],
   "newsBaseline": [
     "solar-ark-dismantling-1226",
+    "holiday-trains-1227",
     "tenugui-furoshiki-guide",
     "story-captain-tsubasa",
     "yakitori-guide",
