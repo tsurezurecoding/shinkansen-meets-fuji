@@ -243,6 +243,8 @@ test('timetable changes check schedule consumers and reject unrelated edits', ()
     'generate-inbound-tables', 'sync-asset-versions', 'check-content-manifest']) {
     assert(plan.commands.some(args => args.includes('scripts/' + file + '.mjs')), file);
   }
+  assert.equal(chooseReleaseScope([...files, change('mieru.js')], { assetVersionOnly: file => ['en/start.html', 'mieru.js'].includes(file) }).scope, 'train-timetable');
+  assert.equal(chooseReleaseScope([...files, change('mieru.js')], options).scope, 'unmapped');
   assert.equal(chooseReleaseScope(files).scope, 'unmapped');
   assert.equal(chooseReleaseScope([...files, change('style.css')], options).scope, 'unmapped');
 });

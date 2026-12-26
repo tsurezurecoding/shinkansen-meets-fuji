@@ -1418,7 +1418,7 @@ function timetableScope(changes, options) {
         : source => source.replace(/(\/sparkling-dreams\.html<\/loc>\s*<lastmod>)\d{4}-\d{2}-\d{2}/g, '$1DATE');
       return normalize(pair[0]) === normalize(pair[1]);
     }
-    return file.endsWith('.html') && options.assetVersionOnly?.(file);
+    return (file === 'mieru.js' || file.endsWith('.html')) && options.assetVersionOnly?.(file);
   });
   if (!allowed) return null;
   return {
@@ -1428,7 +1428,7 @@ function timetableScope(changes, options) {
       ...['data/timetable.js', 'sparkling-dreams.js', 'journey-light-model.js', 'journey-light-events.js'].map(file => node('--check', file)),
       node('--test', 'scripts/release-scope.test.mjs', 'scripts/journey-light-events.test.mjs',
         'scripts/train-search-tables.test.mjs', 'scripts/train-result.test.mjs', 'scripts/yakei-locales.test.mjs'),
-      node('scripts/validate-timetable.mjs'), node('scripts/validate-train-select.mjs'),
+      node('scripts/validate-timetable.mjs'), node('scripts/validate-train-select.mjs'), node('scripts/validate-mieru.mjs'),
       node('scripts/generate-sparkling-dreams-page.mjs', '--check'),
       node('scripts/validate-sparkling-dreams.mjs'), node('scripts/validate-sparkling-locales.mjs'),
       node('scripts/generate-inbound-tables.mjs', '--check'),
