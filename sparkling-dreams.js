@@ -208,7 +208,9 @@
     if (schedule.status !== "known") return { ...schedule, direction, selectedKey };
     const listed = trains.find((train) => serviceKey(train) === selectedKey && train.direction === direction);
     const selectedTrain = listed ? findTrain(listed, date) : null;
-    if (!selectedTrain) return { ...schedule, status: "invalid-train", direction, selectedKey };
+    // 列車選択ページは運転しない列車も別の日の時刻で残すため、存在しない便のすれ違いを出さない
+    const running = selectedTrain && root.MADO_TRAIN_SELECT?.runsOn(timetable, selectedTrain, date) !== false;
+    if (!running) return { ...schedule, status: "invalid-train", direction, selectedKey };
     const specialServices = (PATTERN_SERVICES[schedule.pattern] || []).map((service) => findTrain(service, date)).filter(Boolean);
     const selfMatch = specialServices.find((train) => serviceKey(train) === serviceKey(selectedTrain));
     if (selfMatch) {

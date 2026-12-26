@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "254d61675fc84ad4",
+  "contentVersion": "837041d15b457f9f",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1880,7 +1880,7 @@
       "path": "de/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/de/sparkling-dreams.html",
       "bytes": 43361,
-      "sha256": "7e77b3f35f62a1141fb72b023803635ab10bf10a9c336e51a4fe8afd085b55bd"
+      "sha256": "1c248c83ca89a71b6b43b6df38c8244df11ed265c4da9267cb1a6f1ee9f75228"
     },
     {
       "path": "de/spots/727-board.html",
@@ -2150,7 +2150,7 @@
       "path": "de/start.html",
       "url": "https://www.michikusa-travel.com/de/start.html",
       "bytes": 20300,
-      "sha256": "65bc7ea2c91269668f7e15e39ec944cc522febea5fb40dfda6edc61b0055988e"
+      "sha256": "fa784adff6479efac757a227d25c366a7783dc7fb9f971a8c9e2f04457104de5"
     },
     {
       "path": "de/stories/captain-tsubasa.html",
@@ -2474,7 +2474,7 @@
       "path": "en/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/en/sparkling-dreams.html",
       "bytes": 40775,
-      "sha256": "a4ff89736d97772be29578b0a14bd710132b9fa93a7303bffdd3d38afbdbffe2"
+      "sha256": "47b4075b05f1fb09e43dd7063b4c8b2c7cc88ff0dc2ef9236d0f1e1cfa51ec2f"
     },
     {
       "path": "en/spots/fukuyama-castle.html",
@@ -2528,7 +2528,7 @@
       "path": "en/start.html",
       "url": "https://www.michikusa-travel.com/en/start.html",
       "bytes": 24767,
-      "sha256": "9b03800283dfd5e39de5e688826b0c8f8e1aa2a7df7e5d9322d47501cafbfe58"
+      "sha256": "62afbb7c7456c3a02fb60fe47012ce60cbf781d16095003c57e39e0d556f7cdb"
     },
     {
       "path": "en/stories/captain-tsubasa.html",
@@ -2822,7 +2822,7 @@
       "path": "es/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/es/sparkling-dreams.html",
       "bytes": 43544,
-      "sha256": "6445fa5639eee580328a6941a1b336881a11eaac706e26257971b237713cbdb7"
+      "sha256": "b3d3ea7eb82ef4787d857d87fcbde944c77d7346ed8299c6890ab95697bb9cca"
     },
     {
       "path": "es/spots/727-board.html",
@@ -3092,7 +3092,7 @@
       "path": "es/start.html",
       "url": "https://www.michikusa-travel.com/es/start.html",
       "bytes": 20304,
-      "sha256": "5ceff92199c868fdd9dae6f4f8184868b5bc1ca97a2cc4a1e418d6433578a0f9"
+      "sha256": "720972108eadc38eab556bfa3bb02bca6641946c2f3817dcbafb53a8e3c05518"
     },
     {
       "path": "es/stories/captain-tsubasa.html",
@@ -3458,7 +3458,7 @@
       "path": "fr/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/fr/sparkling-dreams.html",
       "bytes": 43352,
-      "sha256": "4b721192896926625cace0b97c06fe5e67bc0e72d2b66613d9b7684bcd12e43c"
+      "sha256": "64d4047f0b7753e132279376ededaeb4215afb4345f3c51ad413c2be17843614"
     },
     {
       "path": "fr/spots/727-board.html",
@@ -3728,7 +3728,7 @@
       "path": "fr/start.html",
       "url": "https://www.michikusa-travel.com/fr/start.html",
       "bytes": 20399,
-      "sha256": "89b509023d4295557930209f2dec065d955dda0523a3f01ffbecb0ca0c8d9cf5"
+      "sha256": "cbe2836bbda23c736c3a61a617eff52fc18629b0e100249e19ce9a60d65b671e"
     },
     {
       "path": "fr/stories/captain-tsubasa.html",
@@ -7316,7 +7316,7 @@
       "path": "it/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/it/sparkling-dreams.html",
       "bytes": 42820,
-      "sha256": "c345ebc22f087934dbf48d9cc6f164d8565788c6d05d859998516d04bdc2b363"
+      "sha256": "7f133d528f9749f7868e18989fce986fe50bcd8314754a4bd63b468c53da59c4"
     },
     {
       "path": "it/spots/727-board.html",
@@ -7586,7 +7586,7 @@
       "path": "it/start.html",
       "url": "https://www.michikusa-travel.com/it/start.html",
       "bytes": 20405,
-      "sha256": "53bba06ba828cd0c9d22ad64d9fa098dc6cfeadbf08f75dea38f6ec2ff604185"
+      "sha256": "692e8910bdfba78be1b19afe1c204aa410b2e415d9290e8f31cbab6ceb2bba13"
     },
     {
       "path": "it/stories/captain-tsubasa.html",
@@ -7922,7 +7922,7 @@
       "path": "ko/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/ko/sparkling-dreams.html",
       "bytes": 43131,
-      "sha256": "a0e1e583c610403193ec2cf24c2ef72ee5770ea13d30f6e53e850bf22080684a"
+      "sha256": "672f77fee528117d2ff886d003f18b9253e07c0719b0744e0964503a44ae281e"
     },
     {
       "path": "ko/spots/727-board.html",
@@ -8192,7 +8192,7 @@
       "path": "ko/start.html",
       "url": "https://www.michikusa-travel.com/ko/start.html",
       "bytes": 20460,
-      "sha256": "8baec5509902e68d3c43ffd811dc819c8c4705c910e1dec9b9df242f2d93daf2"
+      "sha256": "8ebd780c3d7e33cfceb77f2263e409bbffaf23a3adbae3c4f8dac9cd6e9e4146"
     },
     {
       "path": "ko/stories/captain-tsubasa.html",
@@ -9650,13 +9650,13 @@
       "path": "sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/sparkling-dreams.html",
       "bytes": 43625,
-      "sha256": "5c53d218b95bf9ce3412a1e8101a2d60b11e34cbe9bc692742725e76ecd4e3b2"
+      "sha256": "b859130d734a565e928b787cc9a930abd7e5b8d05a9dc8e12315872c98bc62b9"
     },
     {
       "path": "sparkling-dreams.js",
       "url": "https://www.michikusa-travel.com/sparkling-dreams.js",
-      "bytes": 24685,
-      "sha256": "72902379f416a36dea301a31c96a741b3b6b767a6492920b166fb678b0ade92b"
+      "bytes": 24930,
+      "sha256": "e3729a624e1c1a292c2f13ccab1f8300d774a952d45e2cb4fade675d5c9c150b"
     },
     {
       "path": "sparkling-locale-runtime.js",
@@ -9758,7 +9758,7 @@
       "path": "start.html",
       "url": "https://www.michikusa-travel.com/start.html",
       "bytes": 26937,
-      "sha256": "3a3696a4bb26089707dbd5927eedf0dfdcb974bb9b97e2c06da9e6a55743bd56"
+      "sha256": "836900d5873d22fec8cae8e218e8b34fffea2f192f401d6824defe095ba810eb"
     },
     {
       "path": "stations.css",
@@ -10160,7 +10160,7 @@
       "path": "th/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/th/sparkling-dreams.html",
       "bytes": 48361,
-      "sha256": "a7c03ec2b8c92d159b7c8b3c2c1533152fb2497752ece0341948e1dfa7deaeb2"
+      "sha256": "fd077c073846f9a614910ff0998a22b6cc2d1b2ff0d2793d6fe0009b76efcb03"
     },
     {
       "path": "th/spots/727-board.html",
@@ -10430,7 +10430,7 @@
       "path": "th/start.html",
       "url": "https://www.michikusa-travel.com/th/start.html",
       "bytes": 23203,
-      "sha256": "d11f313b5a8cba913189fe36dbe0e0176465fe8ccec602cccb9a2ff3575b785e"
+      "sha256": "379ace1e1850919af230ad6c400322c0b6e417f7557923f9dea3cf9a5da38574"
     },
     {
       "path": "th/stories/captain-tsubasa.html",
@@ -11018,7 +11018,7 @@
       "path": "zh-Hans/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/sparkling-dreams.html",
       "bytes": 115318,
-      "sha256": "299a1996359adc3d5a459de07fca38e5d99b5e23668d908c29bd018a23095af0"
+      "sha256": "c4d2690c0fb1ab06de748c0e7b3c62453fd3af3d3ee546f726a76cd5dfd67ab2"
     },
     {
       "path": "zh-Hans/spots/727-board.html",
@@ -11288,7 +11288,7 @@
       "path": "zh-Hans/start.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/start.html",
       "bytes": 19887,
-      "sha256": "cf4f0c1149a4630e969d67527ad50a1a3714977cc18e3716a6ddcbd25bafb39a"
+      "sha256": "6b124d6377453b56c6d01a49f523d1c8aae281c67e5797f059b4f3264092a7da"
     },
     {
       "path": "zh-Hans/stories/captain-tsubasa.html",
@@ -11582,7 +11582,7 @@
       "path": "zh-Hant/sparkling-dreams.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/sparkling-dreams.html",
       "bytes": 115315,
-      "sha256": "42fc1a6431c915fe2411ec97ef72e53eb5aabe7cb00c6ab74282ae84e44e892a"
+      "sha256": "30ae80c86f6899a31001aad907bf69671e5d0444604682e8a83420a17b8b8511"
     },
     {
       "path": "zh-Hant/spots/727-board.html",
@@ -11852,7 +11852,7 @@
       "path": "zh-Hant/start.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/start.html",
       "bytes": 19890,
-      "sha256": "4e05c51e99a2abf420ec6b599768622b3c3d544f1b08e357f12779aefe341efe"
+      "sha256": "9e944c700233e88d4d973c6c033b80823d4fe631e12ac99f7703a531ce8c4e5d"
     },
     {
       "path": "zh-Hant/stories/captain-tsubasa.html",

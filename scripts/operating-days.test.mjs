@@ -40,6 +40,14 @@ test('operating-day lookup covers both ends of the period and nothing outside it
   assert.equal(M.runsOn(T, first, '2027-03-13'), true);
 });
 
+test('a train that does not run on the travel date never meets the Disney train', () => {
+  context.window.ROUTE = ROUTE;
+  vm.runInContext(read('sparkling-dreams.js'), context);
+  const { calculate } = context.window.SPARKLING_DREAMS_CALCULATOR;
+  assert.equal(calculate('2026-12-26', 'east', 'Nozomi-116-east', 'Shin-Osaka').status, 'encounter');
+  assert.equal(calculate('2027-01-21', 'east', 'Nozomi-116-east', 'Shin-Osaka').status, 'invalid-train');
+});
+
 test('outside the period each train number is listed once', () => {
   for (const date of [null, '2027-03-13', '2026-12-20']) {
     const list = names(date);
