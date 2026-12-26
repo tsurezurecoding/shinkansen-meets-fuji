@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "3181c1faf7668c7b",
+  "contentVersion": "38476a62507145e1",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1508,67 +1508,67 @@
       "path": "data/discovery/de.json",
       "url": "https://www.michikusa-travel.com/data/discovery/de.json",
       "bytes": 11001,
-      "sha256": "2bf2cfb3b60e6da78f2d5b4df23c7b663dd285d8422667793bafffbd9de4e728"
+      "sha256": "474785c10e234042895eab51338ca8e3b5ba81ffe9d8a3432058008e632adf7c"
     },
     {
       "path": "data/discovery/en.json",
       "url": "https://www.michikusa-travel.com/data/discovery/en.json",
       "bytes": 12180,
-      "sha256": "636316f9c346ef81eaac21cc6cd9597a0d733cd61dc61088c8fdab9482a52eae"
+      "sha256": "29e7623e5f5a9e085e6fc0f67c22a391304c700776467a64d25c9439ce16cc74"
     },
     {
       "path": "data/discovery/es.json",
       "url": "https://www.michikusa-travel.com/data/discovery/es.json",
       "bytes": 11040,
-      "sha256": "7e1c15b955a05d45f272499536d232e5fb9e72f6e8ea18edbe3259f711c9d183"
+      "sha256": "dade7e9374e17429b7ca87af7dabf80797f8674ae1b20ec96abd1bb1df8b8839"
     },
     {
       "path": "data/discovery/fr.json",
       "url": "https://www.michikusa-travel.com/data/discovery/fr.json",
       "bytes": 11241,
-      "sha256": "44b48eb826fbb0f9f3f9ef5044c6d5627a099bffc7e7b0a4650133c817a035b8"
+      "sha256": "30b1ad39268073d7ead0867e7ce88a3701516df001166d63616673d25fbe944c"
     },
     {
       "path": "data/discovery/it.json",
       "url": "https://www.michikusa-travel.com/data/discovery/it.json",
       "bytes": 11054,
-      "sha256": "86d961cb2407cbde3339d06bc3516f7df1b77b5e18e602d65ca05bc6f9384074"
+      "sha256": "0b5ef89c6612494f1375f077d06572617f278604877c4a653e1ce3e19a5ec3a8"
     },
     {
       "path": "data/discovery/ja.json",
       "url": "https://www.michikusa-travel.com/data/discovery/ja.json",
       "bytes": 10050,
-      "sha256": "841650fcb3d062da57333ef961011d75be2fd3170973ffdcf573706b722c95f2"
+      "sha256": "e5ff445d70f5bed98062bd89bd8652f8262ca5b4887a1af31ed8ead7bc5604e7"
     },
     {
       "path": "data/discovery/ko.json",
       "url": "https://www.michikusa-travel.com/data/discovery/ko.json",
       "bytes": 11361,
-      "sha256": "e2ce6874067c0a9ed70e09b48815c0c1e642cc0175d3b5bd3195ec34cd77ccab"
+      "sha256": "ab7676b9cba30609ad899a567dfbe2f13b5ccb2850448ef951a377e6b65372a5"
     },
     {
       "path": "data/discovery/local-news.js",
       "url": "https://www.michikusa-travel.com/data/discovery/local-news.js",
       "bytes": 42333,
-      "sha256": "48394e87254e93d64f513b8ec029fa8e16b6603841b361038e5d714c057a0014"
+      "sha256": "ec5c78ef33477ed62d560a5c0fa05effc0ddc410fb953356a8b123b5675cc4ec"
     },
     {
       "path": "data/discovery/th.json",
       "url": "https://www.michikusa-travel.com/data/discovery/th.json",
       "bytes": 15822,
-      "sha256": "4585dcf05a7f6c8b9c3ce1fdcfc9ebab43d4f90d3ab170661515048a327cd8c5"
+      "sha256": "6167bc903eed6193442a5c39181650d31a0e41977fcf398cd10d6090414d9d81"
     },
     {
       "path": "data/discovery/zh-Hans.json",
       "url": "https://www.michikusa-travel.com/data/discovery/zh-Hans.json",
       "bytes": 10876,
-      "sha256": "442910ae4c8e79ab15b28d6fbddcba73cd4ae303632f0b8f226de62572862dea"
+      "sha256": "ee4625331e31c60d4dc035ce3f311dd26200ea21f4983c42eec65e2f37bebb17"
     },
     {
       "path": "data/discovery/zh-Hant.json",
       "url": "https://www.michikusa-travel.com/data/discovery/zh-Hant.json",
       "bytes": 10898,
-      "sha256": "3a33a0aef8c5827531d65269324c8d7a9ad4c86a0f8636042ddb258d74775760"
+      "sha256": "1c749522f06203c4b48d9d2fc49e58af7129bdc8c168d52ccb29116bee7d2a31"
     },
     {
       "path": "data/donburi-photo-sources.json",
@@ -1796,7 +1796,7 @@
       "path": "de/index.html",
       "url": "https://www.michikusa-travel.com/de/index.html",
       "bytes": 66809,
-      "sha256": "33f4b9db5e9fba8aa2ac46602ca493e2d936a4fab2d43ce6c6d0dfb316569f39"
+      "sha256": "c0f1d6679a23809899e229e50e3ffa5ccc7c3e0b3c7a34d81b6f8bdb9ee06de1"
     },
     {
       "path": "de/journal.html",
@@ -2119,8 +2119,8 @@
     {
       "path": "de/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/de/spots/solar-ark.html",
-      "bytes": 49789,
-      "sha256": "da6a595f676f93556275c9ac90328ba7d71078bb83053d6c1e29a198bfd93e41"
+      "bytes": 49775,
+      "sha256": "714f1740ff8d5182fd067bc55d8024269896339c8c6f6693bd758007c698a819"
     },
     {
       "path": "de/spots/toji.html",
@@ -2408,7 +2408,7 @@
       "path": "en/index.html",
       "url": "https://www.michikusa-travel.com/en/index.html",
       "bytes": 68025,
-      "sha256": "43df161ce8339df153a475cb22ad8fb9144b970306893770aaf21d98e8e430cd"
+      "sha256": "49d0046404a00f4effaab78c48c65ca1ffcba9e91a8facc8be4d5e7841c1501c"
     },
     {
       "path": "en/journal.html",
@@ -2738,7 +2738,7 @@
       "path": "es/index.html",
       "url": "https://www.michikusa-travel.com/es/index.html",
       "bytes": 66706,
-      "sha256": "b67a3c152bc595f134e9263829da2315da4f6c1c887a2e6cebd4d50655585399"
+      "sha256": "99c40cd8148c64d83f82ebfdea88bf89ae378ad231e9ef0bf4d908eb2781f5bb"
     },
     {
       "path": "es/journal.html",
@@ -3061,8 +3061,8 @@
     {
       "path": "es/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/es/spots/solar-ark.html",
-      "bytes": 50044,
-      "sha256": "5e7ac8b0e33fa39f1366441afd0ef34c079e8682e40533cf9faf06ffb37d70a2"
+      "bytes": 50018,
+      "sha256": "0dd6ea9f46d33e856ca5f44ec5e5d23b5f1d511792797806b5e1a1c4b30ce53b"
     },
     {
       "path": "es/spots/toji.html",
@@ -3374,7 +3374,7 @@
       "path": "fr/index.html",
       "url": "https://www.michikusa-travel.com/fr/index.html",
       "bytes": 67331,
-      "sha256": "edf74f65559b03f9ca9bd899ed46c6766199f776a0626d93f8ae2fe301d38806"
+      "sha256": "15a76918e3160b4b4ce6c15fe93f15e6d6e5268a1427881af2fe17d6caac52bf"
     },
     {
       "path": "fr/journal.html",
@@ -3697,8 +3697,8 @@
     {
       "path": "fr/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/fr/spots/solar-ark.html",
-      "bytes": 50334,
-      "sha256": "ff1df240d7e33ff4773cb49da8d882d2a50133f2ec72596a4353b273c36caf02"
+      "bytes": 50320,
+      "sha256": "0969ed52a3d8cf4e87c0399e9d70a9540bd606a88b7b90247245ca38a1379319"
     },
     {
       "path": "fr/spots/toji.html",
@@ -7136,7 +7136,7 @@
       "path": "index.html",
       "url": "https://www.michikusa-travel.com/index.html",
       "bytes": 67864,
-      "sha256": "19c679e1142fe3d9ddeeca0898ab76a58c83e546d92e4e3efaefebb7413b4c5b"
+      "sha256": "35d7fa83668a843421a98c71cacaf39c42db7172fe4403b4b45b3248666028fa"
     },
     {
       "path": "it/727-collection.html",
@@ -7238,7 +7238,7 @@
       "path": "it/index.html",
       "url": "https://www.michikusa-travel.com/it/index.html",
       "bytes": 66865,
-      "sha256": "435e73facee090b15fd2d1736c5b8290965bc854771e478076d4d836d4888732"
+      "sha256": "b52f2bef5625d94e256c847e8665a1aee205755c29fa1c9a89974e4d99ca5203"
     },
     {
       "path": "it/journal.html",
@@ -7561,8 +7561,8 @@
     {
       "path": "it/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/it/spots/solar-ark.html",
-      "bytes": 49547,
-      "sha256": "742180281faf58574ecf8736b5dcffb488ca12fa013765c3cc4099044128f172"
+      "bytes": 49535,
+      "sha256": "f0bb22a03a1a553476c93e4a07d04575d1480f15e4ee8d71cb04d5d19f63d42a"
     },
     {
       "path": "it/spots/toji.html",
@@ -7844,7 +7844,7 @@
       "path": "ko/index.html",
       "url": "https://www.michikusa-travel.com/ko/index.html",
       "bytes": 67408,
-      "sha256": "8c24bea4460df0998d30109e3e35b9126cb4dd4ef01af49403c5fca8be47927f"
+      "sha256": "0a07c9df2b5ee7fadc1138158b4329a15e516ad94359d60a80a0728f28815357"
     },
     {
       "path": "ko/journal.html",
@@ -8167,8 +8167,8 @@
     {
       "path": "ko/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/ko/spots/solar-ark.html",
-      "bytes": 49698,
-      "sha256": "810ce7ffa5992049d3c84f1dcfb93e5fb9db924513efdaf44a9038f3cfe07e17"
+      "bytes": 49680,
+      "sha256": "1a7a166d333c9af38ff693cdc75954c422140f7d61745b19d25633a88cee127b"
     },
     {
       "path": "ko/spots/toji.html",
@@ -10082,7 +10082,7 @@
       "path": "th/index.html",
       "url": "https://www.michikusa-travel.com/th/index.html",
       "bytes": 77775,
-      "sha256": "2b2d3f33367fd878923f7c5a6811ba0ea829edb89af120ecb55c3a30fd62440a"
+      "sha256": "f872baf2290557be60f0444096d07ff03b13db09f0fc988fd84e3cfb5c25c34e"
     },
     {
       "path": "th/journal.html",
@@ -10405,8 +10405,8 @@
     {
       "path": "th/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/th/spots/solar-ark.html",
-      "bytes": 60308,
-      "sha256": "cefeec951ea5d760fc0094c879d251dcec41939d72f1508f6622b15f4d8fc5f7"
+      "bytes": 60270,
+      "sha256": "b25615f700319d06da33e9ee1e136471b290b49c1eb33c6d5b11b260ec19744f"
     },
     {
       "path": "th/spots/toji.html",
@@ -10946,7 +10946,7 @@
       "path": "zh-Hans/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/index.html",
       "bytes": 66153,
-      "sha256": "dc2bd3c5ecbc7f8d0d37ca237e70c035f6081e5e18364310ed9125ba8a49fc0d"
+      "sha256": "13db951a1bc131abe08640855f2f65169b10ac880aed799fb71c5463b2888877"
     },
     {
       "path": "zh-Hans/journal.html",
@@ -11269,8 +11269,8 @@
     {
       "path": "zh-Hans/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/spots/solar-ark.html",
-      "bytes": 48270,
-      "sha256": "d7296725af5833e8088bfcd4c62c5378eab9c2ae884e8804b6a1eb07d80cf412"
+      "bytes": 48256,
+      "sha256": "ffe0c1534b666e209fc89cfbe8bb8a499b5f923cb766236341a01ca4b050a796"
     },
     {
       "path": "zh-Hans/spots/toji.html",
@@ -11510,7 +11510,7 @@
       "path": "zh-Hant/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/index.html",
       "bytes": 66166,
-      "sha256": "1171bcb62b9429d419729449f173f357f3b9cdaa8560f85fd3dcccf8c6c98ce2"
+      "sha256": "2c562b7884f71587f8f630ecc0dd0a056ebf91a6315102663bddc8624a945108"
     },
     {
       "path": "zh-Hant/journal.html",
@@ -11833,8 +11833,8 @@
     {
       "path": "zh-Hant/spots/solar-ark.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html",
-      "bytes": 48300,
-      "sha256": "32e8ca7d15ba2e77a835187680065a85f3a72b58034f0c592128b4baa6c55052"
+      "bytes": 48286,
+      "sha256": "482e3044830f2750dcdf73806f6461aa0263758ce699adeaa34dbf79e44df09a"
     },
     {
       "path": "zh-Hant/spots/toji.html",

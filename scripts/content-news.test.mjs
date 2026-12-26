@@ -150,7 +150,7 @@ test('the header updates its dated inbox after reading one item or all updates',
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-26', '2026-12-23', '2026-12-19', '2026-12-15', '2026-12-12']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-27', '2026-12-23', '2026-12-19', '2026-12-15', '2026-12-12']);
     assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['スポット更新','読み物','新スポット','特集','特集']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
