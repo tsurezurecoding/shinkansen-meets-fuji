@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "solar-ark-dismantling-1226",
+      "date": "2026-12-27",
+      "kind": "spot-update",
+      "title": "เพิ่มภาพถ่ายและวิดีโอล่าสุดของโซลาร์อาร์กเมื่อวันที่ 26 ธันวาคม",
+      "path": "/th/spots/solar-ark.html"
+    },
+    {
       "id": "tenugui-furoshiki-guide",
       "date": "2026-12-26",
       "kind": "feature",
@@ -295,6 +302,7 @@
     }
   ],
   "newsBaseline": [
+    "solar-ark-dismantling-1226",
     "tenugui-furoshiki-guide",
     "story-captain-tsubasa",
     "yakitori-guide",

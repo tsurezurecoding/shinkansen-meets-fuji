@@ -1916,6 +1916,24 @@ function solarArkArchiveScope(changes, { fileContents }) {
   const page = new RegExp(`^(?:(?:en|${locale})/)?spots/solar-ark\\.html$`);
   const dictionary = new RegExp(`^scripts/locales/expansion-${locale}\\.json$`);
   const checkSpotPages = node('--input-type=module', '-e', "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {planSpotPage, finalPageOutput} from './scripts/generate-spot-pages.mjs'; for (const lang of ['ja', 'en']) {const p=planSpotPage('solar-ark', lang, {requireExisting:true, preserveHead:true}); assert.equal(fs.readFileSync(p.outputPath,'utf8'), finalPageOutput(p.outputPath,p.generatedHTML));}");
+  // A native clip changes both the shared renderer and the generated static editions.
+  const clipFields = ['media', 'pageStory', 'photos', 'explainer', 'explainerFigure', 'pageHeading', 'pageHeadingChunks'];
+  if (changes.some(c => c.path === 'spot-page-shared.js' && c.status === 'M') &&
+      changes.some(c => c.status === 'A' && /^videos\/\d{8}_solar-ark_[a-z0-9_-]+\.mp4$/.test(c.path) && pair[1].includes(c.path)) &&
+      normalize(pair[0], clipFields) === normalize(pair[1], clipFields)) {
+    const shared = new Set([...exact, 'data/window-trip-photo-sources.json', 'spot-page-shared.js', 'data-runtime.js', 'site-runtime.json',
+      'spot-page-runtime.json', 'scripts/generate-content-manifest.mjs', 'scripts/generate-spot-pages.test.mjs', 'scripts/validate-spot-page-shared.mjs',
+      'scripts/content-news.json', 'scripts/content-news.test.mjs', 'data/discovery/local-news.js']);
+    const asset = /^(?:videos\/\d{8}_solar-ark_[a-z0-9_-]+\.mp4|images\/(?:thumbs\/(?:gallery\/|display\/)?)?\d{8}_solar-ark_[a-z0-9_-]+\.(?:jpg|webp))$/;
+    if (changes.every(c => c.status === 'A' ? asset.test(c.path) : c.status === 'M' &&
+        (shared.has(c.path) || discoveryFeed.test(c.path) || dictionary.test(c.path) || c.path.endsWith('.html') || /^data\/spot-pages\/solar-ark\.(?:ja|en)\.js$/.test(c.path)))) {
+      return {
+        scope: 'full', needsDependencies: true, pagesCandidate: true,
+        reason: 'Solar Ark video support changes the shared spot renderer, localized HTML, responsive gallery and runtime manifests.',
+        commands: [['npm', 'run', 'verify'], node('--test', 'scripts/release-scope.test.mjs', 'scripts/release-html-summary.test.mjs')],
+      };
+    }
+  }
   const metadataInputs = new Set(['data.js', 'content-manifest.json', 'scripts/release-scope.mjs']);
   const metadataFields = ['pageTitle', 'metaDescription'];
   if (changes.every(({path, status}) => status === 'M' &&
