@@ -228,7 +228,7 @@
   "Omi Fuji": "近江富士",
   "One glance, and you know it's Kyoto.": "一眼就知道來到京都。",
   "OpenStreetMap contributors": "OpenStreetMap貢獻者",
-  "JR Central’s schedule through December 2026, checked on November 19. Dates under adjustment and dates from January 2027 onward are unconfirmed.": "JR 東海的運行日程已公布至 2026 年 12 月，11 月 19 日確認。調整中的日期及 2027 年 1 月起的日程尚未確定。",
+  "JR Central’s schedule through January 2027, checked on December 26. Dates under adjustment and dates from February 2027 onward are unconfirmed.": "JR 東海的運行日程已公布至 2027 年 1 月，12 月 26 日確認。調整中的日期及 2027 年 2 月起的日程尚未確定。",
   "Operating patterns": "運行班表",
   "Operating plans can change.": "運行計畫可能變更。",
   "Osaka–Hakata window views →": "大阪～博多車窗風景 →",
@@ -433,11 +433,15 @@
   "+54 spots": "+54處景點",
   "About 129.9 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "東京出發後約129.9分鐘 ・ E座・往新大阪方向右側，往東京方向左側",
   "Kyoto Tower and Kyoto Station": "京都塔與京都車站",
+  "D — Afternoon and evening return": "D — 下午與晚間往返",
   "E — Three daytime services": "E — 日間三班列車",
   "H — Three Nozomi services": "H — 三班希望號",
   "<h3>Special train not running</h3><p>JR Central lists no Sparkling Dreams Shinkansen service on {0}.</p>": "<h3>特別列車當天停駛</h3><p>根據 JR 東海的日程，{0} 不行駛 Sparkling Dreams Shinkansen 特別列車。</p>",
+  "PATTERN D": "模式D",
   "PATTERN E": "模式E",
   "PATTERN H": "模式H",
+  "Shin-Osaka 14:54 → Tokyo 18:48": "新大阪14:54→東京18:48",
+  "Tokyo 19:03 → Shin-Osaka 22:03": "東京19:03→新大阪22:03",
   "Shin-Osaka 07:36 → Tokyo 10:42": "新大阪07:36→東京10:42",
   "Tokyo 10:57 → Shin-Osaka 14:51": "東京10:57→新大阪14:51",
   "Shin-Osaka 15:54 → Tokyo 19:48": "新大阪15:54→東京19:48",
@@ -455,5 +459,7 @@
   "Yatsuyama Bridge": "八山橋",
   "+56 spots": "+56處景點",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "東京出發後約64.3分鐘 ・ E座・往新大阪方向右側，往東京方向左側",
-  "Kakegawa City Hall": "掛川市役所"
+  "Kakegawa City Hall": "掛川市役所",
+  "Kodama 836": "Kodama 836",
+  "Hikari 659": "Hikari 659"
 }

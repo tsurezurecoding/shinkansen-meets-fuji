@@ -274,6 +274,10 @@ const expectedPatterns = {
     { type: "Hikari", number: 636, direction: "east" },
     { type: "Hikari", number: 659, direction: "west" },
   ],
+  D: [
+    { type: "Kodama", number: 836, direction: "east" },
+    { type: "Hikari", number: 659, direction: "west" },
+  ],
   E: [
     { type: "Hikari", number: 640, direction: "east" },
     { type: "Kodama", number: 819, direction: "west" },
@@ -291,8 +295,8 @@ const expectedPatterns = {
 };
 
 const expectedDatePatterns = {};
-const addExpectedMonth = (month, values) => values.forEach((pattern, index) => {
-  expectedDatePatterns[`2026-${month}-${String(index + 1).padStart(2, "0")}`] = pattern;
+const addExpectedMonth = (month, values, year = 2026) => values.forEach((pattern, index) => {
+  expectedDatePatterns[`${year}-${month}-${String(index + 1).padStart(2, "0")}`] = pattern;
 });
 addExpectedMonth("08", [
   "B", "A", "C", "B", "B", "B", "A", "A", "A", "A", "A", "pending", "A", "A", "A", "A", "A", "A", "pending", "B", "A", "A", "A", "C", "pending", "pending", "pending", "A", "A", "A", "B",
@@ -303,7 +307,8 @@ addExpectedMonth("09", [
 
 addExpectedMonth("10", ["G","A","A","A","B","C","B","B","A","A","A","A","B","pending","B","A","A","A","A","C","pending","B","A","A","A","B","C","pending","B","A","A"]);
 addExpectedMonth("11", ["A","C","A","no-service","E","H","A","A","C","B","B","B","A","A","A","B","B","B","A","A","A","A","A","A","pending","B","A","A","A","C"]);
-addExpectedMonth("12", ["B","pending","A","A","A","A","A","pending","pending","pending","A","B","A","B","C","pending","B","A","B","A","B","C","pending","A","A","A","A","A","A","pending","A"]);
+addExpectedMonth("12", ["B","D","A","A","A","A","A","no-service","no-service","A","A","B","A","B","C","B","B","A","B","A","B","C","B","A","A","A","A","A","A","pending","A"]);
+addExpectedMonth("01", ["B","A","A","A","A","pending","C","A","B","A","A","pending","pending","pending","A","A","A","B","C","pending","B","A","A","A","B","C","pending","B","A","A","A"], 2027);
 
 expect(/PATTERN_SERVICES/.test(calculatorCode), "sparkling-dreams.js: pattern service definitions are missing");
 expect(/DATE_PATTERNS/.test(calculatorCode), "sparkling-dreams.js: date pattern definitions are missing");
@@ -332,7 +337,7 @@ expect(api && typeof api.calculate === "function", "sparkling-dreams.js: calcula
 
 if (api) {
   expect(JSON.stringify(api.PATTERN_SERVICES) === JSON.stringify(expectedPatterns), "sparkling-dreams.js: train patterns do not match the official schedule");
-  expect(JSON.stringify(api.DATE_PATTERNS) === JSON.stringify(expectedDatePatterns), "sparkling-dreams.js: August–December 2026 date map does not match the official schedule");
+  expect(JSON.stringify(api.DATE_PATTERNS) === JSON.stringify(expectedDatePatterns), "sparkling-dreams.js: August 2026–January 2027 date map does not match the official schedule");
   expect(api.START_DATE === "2026-06-19" && api.END_DATE === "2027-03-15", "sparkling-dreams.js: operation range is incorrect");
 
   const expectedServiceTimes = [
@@ -357,8 +362,12 @@ if (api) {
   expect(api.calculate("2026-11-05", "east", "Hikari-640-east").status === "self-match", "E: special-train self-match");
   expect(api.calculate("2026-11-06", "west", "Nozomi-329-west").status === "self-match", "H: special-train self-match");
   expect(api.calculate("2026-12-01", "west", "Kodama-815-west").status === "self-match", "December: confirmed B pattern is active");
-  expect(api.calculate("2026-12-02", "west", "Nozomi-1-west").status === "pending", "December: adjusting date stays pending");
-  expect(api.calculate("2027-01-01", "west", "Nozomi-1-west").status === "pending", "January: unpublished date stays pending");
+  expect(api.calculate("2026-12-02", "east", "Kodama-836-east").status === "self-match", "D: special-train self-match");
+  expect(api.calculate("2026-12-08", "west", "Nozomi-1-west").status === "no-service", "December: confirmed non-operating date has its own state");
+  expect(api.calculate("2026-12-30", "west", "Nozomi-1-west").status === "pending", "December: adjusting date stays pending");
+  expect(api.calculate("2027-01-01", "west", "Kodama-815-west").status === "self-match", "January: confirmed B pattern is active");
+  expect(api.calculate("2027-01-06", "west", "Nozomi-1-west").status === "pending", "January: adjusting date stays pending");
+  expect(api.calculate("2027-02-01", "west", "Nozomi-1-west").status === "pending", "February: unpublished date stays pending");
   for (const service of expectedServiceTimes) {
     const train = api.findTrain(service);
     expect(train, `data/timetable.js: missing ${service.type} ${service.number} ${service.direction} service`);
@@ -415,12 +424,12 @@ const sitemapEntry = sitemap.match(new RegExp(`<url>[\\s\\S]*?<loc>${seasonalUrl
 expect(sitemapEntry, "sitemap.xml: seasonal page is missing");
 if (sitemapEntry) {
   expect(/<changefreq>weekly<\/changefreq>/.test(sitemapEntry[0]), "sitemap.xml: seasonal page must be weekly");
-  expect(/<lastmod>2026-11-19<\/lastmod>/.test(sitemapEntry[0]), "sitemap.xml: seasonal page lastmod is incorrect");
+  expect(/<lastmod>2026-12-26<\/lastmod>/.test(sitemapEntry[0]), "sitemap.xml: seasonal page lastmod is incorrect");
 }
 
 const englishSeasonalUrl = "https://www.michikusa-travel.com/en/sparkling-dreams.html";
 const englishSitemapEntry = sitemap.match(new RegExp(`<url>[\\s\\S]*?<loc>${englishSeasonalUrl.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&")}</loc>[\\s\\S]*?</url>`));
-expect(englishSitemapEntry && /<lastmod>2026-11-19<\/lastmod>/.test(englishSitemapEntry[0]) && /<changefreq>weekly<\/changefreq>/.test(englishSitemapEntry[0]), "sitemap.xml: English seasonal page is missing or stale");
+expect(englishSitemapEntry && /<lastmod>2026-12-26<\/lastmod>/.test(englishSitemapEntry[0]) && /<changefreq>weekly<\/changefreq>/.test(englishSitemapEntry[0]), "sitemap.xml: English seasonal page is missing or stale");
 expect(/<html lang="en">/.test(englishPage), "en/sparkling-dreams.html: html lang must be English");
 expect(englishPage.includes('<link rel="canonical" href="https://www.michikusa-travel.com/en/sparkling-dreams.html">'), "en/sparkling-dreams.html: canonical is missing");
 expect(englishPage.includes('hreflang="ja" href="https://www.michikusa-travel.com/sparkling-dreams.html"') && englishPage.includes('hreflang="en" href="https://www.michikusa-travel.com/en/sparkling-dreams.html"') && englishPage.includes('hreflang="x-default" href="https://www.michikusa-travel.com/en/sparkling-dreams.html"'), "en/sparkling-dreams.html: hreflang set is incomplete");
@@ -434,7 +443,7 @@ expect(englishPage.includes("Track the Disney Shinkansen") && englishPage.includ
 expect(englishPage.includes('<p class="sd-hero-lead"><span class="copy-chunk">A special train celebrating Tokyo DisneySea\'s 25th anniversary.</span> <span class="copy-chunk">Use published timetables to find a possible encounter,</span> <span class="copy-chunk">then compare the train through videos found along the line, inside trains, and at stations.</span></p>'), "en/sparkling-dreams.html: English hero lead must keep its spaced semantic chunks");
 expect(calculatorCode.includes('document.documentElement.lang === "en" ? "en" : "ja"') && calculatorCode.includes("function renderEnglishResult") && calculatorCode.includes("E-seat side") && calculatorCode.includes('fmt("Pattern {0}", result.pattern)'), "sparkling-dreams.js: localized dynamic English calculator contract is missing");
 expect(!generatorCode.includes("englishSeasonalEntry") && !generatorCode.includes("top_seasonal_banner"), "generate-spot-pages.mjs: English TOP generator must not restore the standalone seasonal entry");
-expect(generatorCode.includes('loc: `${siteRoot}/sparkling-dreams.html`, priority: "0.8", changefreq: "weekly", lastmod: "2026-11-19"') && generatorCode.includes('loc: `${siteRoot}/en/sparkling-dreams.html`, priority: "0.8", changefreq: "weekly", lastmod: "2026-11-19"'), "generate-spot-pages.mjs: Japanese and English seasonal sitemap entries must be regenerated");
+expect(generatorCode.includes('loc: `${siteRoot}/sparkling-dreams.html`, priority: "0.8", changefreq: "weekly", lastmod: "2026-12-26"') && generatorCode.includes('loc: `${siteRoot}/en/sparkling-dreams.html`, priority: "0.8", changefreq: "weekly", lastmod: "2026-12-26"'), "generate-spot-pages.mjs: Japanese and English seasonal sitemap entries must be regenerated");
 
 const manifestPaths = new Set((manifest.files || []).map((entry) => entry.path));
 expect(manifestPaths.has("sparkling-dreams.html"), "content-manifest.json: sparkling-dreams.html is missing");

@@ -41,6 +41,10 @@
       { type: "Hikari", number: 636, direction: "east" },
       { type: "Hikari", number: 659, direction: "west" },
     ],
+    D: [
+      { type: "Kodama", number: 836, direction: "east" },
+      { type: "Hikari", number: 659, direction: "west" },
+    ],
     E: [
       { type: "Hikari", number: 640, direction: "east" },
       { type: "Kodama", number: 819, direction: "west" },
@@ -57,10 +61,10 @@
     ],
   };
 
-  // JR Central calendar images: October v=261001, November v=261111 and December v=261027.
+  // JR Central calendar images: October v=261001, November v=261111, December v=261215 and January v=261125.
   const DATE_PATTERNS = {};
-  const addMonthPatterns = (month, patterns) => patterns.forEach((pattern, index) => {
-    DATE_PATTERNS[`2026-${month}-${String(index + 1).padStart(2, "0")}`] = pattern;
+  const addMonthPatterns = (month, patterns, year = 2026) => patterns.forEach((pattern, index) => {
+    DATE_PATTERNS[`${year}-${month}-${String(index + 1).padStart(2, "0")}`] = pattern;
   });
   addMonthPatterns("08", [
     "B", "A", "C", "B", "B", "B", "A", "A", "A", "A", "A", "pending", "A", "A", "A", "A", "A", "A", "pending", "B", "A", "A", "A", "C", "pending", "pending", "pending", "A", "A", "A", "B",
@@ -71,7 +75,8 @@
 
   addMonthPatterns("10", ["G","A","A","A","B","C","B","B","A","A","A","A","B","pending","B","A","A","A","A","C","pending","B","A","A","A","B","C","pending","B","A","A"]);
   addMonthPatterns("11", ["A","C","A","no-service","E","H","A","A","C","B","B","B","A","A","A","B","B","B","A","A","A","A","A","A","pending","B","A","A","A","C"]);
-  addMonthPatterns("12", ["B","pending","A","A","A","A","A","pending","pending","pending","A","B","A","B","C","pending","B","A","B","A","B","C","pending","A","A","A","A","A","A","pending","A"]);
+  addMonthPatterns("12", ["B","D","A","A","A","A","A","no-service","no-service","A","A","B","A","B","C","B","B","A","B","A","B","C","B","A","A","A","A","A","A","pending","A"]);
+  addMonthPatterns("01", ["B","A","A","A","A","pending","C","A","B","A","A","pending","pending","pending","A","A","A","B","C","pending","B","A","A","A","B","C","pending","B","A","A","A"], 2027);
 
   const START_DATE = "2026-06-19";
   const END_DATE = "2027-03-15";
