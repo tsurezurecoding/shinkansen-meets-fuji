@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6587af43418630cb",
+  "contentVersion": "3181c1faf7668c7b",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1682,7 +1682,7 @@
       "path": "data/window-trip-photo-sources.json",
       "url": "https://www.michikusa-travel.com/data/window-trip-photo-sources.json",
       "bytes": 63496,
-      "sha256": "22412a2d7899f5dab6c382df0311a3de719c86970294c0262e36a2466d4f1636"
+      "sha256": "cc0e104de1f2ec3ef86002c27fa909c03c91698e27563e13752b64efa231267b"
     },
     {
       "path": "data/yakitori-photo-sources.json",

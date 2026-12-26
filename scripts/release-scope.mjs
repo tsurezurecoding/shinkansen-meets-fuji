@@ -1921,7 +1921,7 @@ function solarArkArchiveScope(changes, { fileContents }) {
   if (changes.some(c => c.path === 'spot-page-shared.js' && c.status === 'M') &&
       changes.some(c => c.status === 'A' && /^videos\/\d{8}_solar-ark_[a-z0-9_-]+\.mp4$/.test(c.path) && pair[1].includes(c.path)) &&
       normalize(pair[0], clipFields) === normalize(pair[1], clipFields)) {
-    const shared = new Set([...exact, 'spot-page-shared.js', 'data-runtime.js', 'site-runtime.json',
+    const shared = new Set([...exact, 'data/window-trip-photo-sources.json', 'spot-page-shared.js', 'data-runtime.js', 'site-runtime.json',
       'spot-page-runtime.json', 'scripts/generate-content-manifest.mjs', 'scripts/generate-spot-pages.test.mjs', 'scripts/validate-spot-page-shared.mjs',
       'scripts/content-news.json', 'scripts/content-news.test.mjs', 'data/discovery/local-news.js']);
     const asset = /^(?:videos\/\d{8}_solar-ark_[a-z0-9_-]+\.mp4|images\/(?:thumbs\/(?:gallery\/|display\/)?)?\d{8}_solar-ark_[a-z0-9_-]+\.(?:jpg|webp))$/;
