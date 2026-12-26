@@ -1384,6 +1384,40 @@ function guidePageScope(changes, { fileContents }) {
   };
 }
 
+function supplementedTimetableScope(changes, options) {
+  if (!changes.some(c => c.path === 'data/timetable.js')) return null;
+  const news = [], timetable = [];
+  for (const c of changes) {
+    if (/^scripts\/locales\/expansion-(zh-Hant|zh-Hans|ko|it|de|es|fr|th)\.json$/.test(c.path) && c.status === 'M') {
+      const pair = options.fileContents?.(c.path);
+      if (!pair) return null;
+      const [before, after] = pair.map(s => JSON.parse(s));
+      const stable = Object.entries(after).filter(([key]) => Object.hasOwn(before, key) ||
+        !/^(?:\d{4}-\d{2}-\d{2}|\d{2}:\d{2}|\d+ min|(?:Hikari|Kodama) \d+|.*\d+ Kodama call at Kakegawa.*)$/.test(key));
+      if (!isDeepStrictEqual(Object.fromEntries(stable), before)) return null;
+      continue;
+    }
+    if (c.path === 'scripts/tokaido-supplement.json' && ['A','M'].includes(c.status)) continue;
+    if (['scripts/sync-jreast-timetable.mjs','scripts/operating-days.test.mjs'].includes(c.path) && c.status === 'M') continue;
+    if (discoveryFeed.test(c.path) || discoveryPage.test(c.path) ||
+        ['data/discovery/local-news.js','scripts/content-news.json','scripts/content-news.test.mjs'].includes(c.path)) news.push(c);
+    else timetable.push(c);
+  }
+  if (timetable.length === changes.length) return null;
+  const trains = timetableScope(timetable, options);
+  const updates = news.length && discoveryScope(news, options);
+  if (!trains || (news.length && !updates)) return null;
+  const commands = [
+    node('--check', 'scripts/sync-jreast-timetable.mjs'),
+    node('scripts/sync-jreast-timetable.mjs', '--supplement-only', '--write'),
+    node('--test', 'scripts/operating-days.test.mjs'),
+    ...trains.commands, ...(updates ? updates.commands.map(c => c[1] === '--test' ?
+      c.filter(part => part !== 'scripts/release-scope.test.mjs') : c) : []),
+  ];
+  return { ...trains, reason: 'Rebuild short services offline and check operating days, timetable consumers and any localized news.',
+    commands: [...new Map(commands.map(c => [JSON.stringify(c), c])).values()] };
+}
+
 function timetableScope(changes, options) {
   const sources = new Set([
     'data/timetable.js', 'sparkling-dreams.js', 'journey-light-model.js', 'journey-light-events.js',
@@ -2065,7 +2099,7 @@ function igaUenoScope(changes, {factoryAssetVersionOnly = () => false} = {}) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };

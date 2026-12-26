@@ -119,7 +119,7 @@
           "name": "Is the slower train worse for sightseeing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Several window views sit beside stations that only Kodama serves. Kakegawa Castle is the clearest case: 61 Kodama call at Kakegawa and no Hikari or Nozomi stop there at all."
+            "text": "No. Several window views sit beside stations that only Kodama serves. Kakegawa Castle is the clearest case: 67 Kodama call at Kakegawa and no Hikari or Nozomi stop there at all."
           }
         }
       ]
@@ -173,7 +173,7 @@
 
       <h2>The slow train is the one that stops where the views are</h2>
       <p>Several of the best window views sit right beside a station, and the faster your train, the less of them you get. On a Nozomi they are a blur measured in seconds. On a Kodama you are stationary in front of them.</p>
-      <p><b>Kakegawa Castle</b> is the clearest case. A white keep a short walk from Kakegawa Station, and in the current timetable <b>61 Kodama call at Kakegawa while no Hikari and no Nozomi stop there at all</b>. Passing at speed it is a little over ten seconds, split either side of the station. On a Kodama coming into Kakegawa the castle stays in the window for something like <b>half a minute</b>, slipping behind buildings and back out again, and then you are stopped. <b>Odawara Castle</b> works the same way, with Kodama and some Hikari calling at Odawara.</p>
+      <p><b>Kakegawa Castle</b> is the clearest case. A white keep a short walk from Kakegawa Station, and in the current timetable <b>67 Kodama call at Kakegawa while no Hikari and no Nozomi stop there at all</b>. Passing at speed it is a little over ten seconds, split either side of the station. On a Kodama coming into Kakegawa the castle stays in the window for something like <b>half a minute</b>, slipping behind buildings and back out again, and then you are stopped. <b>Odawara Castle</b> works the same way, with Kodama and some Hikari calling at Odawara.</p>
       <p>So the trade is not simply slower for cheaper. A Japan Rail Pass puts you on the only trains that stop where several of these views are.</p>
 
       <figure class="jp-seat-figure">
@@ -184,7 +184,7 @@
       <p class="jp-table-note"><b>Select a train number</b> to open its own window timeline — every view it passes, each with a time and a seat side, worked out from that train&rsquo;s schedule.</p>
 
       <!-- JRPASS_TABLE_START -->
-        <p class="jp-table-note">Timetable data updated on <time datetime="2026-12-26">2026-12-26</time></p>
+        <p class="jp-table-note">Timetable data updated on <time datetime="2026-12-27">2026-12-27</time></p>
         <p class="jp-table-note">Times are in Japan time (JST). Operating dates and live delays are not reflected. Check the railway operator for your travel date.</p>
         <h3>Toward Kyoto and Shin-Osaka</h3>
         <p class="jp-table-note">Mt. Fuji is on your <b>right</b>, in <b>Seat E</b>.</p>
@@ -192,6 +192,8 @@
           <table class="jp-table">
             <thead><tr><th>Train</th><th>From</th><th>Departs</th><th>At Shin-Fuji</th><th>Journey so far</th></tr></thead>
             <tbody>
+            <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-865">Kodama 865</button><input type="hidden" name="board" value="Mishima"><input type="hidden" name="dir" value="west"></form></td><td>Mishima</td><td>06:14</td><td><b>06:24</b></td><td>10 min</td></tr>
+            <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-867">Kodama 867</button><input type="hidden" name="board" value="Mishima"><input type="hidden" name="dir" value="west"></form></td><td>Mishima</td><td>06:51</td><td><b>07:02</b></td><td>11 min</td></tr>
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-801">Kodama 801</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form></td><td>Tokyo</td><td>06:30</td><td><b>07:39</b></td><td>69 min</td></tr>
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-803">Kodama 803</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form></td><td>Tokyo</td><td>06:57</td><td><b>08:07</b></td><td>70 min</td></tr>
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-805">Kodama 805</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form></td><td>Tokyo</td><td>07:27</td><td><b>08:37</b></td><td>70 min</td></tr>
@@ -267,6 +269,8 @@
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-850">Kodama 850</button><input type="hidden" name="board" value="Nagoya"><input type="hidden" name="dir" value="east"></form></td><td>Nagoya</td><td>19:38</td><td><b>21:05</b></td><td>87 min</td></tr>
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-852">Kodama 852</button><input type="hidden" name="board" value="Shin-Osaka"><input type="hidden" name="dir" value="east"></form></td><td>Shin-Osaka</td><td>18:54</td><td><b>21:41</b></td><td>167 min</td></tr>
             <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-854">Kodama 854</button><input type="hidden" name="board" value="Nagoya"><input type="hidden" name="dir" value="east"></form></td><td>Nagoya</td><td>20:46</td><td><b>22:21</b></td><td>95 min</td></tr>
+            <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-860">Kodama 860</button><input type="hidden" name="board" value="Shin-Osaka"><input type="hidden" name="dir" value="east"></form></td><td>Shin-Osaka</td><td>19:51</td><td><b>22:31</b></td><td>160 min</td></tr>
+            <tr><td><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Kodama-862">Kodama 862</button><input type="hidden" name="board" value="Shin-Osaka"><input type="hidden" name="dir" value="east"></form></td><td>Shin-Osaka</td><td>20:42</td><td><b>23:12</b></td><td>150 min</td></tr>
             </tbody>
           </table>
         </div>
@@ -307,7 +311,9 @@
               <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-717">Hikari 717</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Tokyo</span></li>
               <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-719">Hikari 719</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Tokyo</span></li>
               <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-721">Hikari 721</button><input type="hidden" name="board" value="Tokyo"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Tokyo</span></li>
+              <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-731">Hikari 731</button><input type="hidden" name="board" value="Nagoya"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Nagoya</span></li>
               <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-733">Hikari 733</button><input type="hidden" name="board" value="Shin-Yokohama"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Shin-Yokohama</span></li>
+              <li><form class="jp-train-form" action="start.html" method="get"><button type="submit" name="train" value="Hikari-735">Hikari 735</button><input type="hidden" name="board" value="Nagoya"><input type="hidden" name="dir" value="west"></form> <span class="jp-hikari-from">from Nagoya</span></li>
           </ul>
           <h4>Toward Tokyo</h4>
           <ul class="jp-hikari-list">

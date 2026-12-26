@@ -1,15 +1,15 @@
 window.SHINKANSEN_TIMETABLE = {
   "schemaVersion": 1,
-  "datasetId": "tokaido-sanyo-shinkansen-operating-days-2026-12-21-2027-03-12",
-  "updatedAt": "2026-12-26",
+  "datasetId": "tokaido-sanyo-shinkansen-including-short-services-2026-12-21-2027-03-12",
+  "updatedAt": "2026-12-27",
   "validFrom": "2026-03-14",
   "snapshotMonth": "2027-01",
-  "scope": "Tokaido/Sanyo Shinkansen trains calling at Shinagawa or Shin-Yokohama, with operating days",
+  "scope": "Tokaido Shinkansen including through services and short workings",
   "notes": [
     "This dataset is a reusable static snapshot for the MVP.",
     "Times are based on public timetable references and should be treated as scheduled/basic timetable data.",
-    "Extra trains and operating days are included for operatingPeriod. Trains that never call at Shinagawa or Shin-Yokohama, platform changes, and delays are not modeled.",
-    "All train entries and operating calendars come from the JR East January 2027 train pages reached from Shinagawa and Shin-Yokohama station timetables. The same train number has one entry per timetable variant; days tells them apart.",
+    "Includes extra trains and operating days within operatingPeriod. Delays and platform changes are not modeled.",
+    "JR East station and train calendars are supplemented by JR Central basic schedules and JR West train details for short workings and additional trains.",
     "The Tokaido Shinkansen timetable revision announced for March 13, 2027 is not reflected."
   ],
   "sources": [
@@ -190,6 +190,11 @@ window.SHINKANSEN_TIMETABLE = {
       "id": "Shin-Onomichi",
       "ja": "Shin-Onomichi",
       "en": "Shin-Onomichi"
+    },
+    {
+      "id": "Shin-Shimonoseki",
+      "ja": "新下関",
+      "en": "Shin-Shimonoseki"
     }
   ],
   "fujiOffsetsMinutes": {
@@ -19475,6 +19480,461 @@ window.SHINKANSEN_TIMETABLE = {
       },
       "days": "000e00000000000000000",
       "sourceUrl": "https://timetables.jreast.co.jp/en/2701/train/175/177151.html"
+    },
+    {
+      "type": "Hikari",
+      "number": 731,
+      "direction": "west",
+      "originStation": "Nagoya",
+      "destination": "Hakata",
+      "times": {
+        "Nagoya": "06:36",
+        "Gifu-Hashima": "06:47",
+        "Maibara": "07:00",
+        "Kyoto": "07:20",
+        "Shin-Osaka": "07:34",
+        "Shin-Kobe": "07:47",
+        "Himeji": "08:03",
+        "Okayama": "08:24",
+        "Fukuyama": "08:40",
+        "Hiroshima": "09:05",
+        "Shin-Shimonoseki": "09:46",
+        "Kokura": "09:54",
+        "Hakata": "10:11"
+      },
+      "arrivals": {
+        "Gifu-Hashima": "06:46",
+        "Maibara": "06:59",
+        "Kyoto": "07:19",
+        "Shin-Osaka": "07:32",
+        "Shin-Kobe": "07:46",
+        "Himeji": "08:03",
+        "Okayama": "08:23",
+        "Fukuyama": "08:40",
+        "Hiroshima": "09:04",
+        "Shin-Shimonoseki": "09:45",
+        "Kokura": "09:53"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313492?date=20261227"
+    },
+    {
+      "type": "Kodama",
+      "number": 860,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Mishima",
+      "times": {
+        "Shin-Osaka": "19:51",
+        "Kyoto": "20:11",
+        "Maibara": "20:33",
+        "Gifu-Hashima": "20:51",
+        "Nagoya": "21:03",
+        "Mikawa-Anjo": "21:18",
+        "Toyohashi": "21:34",
+        "Hamamatsu": "21:50",
+        "Kakegawa": "22:04",
+        "Shizuoka": "22:19",
+        "Shin-Fuji": "22:31",
+        "Mishima": "22:39"
+      },
+      "arrivals": {
+        "Kyoto": "20:05",
+        "Maibara": "20:30",
+        "Gifu-Hashima": "20:45",
+        "Nagoya": "21:01",
+        "Mikawa-Anjo": "21:13",
+        "Toyohashi": "21:30",
+        "Hamamatsu": "21:46",
+        "Kakegawa": "22:00",
+        "Shizuoka": "22:17",
+        "Shin-Fuji": "22:30"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314972?date=20270103"
+    },
+    {
+      "type": "Kodama",
+      "number": 861,
+      "direction": "west",
+      "originStation": "Nagoya",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Nagoya": "06:51",
+        "Gifu-Hashima": "07:04",
+        "Maibara": "07:18",
+        "Kyoto": "07:38",
+        "Shin-Osaka": "07:51"
+      },
+      "arrivals": {
+        "Gifu-Hashima": "07:03",
+        "Maibara": "07:17",
+        "Kyoto": "07:37"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314211?date=20261229"
+    },
+    {
+      "type": "Kodama",
+      "number": 862,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Mishima",
+      "times": {
+        "Shin-Osaka": "20:42",
+        "Kyoto": "20:56",
+        "Maibara": "21:19",
+        "Gifu-Hashima": "21:33",
+        "Nagoya": "21:44",
+        "Mikawa-Anjo": "21:59",
+        "Toyohashi": "22:17",
+        "Hamamatsu": "22:32",
+        "Kakegawa": "22:44",
+        "Shizuoka": "23:00",
+        "Shin-Fuji": "23:12",
+        "Mishima": "23:22"
+      },
+      "arrivals": {
+        "Kyoto": "20:55",
+        "Maibara": "21:15",
+        "Gifu-Hashima": "21:32",
+        "Nagoya": "21:42",
+        "Mikawa-Anjo": "21:54",
+        "Toyohashi": "22:12",
+        "Hamamatsu": "22:29",
+        "Kakegawa": "22:42",
+        "Shizuoka": "22:57",
+        "Shin-Fuji": "23:11"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314981?date=20261221"
+    },
+    {
+      "type": "Kodama",
+      "number": 863,
+      "direction": "west",
+      "originStation": "Shizuoka",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Shizuoka": "06:02",
+        "Kakegawa": "06:17",
+        "Hamamatsu": "06:28",
+        "Toyohashi": "06:40",
+        "Mikawa-Anjo": "06:53",
+        "Nagoya": "07:11",
+        "Gifu-Hashima": "07:21",
+        "Maibara": "07:37",
+        "Kyoto": "07:56",
+        "Shin-Osaka": "08:09"
+      },
+      "arrivals": {
+        "Kakegawa": "06:16",
+        "Hamamatsu": "06:27",
+        "Toyohashi": "06:39",
+        "Mikawa-Anjo": "06:52",
+        "Nagoya": "07:04",
+        "Gifu-Hashima": "07:20",
+        "Maibara": "07:34",
+        "Kyoto": "07:55"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314201?date=20261226"
+    },
+    {
+      "type": "Kodama",
+      "number": 864,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Shizuoka",
+      "times": {
+        "Shin-Osaka": "21:03",
+        "Kyoto": "21:17",
+        "Maibara": "21:43",
+        "Gifu-Hashima": "21:58",
+        "Nagoya": "22:21",
+        "Mikawa-Anjo": "22:32",
+        "Toyohashi": "22:45",
+        "Hamamatsu": "22:59",
+        "Kakegawa": "23:10",
+        "Shizuoka": "23:23"
+      },
+      "arrivals": {
+        "Kyoto": "21:16",
+        "Maibara": "21:36",
+        "Gifu-Hashima": "21:55",
+        "Nagoya": "22:09",
+        "Mikawa-Anjo": "22:31",
+        "Toyohashi": "22:44",
+        "Hamamatsu": "22:56",
+        "Kakegawa": "23:09"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/315011?date=20261229"
+    },
+    {
+      "type": "Kodama",
+      "number": 865,
+      "direction": "west",
+      "originStation": "Mishima",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Mishima": "06:14",
+        "Shin-Fuji": "06:24",
+        "Shizuoka": "06:38",
+        "Kakegawa": "06:57",
+        "Hamamatsu": "07:09",
+        "Toyohashi": "07:23",
+        "Mikawa-Anjo": "07:37",
+        "Nagoya": "07:53",
+        "Gifu-Hashima": "08:09",
+        "Maibara": "08:22",
+        "Kyoto": "08:43",
+        "Shin-Osaka": "08:57"
+      },
+      "arrivals": {
+        "Shin-Fuji": "06:23",
+        "Shizuoka": "06:35",
+        "Kakegawa": "06:51",
+        "Hamamatsu": "07:07",
+        "Toyohashi": "07:20",
+        "Mikawa-Anjo": "07:35",
+        "Nagoya": "07:47",
+        "Gifu-Hashima": "08:03",
+        "Maibara": "08:21",
+        "Kyoto": "08:41"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314181?date=20261229"
+    },
+    {
+      "type": "Kodama",
+      "number": 866,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Nagoya",
+      "times": {
+        "Shin-Osaka": "21:36",
+        "Kyoto": "21:51",
+        "Maibara": "22:10",
+        "Gifu-Hashima": "22:25",
+        "Nagoya": "22:35"
+      },
+      "arrivals": {
+        "Kyoto": "21:50",
+        "Maibara": "22:09",
+        "Gifu-Hashima": "22:23"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/315021?date=20261221"
+    },
+    {
+      "type": "Kodama",
+      "number": 867,
+      "direction": "west",
+      "originStation": "Mishima",
+      "destination": "Shin-Osaka",
+      "times": {
+        "Mishima": "06:51",
+        "Shin-Fuji": "07:02",
+        "Shizuoka": "07:18",
+        "Kakegawa": "07:33",
+        "Hamamatsu": "07:45",
+        "Toyohashi": "08:02",
+        "Mikawa-Anjo": "08:19",
+        "Nagoya": "08:41",
+        "Gifu-Hashima": "08:58",
+        "Maibara": "09:16",
+        "Kyoto": "09:36",
+        "Shin-Osaka": "09:51"
+      },
+      "arrivals": {
+        "Shin-Fuji": "07:00",
+        "Shizuoka": "07:13",
+        "Kakegawa": "07:31",
+        "Hamamatsu": "07:43",
+        "Toyohashi": "07:57",
+        "Mikawa-Anjo": "08:15",
+        "Nagoya": "08:32",
+        "Gifu-Hashima": "08:53",
+        "Maibara": "09:10",
+        "Kyoto": "09:34"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/314191?date=20261228"
+    },
+    {
+      "type": "Kodama",
+      "number": 868,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Nagoya",
+      "times": {
+        "Shin-Osaka": "22:06",
+        "Kyoto": "22:22",
+        "Maibara": "22:42",
+        "Gifu-Hashima": "22:56",
+        "Nagoya": "23:05"
+      },
+      "arrivals": {
+        "Kyoto": "22:21",
+        "Maibara": "22:41",
+        "Gifu-Hashima": "22:55"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/315031?date=20261229"
+    },
+    {
+      "type": "Nozomi",
+      "number": 101,
+      "direction": "west",
+      "originStation": "Nagoya",
+      "destination": "Hakata",
+      "times": {
+        "Nagoya": "06:20",
+        "Kyoto": "06:55",
+        "Shin-Osaka": "07:11",
+        "Shin-Kobe": "07:24",
+        "Okayama": "07:56",
+        "Fukuyama": "08:13",
+        "Hiroshima": "08:37",
+        "Kokura": "09:24",
+        "Hakata": "09:39"
+      },
+      "arrivals": {
+        "Kyoto": "06:54",
+        "Shin-Osaka": "07:09",
+        "Shin-Kobe": "07:23",
+        "Okayama": "07:55",
+        "Fukuyama": "08:12",
+        "Hiroshima": "08:36",
+        "Kokura": "09:23"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313501?date=20261229"
+    },
+    {
+      "type": "Nozomi",
+      "number": 103,
+      "direction": "west",
+      "originStation": "Nagoya",
+      "destination": "Hakata",
+      "times": {
+        "Nagoya": "07:06",
+        "Kyoto": "07:41",
+        "Shin-Osaka": "07:56",
+        "Shin-Kobe": "08:09",
+        "Okayama": "08:42",
+        "Hiroshima": "09:18",
+        "Shin-Yamaguchi": "09:50",
+        "Kokura": "10:09",
+        "Hakata": "10:24"
+      },
+      "arrivals": {
+        "Kyoto": "07:40",
+        "Shin-Osaka": "07:54",
+        "Shin-Kobe": "08:08",
+        "Okayama": "08:41",
+        "Hiroshima": "09:17",
+        "Shin-Yamaguchi": "09:49",
+        "Kokura": "10:08"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313471?date=20261221"
+    },
+    {
+      "type": "Nozomi",
+      "number": 106,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Nagoya",
+      "times": {
+        "Hakata": "19:30",
+        "Kokura": "19:46",
+        "Shin-Yamaguchi": "20:05",
+        "Hiroshima": "20:37",
+        "Okayama": "21:13",
+        "Shin-Kobe": "21:46",
+        "Shin-Osaka": "22:00",
+        "Kyoto": "22:15",
+        "Nagoya": "22:49"
+      },
+      "arrivals": {
+        "Kokura": "19:45",
+        "Shin-Yamaguchi": "20:04",
+        "Hiroshima": "20:36",
+        "Okayama": "21:12",
+        "Shin-Kobe": "21:45",
+        "Shin-Osaka": "21:58",
+        "Kyoto": "22:14"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313531?date=20261221"
+    },
+    {
+      "type": "Nozomi",
+      "number": 108,
+      "direction": "east",
+      "originStation": "Hakata",
+      "destination": "Nagoya",
+      "times": {
+        "Hakata": "20:01",
+        "Kokura": "20:17",
+        "Hiroshima": "21:03",
+        "Fukuyama": "21:27",
+        "Okayama": "21:44",
+        "Shin-Kobe": "22:16",
+        "Shin-Osaka": "22:30",
+        "Kyoto": "22:46",
+        "Nagoya": "23:20"
+      },
+      "arrivals": {
+        "Kokura": "20:16",
+        "Hiroshima": "21:02",
+        "Fukuyama": "21:26",
+        "Okayama": "21:43",
+        "Shin-Kobe": "22:15",
+        "Shin-Osaka": "22:28",
+        "Kyoto": "22:45"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313541?date=20261228"
+    },
+    {
+      "type": "Hikari",
+      "number": 735,
+      "direction": "west",
+      "originStation": "Nagoya",
+      "destination": "Hiroshima",
+      "times": {
+        "Nagoya": "07:37",
+        "Gifu-Hashima": "07:50",
+        "Maibara": "08:09",
+        "Kyoto": "08:29",
+        "Shin-Osaka": "08:44",
+        "Shin-Kobe": "08:58",
+        "Himeji": "09:18",
+        "Aioi": "09:36",
+        "Okayama": "09:54",
+        "Fukuyama": "10:10",
+        "Hiroshima": "10:33"
+      },
+      "arrivals": {
+        "Gifu-Hashima": "07:47",
+        "Maibara": "08:02",
+        "Kyoto": "08:27",
+        "Shin-Osaka": "08:42",
+        "Shin-Kobe": "08:57",
+        "Himeji": "09:14",
+        "Aioi": "09:26",
+        "Okayama": "09:53",
+        "Fukuyama": "10:09"
+      },
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/313481?date=20261230"
+    },
+    {
+      "type": "Nozomi",
+      "number": 290,
+      "direction": "east",
+      "originStation": "Shin-Osaka",
+      "destination": "Shin-Yokohama",
+      "times": {
+        "Shin-Osaka": "21:54",
+        "Kyoto": "22:09",
+        "Nagoya": "22:44",
+        "Shin-Yokohama": "23:59"
+      },
+      "arrivals": {
+        "Kyoto": "22:07",
+        "Nagoya": "22:42"
+      },
+      "days": "000400000000000000000",
+      "sourceUrl": "https://timetable.jr-odekake.net/train-timetable/386241?date=20270103"
     }
   ]
 };

@@ -9,7 +9,9 @@
  * 取得元: JR東日本の時刻表（英語版）。品川・新横浜の駅時刻表 → 列車ページ →
  * 「別の時刻で運転する日」のリンク先、の順にたどる。同じ列車番号でも日によって時刻や
  * 行き先が違えば別エントリにし、days（運転日）で区別する。
- * 名古屋・静岡などから西へ向かい、品川・新横浜を通らない列車は取得元に無い（既存と同じ範囲）。
+ * 名古屋・静岡などから西へ向かい、品川・新横浜を通らない列車は取得元に無い。JR東海の上下各8ページの基本時刻表を全列確認し、
+ * 両駅を通らない東海道区間の列車はJR西日本の同月版で着発・毎日運転を確認して
+ * tokaido-supplement.json を更新する（月替わり・期間変更時は未確認のまま継承しない）。
  *
  * days は operatingPeriod.from を先頭ビットとする16進数。全期間毎日運転する列車には付けない。
  * 読み取りは train-select.js の runsOn だけが行う。
@@ -17,6 +19,7 @@
  * 使い方:
  *   node scripts/sync-jreast-timetable.mjs            # 取得して差分を報告（書き込まない）
  *   node scripts/sync-jreast-timetable.mjs --write    # data/timetable.js へ書き込む
+ *   --supplement-only  同月の既存JR東日本分を保持して補完分だけ再生成
  *   --cache <dir>  取得したHTMLを保存・再利用する
  */
 import { existsSync } from "node:fs";
@@ -105,28 +108,76 @@ vm.runInNewContext(await readFile(timetablePath, "utf8"), context);
 const timetable = JSON.parse(JSON.stringify(context.window.SHINKANSEN_TIMETABLE));
 const idByName = new Map(timetable.stations.map((s) => [s.en, s.id]));
 
-if (CACHE) await mkdir(CACHE, { recursive: true });
-const edition = (await get(`${BASE}/timetable/list0788.html`)).match(/\.\.\/(\d{4})\/timetable\/tt0788\//)?.[1];
-if (!edition) throw new Error("Could not detect the timetable edition from the Shinagawa station page");
-
-const queue = [];
-const seen = new Set();
-const enqueue = (url) => { if (!seen.has(url)) { seen.add(url); queue.push(url); } };
-for (const station of STATIONS) {
-  for (const page of STATION_PAGES) {
-    const html = await get(`${BASE}/${edition}/timetable/tt${station}/${station}${page}.html`);
-    for (const m of html.matchAll(/href="\.\.\/\.\.\/train\/(\d+\/\d+\.html)"/g)) enqueue(`${BASE}/${edition}/train/${m[1]}`);
-  }
-}
+const supplement = JSON.parse(await readFile(new URL("./tokaido-supplement.json", import.meta.url), "utf8"));
+// 駅の発車表では新横浜止まりを拾えない。京都の上下発車表・追加運転発表も確認する。
+const services = [
+  ...supplement.daily.map(service => ({service})),
+  ...supplement.extra
+];
+const supplementOnly = args.includes("--supplement-only");
 const pages = [];
-while (queue.length) {
-  const url = queue.shift();
-  const html = await get(url);
-  for (const m of html.matchAll(/<td class="other">[\s\S]*?href="(\d+\.html)"/g)) enqueue(new URL(m[1], url).href);
-  pages.push({ ...parseStops(html, url, idByName), days: parseCalendar(html, url), url });
+let edition;
+if (supplementOnly) {
+  if (timetable.trains.some(t => !t.sourceUrl.startsWith(BASE + "/") && !services.some(({service:[key]}) => key === t.type[0]+t.number))) throw Error("Unrecognized short service");
+  const {from, to} = timetable.operatingPeriod;
+  const original = timetable.trains.filter(t => t.sourceUrl.startsWith(BASE + "/"));
+  edition = original[0].sourceUrl.match(/\/en\/(\d{4})\//)[1];
+  for (const t of original) {
+    if (!t.sourceUrl.includes("/en/" + edition + "/")) throw Error("Mixed editions");
+    const days = {};
+    for (let ms = Date.parse(from), i = 0; ms <= Date.parse(to); ms += 86400000, i++) {
+      const runs = !t.days || (parseInt(t.days[i >> 2], 16) & (8 >> (i % 4)));
+      days[new Date(ms).toISOString().slice(0,10)] = runs ? "ok" : "none";
+    }
+    const stops = Object.entries(t.times).map(([id,time]) => ({
+      id, arr: id === t.destination ? time : t.arrivals?.[id], dep: id === t.destination ? undefined : time
+    }));
+    pages.push({type:t.type, number:t.number, url:t.sourceUrl, days, stops});
+  }
+} else {
+  if (CACHE) await mkdir(CACHE, { recursive: true });
+  edition = (await get(`${BASE}/timetable/list0788.html`)).match(/\.\.\/(\d{4})\/timetable\/tt0788\//)?.[1];
+  if (!edition) throw new Error("Could not detect the timetable edition from the Shinagawa station page");
+
+  const queue = [];
+  const seen = new Set();
+  const enqueue = (url) => { if (!seen.has(url)) { seen.add(url); queue.push(url); } };
+  for (const station of STATIONS) {
+    for (const page of STATION_PAGES) {
+      const html = await get(`${BASE}/${edition}/timetable/tt${station}/${station}${page}.html`);
+      for (const m of html.matchAll(/href="\.\.\/\.\.\/train\/(\d+\/\d+\.html)"/g)) enqueue(`${BASE}/${edition}/train/${m[1]}`);
+    }
+  }
+  while (queue.length) {
+    const url = queue.shift();
+    const html = await get(url);
+    for (const m of html.matchAll(/<td class="other">[\s\S]*?href="(\d+\.html)"/g)) enqueue(new URL(m[1], url).href);
+    pages.push({ ...parseStops(html, url, idByName), days: parseCalendar(html, url), url });
+  }
+
+}
+const dates = Object.keys(pages[0].days).sort();
+if (edition !== supplement.edition || dates[0] !== supplement.from || dates.at(-1) !== supplement.to ||
+    dates.length !== 1 + (Date.parse(supplement.to)-Date.parse(supplement.from))/86400000)
+  throw Error("Recheck JR Central and JR West supplement for this edition and date range");
+if (!timetable.stations.some(s => s.id === "Shin-Shimonoseki"))
+  timetable.stations.push({id:"Shin-Shimonoseki", ja:"新下関", en:"Shin-Shimonoseki"});
+const byJa = new Map(timetable.stations.map(s => [s.ja,s.id]));
+for (const {service:[key, url, ...calls], dates:runDates} of services) {
+  if (runDates && (!runDates.length || runDates.some(d => !dates.includes(d)))) throw Error(key+" invalid operating dates");
+  const type = {N:"Nozomi",H:"Hikari",K:"Kodama"}[key[0]];
+  const number = Number(key.slice(1));
+  const stops = calls.map((call,i) => {
+    const m = /^([^0-9]+)(?:([0-2]\d:[0-5]\d)着)?(?:([0-2]\d:[0-5]\d)発)?$/.exec(call);
+    if (!m || !byJa.has(m[1]) || !!m[2] !== (i>0) || !!m[3] !== (i<calls.length-1))
+      throw Error(key+" invalid stop "+call);
+    return {id:byJa.get(m[1]),arr:m[2],dep:m[3]};
+  });
+  if (!type || !number || stops.length < 2 || pages.some(p=>p.type===type && p.number===number))
+    throw Error("Invalid or duplicate supplement "+key);
+  pages.push({type,number,stops,url,days:Object.fromEntries(dates.map(d=>[d,!runDates || runDates.includes(d) ? "ok" : "none"]))});
 }
 
-const dates = Object.keys(pages[0].days).sort();
 for (const page of pages) {
   if (JSON.stringify(Object.keys(page.days).sort()) !== JSON.stringify(dates)) throw new Error(`Calendar range differs: ${page.url}`);
 }
@@ -188,6 +239,9 @@ console.log(`Removed (${removed.length}): ${removed.join(", ") || "-"}`);
 console.log(`Times changed (${changed.length}): ${changed.join(", ") || "-"}`);
 
 if (WRITE) {
+  timetable.scope = "Tokaido Shinkansen including through services and short workings";
+  timetable.notes[2] = "Includes extra trains and operating days within operatingPeriod. Delays and platform changes are not modeled.";
+  timetable.notes[3] = "JR East station and train calendars are supplemented by JR Central basic schedules and JR West train details for short workings and additional trains.";
   const { trains, ...head } = timetable;
   delete head.operatingPeriod;
   const next = { ...head, operatingPeriod: { from: dates[0], to: dates.at(-1) }, trains };

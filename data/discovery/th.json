@@ -140,6 +140,13 @@
       "path": "/th/spots/solar-ark.html"
     },
     {
+      "id": "holiday-trains-1227",
+      "date": "2026-12-27",
+      "kind": "function",
+      "title": "เพิ่มตารางรถไฟขบวนพิเศษช่วงปีใหม่แล้ว",
+      "path": "/th/start.html"
+    },
+    {
       "id": "tenugui-furoshiki-guide",
       "date": "2026-12-26",
       "kind": "feature",
@@ -303,6 +310,7 @@
   ],
   "newsBaseline": [
     "solar-ark-dismantling-1226",
+    "holiday-trains-1227",
     "tenugui-furoshiki-guide",
     "story-captain-tsubasa",
     "yakitori-guide",

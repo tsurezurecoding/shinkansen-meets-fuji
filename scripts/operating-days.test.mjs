@@ -55,3 +55,15 @@ test('outside the period each train number is listed once', () => {
     assert(list.includes('Nozomi 145'));
   }
 });
+
+test('short workings and the January 3 Shin-Yokohama terminus are selectable only at boarding stops', () => {
+  const has = (direction, station, date, number) =>
+    M.trainCandidates(T, ROUTE, direction, station, date).some(({tr}) => tr.number === number);
+  assert.ok(has('west', 'Nagoya', '2026-12-27', 735));
+  assert.ok(!has('west', 'Tokyo', '2026-12-27', 735));
+  for (const day of ['02','03','04']) {
+    assert.equal(has('east', 'Shin-Osaka', '2027-01-'+day, 290), day === '03');
+  }
+  assert.ok(!has('east', 'Shin-Yokohama', '2027-01-03', 290));
+  assert.equal(M.trainOn(T, 'Nozomi', 290, '2027-01-03').destination, 'Shin-Yokohama');
+});

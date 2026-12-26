@@ -21,6 +21,27 @@
     }
   },
   {
+    "id": "holiday-trains-1227",
+    "date": "2026-12-27",
+    "kind": "function",
+    "route": "start.html",
+    "titles": {
+      "ja": [
+        "年末年始の臨時列車の",
+        "時刻表に対応"
+      ],
+      "en": "Extra trains for the New Year holidays are now in the timetable",
+      "zh-Hant": "時刻表已加入年末年初的加班列車",
+      "zh-Hans": "时刻表已加入元旦假期的加开列车",
+      "fr": "Trains supplémentaires de fin d’année et du Nouvel An ajoutés aux horaires",
+      "de": "Fahrplan mit zusätzlichen Zügen zum Jahreswechsel",
+      "es": "El horario ya incluye trenes adicionales de fin de año y Año Nuevo",
+      "ko": "연말연시 임시열차 시간표 추가",
+      "it": "Orari aggiornati con i treni straordinari di fine anno e Capodanno",
+      "th": "เพิ่มตารางรถไฟขบวนพิเศษช่วงปีใหม่แล้ว"
+    }
+  },
+  {
     "id": "tenugui-furoshiki-guide",
     "date": "2026-12-26",
     "kind": "feature",
