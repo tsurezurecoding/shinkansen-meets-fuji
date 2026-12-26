@@ -4164,5 +4164,115 @@
     "imageEvidence": "data/yakitori-photo-sources.json: hero-yakitori, owner photograph",
     "imageAlt": "ไก่ย่างเกรียมด้านซ้ายหลัง และไก่บดปั้นกลมสามไม้ในจานสีดำทางขวา",
     "imageCredit": "michikusa"
+  },
+  "tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "車窓を背に並ぶ赤い弁当包みと藍色の手ぬぐい",
+    "imageCredit": "michikusa / AI"
+  },
+  "en/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "Red lunch wrap and indigo towel by the train window",
+    "imageCredit": "michikusa / AI"
+  },
+  "zh-Hant/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "車窗旁的紅色便當包和靛藍手拭巾",
+    "imageCredit": "michikusa / AI"
+  },
+  "fr/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "Bento en tissu rouge et tenugui indigo à la fenêtre du train",
+    "imageCredit": "michikusa / AI"
+  },
+  "de/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "Rotes Lunchpaket und indigoblaues Tuch am Zugfenster",
+    "imageCredit": "michikusa / AI"
+  },
+  "es/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "Bento en tela roja y tenugui índigo junto a la ventanilla",
+    "imageCredit": "michikusa / AI"
+  },
+  "zh-Hans/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "车窗旁的红色便当包和靛蓝手拭巾",
+    "imageCredit": "michikusa / AI"
+  },
+  "ko/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "차창 앞의 빨간 도시락 보자기와 쪽빛 데누구이",
+    "imageCredit": "michikusa / AI"
+  },
+  "it/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "Bento in stoffa rossa e tenugui indaco al finestrino",
+    "imageCredit": "michikusa / AI"
+  },
+  "th/tenugui-furoshiki.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-25",
+    "modifiedEvidence": "2026-12-25: Tenugui and furoshiki guide",
+    "image": "images/tenugui-furoshiki/hero.webp",
+    "imageRights": "own",
+    "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
+    "imageAlt": "ห่อข้าวสีแดงกับผ้าสีครามริมหน้าต่างรถไฟ",
+    "imageCredit": "michikusa / AI"
   }
 }

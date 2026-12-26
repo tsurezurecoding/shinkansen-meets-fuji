@@ -1,0 +1,135 @@
+
+.cloth-page .food-hero h1{line-height:1.45}
+.cloth-page .food-hero img{aspect-ratio:3/2;object-fit:cover}
+.cloth-page .don-section-heading{text-align:center;margin-bottom:24px}
+.cloth-page .don-section{padding-top:60px;scroll-margin-top:65px;font-size:15px;line-height:1.95}
+.cloth-page .don-section h3{font:700 21px/1.55 var(--font-serif);margin:0 0 8px}
+.cloth-page .don-section a{color:#255272;text-underline-offset:4px;font-size:14px}
+.cloth-page .intro{max-width:670px;margin:0 auto 24px}
+.pair,.dye,.result{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.pair img{height:auto}
+.cloth-page .note,.cloth-page figcaption{color:var(--ink-soft);font-size:12px;line-height:1.75}
+.picker,.dye{background:#eef2f4;padding:clamp(16px,3vw,34px);border-radius:16px}
+.options{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.options button{padding:10px 2px;min-height:44px;border-radius:10px;border:1px solid #b8c8d0;color:#203f56;background:white;font-weight:700;font-size:14px;line-height:1.4;font-family:inherit;cursor:pointer}
+.options button[aria-pressed=true]{background:#1e425e;color:white}
+.options button:hover{border-color:#183852}
+.result,.dye{grid-template-columns:42% 1fr}
+.result{margin-top:25px;min-height:168px}
+.result p{margin:5px 0}
+.result b,.steps li::marker{color:#9c3e27;font-weight:bold}
+.steps{padding-left:1.6em}
+.steps li{padding:5px}
+.cloth-page article details{border-block:1px solid #ccc7bc;margin-top:24px;padding:15px 0}
+.cloth-page article summary{cursor:pointer;font-weight:700}
+@media(max-width:760px){
+.pair,.dye,.result{grid-template-columns:100%;gap:16px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.options button{font-size:12px}
+.cloth-page .don-section{padding-top:38px}
+.cloth-page .don-section h3{font-size:18px}
+.cloth-page .don-section-heading h2{font-size:23px}
+.cloth-page .food-hero h1{font-size:clamp(27px,8.5vw,38px)}
+}
+
+.meaning{border-block:1px solid #d6ccb9;margin:0 0 15px;max-width:440px}
+.meaning p{padding:12px 0 12px 18px;position:relative;margin:0;line-height:1.75;font-size:15px}
+.meaning p:before{position:absolute;left:0;top:19px;content:"";width:9px;height:9px;background:#214564}
+.meaning p+p:before{background:#af452c}
+.meaning p+p{border-top:1px dashed #d6ccb9}
+.compare,.guide{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare>div,.guide li{border:1px solid #dfd8cb;border-radius:14px;padding:clamp(14px,2vw,24px);background:#fffdf8}
+.compare small,.shop small{font:500 14px/1.5 system-ui;color:#526478}
+.compare b{color:#204365}
+.compare>div+div b{color:#a33724}
+.cloth-page .compare p{margin:10px 0}
+.cloth-page .intro{margin-bottom:20px}
+.cloth-page .don-section .subtitle{text-align:center;margin:36px 0 18px}
+.guide{grid-template-columns:repeat(3,1fr);list-style:none;padding:0;gap:12px}
+.guide li{font-size:14px;line-height:1.8;padding:16px}
+
+.guide h4{margin:10px 0 6px;font-size:16px}
+.video{display:block;text-align:center;margin:18px auto 26px}
+.shop{border-left:4px solid #bc5134;background:#fffaf2;padding:22px;margin-top:28px}
+.shop small{display:block;margin-top:4px}
+.shop p:last-child{margin-bottom:0}
+.cloth-page .wall{max-width:720px;margin:0 auto 20px}
+.cloth-page .food-chapters{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){
+.compare,.guide{grid-template-columns:100%}
+.guide li{display:flow-root}
+
+.guide h4{margin-top:0}
+.meaning p{font-size:14px;padding-block:9px}
+.meaning p:before{top:17px}
+.cloth-page .don-section-heading h2{line-height:1.5}
+.cloth-page .food-chapters a{padding-inline:1px}
+}
+
+@media(max-width:760px){
+ .cloth-page .compare{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px;background:#fffdf8;border:1px solid #dfd8cb;border-radius:14px;padding:16px 12px}
+ .compare>div{display:contents}
+ .compare .flat{grid-row:1;margin-block:0 12px}
+ .compare h3{grid-row:2;text-align:center}
+ .compare small{display:block;font-size:12px}
+ .compare b{grid-row:3;text-align:center;font-size:12px;line-height:1.6}
+ .compare p,.compare a{grid-column:1/-1}
+ .cloth-page .compare p{border-top:1px solid #ded6cb;margin:14px 0 2px;padding-top:12px;font-size:14px}
+ .compare p:before{content:"手ぬぐい";font-weight:700;color:#214564;margin-right:8px}
+ .compare>div+div p:before{content:"風呂敷";color:#a33724}
+}
+
+#welcome .meaning{max-width:none;margin:22px 0}
+#welcome .meaning strong{display:block;font:700 20px/1.6 var(--font-serif);color:#214564}
+#welcome .meaning p+p strong{color:#a33724}
+#welcome .meaning p{padding:16px 0 16px 22px}
+#welcome .meaning p:before{top:27px}
+#welcome small,.craft small{font:500 14px/1.6 system-ui;color:#526478}
+.craft{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:26px 0}
+.craft small{display:block}
+#dye .town{font-size:13px;letter-spacing:.1em;font-weight:bold;color:#98432b;margin:0 0 6px}
+#dye .tip{border-top:1px solid #d6ccb9;padding-top:22px}
+.cloth-page .food-chapters{display:flex;flex-wrap:wrap;justify-content:center}
+.cloth-page .food-chapters a{flex:0 0 23%;white-space:nowrap}
+@media(max-width:760px){.craft{grid-template-columns:1fr}.cloth-page .food-chapters a{flex-basis:31%;font-size:12px}}
+
+@media(max-width:760px){.cloth-page .food-chapters a:nth-child(n+4){flex-basis:24%;font-size:11px;min-width:0}.cloth-page .food-chapters{column-gap:0}}
+
+.compare .flat{width:100%;margin:0 auto 20px;align-self:center;border-radius:4px}
+.compare>div+div .flat{width:56%;margin-inline:auto}
+.compare>div{display:grid;grid-template-rows:auto auto auto 1fr auto;align-items:start}
+.compare .flat img,.dye .reverse img,.picker .sample img{height:auto;width:100%}
+@media(min-width:761px){
+.compare>div{grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
+}
+@media(max-width:760px){
+.compare>div{display:contents}
+.compare .flat{margin-block:0 12px}
+}
+
+.cloth-lang{background:#233747;color:white;border:1px solid #ffffff50;border-radius:18px;padding:7px 9px;max-width:120px;font:600 13px system-ui}
+.guide .fold{position:relative;border-radius:9px}
+.guide .fold img{width:100%;display:block}
+.guide .fold svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 1px 2px #421b11)}
+.cloth-page .guide li{padding:10px 10px 16px}
+.cloth-page .guide h4{margin:12px 0 6px}
+.cloth-page:not(:lang(ja)) .copy-chunk{display:inline}
+.cloth-page:not(:lang(ja)) .food-chapters a{white-space:normal;flex:1 1 130px;overflow-wrap:anywhere;line-height:1.45}
+.cloth-page:not(:lang(ja)) :is(h1,h2,h3,h4,.options button,.compare,.guide,.result,.tip,.shop,.craft,.dye){overflow-wrap:anywhere;word-break:normal;hyphens:auto}
+.cloth-page:not(:lang(ja)) .food-hero h1{font-size:clamp(27px,3vw,43px)}
+.cloth-page:not(:lang(ja)) .don-section{line-height:1.72}
+.cloth-page:not(:lang(ja)) .options button{padding:9px 6px;line-height:1.4}
+.cloth-page:not(:lang(ja)) .shop small{font-size:15px}
+.cloth-page:not(:lang(ja)) .compare p:before{content:none}
+.cloth-page:not(:lang(ja)) .compare p{margin-top:6px}
+@media(max-width:760px){
+.cloth-lang{max-width:96px;font-size:12px}
+.cloth-page .guide li{padding:12px}
+.cloth-page .guide .fold{width:100%;max-width:400px;margin:auto}
+.cloth-page:not(:lang(ja)) .food-chapters a{flex-basis:42%;font-size:12px}
+.cloth-page:not(:lang(ja)) .compare>div{display:block}
+.cloth-page:not(:lang(ja)) .compare{display:block}
+.cloth-page:not(:lang(ja)) .compare>div+div{margin-top:28px}
+.cloth-page:not(:lang(ja)) .compare b{display:block}
+.cloth-page:not(:lang(ja)) .compare .flat{margin-inline:auto}
+}

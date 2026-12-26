@@ -17,6 +17,7 @@
     "/tonkatsu.html": "en/tonkatsu.html",
     "/oden.html": "en/oden.html",
     "/yakitori.html": "en/yakitori.html",
+    "/tenugui-furoshiki.html": "en/tenugui-furoshiki.html",
     "/factories.html": "en/factories.html",
     "/iga-ueno.html": "en/iga-ueno.html",
     "/stories/index.html": "../en/stories/index.html",
