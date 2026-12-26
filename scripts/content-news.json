@@ -1,5 +1,26 @@
 [
   {
+    "id": "solar-ark-dismantling-1226",
+    "date": "2026-12-26",
+    "kind": "spot-update",
+    "route": "spots/solar-ark.html",
+    "titles": {
+      "ja": [
+        "ソーラーアークの",
+        "最新写真と動画を追加"
+      ],
+      "en": "New photo and video of Solar Ark on 26 December",
+      "zh-Hant": "新增太陽方舟 12 月 26 日的最新照片與影片",
+      "fr": "Solar Ark le 26 décembre en photo et en vidéo",
+      "de": "Solar Ark am 26. Dezember – neues Foto und Video",
+      "es": "Nueva foto y vídeo del Solar Ark del 26 de diciembre",
+      "zh-Hans": "新增太阳方舟12月26日的最新照片和视频",
+      "ko": "솔라 아크의 12월 26일 사진과 영상 추가",
+      "it": "Solar Ark il 26 dicembre in una nuova foto e un video",
+      "th": "เพิ่มภาพถ่ายและวิดีโอล่าสุดของโซลาร์อาร์กเมื่อวันที่ 26 ธันวาคม"
+    }
+  },
+  {
     "id": "tenugui-furoshiki-guide",
     "date": "2026-12-26",
     "kind": "feature",
