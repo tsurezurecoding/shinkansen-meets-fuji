@@ -166,7 +166,7 @@ var MADO_MIERU_COPY={"ja":{"visible":"見える","probable":"たぶん見える"
   }
 
   async function loadTimetable() {
-    if (!window.SHINKANSEN_TIMETABLE) await loadScript("data/timetable.js?v=e093fb33");
+    if (!window.SHINKANSEN_TIMETABLE) await loadScript("data/timetable.js?v=46d094d5");
     var timetable = window.SHINKANSEN_TIMETABLE;
     if (!timetable || !Array.isArray(timetable.trains)) throw Error("Missing timetable");
     return timetable;

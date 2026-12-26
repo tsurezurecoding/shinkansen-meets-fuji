@@ -228,7 +228,7 @@
   "Omi Fuji": "오미 후지",
   "One glance, and you know it's Kyoto.": "한눈에 교토라는 것을 알 수 있습니다.",
   "OpenStreetMap contributors": "OpenStreetMap 기여자",
-  "JR Central’s schedule through December 2026, checked on November 19. Dates under adjustment and dates from January 2027 onward are unconfirmed.": "11월 19일에 확인한 JR 도카이의 2026년 12월까지의 운행 일정입니다. 조정 중인 날짜와 2027년 1월 이후 일정은 아직 확정되지 않았습니다.",
+  "JR Central’s schedule through January 2027, checked on December 26. Dates under adjustment and dates from February 2027 onward are unconfirmed.": "12월 26일에 확인한 JR 도카이의 2027년 1월까지의 운행 일정입니다. 조정 중인 날짜와 2027년 2월 이후 일정은 아직 확정되지 않았습니다.",
   "Operating patterns": "운행 패턴",
   "Operating plans can change.": "운행 계획은 변경될 수 있습니다.",
   "Osaka–Hakata window views →": "오사카–하카타 차창 풍경 →",
@@ -433,11 +433,15 @@
   "+54 spots": "+54곳",
   "About 129.9 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "도쿄에서 약 129.9분 ・ E석 · 신오사카 방향 오른쪽, 도쿄 방향 왼쪽",
   "Kyoto Tower and Kyoto Station": "교토 타워와 교토역",
+  "D — Afternoon and evening return": "D — 오후와 저녁의 왕복",
   "E — Three daytime services": "E — 낮 시간대 3편",
   "H — Three Nozomi services": "H — 노조미 3편",
   "<h3>Special train not running</h3><p>JR Central lists no Sparkling Dreams Shinkansen service on {0}.</p>": "<h3>이날은 특별 열차가 운행하지 않습니다</h3><p>JR 도카이 운행 일정에 따르면 {0}에는 Sparkling Dreams Shinkansen이 운행하지 않습니다.</p>",
+  "PATTERN D": "패턴 D",
   "PATTERN E": "패턴 E",
   "PATTERN H": "패턴 H",
+  "Shin-Osaka 14:54 → Tokyo 18:48": "신오사카 14:54 → 도쿄 18:48",
+  "Tokyo 19:03 → Shin-Osaka 22:03": "도쿄 19:03 → 신오사카 22:03",
   "Shin-Osaka 07:36 → Tokyo 10:42": "신오사카 07:36 → 도쿄 10:42",
   "Tokyo 10:57 → Shin-Osaka 14:51": "도쿄 10:57 → 신오사카 14:51",
   "Shin-Osaka 15:54 → Tokyo 19:48": "신오사카 15:54 → 도쿄 19:48",
@@ -455,5 +459,7 @@
   "Yatsuyama Bridge": "야쓰야마 다리",
   "+56 spots": "+56곳",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "도쿄에서 약 64.3분 ・ E석 · 신오사카 방향 오른쪽, 도쿄 방향 왼쪽",
-  "Kakegawa City Hall": "가케가와 시청"
+  "Kakegawa City Hall": "가케가와 시청",
+  "Kodama 836": "Kodama 836",
+  "Hikari 659": "Hikari 659"
 }

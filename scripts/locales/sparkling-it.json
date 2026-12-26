@@ -232,7 +232,7 @@
   "Omi Fuji": "Omi Fuji",
   "One glance, and you know it's Kyoto.": "Basta uno sguardo per sapere che sei a Kyoto.",
   "OpenStreetMap contributors": "OpenStreetMap contributors",
-  "JR Central’s schedule through December 2026, checked on November 19. Dates under adjustment and dates from January 2027 onward are unconfirmed.": "Calendario di JR Central fino a dicembre 2026, verificato il 19 novembre. Le date in fase di definizione e quelle da gennaio 2027 in poi sono ancora da confermare.",
+  "JR Central’s schedule through January 2027, checked on December 26. Dates under adjustment and dates from February 2027 onward are unconfirmed.": "Calendario di JR Central fino a gennaio 2027, verificato il 26 dicembre. Le date in fase di definizione e quelle da febbraio 2027 in poi sono da confermare.",
   "Operating patterns": "Schemi di servizio",
   "Operating plans can change.": "I programmi di servizio possono cambiare.",
   "Osaka–Hakata window views →": "Panorami dal finestrino Osaka–Hakata →",
@@ -366,11 +366,15 @@
   "+54 spots": "+54 luoghi",
   "About 129.9 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "Circa 129,9 min da Tokyo ・ posto E · lato destro verso Shin-Osaka; lato sinistro verso Tokyo",
   "Kyoto Tower and Kyoto Station": "La Torre di Kyoto e la stazione di Kyoto",
+  "D — Afternoon and evening return": "D — Andata e ritorno tra pomeriggio e sera",
   "E — Three daytime services": "E — Tre corse diurne",
   "H — Three Nozomi services": "H — Tre corse Nozomi",
   "<h3>Special train not running</h3><p>JR Central lists no Sparkling Dreams Shinkansen service on {0}.</p>": "<h3>Il treno speciale non circola in questa data</h3><p>Secondo JR Central, lo Sparkling Dreams Shinkansen non circola il {0}.</p>",
+  "PATTERN D": "SCHEMA D",
   "PATTERN E": "SCHEMA E",
   "PATTERN H": "SCHEMA H",
+  "Shin-Osaka 14:54 → Tokyo 18:48": "Shin-Osaka 14:54 → Tokyo 18:48",
+  "Tokyo 19:03 → Shin-Osaka 22:03": "Tokyo 19:03 → Shin-Osaka 22:03",
   "Shin-Osaka 07:36 → Tokyo 10:42": "Shin-Osaka 07:36 → Tokyo 10:42",
   "Tokyo 10:57 → Shin-Osaka 14:51": "Tokyo 10:57 → Shin-Osaka 14:51",
   "Shin-Osaka 15:54 → Tokyo 19:48": "Shin-Osaka 15:54 → Tokyo 19:48",
@@ -388,5 +392,7 @@
   "Yatsuyama Bridge": "Ponte Yatsuyama",
   "+56 spots": "+56 luoghi",
   "About 64.3 min from Tokyo ・ Seat E · right side toward Shin-Osaka; left side toward Tokyo": "Circa 64,3 min da Tokyo ・ posto E · lato destro verso Shin-Osaka; lato sinistro verso Tokyo",
-  "Kakegawa City Hall": "Municipio di Kakegawa"
+  "Kakegawa City Hall": "Municipio di Kakegawa",
+  "Kodama 836": "Kodama 836",
+  "Hikari 659": "Hikari 659"
 }
