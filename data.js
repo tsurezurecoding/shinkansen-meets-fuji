@@ -7493,8 +7493,8 @@ const SPOTS = [
       en: "What is Solar Ark, and why is it being demolished?",
     },
     pageStory: {
-      ja: "ソーラーアークは、岐阜県安八郡安八町の三洋電機（旧・岐阜工場）敷地内に、2001年12月に完成した太陽光発電モニュメントです。解体工事が進み、2026年11月3日の車窓動画では、太陽電池パネルの一部が取り外された状態を記録しました。完成時の姿を伝える過去の写真・動画と、解体中の姿を見比べられます。建設のきっかけは、三洋電機が2000年に販売していた住宅用太陽電池モジュールの一部で不具合が判明したこと。原因究明と再発防止に加え、太陽光発電への信頼回復の象徴として、当時の三洋電機が創立50周年記念事業と組み合わせて構想した、というのが公表されている経緯です。設計は谷口吉生建築設計研究所、施工は大林組。船底のようになだらかに反り上がる形状に約5,046枚の太陽電池パネルを組み込み、最大出力は約630kW、年間発電量は約53万kWh（一般家庭150世帯分程度）とされていました。",
-      en: "Solar Ark stands on the grounds of Sanyo Electric's former Gifu plant in Anpachi Town, Gifu Prefecture, and was completed in December 2001. Dismantling is now under way. Our train-window footage from 3 November 2026 records some solar panels already removed; earlier photos and videos on this page preserve its previous appearance. The project began after a defect was identified in some residential solar modules Sanyo had sold in 2000. As part of investigating the root cause and preventing recurrence — and rebuilding public trust in photovoltaics — Sanyo tied the effort to its 50th-anniversary commemoration, according to publicly announced background. The structure was designed by Yoshio Taniguchi and Associates and built by Obayashi Corporation. Its softly upswept ship-like form carries roughly 5,046 solar panels, with a rated peak output of about 630 kW and reported annual output of around 530,000 kWh (comparable to the electricity used by about 150 average households).",
+      ja: "ソーラーアークは、岐阜県安八郡安八町の三洋電機（旧・岐阜工場）敷地内に、2001年12月に完成した太陽光発電モニュメントです。2026年12月末には太陽電池パネルがすべて取り外され、鉄骨の解体も始まっていました。完成時の姿を伝える過去の写真・動画と、解体中の姿を見比べられます。建設のきっかけは、三洋電機が2000年に販売していた住宅用太陽電池モジュールの一部で不具合が判明したこと。原因究明と再発防止に加え、太陽光発電への信頼回復の象徴として、当時の三洋電機が創立50周年記念事業と組み合わせて構想した、というのが公表されている経緯です。設計は谷口吉生建築設計研究所、施工は大林組。船底のようになだらかに反り上がる形状に約5,046枚の太陽電池パネルを組み込み、最大出力は約630kW、年間発電量は約53万kWh（一般家庭150世帯分程度）とされていました。",
+      en: "Solar Ark stands on the grounds of Sanyo Electric's former Gifu plant in Anpachi Town, Gifu Prefecture, and was completed in December 2001. By late December 2026, all the solar panels had been removed and crews had begun dismantling the steel frame. The project began after a defect was identified in some residential solar modules Sanyo had sold in 2000. As part of investigating the root cause and preventing recurrence — and rebuilding public trust in photovoltaics — Sanyo tied the effort to its 50th-anniversary commemoration, according to publicly announced background. The structure was designed by Yoshio Taniguchi and Associates and built by Obayashi Corporation. Its softly upswept ship-like form originally carried roughly 5,046 solar panels, with a rated peak output of about 630 kW and reported annual output of around 530,000 kWh (comparable to the electricity used by about 150 average households).",
     },
     explainer: {
       heading: { ja: "まだ見られる？ いつまで見られる？", en: "Can you still see it, and for how long?" },
@@ -7511,7 +7511,7 @@ const SPOTS = [
         "Look on the Seat E side after Gifu-Hashima toward Shin-Osaka, or before Gifu-Hashima toward Tokyo. At speed, the glimpse lasts only a few seconds. The photos and videos show its appearance when recorded; demolition may change what can be seen.",
       ],
     },
-    explainerFigure: {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "caption": {"ja": "11月30日、格子状の骨組みのすき間から朝の空が透けて見えます。", "en": "On 30 November, the dawn sky shows through the steel lattice."}, "afterParagraph": 0, "clip": {"src":"videos/20261226_solar-ark_michikusa.mp4","poster":"images/20261226_solar-ark_michikusa.jpg","caption":{"ja":"12月26日の車窓。映像の後半、左端の鉄骨が途切れた先にクレーンが見えます。","en":"On 26 December, part of the steel frame on the left was gone. Watch for the crane just beyond the remaining frame in the second half of the video."},"credit":{"ja":"michikusa","en":"michikusa"},"date":"2026-12-26"}},
+    explainerFigure: {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "caption": {"ja": "11月30日、格子状の骨組みのすき間から朝の空が透けて見えます。", "en": "On 30 November, the dawn sky shows through the steel lattice."}, "afterParagraph": 0, "comparisonSrc": "images/20261226_solar-ark_michikusa.jpg"},
     guideHighlight: {
       ja: "新大阪方面は岐阜羽島を過ぎてから、東京方面は岐阜羽島に着く前に、E席側の田園の先を探してください。船底のように反り上がる長い構造物が目印です。解体中のため、パネルの覆い方や見える輪郭は撮影時から変わることがあります。",
       en: "Look across the fields on the Seat E side just after Gifu-Hashima when heading toward Shin-Osaka, or before the station when heading toward Tokyo. Find the long, upswept ship-like structure. During dismantling, the panel covering and visible outline may change from the footage shown here.",
@@ -7649,10 +7649,11 @@ const SPOTS = [
       }
     ],
     media: {
+      clip: {"src":"videos/20261226_solar-ark_michikusa.mp4","poster":"images/20261226_solar-ark_michikusa.jpg","caption":{"ja":"12月26日の車窓。映像の後半、左端の鉄骨が途切れた先にクレーンが見えます。","en":"On 26 December, part of the steel frame on the left was gone. Watch for the crane just beyond the remaining frame in the second half of the video."},"credit":{"ja":"michikusa","en":"michikusa"},"date":"2026-12-26"},
       heading: { ja: "動画で見るソーラーアーク", en: "Solar Ark in motion" },
       description: {
-        ja: "11月3日・7日・30日の車窓動画で解体の経過を見比べられます。8月20日と9月24日の映像には、解体が進む前の姿も残っています。",
-        en: "Compare train-window footage from 3, 7 and 30 November 2026 to follow the dismantling. Footage from 20 August and 24 September shows how Solar Ark looked earlier.",
+        ja: "12月26日と11月30日の映像で、車窓から見て左端の骨組みを見比べてください。",
+        en: "Compare the view on 26 December with the November footage. Look at the left end of the steel frame.",
       },
       videos: [
         {"kind": "youtube", "id": "vNODGx5enLo", "url": "https://www.youtube.com/watch?v=vNODGx5enLo", "title": {"ja": "解体中のソーラーアーク（2026年11月30日）", "en": "Solar Ark during dismantling (30 November 2026)"}, "date": "2026-11-30"},
@@ -7720,7 +7721,7 @@ const SPOTS = [
           articleOnly: true,
         },
       ],
-      platformNote: { ja: "動画はYouTubeの公式埋め込みを利用しています。", en: "This video uses the official YouTube embed." },
+      platformNote: { ja: "11月以前の映像にはYouTubeの公式埋め込みを利用しています。", en: "The older videos are embedded from YouTube." },
     },
     references: [REFERENCES.solarArkDemolitionNews, REFERENCES.solarArkWikipedia, REFERENCES.anpachiTownSolarArk, REFERENCES.solarArkBlog],
     map: { lat: 35.331049924069006, lng: 136.6713226517134, ja: "ソーラーアーク", en: "Solar Ark" },

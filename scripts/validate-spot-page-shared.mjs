@@ -600,7 +600,7 @@ async function runThinValidator() {
       const articleMedia = [page.media, ...(page.chapters || []).map(chapter => chapter.media)].filter(Boolean);
       const articleVideos = articleMedia.flatMap(media => media.videos);
       if (articleMedia.length) {
-        if (count(output, /spot-page-video-section/g) !== articleMedia.length || count(output, /spot-page-video-card/g) !== articleVideos.length || count(output, /spot-page-video-platform-note/g) !== articleMedia.length) fail(`${relativeFile} shared video-card/footnote contract is invalid`);
+        if (count(output, /spot-page-video-section/g) !== articleMedia.length || count(output, /spot-page-video-card/g) !== articleVideos.length + articleMedia.filter(media => media.clip).length || count(output, /spot-page-video-platform-note/g) !== articleMedia.length) fail(`${relativeFile} shared video-card/footnote contract is invalid`);
         for (const video of articleVideos) {
           if (!output.includes(`href="${video.url}"`) || (video.kind === "x" && !output.includes(escape(video.handle))) || (video.kind === "youtube" && !output.includes(`youtube-nocookie.com/embed/${video.id}`))) fail(`${relativeFile} video source/embed is incomplete`);
           if (video.comment && !output.includes(`class="spot-page-video-comment">${escape(video.comment)}</p>`)) fail(`${relativeFile} video comment is missing`);

@@ -300,16 +300,16 @@ function projectExplainer(spot, lang) {
   const paragraphs = spot.explainer[lang] || spot.explainer.ja || [];
   if (!paragraphs.length) return null;
   const figure = spot.explainerFigure;
-  const clip = figure?.clip;
-  if (clip && (!/^videos\/[a-zA-Z0-9_-]+\.mp4$/.test(clip.src) || !fs.existsSync(path.join(appDir, clip.src)) ||
-      !spot.photos.some(photo => photo.src === clip.poster) || !clip.caption?.[lang] || !clip.credit?.[lang])) {
-    throw new Error(`Invalid explainer video for ${spot.id}/${lang}`);
-  }
+  const comparison = figure?.comparisonSrc && spot.photos.find(photo => photo.src === figure.comparisonSrc);
+  if (figure?.comparisonSrc && !comparison) throw new Error("Missing comparison photo for " + spot.id);
   return {
     heading: localized(spot.explainer.heading, lang),
     paragraphs,
     figure: figure?.src ? {
-      ...(clip ? { clip: { src: clip.src, poster: thumbnailSrc(clip.poster), caption: clip.caption[lang], credit: clip.credit[lang], date: clip.date } } : {}),
+      ...(comparison ? { comparison: {
+        src: comparison.src, thumb: thumbnailSrc(comparison.src), alt: localized(comparison.alt, lang),
+        caption: localized(comparison.note, lang), credit: creditText(comparison.credit, lang), date: comparison.date,
+      } } : {}),
       src: figure.src,
       thumb: thumbnailSrc(figure.src),
       alt: localized(figure.alt, lang),
@@ -497,7 +497,13 @@ function projectFujiGuide(spot, lang) {
 
 function projectMedia(spot, lang) {
   if (!spot.media || !Array.isArray(spot.media.videos) || !spot.media.videos.length) return null;
+  const clip = spot.media.clip;
+  if (clip && (!/^videos\/[a-zA-Z0-9_-]+\.mp4$/.test(clip.src) || !fs.existsSync(path.join(appDir, clip.src)) ||
+      !spot.photos.some(photo => photo.src === clip.poster) || !clip.caption?.[lang] || !clip.credit?.[lang])) {
+    throw new Error(`Invalid media clip for ${spot.id}/${lang}`);
+  }
   return {
+    ...(clip ? { clip: { src: clip.src, poster: thumbnailSrc(clip.poster), caption: clip.caption[lang], credit: clip.credit[lang], date: clip.date } } : {}),
     heading: localized(spot.media.heading, lang) || (lang === "ja" ? `動画で見る${spot[lang]?.name || spot.ja?.name || spot.id}` : `${spot[lang]?.name || spot.en?.name || spot.id} in motion`),
     description: localized(spot.media.description, lang),
     videos: spot.media.videos.map((video) => ({

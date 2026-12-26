@@ -643,13 +643,7 @@
   }
 
   function pageExplainerFigureHTML(figure, rootPath) {
-    var html = explainerPhotoHTML(figure, rootPath);
-    var clip = figure && figure.clip;
-    if (!clip) return html;
-    return html + '<figure class="spot-page-explainer-figure"><video controls playsinline preload="none" style="display:block;width:100%;aspect-ratio:16/9" aria-labelledby="explainer-clip-caption" poster="' +
-      escapeHTML(href(rootPath, clip.poster)) + '" src="' + escapeHTML(href(rootPath, clip.src)) +
-      '"></video><figcaption id="explainer-clip-caption"><strong>' + escapeHTML(clip.caption) +
-      '</strong> <span>' + escapeHTML(clip.credit) + '</span> <span>' + escapeHTML(clip.date) + '</span></figcaption></figure>';
+    return explainerPhotoHTML(figure, rootPath) + explainerPhotoHTML(figure && figure.comparison, rootPath);
   }
 
   function explainerPhotoHTML(figure, rootPath) {
@@ -781,6 +775,14 @@
       player = videoButtonHTML(title, title, poster, player);
       return '<article class="spot-page-video-card" aria-label="' + title + '"><div class="spot-page-video-frame">' + player + '</div>' + youtubeComment + '<p class="spot-page-video-source">' + escapeHTML(ui.source) + '<a href="' + escapeHTML(video.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(video.url) + '</a></p></article>';
     }).join("");
+    var clip = page.media.clip;
+    if (clip) {
+      var captionId = "spotClip-" + escapeHTML(page.id);
+      cards = '<article class="spot-page-video-card"><video controls playsinline preload="none" style="display:block;width:100%;aspect-ratio:16/9" aria-labelledby="' + captionId +
+        '" poster="' + escapeHTML(href(rootPath, clip.poster)) + '" src="' + escapeHTML(href(rootPath, clip.src)) +
+        '"></video><p class="spot-page-video-comment" id="' + captionId + '">' + escapeHTML(clip.caption) +
+        '</p><p class="spot-page-video-source">' + escapeHTML(clip.credit) + ' <time>' + escapeHTML(clip.date) + '</time></p></article>' + cards;
+    }
     return "<section class=\"spot-page-section spot-page-video-section\" data-video-loading-label=\"" + escapeHTML(ui.videoLoading) + "\" aria-labelledby=\"spotVideoTitle-" + escapeHTML(page.id) + "\">" + readingEyebrow(page, "IN MOTION") + "<h2 id=\"spotVideoTitle-" + escapeHTML(page.id) + "\">" + escapeHTML(page.media.heading) + "</h2><p>" + escapeHTML(page.media.description || "") + "</p><div class=\"spot-page-video-grid\" aria-label=\"" + escapeHTML(ui.videoLabel(page.name)) + "\">" + cards + "</div><p class=\"spot-page-video-platform-note\">" + escapeHTML(page.media.platformNote) + "</p></section>";
   }
 
