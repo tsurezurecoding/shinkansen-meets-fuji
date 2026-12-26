@@ -7477,11 +7477,11 @@ const SPOTS = [
       en: "Solar Ark Dismantling: Photos, Videos and Shinkansen Views",
     },
     pageHeading: {
-      ja: "解体中のソーラーアーク——パネルが外れゆく太陽の船",
+      ja: "解体中のソーラーアーク——輪郭を変える太陽の船",
       en: "Solar Ark is being dismantled — a changing train-window landmark",
     },
     pageHeadingChunks: {
-      ja: ["解体中の","ソーラーアーク——","パネルが外れゆく","太陽の船"],
+      ja: ["解体中の","ソーラーアーク——","輪郭を変える","太陽の船"],
       en: ["Solar Ark is being dismantled —","a changing train-window landmark"],
     },
     metaDescription: {
@@ -7499,19 +7499,19 @@ const SPOTS = [
     explainer: {
       heading: { ja: "まだ見られる？ いつまで見られる？", en: "Can you still see it, and for how long?" },
       ja: [
-        "2026年11月30日の朝、船形の端から中央にかけて格子状の骨組みが見え、すき間から朝の空が透けていました。11月3日にはパネルの一部が外れ、7日には片端の骨組みが広く見えるようになりました。3日分の車窓動画で、船の輪郭を残しながら姿が変わっていく様子を見比べられます。",
+        "2026年11月30日の朝、船形の端から中央にかけて格子状の骨組みが見え、すき間から朝の空が透けていました。11月3日にはパネルの一部が外れ、7日には片端の骨組みが広く見えるようになりました。12月26日には、車窓から見て左側で、パネルを支えていた鉄骨の一部も撤去されていました。",
         "2011年、三洋電機はパナソニックの完全子会社となり、その後太陽電池・二次電池事業の再編が進みました。ソーラーアークにも長らく大きな「Panasonic」ロゴが掲げられていましたが、事業体制の変化にともなって外され、いまはロゴのない状態で立っています。ページ内の掲載写真には、2017年撮影の「Panasonicロゴがあった頃」の姿も参考として残しています。",
         "所有会社が安八町へ解体の意向を伝え、2026年9月にも着手すると報じられた計画は、11月3日の撮影時にはパネルの取り外しが見られる段階へ進んでいました。正確な着工日や完了日、車窓から姿が消える日は確認できていません。",
         "新大阪方面では岐阜羽島を過ぎてから、東京方面では岐阜羽島に着く前のE席側です。速度が出ているので数秒〜十数秒。掲載写真・動画は撮影当時の姿です。解体の進み方によっては同じ姿を見られない場合があります。",
       ],
       en: [
-        "At dawn on 30 November 2026, the sky showed through the steel lattice from the ends toward the centre. Some panels were already off on 3 November, and much of the framework at one end was visible on 7 November. The three videos show how the structure changed while keeping its ship-like outline.",
+        "At dawn on 30 November 2026, the sky showed through the steel lattice from the ends toward the centre. Some panels were already off on 3 November, and much of the framework at one end was visible on 7 November. By 26 December, part of the steel frame that had supported the panels on the left, as seen from the train, was gone.",
         "In 2011, Sanyo became a wholly owned subsidiary of Panasonic, and its solar and battery businesses were reorganized in the following years. Solar Ark carried a large 'Panasonic' logo for a long time, but as business structures shifted it was removed, and the monument now stands without branding. The photos on this page include a 2017 reference image from when the Panasonic logo was still in place.",
         "Earlier reports said the owner had informed Anpachi Town of demolition plans, with work potentially starting in September 2026. By the time of our 3 November filming, panel removal was visible. We have not confirmed the exact start date, completion date or the day the structure will disappear from the train window.",
         "Look on the Seat E side after Gifu-Hashima toward Shin-Osaka, or before Gifu-Hashima toward Tokyo. At speed, the glimpse lasts only a few seconds. The photos and videos show its appearance when recorded; demolition may change what can be seen.",
       ],
     },
-    explainerFigure: {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "caption": {"ja": "11月30日、格子状の骨組みのすき間から朝の空が透けて見えます。", "en": "On 30 November, the dawn sky shows through the steel lattice."}, "afterParagraph": 0},
+    explainerFigure: {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "caption": {"ja": "11月30日、格子状の骨組みのすき間から朝の空が透けて見えます。", "en": "On 30 November, the dawn sky shows through the steel lattice."}, "afterParagraph": 0, "clip": {"src":"videos/20261226_solar-ark_michikusa.mp4","poster":"images/20261226_solar-ark_michikusa.jpg","caption":{"ja":"12月26日の車窓。映像の後半、左端の鉄骨が途切れた先にクレーンが見えます。","en":"On 26 December, part of the steel frame on the left was gone. Watch for the crane just beyond the remaining frame in the second half of the video."},"credit":{"ja":"michikusa","en":"michikusa"},"date":"2026-12-26"}},
     guideHighlight: {
       ja: "新大阪方面は岐阜羽島を過ぎてから、東京方面は岐阜羽島に着く前に、E席側の田園の先を探してください。船底のように反り上がる長い構造物が目印です。解体中のため、パネルの覆い方や見える輪郭は撮影時から変わることがあります。",
       en: "Look across the fields on the Seat E side just after Gifu-Hashima when heading toward Shin-Osaka, or before the station when heading toward Tokyo. Find the long, upswept ship-like structure. During dismantling, the panel covering and visible outline may change from the footage shown here.",
@@ -7533,6 +7533,7 @@ const SPOTS = [
         },
         "sourceUrl": "https://x.com/bon3141/status/2128792116566610134"
       },
+      {"src":"images/20261226_solar-ark_michikusa.jpg","width":1920,"height":1080,"alt":{"ja":"左端の鉄骨が一部撤去されたソーラーアークとクレーン","en":"Solar Ark with part of the steel frame removed on the left and a crane beside it"},"credit":{"ja":"michikusa","en":"michikusa"},"date":"2026-12-26","note":{"ja":"左端の鉄骨が一部撤去されたソーラーアークとクレーン","en":"Solar Ark with part of the steel frame removed on the left and a crane beside it"}},
       {"src": "images/20261130_solar-ark_framework_michikusa.jpg", "width": 1920, "height": 1080, "alt": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-30", "note": {"ja": "解体が進み、船形の骨組みが広く露出したソーラーアーク", "en": "Solar Ark during dismantling, with much of its ship-shaped framework exposed"}},
       {"src": "images/20261103_solar-ark_dismantling_9859_michikusa.jpg", "alt": {"ja": "11月3日、パネルの一部が外れたソーラーアーク全景", "en": "The full Solar Ark on 3 November with some panels removed"}, "credit": {"ja": "michikusa", "en": "michikusa"}, "date": "2026-11-03"},
       {

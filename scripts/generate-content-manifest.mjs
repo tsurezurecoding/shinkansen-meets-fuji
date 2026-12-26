@@ -49,6 +49,7 @@ const contentFiles = [
   "journey-light-model.js", "journey-light-events.js", "journey-light-events.css",
   "727-collection.css", "images/727-hero-wide.webp", "images/727-hero-mobile.webp",
   "train-window-preview.css", "train-window-preview.js", "train-window-stage.js", "train-window-geometry.js",
+  "images/20261226_solar-ark_michikusa.jpg", "videos/20261226_solar-ark_michikusa.mp4",
   "images/20261010_toranomon-hills-mori-tower_126000_michikusa.jpg", "videos/20261010_toranomon-hills-mori-tower_124-128_michikusa.mp4",
   "images/20261010_takanawa-linkpillar-1_275000_michikusa.jpg", "images/20261010_mon-takanawa_257000_michikusa.jpg", "images/20260911_shiodome-city-center_74500_michikusa.jpg",
   "tokyo-sightline.js", "tokyo-sightline-stage.js", "tokyo-sightline.css",

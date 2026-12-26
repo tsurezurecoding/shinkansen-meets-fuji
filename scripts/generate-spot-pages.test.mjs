@@ -331,6 +331,12 @@ test('Japanese Solar Ark preloads the imported CSS and activates only the select
     const doc = dom.window.document;
     const css = doc.querySelectorAll('link[rel="preload"][as="style"]');
     assert.deepEqual([...css].map(link => link.getAttribute('href')), ['../chrome.css']);
+    const clip = doc.querySelector('.spot-page-explainer-figure video');
+    assert.ok(clip.controls && clip.hasAttribute('playsinline'));
+    assert.equal(clip.preload, 'none');
+    assert.match(clip.src, /videos\/20261226_solar-ark_michikusa\.mp4$/);
+    assert.match(clip.poster, /20261226_solar-ark_michikusa\.webp$/);
+    assert.match(doc.getElementById(clip.getAttribute('aria-labelledby')).textContent, /12月26日/);
     const section = doc.querySelector('.spot-page-video-section');
     const buttons = [...section.querySelectorAll('button.spot-video-play')];
     const videos = dom.window.MADO_SPOT_PAGE_DATA.media.videos;

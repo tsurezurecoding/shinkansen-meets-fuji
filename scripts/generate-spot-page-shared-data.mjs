@@ -300,10 +300,16 @@ function projectExplainer(spot, lang) {
   const paragraphs = spot.explainer[lang] || spot.explainer.ja || [];
   if (!paragraphs.length) return null;
   const figure = spot.explainerFigure;
+  const clip = figure?.clip;
+  if (clip && (!/^videos\/[a-zA-Z0-9_-]+\.mp4$/.test(clip.src) || !fs.existsSync(path.join(appDir, clip.src)) ||
+      !spot.photos.some(photo => photo.src === clip.poster) || !clip.caption?.[lang] || !clip.credit?.[lang])) {
+    throw new Error(`Invalid explainer video for ${spot.id}/${lang}`);
+  }
   return {
     heading: localized(spot.explainer.heading, lang),
     paragraphs,
     figure: figure?.src ? {
+      ...(clip ? { clip: { src: clip.src, poster: thumbnailSrc(clip.poster), caption: clip.caption[lang], credit: clip.credit[lang], date: clip.date } } : {}),
       src: figure.src,
       thumb: thumbnailSrc(figure.src),
       alt: localized(figure.alt, lang),

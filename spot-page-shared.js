@@ -643,6 +643,16 @@
   }
 
   function pageExplainerFigureHTML(figure, rootPath) {
+    var html = explainerPhotoHTML(figure, rootPath);
+    var clip = figure && figure.clip;
+    if (!clip) return html;
+    return html + '<figure class="spot-page-explainer-figure"><video controls playsinline preload="none" style="display:block;width:100%;aspect-ratio:16/9" aria-labelledby="explainer-clip-caption" poster="' +
+      escapeHTML(href(rootPath, clip.poster)) + '" src="' + escapeHTML(href(rootPath, clip.src)) +
+      '"></video><figcaption id="explainer-clip-caption"><strong>' + escapeHTML(clip.caption) +
+      '</strong> <span>' + escapeHTML(clip.credit) + '</span> <span>' + escapeHTML(clip.date) + '</span></figcaption></figure>';
+  }
+
+  function explainerPhotoHTML(figure, rootPath) {
     if (!figure) return "";
     var credit = figure.credit ? (figure.sourceUrl ? "<a href=\"" + escapeHTML(figure.sourceUrl) + "\" rel=\"noopener\" target=\"_blank\">" + escapeHTML(figure.credit) + "</a>" : escapeHTML(figure.credit)) : "";
     var caption = [figure.caption ? "<strong>" + escapeHTML(figure.caption) + "</strong>" : "", credit ? "<span>" + credit + "</span>" : "", figure.date ? "<span>" + escapeHTML(figure.date) + "</span>" : ""].filter(Boolean).join(" ");
