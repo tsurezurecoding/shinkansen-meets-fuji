@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "642c792dabe4b89b",
+  "contentVersion": "6e6bd6a7eadf16bd",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -2246,7 +2246,7 @@
       "path": "de/yakiniku.html",
       "url": "https://www.michikusa-travel.com/de/yakiniku.html",
       "bytes": 33948,
-      "sha256": "4ca80647d7a249a80e3ef4a47136a26f1f515aa5e4fbeca7d164be2c46e7823a"
+      "sha256": "376a74db87ec94282154dcc8f44dea74c79a3da2d0c5a3dd04d94248e1a8df8b"
     },
     {
       "path": "de/yakitori.html",
@@ -2630,7 +2630,7 @@
       "path": "en/yakiniku.html",
       "url": "https://www.michikusa-travel.com/en/yakiniku.html",
       "bytes": 33444,
-      "sha256": "31e4110ddb99ddb2392ce42481be3095b2ae7efec693dbde03510f65acc239a8"
+      "sha256": "f59fa5c068f521b9b1525b17087affc3ae8e2037164cd62044b3213f7074a104"
     },
     {
       "path": "en/yakitori.html",
@@ -3200,7 +3200,7 @@
       "path": "es/yakiniku.html",
       "url": "https://www.michikusa-travel.com/es/yakiniku.html",
       "bytes": 34305,
-      "sha256": "dbd16e141d0302904b8280d25233e2b6c4b08e0d855daf17ee03d733c565a0c2"
+      "sha256": "ed4b134134e43d95593c0a7ae226ba04eff54d53b435987e05c2a541168dc04e"
     },
     {
       "path": "es/yakitori.html",
@@ -3842,7 +3842,7 @@
       "path": "fr/yakiniku.html",
       "url": "https://www.michikusa-travel.com/fr/yakiniku.html",
       "bytes": 35196,
-      "sha256": "d0de118cd27dc73d221c2735438288825e19a25ba564241ed15890a0a7df02f4"
+      "sha256": "3c0da4f917fccf166339944c0cac2e741c6e9c0b94040dc95cd8557f73fe27f2"
     },
     {
       "path": "fr/yakitori.html",
@@ -7718,7 +7718,7 @@
       "path": "it/yakiniku.html",
       "url": "https://www.michikusa-travel.com/it/yakiniku.html",
       "bytes": 34085,
-      "sha256": "0919ff4c98fc68b07554eeab09fe9554a6cb19672f9e9562e5734597b0d4293f"
+      "sha256": "3bc9195fd0c8d8c34f6a9de80c1253cf439fda634cb7ced8512b17806797de5e"
     },
     {
       "path": "it/yakitori.html",
@@ -8330,7 +8330,7 @@
       "path": "ko/yakiniku.html",
       "url": "https://www.michikusa-travel.com/ko/yakiniku.html",
       "bytes": 39955,
-      "sha256": "14d62cae906d6fb841ad8d7bd06fea6de92dc9d6678dc14888d1e6ca30aea2b2"
+      "sha256": "5aa8017e561074ea020af9d14e353ab7ba2decaf06247dc3bccece8e2b2f49b7"
     },
     {
       "path": "ko/yakitori.html",
@@ -10574,7 +10574,7 @@
       "path": "th/yakiniku.html",
       "url": "https://www.michikusa-travel.com/th/yakiniku.html",
       "bytes": 47421,
-      "sha256": "48e93e37fd90c5787c267f4bbc4e52cd24ca628c1740c9a9d67377239afef01d"
+      "sha256": "8fc0198bbd90b400c248f13b90d53dcfc84b438befdd85ae335dc94f24c321bb"
     },
     {
       "path": "th/yakitori.html",
@@ -10861,14 +10861,14 @@
     {
       "path": "yakiniku.css",
       "url": "https://www.michikusa-travel.com/yakiniku.css",
-      "bytes": 1367,
-      "sha256": "7f8d73ab4a2107c6569350d0cc8a2f8c7a20ab8902d04ae4c899c5fa4587057f"
+      "bytes": 1406,
+      "sha256": "3365d110bc7b39ed42e3157813191691b8484244be8fcfcae3bea2b679799c99"
     },
     {
       "path": "yakiniku.html",
       "url": "https://www.michikusa-travel.com/yakiniku.html",
       "bytes": 39373,
-      "sha256": "b8178448981ab1c776b3279a485ad9e0ae977b58492ec133ebbe427475fd08c4"
+      "sha256": "0e7bac0d9e6e2fd47be77f9f3d071d2884a010975186f173e2b1c02f21a5b616"
     },
     {
       "path": "yakitori.css",
@@ -11456,7 +11456,7 @@
       "path": "zh-Hans/yakiniku.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/yakiniku.html",
       "bytes": 35065,
-      "sha256": "48768e80650794aaeb730eb3c3039330645401bdcfc11e561ffc72ac474de1da"
+      "sha256": "0ba2a5d6e6c8b7e826c56acd3ad53143b13d204d819e631f3adc9c3c02c256a0"
     },
     {
       "path": "zh-Hans/yakitori.html",
@@ -12026,7 +12026,7 @@
       "path": "zh-Hant/yakiniku.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/yakiniku.html",
       "bytes": 35065,
-      "sha256": "48bbee6160637ee4ac08a2d2a03a5f6404e3aa439c4e3294bf4e717e75007f78"
+      "sha256": "02e17e191ffd34bbc8ce6c51526e100548978140d97b63fbdaea67d54e370447"
     },
     {
       "path": "zh-Hant/yakitori.html",
