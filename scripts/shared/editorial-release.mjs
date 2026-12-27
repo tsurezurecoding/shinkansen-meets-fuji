@@ -135,10 +135,6 @@ export function selectEditorialRelease(changes, options, syntax, special) {
       ...editions.map(lang => (lang === 'ja' ? '' : lang + '/') + id + '.html'),
       'data/' + id + '-photo-sources.json', ...editions.map(lang => 'data/' + id + '/' + lang + '.json'),
       ...article.photos.map(photo => 'images/' + id + '/' + photo + '.webp')]);
-    if (id === 'yakiniku') {
-      own.add('data/yakiniku/entries.json');
-      for (const lang of editions) own.add('data/yakiniku/' + lang + '.inc');
-    }
     if (article.clientScript) own.add(id + '.js');
     if (article.sourceReadme) own.add('data/' + id + '/README.md');
     if (!declarationOnly && !changes.some(c => own.has(c.path))) continue;

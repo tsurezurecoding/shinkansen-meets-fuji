@@ -15,14 +15,13 @@ const check = process.argv.includes('--check');
 const selected = process.argv.includes('--lang') ? process.argv[process.argv.indexOf('--lang') + 1] : null;
 if (selected && !languages.includes(selected)) throw Error('Unknown yakiniku language: ' + selected);
 const e = value => String(value).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-const entries = JSON.parse(fs.readFileSync(path.join(root,'data/yakiniku/entries.json'),'utf8'));
 for (const lang of selected ? [selected] : languages) {
-  const [metaTitle,description] = entries[lang];
+  const {title:metaTitle,note:description,body} = JSON.parse(fs.readFileSync(path.join(root,'data/yakiniku/'+lang+'.json'),'utf8'));
   const {skipLink} = JSON.parse(fs.readFileSync(path.join(root,'data/oden/'+lang+'.json'),'utf8'));
   const copy = {metaTitle,description,skipLink};
   const prefix = lang === 'ja' ? '' : '../';
   const file = (lang==='ja'?'':lang+'/')+'yakiniku.html';
-  const fragment = fs.readFileSync(path.join(root,'data/yakiniku/'+lang+'.inc'),'utf8').replaceAll('assets/grill.webp',prefix+'images/yakiniku/grill.webp');
+  const fragment = body.join('\n').replaceAll('assets/grill.webp',prefix+'images/yakiniku/grill.webp');
   const doc = new JSDOM(fragment).window.document;
   const hero = doc.querySelector('.food-hero');
   const heroAlt = hero.querySelector('img').alt;

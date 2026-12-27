@@ -2,7 +2,7 @@ import fs from 'node:fs';
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
 export function yakinikuStoryCard(lang = 'en', root = '../', hub = false) {
-  const [title,note] = JSON.parse(fs.readFileSync(new URL('../../data/yakiniku/entries.json', import.meta.url),'utf8'))[lang];
+  const {title,note} = JSON.parse(fs.readFileSync(new URL('../../data/yakiniku/'+lang+'.json', import.meta.url),'utf8'));
   const copy = {label:'YAKINIKU',title,note,read:lang==='ja'?'記事を読む':JSON.parse(fs.readFileSync(new URL('../../data/yakitori/'+lang+'.json',import.meta.url),'utf8')).entry.read};
   const e = escape;
   const image = `<img src="${root}images/yakiniku/grill.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">`;
