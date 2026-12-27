@@ -42,3 +42,31 @@
   });
   for(const link of document.querySelectorAll('a[href^="#source-"]'))link.addEventListener('click',()=>{const sources=document.getElementById(link.hash.slice(1))?.closest('details');if(sources)sources.open=true;});
 })();
+
+(() => {
+  const sort=document.querySelector('.journal .sort');
+  if(sort){
+    const shelf=document.querySelector('.index-story-grid');
+    const original=[...shelf.children];
+    const route=['godzilla','captain-tsubasa','yurucamp','shinkalion','dragonball','shogun'].map(id=>document.getElementById(id));
+    const buttons=sort.querySelectorAll('button');
+    buttons.forEach((button,index)=>button.addEventListener('click',()=>{
+      buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+      shelf.append(...(index?route:original));
+    }));
+    sort.hidden=false;
+  }
+  for(const bar of document.querySelectorAll('.switcher')){
+    const pair=bar.nextElementSibling;
+    const buttons=bar.querySelectorAll('button');
+    buttons.forEach((button,index)=>{
+      button.setAttribute('aria-pressed',String(index===0));
+      button.addEventListener('click',()=>{
+        buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+        pair.classList.toggle('single',index>0);
+        pair.querySelectorAll('figure').forEach((figure,i)=>figure.hidden=index>0&&i+1!==index);
+      });
+    });
+    bar.hidden=false;
+  }
+})();

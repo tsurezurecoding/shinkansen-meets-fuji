@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "bb71bbc982d66ca2",
+  "contentVersion": "f1ba068923e5ce99",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -2155,44 +2155,44 @@
     {
       "path": "de/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/de/stories/captain-tsubasa.html",
-      "bytes": 24813,
-      "sha256": "7b13bb99be4710342d5833e7725a5c542edb1dc25d9561fb8a956fc228821a74"
+      "bytes": 24477,
+      "sha256": "b34fe9381b552d626c78c9ab23a65d536db7a02bc34a092b914e24f4cee995b4"
     },
     {
       "path": "de/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/de/stories/dragonball.html",
-      "bytes": 27348,
-      "sha256": "1718f982702edef295af1d89e144368860adba167f3be6fdd314f631344ccda9"
+      "bytes": 27163,
+      "sha256": "d5907108371407f021f11bf1e358162b2a6bbc4011ac950b251bb260cebd9a84"
     },
     {
       "path": "de/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/de/stories/godzilla.html",
-      "bytes": 36129,
-      "sha256": "9922f9fb1dfb6547fdf0852a074e387d5a30698ca14faa73915c3b1845807833"
+      "bytes": 35753,
+      "sha256": "91696571313cf5465b6e9b5d5ec4323e016b4f74e64b9b41e7bc56a7c041edf2"
     },
     {
       "path": "de/stories/index.html",
       "url": "https://www.michikusa-travel.com/de/stories/index.html",
-      "bytes": 13487,
-      "sha256": "e8de8274d41c51d6bfb43709facf23048e0db27863a226032d69bdbac46bd688"
+      "bytes": 13744,
+      "sha256": "899ecee4cf6d2e01632f31e21eb7c9e30398ba368b3adb12aa8c0980a53376a5"
     },
     {
       "path": "de/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/de/stories/shinkalion.html",
-      "bytes": 36301,
-      "sha256": "f8bdf9c6f22d82954f79d0b654b46c88f06e34d57a0ba9470fb3017a4b2c9a2e"
+      "bytes": 35788,
+      "sha256": "9a302dab2ed06c720db7fcfd960e4d884d9f27f30c348beb8be691c9b4681cb5"
     },
     {
       "path": "de/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/de/stories/shogun.html",
-      "bytes": 29511,
-      "sha256": "7fb0c7e526a9701a6e1270116b5ef321eeab17318203ca60e69a743e14bf0c29"
+      "bytes": 28974,
+      "sha256": "14f0a6ddf5ca9bcb926c511b70a93541283dd73a26cd9bbb51c1f9dd921cae22"
     },
     {
       "path": "de/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/de/stories/yurucamp.html",
-      "bytes": 28894,
-      "sha256": "aa35468691c68e6b5b2c8cbab5f88a5c31bad96289c5f3da5982e52001378212"
+      "bytes": 28567,
+      "sha256": "c4661044cede15391526d7868b5d0352cd7107e51ac61d6b435f20164d151d3a"
     },
     {
       "path": "de/tenugui-furoshiki.html",
@@ -2533,44 +2533,44 @@
     {
       "path": "en/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/en/stories/captain-tsubasa.html",
-      "bytes": 24622,
-      "sha256": "40202e7fbbc4de3563c0ffeb56f087795c248517ba768e59f08aa237b0d3d687"
+      "bytes": 24276,
+      "sha256": "62aa825d5ecf0976af7e77b454af51ca0fefed15d80a33d62995060f6481f8bb"
     },
     {
       "path": "en/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/en/stories/dragonball.html",
-      "bytes": 26631,
-      "sha256": "1bbeb193ceb28dab7670c3520a49a2eb9ad56f5f2cef1725ae61571bb3053e71"
+      "bytes": 26444,
+      "sha256": "5d0d43c303ae1608962c6c81728722e61ee89c6c329ab8b139c7369ae8f14e0f"
     },
     {
       "path": "en/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/en/stories/godzilla.html",
-      "bytes": 35705,
-      "sha256": "14c98ae70fc8dfeaf42324089294851e43432118f01ff2d3d1e9abbcb92a7d9d"
+      "bytes": 35358,
+      "sha256": "7746e63aadb844a3e0cbb57e27bab3446e02608946a47a47617e69b427943ea3"
     },
     {
       "path": "en/stories/index.html",
       "url": "https://www.michikusa-travel.com/en/stories/index.html",
-      "bytes": 13397,
-      "sha256": "4d451e97b14150c7808e84d0febdcf2f64bc07b8f2f4b344280ae16da2110d4b"
+      "bytes": 13661,
+      "sha256": "166ad9dd0bb90053cf806f10a695635899199730313da8636061596be91ca2f0"
     },
     {
       "path": "en/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/en/stories/shinkalion.html",
-      "bytes": 35924,
-      "sha256": "2d4c0cd8b9169113a83cbba024cdb962088738bf59bf59dcde897e19333146bd"
+      "bytes": 35511,
+      "sha256": "a94ed3ebcd06479723557c271e5cd17b2ff8f55548f7b3b250556f738c25a061"
     },
     {
       "path": "en/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/en/stories/shogun.html",
-      "bytes": 28640,
-      "sha256": "434354ad94263df7b84c4ee1b5dfefd2383d8a27ab5060089fb577f5d4efcb22"
+      "bytes": 28116,
+      "sha256": "90b4558c01884c5e43e77930b0ad3eb2f35ffd0a874d9ea51f9b6b77f2130c25"
     },
     {
       "path": "en/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/en/stories/yurucamp.html",
-      "bytes": 28258,
-      "sha256": "daadfe0852072bfe313c3b2e87d7c8abd5fd006f1815ffab3ca083a788ef3c74"
+      "bytes": 27944,
+      "sha256": "3956c5991eb7e12001af2562435ff2ead2f7cac45124622a95fc3fe87dac93e5"
     },
     {
       "path": "en/tenugui-furoshiki.html",
@@ -3097,44 +3097,44 @@
     {
       "path": "es/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/es/stories/captain-tsubasa.html",
-      "bytes": 24811,
-      "sha256": "680ad26b86ea904d22d8b434d152a4bbd66cbe80fc41ba59368bc92f72e483f1"
+      "bytes": 24491,
+      "sha256": "8f6862e8217708b4fa8070822b49e624ed374e418fec8a1b17f76f0c1008cb7a"
     },
     {
       "path": "es/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/es/stories/dragonball.html",
-      "bytes": 27442,
-      "sha256": "0f677f140acc73a56eba2b5b72480b3a1e0b7aa351c8749903268f6d3b0b0c51"
+      "bytes": 27233,
+      "sha256": "da5839b276f070e8d340edf857ccd4cfad88458ae549d1388396056e6f0004b0"
     },
     {
       "path": "es/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/es/stories/godzilla.html",
-      "bytes": 36494,
-      "sha256": "834b82acb79279cdcdf45d6cb208bc62b7d9c4f2ffbb6bcef64114006b13f140"
+      "bytes": 36089,
+      "sha256": "955e8bb798c082172d0e7d35a6dbb0fd480f83f62cdd451346e3bcd0f84b4def"
     },
     {
       "path": "es/stories/index.html",
       "url": "https://www.michikusa-travel.com/es/stories/index.html",
-      "bytes": 13447,
-      "sha256": "2a346dad35db8bc991f749503045c651e08b56dd48c48ba53bb386d9a1c423e6"
+      "bytes": 13695,
+      "sha256": "efab8cbeb265914d5e9a119352db688f9ed91b63f8ed2aba727326f688d6e82b"
     },
     {
       "path": "es/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/es/stories/shinkalion.html",
-      "bytes": 36121,
-      "sha256": "ba480c7e89e5607b31856050cf0b1e5cc97a5b0cb059d0237a2330ed82543c1d"
+      "bytes": 35680,
+      "sha256": "d7f2ec0bb8641fa9f03b8ffebb14fe56276b8b49d15d37b64f4d16fbf63b6da7"
     },
     {
       "path": "es/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/es/stories/shogun.html",
-      "bytes": 29216,
-      "sha256": "2b9f519d38808b1f1dec0c4d3c2287199abb4b16a5e2485cf1dcf6c94eb6abfd"
+      "bytes": 28668,
+      "sha256": "327805dbaffbd8d07d598399356aae406d8a950defd3b1b1af8a227a78cd6218"
     },
     {
       "path": "es/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/es/stories/yurucamp.html",
-      "bytes": 28962,
-      "sha256": "2ecb8f6aacc67f8052c3ba61a5a09ff112de4a4e6dadda8138621c1f87800058"
+      "bytes": 28620,
+      "sha256": "ade9451c7a2f4a3225c8000ae75bcbf63d3e1c3d5536234b78ec4298d133c89d"
     },
     {
       "path": "es/tenugui-furoshiki.html",
@@ -3733,44 +3733,44 @@
     {
       "path": "fr/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/fr/stories/captain-tsubasa.html",
-      "bytes": 24957,
-      "sha256": "baac692e0d2046490068971f14293a6e15e75fa6c906bfd2bc30e5554fa72d17"
+      "bytes": 24580,
+      "sha256": "3d060faf6f4096c147d37b497f5eb112d249103b3e9a3929be3f1d2c984a858d"
     },
     {
       "path": "fr/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/fr/stories/dragonball.html",
-      "bytes": 27566,
-      "sha256": "358c541b4958e0b9b84a56450a848c1269ff26b72eed7403a73f39ffdb7d8d2d"
+      "bytes": 27371,
+      "sha256": "40d45cf81eb8f8c1dcbe55f9a2b201aa600baa803d46d460f6b4e7423b6b380f"
     },
     {
       "path": "fr/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/fr/stories/godzilla.html",
-      "bytes": 36493,
-      "sha256": "2b8e8307ef8d72e4c55656f38fa68f27df07e529120a2e81a9ec08a4ac27c195"
+      "bytes": 36148,
+      "sha256": "d065eda10ecdbcd9566dd3603ffdc8daa4d91649dd67aabf184a323b6001f925"
     },
     {
       "path": "fr/stories/index.html",
       "url": "https://www.michikusa-travel.com/fr/stories/index.html",
-      "bytes": 13536,
-      "sha256": "aa91aec9968b1fd2dcafcd7e5bc059bd4aafdcdd6a03f4c1c69ff49711b71dfe"
+      "bytes": 13786,
+      "sha256": "7eae0c783b327921f5fc12734454ba431c3cf226418df9b492253fea37b13f73"
     },
     {
       "path": "fr/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/fr/stories/shinkalion.html",
-      "bytes": 36569,
-      "sha256": "0d0b9478791b2254f426f3be8d93f8b71416b4dad6641824764197695e6de681"
+      "bytes": 36101,
+      "sha256": "4a33ede625cf500cd39e0998152d49dab7632670ab63b8cfbea314f71f338419"
     },
     {
       "path": "fr/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/fr/stories/shogun.html",
-      "bytes": 29616,
-      "sha256": "e3582c9b9c4a3862bf8daeb9e7c3f817f3d887a45245d96ace8314808c516916"
+      "bytes": 29015,
+      "sha256": "29ab2c3f63e7b129e9e23f3117427694e99d20795ce38145c6dcb1a64153085f"
     },
     {
       "path": "fr/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/fr/stories/yurucamp.html",
-      "bytes": 29010,
-      "sha256": "b955eea30cabd5bb724f6e267056c87a593723eab52c8bc6bc0b71d23d0a9f26"
+      "bytes": 28699,
+      "sha256": "374ed14d4ebb31863f17c10d301829445b9a661af69e6069cd37be46942405ff"
     },
     {
       "path": "fr/tenugui-furoshiki.html",
@@ -7597,44 +7597,44 @@
     {
       "path": "it/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/it/stories/captain-tsubasa.html",
-      "bytes": 24737,
-      "sha256": "158d81ac8677dab1fed57e86dee01e3abbaedfdf8dc969d1d70f874901bdd77f"
+      "bytes": 24409,
+      "sha256": "436ac09f77fc24b7b5b795c12744e5325ce9eb56d0758618ba22adb97672fe7f"
     },
     {
       "path": "it/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/it/stories/dragonball.html",
-      "bytes": 27390,
-      "sha256": "7dded4783a5d9401d24aa56cac9a4e04c23aa72485643a1eaf455d4fea76066d"
+      "bytes": 27209,
+      "sha256": "3c4729994854c027d33e32801b38791d44d37f755da9c1b3bb2f2c171125d8bc"
     },
     {
       "path": "it/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/it/stories/godzilla.html",
-      "bytes": 36207,
-      "sha256": "f4cdc3c2af08c1a09712eec2ed534627ca0ffcf9093d55c30f90bde8b612ca24"
+      "bytes": 35800,
+      "sha256": "3413f6e6f6d074558f74995e0b77d6b77a00ce278168cf27247709cbf9f71205"
     },
     {
       "path": "it/stories/index.html",
       "url": "https://www.michikusa-travel.com/it/stories/index.html",
-      "bytes": 13359,
-      "sha256": "daaebd485521a5a098a32c9963237b4a6389d3f4c71f55ebe4af85e30ad9b69f"
+      "bytes": 13607,
+      "sha256": "67dbceff9cc0d564b32716cda1bf3e7c79609be614d78c3fb277eff259a2760e"
     },
     {
       "path": "it/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/it/stories/shinkalion.html",
-      "bytes": 35778,
-      "sha256": "ce0f01f05f3f9d0c04f6951c7a6ed832a4b53b70bdde2b0876c22487afc5afeb"
+      "bytes": 35375,
+      "sha256": "5c4ae6123f0ae9be8d282cd0c2f7b56b1a6ee940d2941fc70643b9c3e9fe5a26"
     },
     {
       "path": "it/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/it/stories/shogun.html",
-      "bytes": 29087,
-      "sha256": "f8b23779734c852e76533b2aca0266f8ea8871356052911e958b524b16beb905"
+      "bytes": 28543,
+      "sha256": "a43bb28f05bf59f566c63f54991d788ced8eef271dcf7c6497a6001aff7e0432"
     },
     {
       "path": "it/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/it/stories/yurucamp.html",
-      "bytes": 28858,
-      "sha256": "242551a3654f23612c1eb48857b63a8ee33f1118ba7b802caa8ed963c2df434e"
+      "bytes": 28512,
+      "sha256": "9b6e22bf3caa1907e6219119e2318cb9ece3644c0cb0c0ddcba63ec63f41a00d"
     },
     {
       "path": "it/tenugui-furoshiki.html",
@@ -8203,44 +8203,44 @@
     {
       "path": "ko/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/ko/stories/captain-tsubasa.html",
-      "bytes": 25756,
-      "sha256": "c343554ae7a96ff163460d07b436e0b7f934ffa48107c70f9ffeb97b44b49298"
+      "bytes": 25337,
+      "sha256": "d3bed01f30158b3fb1667d943a70e9d8e8073c045fd5155aa577f00819568c8c"
     },
     {
       "path": "ko/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/ko/stories/dragonball.html",
-      "bytes": 27671,
-      "sha256": "9bb59a4fd9501c19e43a51f697ac3bf91d6202d7fa0ff74dd13efb7bcee81848"
+      "bytes": 27423,
+      "sha256": "483bfa1a67bf41899443a6fdf8b64f9664520259e2ded0d55ab40025bfad9b04"
     },
     {
       "path": "ko/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/ko/stories/godzilla.html",
-      "bytes": 36218,
-      "sha256": "2dfb8e60c4e8716829fc2a78c3ff63d5c95f3f7dd8a68b906ae13270cef20dc6"
+      "bytes": 35903,
+      "sha256": "f4834e7edd8a2ea4c8227d2a1b0cc4115fa7d10d580e5eef33ae823b7af7dc39"
     },
     {
       "path": "ko/stories/index.html",
       "url": "https://www.michikusa-travel.com/ko/stories/index.html",
-      "bytes": 13637,
-      "sha256": "fe4f573eaedac798640b4413c37fd7cae5efbde596fdddfcd890634680c2bc26"
+      "bytes": 13865,
+      "sha256": "989e689a59da2caf0f6c01d86e92eb11720c09729ab90a34accf965ae875c2d5"
     },
     {
       "path": "ko/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/ko/stories/shinkalion.html",
-      "bytes": 36597,
-      "sha256": "c60981dc8e520464430197b1363d80534c04ecfd58f091f67b4d63cc6680b699"
+      "bytes": 36144,
+      "sha256": "ca22b07f29ae4d29f5b029f0b9e5e20d0ab783e073a23eab4e7f0b1ba16b5cfb"
     },
     {
       "path": "ko/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/ko/stories/shogun.html",
-      "bytes": 29828,
-      "sha256": "1ec13962418174b5b9cad18c428c281f3e739ac81326c65f8ce64f86786f31dc"
+      "bytes": 29242,
+      "sha256": "ef07455df9b85898789ca599282f36121d818cf0fc95537b263302691368ecc7"
     },
     {
       "path": "ko/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/ko/stories/yurucamp.html",
-      "bytes": 29201,
-      "sha256": "641d2e7d88bd0261ad31612473f1c41b5d6798d5f94d719c0b09c7a5590db37e"
+      "bytes": 28856,
+      "sha256": "6c721b8f52c7b27dc53a76cddea74bc3ea8b26a03d11798624f44f7a5bc22175"
     },
     {
       "path": "ko/tenugui-furoshiki.html",
@@ -9781,44 +9781,44 @@
     {
       "path": "stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/stories/captain-tsubasa.html",
-      "bytes": 30395,
-      "sha256": "5ce5a70ca3a779e2b2d262303a283a7b4c4d03f3a43e240490428a87470c9ea3"
+      "bytes": 29556,
+      "sha256": "f6db17d210028b59d41cdb3a7f133a3ea4fe9a5e6782e108e2e622165ea493a1"
     },
     {
       "path": "stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/stories/dragonball.html",
-      "bytes": 27511,
-      "sha256": "e3994bfbe225e90e7bfe9bc1b0cb7ef7609439ec95004d11d35c199e227d14d9"
+      "bytes": 27211,
+      "sha256": "475447aaaa18ac0c87d415a73d8bc3eb2dd85944157bb5dbf8e6c25dfbaee2e1"
     },
     {
       "path": "stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/stories/godzilla.html",
-      "bytes": 36009,
-      "sha256": "43732c744869344d25fcbfdfafda7cd54bc80df13d58ca84b719cc63120d7ddd"
+      "bytes": 35654,
+      "sha256": "9e7580cf789bb54471ba877bb489b6a6b2c8deb1b9b91f6835eed55b62785b5c"
     },
     {
       "path": "stories/index.html",
       "url": "https://www.michikusa-travel.com/stories/index.html",
-      "bytes": 13136,
-      "sha256": "3423d04a13ff7c0d8c390d598aabba11fdd1bb79c71d07c8e1d7c51e4b87e415"
+      "bytes": 13388,
+      "sha256": "54585c93ee5e2623c91efdd561960546c98a2163850a7da07fcca2f3319f2ff1"
     },
     {
       "path": "stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/stories/shinkalion.html",
-      "bytes": 36924,
-      "sha256": "cdc53d8599792e194a1b281d5d2d977ad91dbecb380c8b563bfba91d91e5688f"
+      "bytes": 36477,
+      "sha256": "686952e6a42978954beb110316d8ddcf58622f4bea148297a17db1e8b0d3c117"
     },
     {
       "path": "stories/shogun.html",
       "url": "https://www.michikusa-travel.com/stories/shogun.html",
-      "bytes": 29523,
-      "sha256": "7cbe708c30709a2a6c208dd4d7ce1a1519f7a879f6fc45ce279efd14233c624d"
+      "bytes": 28942,
+      "sha256": "e7465833271b5cbbdd8a211dd16c1c061209fe216920b48b7fe976bc21d18079"
     },
     {
       "path": "stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/stories/yurucamp.html",
-      "bytes": 28321,
-      "sha256": "a4af3f94fa3ff4e5bb08ddf4448e0e2b64141aea16fbbf708124f9f272d7b98e"
+      "bytes": 27848,
+      "sha256": "c818169ae1164f8d20524f3daed33fe77d210ecbfdd454e0c13e859c5429c866"
     },
     {
       "path": "story-window-article.css",
@@ -9829,8 +9829,8 @@
     {
       "path": "story-window-editorial.css",
       "url": "https://www.michikusa-travel.com/story-window-editorial.css",
-      "bytes": 39644,
-      "sha256": "eb92656e78c642922d8c120b39e5e81760a1a8711a1f107d83c3b3e9fbe8717b"
+      "bytes": 55051,
+      "sha256": "3f675b0b3123ad43c5b14a881303e5acfd33222e7b019d5adc35fe0d07ad0278"
     },
     {
       "path": "story-window-international.css",
@@ -9865,8 +9865,8 @@
     {
       "path": "story-window.js",
       "url": "https://www.michikusa-travel.com/story-window.js",
-      "bytes": 2998,
-      "sha256": "c0650f2fd8d5688907a98f8f414803f6be800bd21da87eb0341ecef7ae16a0ef"
+      "bytes": 4177,
+      "sha256": "f03698ec1c5991fa4d3cd0b4223c95364813e9fc8665180cc36a45ea4710fc4b"
     },
     {
       "path": "style.css",
@@ -10441,44 +10441,44 @@
     {
       "path": "th/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/th/stories/captain-tsubasa.html",
-      "bytes": 31851,
-      "sha256": "ba71dcf38f6003ffa8edaba6902867d2542b222651a3ec2efa07441eca6ad222"
+      "bytes": 31139,
+      "sha256": "72f375e88ebd5f9d5f2bdd0c6f839797db7129a89cc00a49464d95aeb1e0d308"
     },
     {
       "path": "th/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/th/stories/dragonball.html",
-      "bytes": 39182,
-      "sha256": "ecb394892512faef19be465dd45653bda793be46fc72843d4d0fa6e66b225873"
+      "bytes": 38664,
+      "sha256": "5b60a66d144eddec0f100c0ef690359cd9ac6c1002d43d083e262d6153c7799c"
     },
     {
       "path": "th/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/th/stories/godzilla.html",
-      "bytes": 47105,
-      "sha256": "ec0bb679f77150e9db209cd3dce356a4111382aa4f8679c44a4ec54a0d416a50"
+      "bytes": 46663,
+      "sha256": "b1d3dd47259b0c62951110330c11f78d20ad6fc17db770e414073675e383f20f"
     },
     {
       "path": "th/stories/index.html",
       "url": "https://www.michikusa-travel.com/th/stories/index.html",
-      "bytes": 16142,
-      "sha256": "4e147261fa175c18af00a52ea07ca1edb27f23f0973cba601eb2506e50d1fa0a"
+      "bytes": 16356,
+      "sha256": "b284f1efbec1281dc10fdc8a698655404870a2d14867a308bdfa8bc5c67b0559"
     },
     {
       "path": "th/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/th/stories/shinkalion.html",
-      "bytes": 51829,
-      "sha256": "5f8dd55a531dbb5912a61185bc4556745756599c3de847065229e7ebf2990d9a"
+      "bytes": 50905,
+      "sha256": "3d7aee5db4053a9bdec11a400cb9ca17b3a4d86f25c662bbd03f2c09db629df3"
     },
     {
       "path": "th/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/th/stories/shogun.html",
-      "bytes": 41887,
-      "sha256": "3bbc3ae60609fa30aca587031d9f200e7b4d99255e2ac19c9bcdcf4179944b6a"
+      "bytes": 40616,
+      "sha256": "a932eb73a7056e79ad5866090b6e3805a9d1509685a51c03abac1e081e407395"
     },
     {
       "path": "th/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/th/stories/yurucamp.html",
-      "bytes": 39850,
-      "sha256": "9864db88d946a04fdf80b35fa89bcf04eace3badb3c7351fb538676caf199deb"
+      "bytes": 39255,
+      "sha256": "9d1ac410ddad6ddebcd822a46aa527215ba1214cb9eb3964be5440443edb8f77"
     },
     {
       "path": "th/tenugui-furoshiki.html",
@@ -11305,44 +11305,44 @@
     {
       "path": "zh-Hans/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/captain-tsubasa.html",
-      "bytes": 24618,
-      "sha256": "9e8c47ccfb9d90b616c552cca820728c1be666e00a11eefdfc2e930356ccf9eb"
+      "bytes": 24287,
+      "sha256": "1499848b1b972515968886ca3e9a57b69e1d50e086fb85c561f9e3b71c61adb3"
     },
     {
       "path": "zh-Hans/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/dragonball.html",
-      "bytes": 25295,
-      "sha256": "69f4b926745c676c1719929dfd1cfc771016f8617d3d22b26e476d72d0f12b9d"
+      "bytes": 25146,
+      "sha256": "3e1cf7b7d35a8c0992ba2be0fb81272aa86fe4d746e8c37b919f2e28f5775aee"
     },
     {
       "path": "zh-Hans/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/godzilla.html",
-      "bytes": 34562,
-      "sha256": "97da3c32c426b0706e7686cf478eecaa4c453147513311c0b2e2eb7d80003f18"
+      "bytes": 34276,
+      "sha256": "40ddee52cbd014a378bdff02debe962424d77c6758cb5ea6ec2db0fad3ab3576"
     },
     {
       "path": "zh-Hans/stories/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/index.html",
-      "bytes": 13069,
-      "sha256": "59061a9f1820bf6d1226f2a322ff4f64d61432618cc897e45e3dab5ce31415c8"
+      "bytes": 13313,
+      "sha256": "1fb450cd4d62ab9a1236afde1d50800de0bc5012604501485e88e8898e6d1068"
     },
     {
       "path": "zh-Hans/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/shinkalion.html",
-      "bytes": 33973,
-      "sha256": "90f9eecaf44fcc882fff538819001e5853eb58620e64c6eb7985a4579302e437"
+      "bytes": 33586,
+      "sha256": "b5d80c4e319f8efd47e483ebadbb05238fdc3c48cf73d02eb500f73940191a74"
     },
     {
       "path": "zh-Hans/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/shogun.html",
-      "bytes": 27287,
-      "sha256": "bc27f0d14586c0909a65742408d8598f8cdd49c4243b98dfc7e26d9ee380a7c6"
+      "bytes": 26810,
+      "sha256": "02cc192a877605f58065d23cd30640da86ca9e4ffb6354e58ba23302e323071f"
     },
     {
       "path": "zh-Hans/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/stories/yurucamp.html",
-      "bytes": 27135,
-      "sha256": "3cb25d7ef2bfe786deb609e27c8a1b3cc794caa005c34ab141205db73102d83c"
+      "bytes": 26841,
+      "sha256": "f0ba56483526cb220452fb7d186a8221ccdb4be3ab14b1a32260641200aed019"
     },
     {
       "path": "zh-Hans/tenugui-furoshiki.html",
@@ -11869,44 +11869,44 @@
     {
       "path": "zh-Hant/stories/captain-tsubasa.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/captain-tsubasa.html",
-      "bytes": 24581,
-      "sha256": "12c44cf41ab8034a30f384cdba0b1ba1c02a8f0c5c7afcac3b3d0c8cefd98510"
+      "bytes": 24259,
+      "sha256": "c47d784889ba6f0c8d53ee99f6458b318d44c5ec2aba8ae86d80d3412c2e41a7"
     },
     {
       "path": "zh-Hant/stories/dragonball.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/dragonball.html",
-      "bytes": 25399,
-      "sha256": "e294763063ccd2c7be25c9dd75999dcffe1d185fd57176bd519a7fc22c314f5f"
+      "bytes": 25268,
+      "sha256": "f421e06a84fcc93f186989f599f3860d27f4464ae4d9d6d26cc5da5136070e3b"
     },
     {
       "path": "zh-Hant/stories/godzilla.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/godzilla.html",
-      "bytes": 34585,
-      "sha256": "2640d2780e68514b43f83d0bac6b5f9f7daaabf6c69f87db2a570bf2d4102de6"
+      "bytes": 34297,
+      "sha256": "e75fd7d09ce41df9de2333b6fa8c76738a7d383ce1af2b554531feeb90e2eef6"
     },
     {
       "path": "zh-Hant/stories/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/index.html",
-      "bytes": 13072,
-      "sha256": "85d02fd32cc19465cd5feedc339f62c2325afa321e7e7e7cd1a23e4976e30077"
+      "bytes": 13316,
+      "sha256": "2cda129a2ae4f46c93166ff8fc802bbce0bc56a4e4565a8eba172764a17d8287"
     },
     {
       "path": "zh-Hant/stories/shinkalion.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/shinkalion.html",
-      "bytes": 33988,
-      "sha256": "acac68ff008dd9631b914a47d88d1c2ff7438743b7df15b898f8cc82b8898723"
+      "bytes": 33614,
+      "sha256": "4a7875a45ed1600dc6367a6c724cf93e66eaaea8b256980941a7d09d0d43faf8"
     },
     {
       "path": "zh-Hant/stories/shogun.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/shogun.html",
-      "bytes": 27295,
-      "sha256": "f1a6486f4cef4bf570aa867c9c0d500c2f4aa14d2193f42bbc922130721a86ce"
+      "bytes": 26818,
+      "sha256": "38c7132116f9f20086c48d00931e3a6e22b0dcc84b7251de9317b62dde782756"
     },
     {
       "path": "zh-Hant/stories/yurucamp.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/stories/yurucamp.html",
-      "bytes": 27144,
-      "sha256": "b6db32d157c8116e5939713400efd957e978c9adbffe0f0e304a332196f681c9"
+      "bytes": 26850,
+      "sha256": "35e04ccb5d85172c067abdef8a0f5c513d1173fde71e6c4b8e00849c69809caf"
     },
     {
       "path": "zh-Hant/tenugui-furoshiki.html",
