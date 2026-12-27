@@ -1,0 +1,15 @@
+{
+  "slug": "yakiniku",
+  "updatedAt": "2026-12-28",
+  "photos": [
+    {
+      "id": "grill",
+      "file": "images/yakiniku/grill.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": "AI-generated illustration for Michikusa with OpenAI ImageGen on 2026-12-26, converted to WebP",
+      "credit": "AI",
+      "creditRequired": true
+    }
+  ]
+}
