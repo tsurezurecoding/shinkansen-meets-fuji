@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2105fe1ce6f18767",
+  "contentVersion": "bb71bbc982d66ca2",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -284,7 +284,7 @@
       "path": "artworks/kanji-window/index.html",
       "url": "https://www.michikusa-travel.com/artworks/kanji-window/index.html",
       "bytes": 3395,
-      "sha256": "887c0b5551118a0f7d911ab1d5f67b90f57cbd01cfabc519556d07e35a71eb69"
+      "sha256": "92c74e96f54c449f205e849bf6afede299ea36bccc64026f43ec60a8dd2d2fd0"
     },
     {
       "path": "artworks/kanji-window/kanji-window.mp4",
@@ -2605,8 +2605,8 @@
     {
       "path": "en/window-artworks.html",
       "url": "https://www.michikusa-travel.com/en/window-artworks.html",
-      "bytes": 13206,
-      "sha256": "9f5a8ab2846b996d70c8b3a1ec4f1a12f4fb16f553e04aaa2e7468377f7efe5e"
+      "bytes": 13492,
+      "sha256": "15791d46b4485411d007920b4ebe432614414719efefba0d9145b79186e2025b"
     },
     {
       "path": "en/window-moments.html",
@@ -10747,14 +10747,14 @@
     {
       "path": "window-artworks.css",
       "url": "https://www.michikusa-travel.com/window-artworks.css",
-      "bytes": 1978,
-      "sha256": "d43dcd7fe8902b7333ebf559018972a0fc234e3ab1791c8246ea6928af26f521"
+      "bytes": 2977,
+      "sha256": "1fcd9b08a04825c9bc1c776c7b4163d5ac4e74fc39e711b68f912fa30d832dfb"
     },
     {
       "path": "window-artworks.html",
       "url": "https://www.michikusa-travel.com/window-artworks.html",
-      "bytes": 19405,
-      "sha256": "cef38a865d526cd7dd54bb754619df099abefa1696a99d6bcc607c980bc28774"
+      "bytes": 20114,
+      "sha256": "4066398e8a68548870ec298497ff616faf886fc6b032531de6f58378b796849a"
     },
     {
       "path": "window-guesser.html",

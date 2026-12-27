@@ -1074,6 +1074,21 @@ function selectExistingScope(changes, options = {}) {
       node('scripts/generate-castle-locales.mjs', '--route', 'spots/fuji-paper-mills.html', '--check'),
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
   };
+  const artworkLinksFiles = new Set([
+    'references.html', 'scripts/templates/site-source/references.html.tpl',
+    'window-artworks.html', 'en/window-artworks.html', 'window-artworks.css', 'artworks/kanji-window/index.html',
+    'scripts/generate-window-artworks-page.mjs', 'content-manifest.json',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs',
+  ]);
+  if (files.includes('window-artworks.html') && files.includes('references.html')
+    && changes.every(({path, status}) => status === 'M' && artworkLinksFiles.has(path))) return {
+    scope: 'artwork-links', needsDependencies: true, pagesCandidate: true,
+    reason: 'Japanese references source and output, bilingual artwork collection layout, asset versions and manifest',
+    commands: [...syntax, node('--test', 'scripts/release-scope.test.mjs', 'scripts/window-artworks-page.test.mjs'),
+      node('scripts/generate-window-artworks-page.mjs', '--check'),
+      node('--input-type=module', '-e', "import assert from 'node:assert/strict'; import fs from 'node:fs'; const read = file => fs.readFileSync(file,'utf8').replaceAll(/\\?v=[a-f0-9]{8}/g,''); assert.equal(read('references.html'), read('scripts/templates/site-source/references.html.tpl'));"),
+      node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')],
+  };
   const artworkCollectionFiles = new Set([
     'artworks/folded-tokyo/poster.jpg', 'data/window-artworks.json', 'window-artworks.html', 'en/window-artworks.html',
     'content-manifest.json', 'scripts/generate-content-manifest.mjs', 'scripts/generate-window-artworks-page.mjs',
