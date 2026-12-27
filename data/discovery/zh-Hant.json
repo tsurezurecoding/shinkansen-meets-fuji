@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "yakiniku-guide",
+      "date": "2026-12-28",
+      "kind": "feature",
+      "title": "日式燒肉與內臟 — 第一次吃日式燒肉，怎麼選店、點吃到飽、分辨九種牛肉與內臟？",
+      "path": "/zh-Hant/yakiniku.html"
+    },
+    {
       "id": "solar-ark-dismantling-1226",
       "date": "2026-12-27",
       "kind": "spot-update",
@@ -309,6 +316,7 @@
     }
   ],
   "newsBaseline": [
+    "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",
     "tenugui-furoshiki-guide",

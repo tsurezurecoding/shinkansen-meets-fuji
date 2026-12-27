@@ -92,6 +92,7 @@ const contentFiles = [
   ...await walkFiles("images/tonkatsu", p => /\.webp$/.test(p)),
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}oden.html`), "oden.css", "oden.js", "data/oden-photo-sources.json",
   ...await walkFiles("images/oden", p => /\.webp$/.test(p)),
+  ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}yakiniku.html`), "yakiniku.css", "images/yakiniku/grill.webp",
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}yakitori.html`), "yakitori.css", "yakitori.js", "data/yakitori-photo-sources.json",
   ...locales.languages.map(lang=>`${lang==='ja'?'':lang+'/'}tenugui-furoshiki.html`), "tenugui-furoshiki.css", "tenugui-furoshiki.js", "data/tenugui-furoshiki-photo-sources.json",
   ...await walkFiles("images/yakitori", p => /\.webp$/.test(p)),

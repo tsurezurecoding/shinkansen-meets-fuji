@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "yakiniku-guide",
+      "date": "2026-12-28",
+      "kind": "feature",
+      "title": "Yakiniku and horumon — Your first Japanese barbecue: where to go, all-you-can-eat menus and nine cuts to try.",
+      "path": "/en/yakiniku.html"
+    },
+    {
       "id": "solar-ark-dismantling-1226",
       "date": "2026-12-27",
       "kind": "spot-update",
@@ -352,6 +359,7 @@
     }
   ],
   "newsBaseline": [
+    "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",
     "tenugui-furoshiki-guide",
