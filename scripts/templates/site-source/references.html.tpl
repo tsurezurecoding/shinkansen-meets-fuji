@@ -153,6 +153,22 @@
       </div>
     </section>
 
+    <section class="reference-section" aria-labelledby="sisterTitle">
+      <div class="section-head">
+        <p class="eyebrow">ANOTHER MICHIKUSA</p>
+        <h2 id="sisterTitle">姉妹サイト</h2>
+      </div>
+      <div class="reference-grid reference-grid-single">
+        <article class="reference-card">
+          <p class="reference-type">読み物・動画</p>
+          <h3>てっちゃんの歴史ミステリー</h3>
+          <p>江戸の本に描かれた不思議な舟から、ツタンカーメンの短剣まで。旅の合間に、日本と世界の歴史の謎をひとつ。</p>
+          <a href="https://mystery.michikusa-travel.com/">姉妹サイトを見る ↗</a>
+          <a href="https://www.youtube.com/channel/UCy0kLiHtGD74pTRcvgZ08cQ">YouTubeで見る ↗</a>
+        </article>
+      </div>
+    </section>
+
     <section class="reference-policy">
       <a class="btn btn-primary" href="index.html">新幹線の窓へ戻る</a>
     </section>

@@ -1439,3 +1439,16 @@ test('supplemental timetable with localized news checks both paths', () => {
     assert.ok(plan.commands.some(c => c.includes('scripts/'+name+'.mjs')), name);
   assert.notEqual(chooseReleaseScope([...files,change('unrelated.js')]).scope,'train-timetable');
 });
+
+test('Japanese references and bilingual artwork layout use bounded collection checks', () => {
+  const changes = ['references.html', 'scripts/templates/site-source/references.html.tpl',
+    'window-artworks.html', 'en/window-artworks.html', 'window-artworks.css', 'artworks/kanji-window/index.html',
+    'scripts/generate-window-artworks-page.mjs', 'content-manifest.json',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);
+  const plan = chooseReleaseScope(changes);
+  assert.equal(plan.scope, 'artwork-links');
+  assert.ok(needsPagesCandidate(plan));
+  assert.ok(plan.commands.some(args => args.includes('scripts/generate-window-artworks-page.mjs')));
+  assert.ok(plan.commands.some(args => args.includes('scripts/check-content-manifest.mjs')));
+  assert.notEqual(chooseReleaseScope([...changes, change('style.css')]).scope, plan.scope);
+});
