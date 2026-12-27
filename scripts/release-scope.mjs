@@ -586,6 +586,8 @@ function selectExistingScope(changes, options = {}) {
       node('scripts/sync-asset-versions.mjs', '--check'), node('scripts/check-content-manifest.mjs')]
   };
   const editorial = selectEditorialRelease(changes, options, syntax, (id, file) => {
+    if (id === 'yakiniku' && ['yakitori', 'oden', 'tonkatsu'].some(name =>
+      file === 'scripts/generate-' + name + '-page.mjs' || file === name + '.html')) return true;
     if (id === 'ramen' && file === 'donburi.html') return options.ramenJapaneseDonburiOnly ??
       (options.fileContents && onlyRamenEnglishCardAddedToJapaneseDonburi(file, ...options.fileContents(file)));
     if (id === 'konamono' && (file === 'donburi.html' || file === 'ramen.html')) return options.konamonoJapaneseCompanionOnly ??

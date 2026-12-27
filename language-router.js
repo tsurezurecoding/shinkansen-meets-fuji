@@ -16,6 +16,7 @@
     "/kanto-kansai.html": "en/kanto-kansai.html",
     "/tonkatsu.html": "en/tonkatsu.html",
     "/oden.html": "en/oden.html",
+    "/yakiniku.html": "en/yakiniku.html",
     "/yakitori.html": "en/yakitori.html",
     "/tenugui-furoshiki.html": "en/tenugui-furoshiki.html",
     "/factories.html": "en/factories.html",
