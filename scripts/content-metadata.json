@@ -4274,5 +4274,115 @@
     "imageEvidence": "data/tenugui-furoshiki-photo-sources.json: original AI-generated illustration",
     "imageAlt": "ห่อข้าวสีแดงกับผ้าสีครามริมหน้าต่างรถไฟ",
     "imageCredit": "michikusa / AI"
+  },
+  "yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "卓上の網で焼く牛肉とご飯",
+    "imageCredit": ""
+  },
+  "en/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "Beef on a tabletop grill beside a bowl of rice",
+    "imageCredit": ""
+  },
+  "de/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "Rindfleisch auf dem Tischgrill neben einer Schale Reis",
+    "imageCredit": ""
+  },
+  "fr/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "Bœuf sur un gril de table et bol de riz",
+    "imageCredit": ""
+  },
+  "es/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "Carne de res en una parrilla de mesa y un cuenco de arroz",
+    "imageCredit": ""
+  },
+  "it/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "Manzo sulla griglia da tavolo e ciotola di riso",
+    "imageCredit": ""
+  },
+  "ko/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "탁상 불판에서 굽는 소고기와 밥",
+    "imageCredit": ""
+  },
+  "th/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "เนื้อย่างบนเตาที่โต๊ะกับข้าวสวย",
+    "imageCredit": ""
+  },
+  "zh-Hans/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "桌上烤网的牛肉和米饭",
+    "imageCredit": ""
+  },
+  "zh-Hant/yakiniku.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-28",
+    "modifiedEvidence": "2026-12-28: multilingual yakiniku article",
+    "image": "images/yakiniku/grill.webp",
+    "imageRights": "own",
+    "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
+    "imageAlt": "桌上烤網的牛肉和白飯",
+    "imageCredit": ""
   }
 }

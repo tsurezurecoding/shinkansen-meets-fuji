@@ -40,6 +40,7 @@ const pairs = [
   ["/udon-soba.html", "/en/udon-soba.html"],
   ["/kanto-kansai.html", "/en/kanto-kansai.html"],
   ["/tonkatsu.html", "/en/tonkatsu.html"],
+  ["/yakiniku.html", "/en/yakiniku.html"],
   ["/oden.html", "/en/oden.html"],
   ["/yakitori.html", "/en/yakitori.html"],
   ["/tenugui-furoshiki.html", "/en/tenugui-furoshiki.html"],

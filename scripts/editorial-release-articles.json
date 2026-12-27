@@ -320,5 +320,33 @@
     ],
     "companionArticles": [],
     "clientScript": true
+  },
+  "yakiniku": {
+    "sitemapDate": "2026-12-28",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai",
+      "tonkatsu",
+      "oden",
+      "yakitori",
+      "tenugui-furoshiki"
+    ],
+    "companionArticles": [
+      "yakitori",
+      "oden",
+      "tonkatsu"
+    ],
+    "photos": [
+      "grill"
+    ]
   }
 }

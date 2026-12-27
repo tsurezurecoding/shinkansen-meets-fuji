@@ -1,0 +1,26 @@
+
+.food-hero h1{line-height:1.45}
+.food-hero figure{min-width:0}
+.food-hero figure img{width:100%;display:block;border-radius:16px}
+.don-intro{margin-bottom:24px}
+.don-section-heading{text-align:center}
+.don-prose h3{font-size:21px;margin:28px 0 12px}
+.don-prose{line-height:1.95;overflow-wrap:anywhere}
+.bill,.say,.cuts>div{border:1px solid #ddd2bf;background:#fffdf8;border-radius:14px;padding:18px;margin:22px 0}
+.bill p{margin:8px 0}
+.bill span{display:inline-block;color:#824324}
+.don-prose .say{background:#f7efe3;font-weight:bold;padding:15px 18px}
+.don-prose small{display:block;font:400 13px/1.65 var(--font-sans);color:#525c60}
+.cuts{display:grid;gap:12px;margin:24px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
+.cuts>div{margin:0;padding:15px}
+.cuts b{font:700 19px var(--font-serif)}
+.cuts em{display:inline-block;font:600 12px var(--font-sans);color:#90461f;margin-left:8px}
+.cuts p{font-size:14px;line-height:1.8;margin:10px 0 0}
+.cuts small{margin-top:4px}
+details{font-size:14px;margin:36px 0}
+summary{cursor:pointer;font-weight:bold}
+details a{text-decoration:underline;color:#73401f}
+.don-prose a{color:#784023;text-underline-offset:3px}
+.don-article .don-section{scroll-margin-top:180px}
+.don-prose h3 small{display:block;margin:4px 0}
+@media(min-width:900px){.don-page .food-chapters{grid-template-columns:repeat(6,1fr)}}

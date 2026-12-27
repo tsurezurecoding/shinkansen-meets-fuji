@@ -1,3 +1,4 @@
+import {yakinikuStoryCard} from './shared/yakiniku-entry.mjs';
 import {clothStoryCard} from './shared/tenugui-furoshiki-entry.mjs';
 import {addYakitoriHubCard} from './shared/yakitori-entry.mjs';
 import {omamoriEverydaySection} from './shared/omamori-entry.mjs';
@@ -19,7 +20,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 let html=fs.readFileSync(path.join(root,'scripts/templates/everyday-en.html.tpl'),'utf8').replace(/\r/g,'').replace(/@@ASSET:([^@]+)@@/g,(_,file)=>assetVersion(file));
 html=html.replace('<section class="everyday-more"',omamoriEverydaySection()+'<section class="everyday-more"');
 html=addOdenHubCard(addTonkatsuHubCard(addUdonSobaHubCard(addYokaiHubCard(addAnkoHubCard(addKonamonoHubCard(addRamenHubCard(addDonburiHubCard(html))))))));
-html=addYakitoriHubCard(html).replace(/<a\b[^>]*data-article="omamori"[\s\S]*?<\/a>/, card=>card+clothStoryCard('en','../',true));
+html=addYakitoriHubCard(html).replace(/<a\b[^>]*data-article="yakitori"[\s\S]*?<\/a>/,card=>card+yakinikuStoryCard('en','../',true)).replace(/<a\b[^>]*data-article="omamori"[\s\S]*?<\/a>/, card=>card+clothStoryCard('en','../',true));
 html=html.replace('</head>',ANALYTICS.withEmbeddedGuard+'\n</head>');
 html=enhanceContentHead(html,'en/everyday-japan.html',root);
 const output=path.join(root,'en/everyday-japan.html');

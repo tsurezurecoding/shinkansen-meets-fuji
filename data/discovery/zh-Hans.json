@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "yakiniku-guide",
+      "date": "2026-12-28",
+      "kind": "feature",
+      "title": "日式烤肉与内脏 — 第一次吃日式烤肉，怎么选店、点自助餐、分辨九种牛肉和内脏？",
+      "path": "/zh-Hans/yakiniku.html"
+    },
+    {
       "id": "solar-ark-dismantling-1226",
       "date": "2026-12-27",
       "kind": "spot-update",
@@ -309,6 +316,7 @@
     }
   ],
   "newsBaseline": [
+    "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",
     "tenugui-furoshiki-guide",
