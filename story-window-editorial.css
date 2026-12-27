@@ -1021,3 +1021,205 @@ dialog.is-map .story-map-visual { display: block; width: max(620px, 100%); max-w
  .cover .byline{right:4%}
  .shelf .posters{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Series covers and reading measures */
+body.edition{--ink:#172838;--story-accent:#985120;--story-line:#d89a47;--paper:#fbf9f3;--wash:#f5eddd;background:var(--paper)}
+body.tokyo{--story-accent:#a33d30;--story-line:#e4725d;--wash:#f5ede7}
+.edition .story-stage{background:#f4ebda;color:var(--ink);padding:0;border:0;position:relative;isolation:isolate}
+.tokyo .story-stage{background:#182630;color:#fffaf0}
+.edition .story-stage:before,.edition .story-stage:after,.edition .stage-grid:before,.edition .stage-grid:after{display:none}
+.edition .story-stage .stage-grid{display:grid;grid-template-columns:48% 52%;max-width:none;width:100%;margin:0;padding:0;gap:0;align-items:stretch;min-height:0}
+.edition .story-stage .stage-copy{padding:30px 32px 40px max(5vw,(100vw - 1160px)/2);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;max-width:none;gap:0;color:inherit}
+.edition .story-stage .story-back{border:0;background:none;box-shadow:none;padding:0;color:inherit;font-size:12px;font-weight:500;min-height:28px;opacity:.82;transform:none}
+.edition .story-back:hover,.edition .read-on:hover{text-decoration:underline}
+.folio{display:flex;align-items:center;gap:14px;font-weight:700;color:var(--story-accent);font-size:12px;letter-spacing:.14em;margin:32px 0 16px}
+.tokyo .folio{color:#ffa58e}
+.folio:before{content:'';width:34px;height:2px;background:var(--story-line)}
+.edition .story-stage h1#article-title{font-family:'Yu Mincho','Hiragino Mincho ProN',serif;font-size:clamp(36px,3.72vw,54px);line-height:1.31;font-weight:600;letter-spacing:.035em;color:inherit;margin:0;text-shadow:none}
+.edition h1 .copy-chunk{display:block}
+.edition .story-stage h1 em{color:inherit;font-style:normal;background:none}
+.edition .story-stage .stage-deck{font-size:15px;line-height:1.95;letter-spacing:.025em;max-width:26em;color:inherit;margin:18px 0 22px;opacity:.9}
+.edition .story-stage .read-on{font-size:13px;color:inherit;text-decoration:none;border-bottom:2px solid var(--story-line);padding:6px 0;font-weight:650}
+.edition .cover-shot{position:relative;overflow:hidden;margin:0;width:100%;border:0;isolation:isolate}
+.edition .cover-shot>a,.edition .cover-shot img{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;border-radius:0}
+.tokyo .cover-shot img{object-position:center 59%}
+.edition .cover-shot figcaption{position:absolute;inset:auto 0 0;display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;background:linear-gradient(transparent,#071522cf);padding:48px 28px 17px;color:white;pointer-events:none;margin:0}
+.edition .cover-shot figcaption :is(strong,span,a){color:white;font-size:11px;letter-spacing:.02em}
+.edition .cover-shot figcaption a{pointer-events:auto}
+.edition .story-reading .feature-section{padding-block:46px;margin-block:0;scroll-margin-top:82px}
+.edition .story-reading .feature-section h2{font-size:clamp(21px,2.1vw,28px);margin:0 auto 24px;line-height:1.5;text-align:center;text-wrap:balance}
+.edition .story-reading :is(.chapter-number,.feature-label){font-size:12px;letter-spacing:.14em;color:var(--story-accent);margin:0 auto 10px;text-align:center}
+.edition .story-reading :is(.feature-section>p:not(.chapter-number,.feature-label),.feature-prose>p,.work-note>p){font-size:15px;line-height:2;max-width:620px;margin:0 auto 16px;color:#374553}
+.edition .story-reading .feature-prose{max-width:620px}
+.edition .story-reading .source-ref{font-size:11px;color:var(--story-accent)}
+.edition .story-reading #chapter-1{padding-top:34px;border:0}
+.edition .story-reading #chapter-2{background:var(--wash);padding-inline:5%;border:0}
+.numbers{display:flex;justify-content:center;text-align:center;margin:22px auto 30px;color:var(--story-accent);font-size:13px}
+.numbers div{padding:0 7%}
+.numbers div+div{border-left:1px solid #cdbca1}
+.numbers b{font:44px Georgia,serif}
+.numbers span{display:block;color:#394451;font-size:12px;margin-top:6px}
+.edition .print-logo{max-width:320px;margin:24px auto;text-align:center}
+.edition .print-logo img{width:82%;height:auto}
+.edition .print-logo figcaption{font-size:10px;margin-top:10px}
+.work-note{max-width:620px;margin:0 auto 20px;border-block:1px solid #dccfb9;padding:12px;font-size:13px}
+.work-note summary{cursor:pointer;color:var(--story-accent)}
+.edition .work-note p{margin-top:12px!important}
+.edition #visit .feature-facts{background:var(--wash);border:none;border-radius:0;border-left:2px solid var(--story-line);padding:20px 24px}
+.edition #maruko{padding:52px 5%;background:#162630;--story-accent:#ffab94}
+.edition #maruko .feature-prose>p{color:#e9edf0}
+.edition .switcher{display:flex;justify-content:center;gap:0;margin:22px auto}
+.edition .switcher button{cursor:pointer;background:transparent;font:inherit;color:inherit;font-size:13px;padding:9px 18px;border:0;border-bottom:1px solid #9998}
+.edition .switcher button[aria-pressed=true]{color:var(--story-accent);box-shadow:inset 0 -2px var(--story-line);font-weight:bold}
+.edition .bridge-pair.single{display:block;max-width:650px;margin-inline:auto}
+.edition .bridge-pair [hidden]{display:none}
+.edition .bridge-pair figure img{width:100%;height:auto;object-fit:contain}
+.edition .bridge-pair .pair-label{text-align:center;font-size:13px}
+@media(max-width:760px){
+.edition .story-stage .stage-grid{grid-template-columns:1fr}
+.edition .story-stage .stage-copy{padding:12px 6% 21px}
+.edition .story-stage h1#article-title{font-size:clamp(29px,8.2vw,36px)}
+.edition .story-stage .stage-deck{font-size:14px;margin:10px 0;line-height:1.8}
+.folio{font-size:11px;margin:14px 0 8px}
+.edition .cover-shot{aspect-ratio:1.95}
+.edition .cover-shot figcaption{padding:30px 14px 9px;gap:2px 10px}
+.edition .cover-shot figcaption :is(strong,span,a){font-size:10px}
+.edition .story-reading .feature-section{padding-block:32px;scroll-margin-top:100px}
+.edition .story-reading .feature-section h2{margin-bottom:18px}
+.edition .story-reading .feature-section>p:not(.chapter-number,.feature-label),.edition .story-reading .feature-prose>p{line-height:1.9}
+.numbers div{padding:0 3%;flex:1}
+.numbers span{font-size:11px}
+.edition #maruko{padding:34px 16px}
+.edition .switcher button{padding:11px 14px}
+}
+body.edition .feature-story header.story-stage.stage-manga{background:#f6eedc!important;padding:0!important;border:0!important}
+body.edition .story-stage .story-back{text-decoration:none}
+.edition .story-stage .cover-shot img{object-position:center 52%}
+.tokyo .story-stage .cover-shot img{object-position:center 61%}
+
+
+body.shogun{--tint:#30292a;--title:#fffbf2;--tone:#ffb497;--story-accent:#96462c;--story-line:#d48060}
+body.shinkalion{--tint:#e4f0f5;--title:#142e4c;--tone:#14598d;--story-accent:#155d91;--story-line:#337db1}
+body.yurucamp{--tint:#eaf0e7;--title:#193c37;--tone:#36645b;--story-accent:#35685a;--story-line:#cc8952}
+body.captain-tsubasa{--tint:#113d36;--title:#fffaf0;--tone:#ffdc8d;--story-accent:#106452;--story-line:#dfa746}
+body.volume .feature-story .story-stage{background:var(--tint)!important;color:var(--title);border:0!important;padding:0!important}
+body.volume .story-stage .stage-grid{padding:0!important;gap:0!important}
+.volume .folio{color:var(--tone)}
+.volume .story-stage h1 .stage-subtitle{font:inherit;font-size:.68em;margin-top:8px;letter-spacing:.04em;color:inherit}
+.volume .story-stage .stage-deck{max-width:30em}
+.volume .story-stage .cover-shot>img{inset:0;width:100%;height:100%;object-fit:cover;position:absolute}
+.volume .story-stage .cover-shot figcaption{pointer-events:auto}
+.volume .story-reading .feature-section:first-child{padding-top:34px;border:0}
+.volume .story-reading .feature-section .small{font-size:12px!important}
+.volume .story-reading .feature-section .actions{display:flex;justify-content:center;flex-wrap:wrap}
+.volume .story-reading .feature-section h3{font-size:18px;text-align:center;line-height:1.6}
+.volume .story-reading .visit-facts,.volume .story-reading .generation-note{margin:24px auto;max-width:620px;padding:22px 24px;border:0;border-left:2px solid var(--story-line);background:var(--tint);border-radius:0}
+.volume .visit-facts dd{margin:6px 0 0;font-size:14px}
+.volume .models{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#c0d6e6;margin:28px auto;max-width:720px}
+.models div{background:var(--tint);font-size:12px;text-align:center;padding:24px 10px}
+.models strong{display:block;color:var(--tone);font:bold italic 34px/1.25 Georgia,serif;margin-bottom:10px}
+.volume .story-reading #history{background:#f5eee4;padding-inline:5%;border:0}
+.volume .story-reading .map-stop-list a{display:block;text-decoration:none;border-bottom:1px solid #becbc1;padding:15px 0;font-size:13px;line-height:1.9}
+.map-stop-list a:before{content:attr(data-num);font:italic 19px Georgia;color:var(--story-accent);margin-right:12px}
+.volume #tsubasa{max-width:100%;width:100%;padding:0}
+.volume #tsubasa section{margin:0 auto;padding:42px 0}
+.volume #tsubasa h2{font-size:clamp(21px,2.1vw,28px);margin:0 auto 24px;line-height:1.5}
+.volume #tsubasa section>p:not(.tag){font-size:15px;line-height:2;max-width:620px;margin:0 auto 16px;color:#374553}
+.volume #tsubasa .tag{font-size:12px;color:var(--story-accent);margin-bottom:10px}
+.volume #tsubasa :is(.names,.years,figure){margin:26px auto;max-width:720px}
+.volume #tsubasa #chapter-01{border:0;padding-top:34px}
+.journal .cover{min-height:0;padding:0;display:block;background-position:center 48%}
+.journal .cover-inner{padding:46px 0;width:min(88%,1120px);margin:auto}
+.journal .cover h1{font-size:clamp(36px,4vw,56px);line-height:1.28;margin:16px 0}
+.journal .cover p{font-size:15px;line-height:1.95;margin:0}
+.journal .pick{display:inline-block;font-size:13px;padding:8px 0;margin-top:18px;color:white;text-decoration:none;border-bottom:1px solid #efb779}
+.journal .shelf{width:min(88%,1120px);margin:auto;padding:42px 0}
+.journal .shelf-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.journal .shelf-head:after{display:none}
+.journal .shelf-head h2{font-size:25px;letter-spacing:.04em}
+.sort{display:flex;gap:16px}
+.sort button{background:none;border:none;padding:8px 0;color:#596472;font-size:13px;cursor:pointer}
+.sort button[aria-pressed=true]{border-bottom:2px solid #ab5930;color:#823915;font-weight:700}
+.journal .posters{gap:34px 26px}
+.journal .story-card .poster{display:block;background:none;box-shadow:none;border:0;border-radius:0}
+.journal .story-card .scene{aspect-ratio:1.85;overflow:hidden;border-radius:3px}
+.journal .story-card .scene:after,.journal .story-card .scene:before{display:none}
+.journal .story-card .caption{display:block;padding:14px 0 8px;position:relative;min-height:0}
+.journal .caption small{letter-spacing:.12em;font-size:11px;color:#945132}
+.journal .caption strong{display:block;font:600 23px/1.5 'Yu Mincho',serif;margin:4px 0}
+.journal .caption h3{font:400 14px/1.6 sans-serif;color:#485465}
+.journal .caption span{position:absolute;right:4px;top:34px;border:none;background:none;box-shadow:none}
+.journal .cr{font-size:10px;text-align:left;margin:0}
+@media(max-width:760px){
+.volume .story-stage .stage-deck{font-size:clamp(12px,3.56vw,14px)}
+.volume .story-stage .cover-shot figcaption{line-height:1.4}
+.volume #tsubasa section{padding-block:30px}
+.volume .story-reading .visit-facts{padding:16px}
+.journal .cover-inner{padding:36px 0 54px}
+.journal .shelf{padding-top:24px}
+.journal .shelf-head h2{font-size:21px}
+.journal .sort{gap:12px}
+.journal .sort button{font-size:12px}
+.journal .posters{grid-template-columns:1fr;gap:24px}
+.journal .caption strong{font-size:21px}
+.journal .cover p{font-size:14px}
+}
+.journal .cover-inner{position:relative;z-index:1}
+.journal .cover .byline{z-index:2}
+.volume #tsubasa h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
+.volume #tsubasa section>p.tag{font-size:12px;letter-spacing:.1em}
+.volume #tsubasa .names p.tag{font-size:12px}
+.volume #tsubasa .names .switch button{min-height:42px}
+.volume .story-reading #chapter-train h3:first-of-type{margin:0 auto 14px;font-size:16px;color:var(--tone)}
+@media(max-width:760px){
+.journal .cover:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#1318219c,transparent 95%);z-index:0}
+.journal .cover .label{color:#ffdda1}
+.journal .cover h1{text-shadow:0 1px 9px #0006}
+.volume #tsubasa{padding:0 5%;box-sizing:border-box}
+.volume #tsubasa section>p:not(.tag){line-height:1.9}
+.volume #tsubasa .names{padding:16px 12px}
+}
+@media(max-width:760px){
+.journal .cover:after{background:linear-gradient(90deg,rgba(12,19,29,.74),rgba(12,19,29,.48) 56%,transparent),linear-gradient(transparent 60%,#0b111ee0)}
+}
+
+.edition .video-cover{align-self:center;width:min(92%,690px);margin:24px 0;color:var(--title);min-width:0}
+.edition .video-cover figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:12px;line-height:1.65;margin:10px 0 0;color:inherit}
+.edition .video-cover figcaption a{color:inherit;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.edition .story-stage .film-jump{font-size:13px;color:#ffc2ae;margin-top:14px;text-underline-offset:4px}
+.edition #new-film{padding:36px 0 22px;text-align:center;scroll-margin-top:90px}
+.edition #new-film h2{font-size:clamp(22px,2.1vw,28px);margin:8px 0}
+.film-head p{font-size:12px;color:#933c32;letter-spacing:.12em}
+.edition .film-head a{font-size:13px}
+.edition .film-pics{margin:24px auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;text-align:left}
+.edition .film-pics figure{margin:0;min-width:0}
+.edition .film-pics .feature-photo img{aspect-ratio:16/9;width:100%;object-fit:cover}
+.edition .film-pics figcaption,.edition #new-film .past{font-size:12px;line-height:1.8;margin-top:9px}
+@media(max-width:760px){
+.edition .video-cover{width:88%;margin:0 auto 18px}
+.edition .video-cover figcaption{font-size:11px}
+.edition .film-pics{grid-template-columns:1fr}
+.edition .story-stage .film-jump{font-size:12px}
+}
+
+.edition .story-reading #new-film .film-head h2{text-align:center;width:100%;margin:8px auto 12px;}
+
+
+.edition .switcher[hidden],.journal .sort[hidden]{display:none}
+.edition .story-stage .video-cover{margin-block:24px;padding:0;background:none;border:0;box-shadow:none;min-width:0}
+.edition .video-cover .trailer-player,.edition .film-pics .trailer-player{aspect-ratio:16/9;border-radius:6px;overflow:hidden;width:100%;background:#132030}
+.edition .video-cover iframe,.edition .film-pics iframe{display:block;border:0;width:100%;height:100%}
+.edition .film-pics .new-film-trailer{margin:0;width:100%;padding:0;border:none}
+.edition .numbers b{font-size:clamp(20px,2.3vw,32px)}
+.edition .cover-shot figcaption{font-size:11px;line-height:1.6}
+.edition .cover-shot figcaption small{font-size:inherit}
+.edition.story-international .story-stage h1#article-title{font-size:clamp(29px,3.3vw,48px);overflow-wrap:anywhere;text-wrap:balance}
+.edition.story-international .stage-copy{min-width:0}
+.edition.story-international .story-stage h1 .copy-chunk{display:inline}
+.edition.story-international .story-stage h1 .stage-subtitle{display:block}
+@media(max-width:760px){
+ .edition .story-stage .video-cover{margin:0 auto 18px}
+ .edition .switcher button{padding:10px;font-size:12px}
+ .edition.story-international .video-cover figcaption{display:block}
+ .edition .numbers b{font-size:18px}
+}

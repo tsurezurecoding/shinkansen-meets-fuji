@@ -793,7 +793,7 @@ test('omamori editions use focused checks and reject unrelated content or depend
 });
 
 test('story editorial release covers ten editions and display variants, excluding unrelated work',()=>{
-  const files=['scripts/generate-story-window-pages.mjs','scripts/shared/story-editorial.mjs','story-window-editorial.css','story-window.js',
+  const files=['scripts/generate-story-window-pages.mjs','scripts/shared/story-editorial.mjs','scripts/shared/story-layout.mjs','en/stories/captain-tsubasa.html','story-window-editorial.css','story-window.js',
     'data/story-window/en/godzilla.html','data/story-window/th/ui.json','th/stories/shinkalion.html','stories/index.html',
     'images/story-window/display/shinjuku-street-kakidai-480.webp','scripts/content-metadata.json','sitemap.xml','content-manifest.json'];
   const plan=chooseReleaseScope(files.map(change));
