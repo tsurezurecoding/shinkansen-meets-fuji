@@ -2120,7 +2120,8 @@ function amazonCardsScope(changes) {
     ...['guide', 'zukan', 'start'].map(name => `scripts/templates/site-source/${name}.html.tpl`),
     'scripts/shared/amazon-card.mjs', 'scripts/generate-727-page.mjs', 'scripts/generate-castle-page.mjs',
     'scripts/generate-language-mirrors.mjs', 'scripts/generate-spot-pages.mjs', 'site-adsense.js', 'site-runtime.json', 'content-manifest.json',
-    'scripts/site-adsense.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.mjs']);
+    'scripts/site-adsense.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.mjs',
+    'images/affiliate/start-charging-ai.webp']);
   if (!changes.some(change => change.path === 'scripts/shared/amazon-card.mjs') ||
       !changes.every(({path: file, status}) => ['A', 'M'].includes(status) && inputs.has(file))) return null;
   return {

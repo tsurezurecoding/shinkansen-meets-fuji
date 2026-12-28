@@ -265,7 +265,7 @@ html.mado-embedded-web .amazon-card,html.is-native-app .amazon-card{display:none
 <aside class="amazon-card" data-amazon-card data-cta-id="affiliate_start_B0FMHZ3KVP_inline" data-offer="philips_dlp4351cb" data-page-context="start" aria-label="広告">
   <p class="amazon-card-ad"><b>広告</b>Amazonのアソシエイトとして、道草は適格販売により収入を得ています。</p>
   <a class="amazon-card-link" href="https://www.amazon.co.jp/dp/B0FMHZ3KVP?tag=programmasavo-22" target="_blank" rel="sponsored nofollow noopener">
-    <span class="amazon-card-photo"><img src="images/thumbs/20240114_sagami_fuji_odawara_michikusa.webp" width="960" height="540" loading="lazy" decoding="async" alt="" style="object-position:48% 50%"></span>
+    <span class="amazon-card-photo"><img src="images/affiliate/start-charging-ai.webp" width="504" height="412" loading="lazy" decoding="async" alt="AIで作ったイメージ。列車の窓側の席で、テーブルに置いたスマホを充電している手元" style="object-position:45% 78%"></span>
     <span class="amazon-card-body">
       <span class="amazon-card-lead">車窓を撮る日は、スマホの充電も。</span>
       <span class="amazon-card-item"><span><span class="amazon-card-title">Philips モバイルバッテリー 15000mAh</span><span class="amazon-card-meta">ケーブル・コンセント一体型 DLP4351CB／約330g</span></span></span>
@@ -273,7 +273,7 @@ html.mado-embedded-web .amazon-card,html.is-native-app .amazon-card{display:none
       <span class="amazon-card-button">Amazonで見る ↗</span>
     </span>
   </a>
-  <p class="amazon-card-credit">写真は、新幹線から撮った富士山です。商品の写真ではありません。</p>
+  <p class="amazon-card-credit">AIで作ったイメージです。商品の写真ではありません。</p>
 </aside>
 <script>
 (function () {

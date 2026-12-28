@@ -1,5 +1,5 @@
 // 日本語ページのAmazonカード。1ページ1枚まで。英語ほかの言語には出さない。
-// 大きい写真はこのサイトの車窓写真で、商品の写真ではない。価格と在庫は書かない。
+// 大きい写真はこのサイトの車窓写真（列車選択だけAI生成画像）で、商品の写真ではない。価格と在庫は書かない。
 // data-affiliate-module を付けると style.css の停止スイッチで消えるので付けない。
 const TAG = 'programmasavo-22';
 const esc = value => String(value).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
@@ -44,8 +44,10 @@ export const AMAZON_CARDS = Object.freeze({
     lead: '車窓を撮る日は、スマホの充電も。',
     title: 'Philips モバイルバッテリー 15000mAh', meta: 'ケーブル・コンセント一体型 DLP4351CB／約330g',
     why: 'USB-CとLightningのケーブル、コンセントに挿すプラグまで付いた1台です。充電器とケーブルを別に持たずに済みます。',
-    photo: 'images/thumbs/20240114_sagami_fuji_odawara_michikusa.webp', position: '48% 50%',
-    note: '写真は、新幹線から撮った富士山です。商品の写真ではありません。',
+    // 会長が作ったAI生成画像の切り抜き。AIで作ったことを、画像の下と代替テキストの両方に書く。
+    photo: 'images/affiliate/start-charging-ai.webp', position: '45% 78%', size: [504, 412],
+    alt: 'AIで作ったイメージ。列車の窓側の席で、テーブルに置いたスマホを充電している手元',
+    note: 'AIで作ったイメージです。商品の写真ではありません。',
   },
 });
 
@@ -116,11 +118,12 @@ export function amazonCard(id) {
   if (!c) throw Error('Unknown Amazon card: ' + id);
   if (!/^[A-Z0-9]{10}$/.test(c.asin)) throw Error('Invalid ASIN: ' + id);
   const url = `https://www.amazon.co.jp/dp/${c.asin}?tag=${TAG}`;
+  const [width, height] = c.size || [960, 540];
   const product = c.product ? `<img src="${esc(c.product.src)}" width="80" height="80" loading="lazy" decoding="async" alt="${esc(c.product.alt)}">` : '';
   return `<aside class="amazon-card" data-amazon-card data-cta-id="${esc(c.cta)}" data-offer="${esc(c.offer)}" data-page-context="${esc(c.page)}" aria-label="広告">
   <p class="amazon-card-ad"><b>広告</b>Amazonのアソシエイトとして、道草は適格販売により収入を得ています。</p>
   <a class="amazon-card-link" href="${url}" target="_blank" rel="sponsored nofollow noopener">
-    <span class="amazon-card-photo"><img src="${esc(c.photo)}" width="960" height="540" loading="lazy" decoding="async" alt="" style="object-position:${c.position}"></span>
+    <span class="amazon-card-photo"><img src="${esc(c.photo)}" width="${width}" height="${height}" loading="lazy" decoding="async" alt="${esc(c.alt || '')}" style="object-position:${c.position}"></span>
     <span class="amazon-card-body">
       <span class="amazon-card-lead">${esc(c.lead)}</span>
       <span class="amazon-card-item">${product}<span><span class="amazon-card-title">${esc(c.title)}</span><span class="amazon-card-meta">${esc(c.meta)}</span></span></span>

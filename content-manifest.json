@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "a33f0df8d47c00fa",
+  "contentVersion": "a90d01bc2b776b38",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -9805,8 +9805,8 @@
     {
       "path": "start.html",
       "url": "https://www.michikusa-travel.com/start.html",
-      "bytes": 32316,
-      "sha256": "4abe4859edba251a003adb86f5bf1569d499b3f068d4bd38b69b2ee9bb00e71c"
+      "bytes": 32395,
+      "sha256": "4cabcbd28258c711a41aca7fdf1db9d6a5cb8ff7a38122a078103110afb1a6e2"
     },
     {
       "path": "stations.css",
