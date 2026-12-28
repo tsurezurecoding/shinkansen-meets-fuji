@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6e6bd6a7eadf16bd",
+  "contentVersion": "eb1bf1f1bfb4918d",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -13,8 +13,8 @@
     {
       "path": "727-collection.html",
       "url": "https://www.michikusa-travel.com/727-collection.html",
-      "bytes": 29472,
-      "sha256": "5b380ffab8997c1b0ec67dc432983e751efd29eacb4fb47b89ef5ab2c46ef00d"
+      "bytes": 30479,
+      "sha256": "f7e7faa0bd1970e35b14bb6c5fd79a6fb39ab7a2c7968b0242b9562bcdabfedb"
     },
     {
       "path": "727-collection.js",
@@ -1447,8 +1447,8 @@
     {
       "path": "castles.html",
       "url": "https://www.michikusa-travel.com/castles.html",
-      "bytes": 31867,
-      "sha256": "0b5fa2bfb1c8903f4d779c120efa0cd87550bddd795a1169976c01bab7336610"
+      "bytes": 37105,
+      "sha256": "815358781d349be09558ab1cdccc0c58a5cb1c0380b9b8fcad4759b03d1e98e6"
     },
     {
       "path": "chrome.css",
@@ -3889,8 +3889,8 @@
     {
       "path": "guide.html",
       "url": "https://www.michikusa-travel.com/guide.html",
-      "bytes": 87978,
-      "sha256": "b2ec32674e5612f4016208a562c4717b6e4313107171da94efbde1e7d8012aba"
+      "bytes": 93222,
+      "sha256": "ab85549c82f2a79b446b71691d15fc5eb5f51f0d2129b6a29e63c70238f2972e"
     },
     {
       "path": "hanabi.css",
@@ -9673,8 +9673,8 @@
     {
       "path": "site-adsense.js",
       "url": "https://www.michikusa-travel.com/site-adsense.js",
-      "bytes": 13818,
-      "sha256": "b35e83b15d95d731cb240c9214ca0f25052fb2b2ddf2f6e108e50253dfe7c235"
+      "bytes": 13947,
+      "sha256": "1236e2598722d1302ff32409c7d3247bf08dd83b26ecec4fdbaf6f8ef11e30e3"
     },
     {
       "path": "site-chrome.js",
@@ -9692,7 +9692,7 @@
       "path": "site-runtime.json",
       "url": "https://www.michikusa-travel.com/site-runtime.json",
       "bytes": 4459,
-      "sha256": "e72faf9f9f6f82ba23a6025d44a0492aee83d135dd275c8f4e2d6af42148dbaf"
+      "sha256": "e3038cdf169925957252a858fd8aaf9359838f448dd9a0f14d123281305d69fa"
     },
     {
       "path": "sparkling-dreams.html",

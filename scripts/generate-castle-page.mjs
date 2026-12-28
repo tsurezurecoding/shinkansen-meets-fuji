@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { thumbnailSrc } from './shared/geo.mjs';
 import { assetVersion } from './shared/asset-version.mjs';
 import { ANALYTICS } from './shared/feature-page.mjs';
+import { AMAZON_CARD_STYLE, amazonCard } from './shared/amazon-card.mjs';
 import { SANYO_CASTLES as sanyoEntries } from './shared/sanyo-castles.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const spots = vm.runInNewContext(fs.readFileSync(path.join(root, 'data.js'), 'utf8') + ';SPOTS');
@@ -178,7 +179,7 @@ ${detailHref ? `        <p class="cs-more"><a href="${detailHref}">${pick(`${esc
   <meta name="twitter:image:alt" content="${heroAlt}">
   <script type="application/ld+json">${JSON.stringify(json)}</script>
   <script src="${prefix}language-router.js?v=${assetVersion('language-router.js')}"></script>
-  ${ANALYTICS.withEmbeddedGuard}
+  ${en ? '' : AMAZON_CARD_STYLE + '\n  '}${ANALYTICS.withEmbeddedGuard}
 </head>
 <body class="castles-page spot-page spot-page-utility" data-page="castles" data-spot-page-shared-context="utility" data-spot-page-shared-lang="${lang}" data-spot-page-shared-root="${en ? '../' : './'}" data-spot-page-shared-route="castles.html">
   <div data-spot-page-shared-module="topbar"></div>
@@ -280,7 +281,7 @@ ${sanyoEntries.map(sanyoCard).join('\n')}
     </ul>
   </section>
 
-  <section class="cs-next" aria-labelledby="csNextTitle">
+${en ? '' : amazonCard('castles') + '\n\n'}  <section class="cs-next" aria-labelledby="csNextTitle">
     <div class="cs-card">
       <h2 id="csNextTitle">${pick('次の乗車で、探してみる', 'Look for them on your next ride')}</h2>
       <p><span data-app-redundant>${pick('乗る列車を選ぶと、城の通過時刻を調べられます。', 'Choose your train for estimated passing times. ' )}</span>${pick('見つけた城はスタンプ帖に記録すると「城ハンター」のメダルが育ちます。', 'Record the castles you spot in your Window Stamps to grow the Castle Hunter medal.')}</p>

@@ -172,7 +172,8 @@
           var rect = sections[j].getBoundingClientRect();
           if (rect.height <= 0) break;
           chosen = sections[j];
-          if ((rect.bottom - articleTop) >= 1200) break;
+          // Never stack this slot directly under a page's own product card.
+          if ((rect.bottom - articleTop) >= 1200 && !sections[j].querySelector('[data-amazon-card]')) break;
         }
         return { node: chosen, insert: 'after', position: 'after-chapter', inArticle: true };
       }

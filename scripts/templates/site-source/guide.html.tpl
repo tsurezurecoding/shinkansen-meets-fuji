@@ -92,6 +92,28 @@
     }
   ]
 }</script>
+  <style>
+.amazon-card{margin:32px 0;text-align:left;color:var(--ink);font-family:var(--font-sans)}
+.amazon-card p{margin:0}
+.amazon-card .amazon-card-ad{margin:0 0 8px;font-size:11px;line-height:1.7;color:var(--ink-soft)}
+.amazon-card .amazon-card-ad b{display:inline-block;margin-right:8px;padding:0 7px;border:1px solid currentColor;border-radius:3px;font-weight:700}
+.amazon-card a.amazon-card-link{display:flex;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none}
+.amazon-card a.amazon-card-link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.amazon-card .amazon-card-photo{position:relative;flex:0 0 42%;min-height:230px;background:var(--night)}
+.amazon-card .amazon-card-photo img{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;border-radius:0;object-fit:cover}
+.amazon-card .amazon-card-body{display:block;flex:1;min-width:0;align-self:center;padding:22px 24px}
+.amazon-card .amazon-card-lead{display:block;font-size:12px;font-weight:700;line-height:1.6;color:#a84526}
+.amazon-card .amazon-card-item{display:flex;align-items:center;gap:14px;margin:4px 0 8px}
+.amazon-card .amazon-card-item img{flex:0 0 80px;width:80px;height:80px;margin:0;border-radius:0;object-fit:contain}
+.amazon-card .amazon-card-title{display:block;font-family:var(--font-serif);font-size:19px;font-weight:700;line-height:1.5}
+.amazon-card .amazon-card-meta{display:block;margin-top:3px;font-size:12px;line-height:1.6;color:var(--ink-soft)}
+.amazon-card .amazon-card-why{display:block;font-size:14px;line-height:1.8}
+.amazon-card .amazon-card-button{display:inline-block;margin-top:14px;padding:10px 22px;border-radius:99px;background:var(--night);color:#fff;font-size:14px;font-weight:700;line-height:1.5}
+.amazon-card a.amazon-card-link:hover .amazon-card-button{background:var(--night-2)}
+.amazon-card .amazon-card-credit{margin:8px 0 0;font-size:11px;line-height:1.7;color:var(--ink-soft)}
+html.mado-embedded-web .amazon-card,html.is-native-app .amazon-card{display:none!important}
+@media(max-width:600px){.amazon-card a.amazon-card-link{display:block}.amazon-card .amazon-card-photo{display:block;min-height:0;height:150px}.amazon-card .amazon-card-body{padding:16px 16px 18px}.amazon-card .amazon-card-title{font-size:17px}.amazon-card .amazon-card-button{display:block;text-align:center}}
+</style>
   <!-- ANDROID_APP_INVITE_RESET_START -->
 <script>/* Consumed before the existing GA initializer; never overrides invite eligibility. */
 (function () {
@@ -401,6 +423,47 @@
         <h2>富士山の雲も楽しむ</h2>
         <p>山頂に帽子のような雲が重なったら、笠雲かもしれません。山の隣に浮かぶつるし雲も、車窓の楽しみの一つ。<a href="window-moments.html#clouds">笠雲・つるし雲の見分け方と、実際の投稿</a>を「一度きりの車窓」に集めています。</p>
       </section>
+
+<aside class="amazon-card" data-amazon-card data-cta-id="affiliate_guide_4492046046_inline" data-offer="book_4492046046" data-page-context="guide" aria-label="広告">
+  <p class="amazon-card-ad"><b>広告</b>Amazonのアソシエイトとして、道草は適格販売により収入を得ています。</p>
+  <a class="amazon-card-link" href="https://www.amazon.co.jp/dp/4492046046?tag=programmasavo-22" target="_blank" rel="sponsored nofollow noopener">
+    <span class="amazon-card-photo"><img src="images/thumbs/20240211_fuji_michikusa.webp" width="960" height="540" loading="lazy" decoding="async" alt="" style="object-position:62% 60%"></span>
+    <span class="amazon-card-body">
+      <span class="amazon-card-lead">富士山のあとも、窓は続く。</span>
+      <span class="amazon-card-item"><span><span class="amazon-card-title">東海道新幹線の車窓は、こんなに面白い！</span><span class="amazon-card-meta">栗原 景 著／東洋経済新報社</span></span></span>
+      <span class="amazon-card-why">東京〜新大阪の82か所を、現地の取材をもとに紹介する本です。富士山の見える場所や、新幹線が渡る川も載っています。</span>
+      <span class="amazon-card-button">Amazonで見る ↗</span>
+    </span>
+  </a>
+  <p class="amazon-card-credit">写真は、新幹線から撮った富士山です。本の表紙ではありません。</p>
+</aside>
+<script>
+(function () {
+  var block = document.querySelector('[data-amazon-card]');
+  if (!block) return;
+  var link = block.querySelector('a'), seen = false, timer = null, ratio = 0;
+  function emit(name) {
+    if (window.MADO_ANALYTICS_DISABLED !== false || typeof window.gtag !== 'function') return false;
+    try { if (localStorage.getItem('mado-ga-optout') === '1') return false; } catch (error) { return false; }
+    window.gtag('event', name, { cta_id: block.dataset.ctaId, affiliate_partner: 'amazon', affiliate_offer: block.dataset.offer, language: 'ja', page_context: block.dataset.pageContext });
+    return true;
+  }
+  link.addEventListener('click', function () { emit('affiliate_click'); });
+  function update() {
+    if (timer !== null) { clearTimeout(timer); timer = null; }
+    if (seen || ratio < 0.5 || document.visibilityState !== 'visible') return;
+    timer = setTimeout(function () {
+      timer = null;
+      if (ratio >= 0.5 && document.visibilityState === 'visible' && emit('affiliate_module_view')) seen = true;
+    }, 1000);
+  }
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) { ratio = entries[0].isIntersecting ? entries[0].intersectionRatio : 0; update(); }, { threshold: [0, 0.5, 1] });
+    observer.observe(block);
+    document.addEventListener('visibilitychange', update);
+  }
+})();
+</script>
 
       <section class="spot-page-section guide-feature-section" id="seat">
         <div class="section-head"><p class="eyebrow">SEAT E</p><h2>E席の取り方、3ステップ</h2></div>

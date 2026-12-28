@@ -13,6 +13,7 @@ function harness({
   map = true,
   sectionCount = 0,
   sectionHeights = [],
+  cardSection = -1,
   showcase = true,
   contentRail = false,
   footer = false,
@@ -33,7 +34,7 @@ function harness({
     sectionsHtml = `<section class="spot-page-section"><h2>物語</h2></section><section class="spot-static-map"><h2>位置の目安</h2></section><section class="spot-page-section"><h2>コツ</h2></section>`;
   } else if (sectionCount > 0) {
     for (let i = 0; i < sectionCount; i++) {
-      sectionsHtml += `<section class="chapter" data-ch="${i}"><h2>章${i + 1}</h2></section>`;
+      sectionsHtml += `<section class="chapter" data-ch="${i}"><h2>章${i + 1}</h2>${i === cardSection ? '<aside data-amazon-card></aside>' : ''}</section>`;
     }
   } else {
     sectionsHtml = `<p>本文</p>`;
@@ -206,6 +207,20 @@ test('multi-section guides and features skip short intros and mount after the fi
   assert.equal(guideAd.getAttribute('data-site-ad-position'), 'after-chapter');
   // Section 0 is 2400px (>=1200px), so it inserts right after section 0.
   assert.equal(guideAd.previousElementSibling.getAttribute('data-ch'), '0');
+});
+
+test('the shared slot is never stacked directly under a chapter that ends with a product card', t => {
+  const h = harness({
+    url: 'https://www.michikusa-travel.com/727-collection.html',
+    map: false,
+    sectionCount: 5,
+    sectionHeights: [1400, 600, 2400, 900, 500],
+    cardSection: 0,
+  });
+  t.after(() => h.close());
+  const ad = h.doc.getElementById('mado-site-ad-article');
+  assert.ok(ad);
+  assert.equal(ad.previousElementSibling.getAttribute('data-ch'), '1');
 });
 
 test('single-section list pages (e.g. factories) fall back to before-footer; stories mount nothing', t => {
