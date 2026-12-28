@@ -4,6 +4,7 @@ import {STORY_ROUTES,STORY_LANGUAGES,withStoryWindowLinks} from './shared/story-
 import { readSiteSource, finalizeSiteChrome } from './shared/site-chrome.mjs';
 import {withHomeEntry} from './shared/home-entry.mjs';
 import { stripJaTrainWindow } from './shared/train-window-preview.mjs';
+import { stripAmazonCard } from './shared/amazon-card.mjs';
 import { tokyoSightlineHead, tokyoSightlineHTML } from './shared/tokyo-sightline.mjs';
 import { fujimiSightlineHead, fujimiSightlineHTML } from './shared/fujimi-sightline.mjs';
 import { withAndroidAppInvite } from './shared/android-app-invite.mjs';
@@ -1757,7 +1758,7 @@ function englishAppIndexHTML() {
     ["本文へ移動", "Skip to content"],
   ];
   const japaneseStart = readSiteSource(appDir, "start.html");
-  let html = stripJaTrainWindow(japaneseStart)
+  let html = stripJaTrainWindow(stripAmazonCard(japaneseStart))
     .replace('<html lang="ja">', '<html lang="en">')
     .replace(
       '<meta name="viewport" content="width=device-width, initial-scale=1">',

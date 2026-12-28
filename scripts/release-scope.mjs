@@ -2119,7 +2119,7 @@ function amazonCardsScope(changes) {
   const inputs = new Set(['727-collection.html', 'castles.html', 'guide.html', 'zukan.html', 'start.html',
     ...['guide', 'zukan', 'start'].map(name => `scripts/templates/site-source/${name}.html.tpl`),
     'scripts/shared/amazon-card.mjs', 'scripts/generate-727-page.mjs', 'scripts/generate-castle-page.mjs',
-    'scripts/generate-language-mirrors.mjs', 'site-adsense.js', 'site-runtime.json', 'content-manifest.json',
+    'scripts/generate-language-mirrors.mjs', 'scripts/generate-spot-pages.mjs', 'site-adsense.js', 'site-runtime.json', 'content-manifest.json',
     'scripts/site-adsense.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.mjs']);
   if (!changes.some(change => change.path === 'scripts/shared/amazon-card.mjs') ||
       !changes.every(({path: file, status}) => ['A', 'M'].includes(status) && inputs.has(file))) return null;
