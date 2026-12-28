@@ -2114,9 +2114,25 @@ function igaUenoScope(changes, {factoryAssetVersionOnly = () => false} = {}) {
   };
 }
 
+// Japanese product cards touch five generated pages, the mirror generator and the shared ad module.
+function amazonCardsScope(changes) {
+  const inputs = new Set(['727-collection.html', 'castles.html', 'guide.html', 'zukan.html', 'start.html',
+    ...['guide', 'zukan', 'start'].map(name => `scripts/templates/site-source/${name}.html.tpl`),
+    'scripts/shared/amazon-card.mjs', 'scripts/generate-727-page.mjs', 'scripts/generate-castle-page.mjs',
+    'scripts/generate-language-mirrors.mjs', 'site-adsense.js', 'site-runtime.json', 'content-manifest.json',
+    'scripts/site-adsense.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.mjs']);
+  if (!changes.some(change => change.path === 'scripts/shared/amazon-card.mjs') ||
+      !changes.every(({path: file, status}) => ['A', 'M'].includes(status) && inputs.has(file))) return null;
+  return {
+    scope: 'full', needsDependencies: true, pagesCandidate: true,
+    reason: 'Japanese product cards change five pages, the language mirror source and the shared display-ad placement.',
+    commands: [['npm', 'run', 'verify'], node('--test', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.test.mjs')],
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = amazonCardsScope(inputs) || supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
