@@ -327,6 +327,7 @@ function journeyHarness({
   spotCount = 8,
   journeyRailWidth = 300,
   timelineAdWidth = 0,
+  productCard = false,
 } = {}) {
   const items = ['<li class="tl-station">東京</li>'];
   for (let i = 1; i <= spotCount; i++) {
@@ -338,7 +339,7 @@ function journeyHarness({
     `<div class="journey-form-pane"><div class="setup-card"></div>` +
     (withSpView ? `<details id="sp-view" open><summary>見本</summary></details>` : `<div class="train-entry-help"><p>help</p></div>`) +
     `</div>` +
-    `<div class="journey-timeline-pane"><section id="timelineSection"><ol class="timeline" id="timeline">${items.join('')}</ol><div id="timeline-calculation-note"></div></section></div>` +
+    `<div class="journey-timeline-pane"><section id="timelineSection"><ol class="timeline" id="timeline">${items.join('')}</ol><div id="timeline-calculation-note"></div></section>${productCard ? '<aside data-amazon-card></aside>' : ''}</div>` +
     `</div></section><section class="content-rail-section"></section><footer class="footer"></footer></body></html>`;
   const dom = new JSDOM(html, { url });
   const observers = [];
@@ -401,6 +402,13 @@ test('Journey (start.html) PC (>=900px): mounts below #sp-view / help in left pa
     assert.equal(railAd.querySelectorAll('ins.adsbygoogle').length, 1);
     assert.equal(mobileAd.querySelectorAll('ins.adsbygoogle').length, 0);
   }
+});
+
+test('Journey (start.html) with its own product card keeps only the PC left rail slot', t => {
+  const h = journeyHarness({ productCard: true });
+  t.after(() => h.close());
+  assert.ok(h.doc.getElementById('mado-site-ad-journey-rail'));
+  assert.equal(h.doc.getElementById('mado-site-ad-article'), null);
 });
 
 test('Journey (start.html) Mobile (<900px): mounts once at bottom of #timelineSection and survives timeline re-renders', t => {

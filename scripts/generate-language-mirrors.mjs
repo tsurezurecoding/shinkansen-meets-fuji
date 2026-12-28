@@ -1,3 +1,4 @@
+import { stripAmazonCard } from './shared/amazon-card.mjs';
 import {withStoryWindowLinks} from './shared/story-window.mjs';
 import { readSiteSource, finalizeSiteChrome } from './shared/site-chrome.mjs';
 import { sanyoGallery } from "./shared/sanyo-discovery.mjs";
@@ -177,8 +178,7 @@ function bakeEnglishI18n(html, messages) {
 function mirrorPage(page, messages) {
   const jaUrl = page.source === "index.html" ? `${siteRoot}/` : `${siteRoot}/${page.source}`;
   const enUrl = `${siteRoot}/${page.output.replace(/index\.html$/, "")}`;
-  const source = readSiteSource(appDir, page.source)
-    .replace(/\s*<!-- ZUKAN_ADSENSE_JA_START -->[\s\S]*?<!-- ZUKAN_ADSENSE_JA_END -->/, '');
+  const source = stripAmazonCard(readSiteSource(appDir, page.source));
   return localizeEnglishRail((page.bakeI18n ? bakeEnglishI18n(source, messages) : source)
     .replace('<html lang="ja">', '<html lang="en">')
     .replace(

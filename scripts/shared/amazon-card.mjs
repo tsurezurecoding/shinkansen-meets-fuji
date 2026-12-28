@@ -31,6 +31,22 @@ export const AMAZON_CARDS = Object.freeze({
     photo: 'images/thumbs/20261107_kiyosu-castle_5194_michikusa.webp', position: '62% 40%',
     note: '写真は、新幹線から撮った清洲城です。本の表紙ではありません。',
   },
+  zukan: {
+    asin: '4492046046', offer: 'book_4492046046', cta: 'affiliate_zukan_4492046046_inline', page: 'zukan',
+    lead: '図鑑の続きを、本でも。',
+    title: '東海道新幹線の車窓は、こんなに面白い！', meta: '栗原 景 著／東洋経済新報社',
+    why: '東京〜新大阪の82か所を、現地の取材をもとに紹介する本です。富士山だけでなく、新幹線が渡る川も載っています。',
+    photo: 'images/thumbs/20260516_hamanako_seaside_1_michikusa.webp', position: '40% 50%',
+    note: '写真は、新幹線から撮った浜名湖です。本の表紙ではありません。',
+  },
+  start: {
+    asin: 'B0FMHZ3KVP', offer: 'philips_dlp4351cb', cta: 'affiliate_start_B0FMHZ3KVP_inline', page: 'start',
+    lead: '車窓を撮る日は、スマホの充電も。',
+    title: 'Philips モバイルバッテリー 15000mAh', meta: 'ケーブル・コンセント一体型 DLP4351CB／約330g',
+    why: 'USB-CとLightningのケーブル、コンセントに挿すプラグまで付いた1台です。充電器とケーブルを別に持たずに済みます。',
+    photo: 'images/thumbs/20240114_sagami_fuji_odawara_michikusa.webp', position: '48% 50%',
+    note: '写真は、新幹線から撮った富士山です。商品の写真ではありません。',
+  },
 });
 
 export const AMAZON_CARD_STYLE = `<style>
@@ -84,6 +100,16 @@ const SCRIPT = `<script>
   }
 })();
 </script>`;
+
+// 図鑑と列車選択の雛形に置く形。目印ごと、ほかの言語の生成で取り除く。
+export function amazonCardBlock(id, box) {
+  return `<!-- JA_AMAZON_CARD:START -->\n${AMAZON_CARD_STYLE}\n<div style="${box}">\n${amazonCard(id)}\n</div>\n<!-- JA_AMAZON_CARD:END -->`;
+}
+export const AMAZON_CARD_BOX = Object.freeze({
+  zukan: 'max-width:760px;margin:0 auto;padding:0 20px',
+  start: 'max-width:700px;margin:0 auto',
+});
+export const stripAmazonCard = html => html.replace(/\s*<!-- JA_AMAZON_CARD:START -->[\s\S]*?<!-- JA_AMAZON_CARD:END -->/g, '');
 
 export function amazonCard(id) {
   const c = AMAZON_CARDS[id];

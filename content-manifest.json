@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "eb1bf1f1bfb4918d",
+  "contentVersion": "ddb0c91fc5875282",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -9673,8 +9673,8 @@
     {
       "path": "site-adsense.js",
       "url": "https://www.michikusa-travel.com/site-adsense.js",
-      "bytes": 13947,
-      "sha256": "1236e2598722d1302ff32409c7d3247bf08dd83b26ecec4fdbaf6f8ef11e30e3"
+      "bytes": 14095,
+      "sha256": "ac55eda86b488c18e7947b81ad435a758ca39f2f4b538597f285fae8f5b5ba30"
     },
     {
       "path": "site-chrome.js",
@@ -9692,7 +9692,7 @@
       "path": "site-runtime.json",
       "url": "https://www.michikusa-travel.com/site-runtime.json",
       "bytes": 4459,
-      "sha256": "e3038cdf169925957252a858fd8aaf9359838f448dd9a0f14d123281305d69fa"
+      "sha256": "eea5429a0df37bff65e0e3c59ffd9e4d421b5dd266e35bf1540f4d55e307805a"
     },
     {
       "path": "sparkling-dreams.html",
@@ -9805,8 +9805,8 @@
     {
       "path": "start.html",
       "url": "https://www.michikusa-travel.com/start.html",
-      "bytes": 26937,
-      "sha256": "4fdb0980be457e5fa0f79329e26f9207e085326411209ce8d94272f868879b00"
+      "bytes": 32316,
+      "sha256": "4abe4859edba251a003adb86f5bf1569d499b3f068d4bd38b69b2ee9bb00e71c"
     },
     {
       "path": "stations.css",
@@ -12055,8 +12055,8 @@
     {
       "path": "zukan.html",
       "url": "https://www.michikusa-travel.com/zukan.html",
-      "bytes": 28548,
-      "sha256": "b80084262e38d4983d9ae6cfa6cd7527bf99cc176e798716fbb91b5df89cb757"
+      "bytes": 32591,
+      "sha256": "1ea41049fec1b3bde59a4bdcb06c719c08184246bd871f97f7b1e60e0dc8b989"
     }
   ],
   "audioPacks": [

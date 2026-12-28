@@ -198,7 +198,8 @@
     }
     var timelineHost = doc.querySelector('.journey-desktop-grid #timelineSection') ||
                        doc.querySelector('.journey-desktop-grid .journey-timeline-pane');
-    if (timelineHost && !doc.getElementById('mado-site-ad-article')) {
+    // A page's own product card takes the place of the slot under the timeline.
+    if (timelineHost && !doc.getElementById('mado-site-ad-article') && !doc.querySelector('.journey-timeline-pane [data-amazon-card]')) {
       var timelineBox = createBox('mado-site-ad-article', 'site-ad-timeline', 'timeline-after');
       timelineHost.appendChild(timelineBox);
       observeBox(timelineBox);
