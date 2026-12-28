@@ -13,6 +13,7 @@ function harness({
   map = true,
   sectionCount = 0,
   sectionHeights = [],
+  cardSection = -1,
   showcase = true,
   contentRail = false,
   footer = false,
@@ -33,7 +34,7 @@ function harness({
     sectionsHtml = `<section class="spot-page-section"><h2>物語</h2></section><section class="spot-static-map"><h2>位置の目安</h2></section><section class="spot-page-section"><h2>コツ</h2></section>`;
   } else if (sectionCount > 0) {
     for (let i = 0; i < sectionCount; i++) {
-      sectionsHtml += `<section class="chapter" data-ch="${i}"><h2>章${i + 1}</h2></section>`;
+      sectionsHtml += `<section class="chapter" data-ch="${i}"><h2>章${i + 1}</h2>${i === cardSection ? '<aside data-amazon-card></aside>' : ''}</section>`;
     }
   } else {
     sectionsHtml = `<p>本文</p>`;
@@ -208,6 +209,20 @@ test('multi-section guides and features skip short intros and mount after the fi
   assert.equal(guideAd.previousElementSibling.getAttribute('data-ch'), '0');
 });
 
+test('the shared slot is never stacked directly under a chapter that ends with a product card', t => {
+  const h = harness({
+    url: 'https://www.michikusa-travel.com/727-collection.html',
+    map: false,
+    sectionCount: 5,
+    sectionHeights: [1400, 600, 2400, 900, 500],
+    cardSection: 0,
+  });
+  t.after(() => h.close());
+  const ad = h.doc.getElementById('mado-site-ad-article');
+  assert.ok(ad);
+  assert.equal(ad.previousElementSibling.getAttribute('data-ch'), '1');
+});
+
 test('single-section list pages (e.g. factories) fall back to before-footer; stories mount nothing', t => {
   const factoryLike = harness({
     url: 'https://www.michikusa-travel.com/factories.html',
@@ -312,6 +327,7 @@ function journeyHarness({
   spotCount = 8,
   journeyRailWidth = 300,
   timelineAdWidth = 0,
+  productCard = false,
 } = {}) {
   const items = ['<li class="tl-station">東京</li>'];
   for (let i = 1; i <= spotCount; i++) {
@@ -323,7 +339,7 @@ function journeyHarness({
     `<div class="journey-form-pane"><div class="setup-card"></div>` +
     (withSpView ? `<details id="sp-view" open><summary>見本</summary></details>` : `<div class="train-entry-help"><p>help</p></div>`) +
     `</div>` +
-    `<div class="journey-timeline-pane"><section id="timelineSection"><ol class="timeline" id="timeline">${items.join('')}</ol><div id="timeline-calculation-note"></div></section></div>` +
+    `<div class="journey-timeline-pane"><section id="timelineSection"><ol class="timeline" id="timeline">${items.join('')}</ol><div id="timeline-calculation-note"></div></section>${productCard ? '<aside data-amazon-card></aside>' : ''}</div>` +
     `</div></section><section class="content-rail-section"></section><footer class="footer"></footer></body></html>`;
   const dom = new JSDOM(html, { url });
   const observers = [];
@@ -386,6 +402,13 @@ test('Journey (start.html) PC (>=900px): mounts below #sp-view / help in left pa
     assert.equal(railAd.querySelectorAll('ins.adsbygoogle').length, 1);
     assert.equal(mobileAd.querySelectorAll('ins.adsbygoogle').length, 0);
   }
+});
+
+test('Journey (start.html) with its own product card keeps only the PC left rail slot', t => {
+  const h = journeyHarness({ productCard: true });
+  t.after(() => h.close());
+  assert.ok(h.doc.getElementById('mado-site-ad-journey-rail'));
+  assert.equal(h.doc.getElementById('mado-site-ad-article'), null);
 });
 
 test('Journey (start.html) Mobile (<900px): mounts once at bottom of #timelineSection and survives timeline re-renders', t => {

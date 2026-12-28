@@ -172,7 +172,8 @@
           var rect = sections[j].getBoundingClientRect();
           if (rect.height <= 0) break;
           chosen = sections[j];
-          if ((rect.bottom - articleTop) >= 1200) break;
+          // Never stack this slot directly under a page's own product card.
+          if ((rect.bottom - articleTop) >= 1200 && !sections[j].querySelector('[data-amazon-card]')) break;
         }
         return { node: chosen, insert: 'after', position: 'after-chapter', inArticle: true };
       }
@@ -197,7 +198,8 @@
     }
     var timelineHost = doc.querySelector('.journey-desktop-grid #timelineSection') ||
                        doc.querySelector('.journey-desktop-grid .journey-timeline-pane');
-    if (timelineHost && !doc.getElementById('mado-site-ad-article')) {
+    // A page's own product card takes the place of the slot under the timeline.
+    if (timelineHost && !doc.getElementById('mado-site-ad-article') && !doc.querySelector('.journey-timeline-pane [data-amazon-card]')) {
       var timelineBox = createBox('mado-site-ad-article', 'site-ad-timeline', 'timeline-after');
       timelineHost.appendChild(timelineBox);
       observeBox(timelineBox);
