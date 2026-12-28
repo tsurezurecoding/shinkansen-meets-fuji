@@ -36,8 +36,8 @@ export const AMAZON_CARDS = Object.freeze({
     lead: '図鑑の続きを、本でも。',
     title: '東海道新幹線の車窓は、こんなに面白い！', meta: '栗原 景 著／東洋経済新報社',
     why: '東京〜新大阪の82か所を、現地の取材をもとに紹介する本です。富士山だけでなく、新幹線が渡る川も載っています。',
-    photo: 'images/thumbs/20260516_hamanako_seaside_1_michikusa.webp', position: '40% 50%',
-    note: '写真は、新幹線から撮った浜名湖です。本の表紙ではありません。',
+    photo: 'images/thumbs/20230913_fuji_michikusa.webp', position: '50% 55%',
+    note: '写真は、新幹線から撮った富士山です。本の表紙ではありません。',
   },
   start: {
     asin: 'B0FMHZ3KVP', offer: 'philips_dlp4351cb', cta: 'affiliate_start_B0FMHZ3KVP_inline', page: 'start',

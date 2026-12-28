@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "ddb0c91fc5875282",
+  "contentVersion": "a33f0df8d47c00fa",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -12055,8 +12055,8 @@
     {
       "path": "zukan.html",
       "url": "https://www.michikusa-travel.com/zukan.html",
-      "bytes": 32591,
-      "sha256": "1ea41049fec1b3bde59a4bdcb06c719c08184246bd871f97f7b1e60e0dc8b989"
+      "bytes": 32577,
+      "sha256": "69b8f9870138a1595a3bbf369b6cf28e6cfaf45cd87e30da7effb3cb1a7145ff"
     }
   ],
   "audioPacks": [
