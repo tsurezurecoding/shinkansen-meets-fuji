@@ -183,6 +183,37 @@
 <body class="spot-page" data-spot-page-shared-lang="ja" data-spot-page-shared-id="ibuki" data-spot-page-shared-root="../" data-spot-page-shared-mode="page">
   <div data-spot-page-shared-module="topbar"></div>
   <div data-spot-page-shared-module="page"><main data-spot-page-fallback><h1>伊吹山</h1><p class="spot-page-lead">岐阜羽島から米原へ向かうE席側で大きく見える伊吹山（1,377m）。米原手前ではA席側からも別の角度で探せます。日本武尊の伝説、積雪記録、季節ごとの表情を紹介します。</p><nav aria-label="車窓案内"><a href="../start.html#journey">列車選択</a> · <a href="../live/">音声ガイド</a> · <a href="../zukan.html">車窓図鑑</a> · <a href="../spots/ibuki.html?lang=ja" lang="ja">日本語</a> · <a href="../en/spots/ibuki.html" lang="en">English</a></nav></main></div>
+<style>
+#ibuki-legend{margin-top:1em;scroll-margin-top:105px;container-type:inline-size}
+
+#ibuki-legend .tale{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:18px;padding:20px 24px;min-height:154px;box-sizing:border-box;margin-top:16px;border-radius:15px;background:linear-gradient(90deg,transparent 25%,#20191444 38%,#201914ee 61%,#201914 100%),url("../images/story-window/ibuki-shuten-doji.jpg") 31% 58%/cover no-repeat,#201914;color:#fffaf0;text-decoration:none;line-height:1.6;box-shadow:inset 0 0 0 1px #281d1622}
+#ibuki-legend .tale:hover,#ibuki-legend .tale:focus-visible{outline:2px solid #b38745;outline-offset:2px}
+#ibuki-legend small{display:block;font-size:12px;font-weight:700;color:#ffdf9e;margin-bottom:5px;letter-spacing:.05em}
+#ibuki-legend strong{font:700 clamp(18px,2.65cqw,25px)/1.45 "Yu Mincho","YuMincho",serif;letter-spacing:.035em;color:#fffaf0}
+#ibuki-legend strong span{display:inline-block}
+#ibuki-legend svg{flex:none;color:#ffe4b4}
+@container (max-width:660px){
+#ibuki-legend .tale{min-height:188px;align-items:flex-end;justify-content:space-between;padding:14px 16px;gap:4px;background:linear-gradient(0deg,#170f0bfa 0%,#170f0bce 26%,transparent 62%),url("../images/story-window/ibuki-shuten-doji.jpg") 31% 80%/max(100%,440px) auto no-repeat,#201914}
+#ibuki-legend strong{font-size:clamp(16px,5.2cqw,21px);letter-spacing:0}
+#ibuki-legend svg{position:absolute;top:10px;right:10px;padding:6px;background:#211508b8;border-radius:50%;box-sizing:content-box}
+}</style>
+
+<div id="ibuki-legend" hidden>
+<p>大江山の鬼として知られる酒呑童子（しゅてんどうじ）にも、伊吹山との縁があります。室町時代の『酒伝童子絵巻』で鬼のすみかとして描かれたのは、車窓に見えるこの山です。</p>
+<a class="tale" href="https://mystery.michikusa-travel.com/shuten-doji/" target="_blank" rel="noopener noreferrer">
+<span><small>てっちゃんの歴史ミステリー</small><strong><span>酒呑童子 - </span><span>絵巻で追う鬼の正体</span></strong></span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-label="新しいタブで開く"><path d="M14 4h6v6m0-6L9 15m1-10H4v15h15v-6"/></svg>
+</a></div>
+<script>
+document.addEventListener("mado:shared-ui-ready", function () {
+  const story = document.querySelector(".spot-page-section .spot-reading-eyebrow + h2 + p");
+  const legend = document.getElementById("ibuki-legend");
+  if (!story || !legend) return;
+  story.after(legend);
+  legend.hidden = false;
+  if (location.hash === "#ibuki-legend") legend.scrollIntoView();
+}, { once: true });
+</script>
   <div data-spot-page-shared-module="content-rail"></div>
   <script src="../data/spot-pages/ibuki.ja.js?v=91b7961d"></script>
 <!-- ANDROID_APP_INVITE_START -->

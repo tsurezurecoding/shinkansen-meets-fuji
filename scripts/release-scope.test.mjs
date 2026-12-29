@@ -1452,3 +1452,17 @@ test('Japanese references and bilingual artwork layout use bounded collection ch
   assert.ok(plan.commands.some(args => args.includes('scripts/check-content-manifest.mjs')));
   assert.notEqual(chooseReleaseScope([...changes, change('style.css')]).scope, plan.scope);
 });
+
+test('Ibuki legend checks article generation and image distribution without absorbing unrelated edits', () => {
+  const edits = ['scripts/generate-spot-pages.mjs', 'spots/ibuki.html', 'content-manifest.json',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);
+  edits.push({ path: 'images/story-window/ibuki-shuten-doji.jpg', status: 'A' });
+  const plan = chooseReleaseScope(edits);
+  assert.equal(plan.scope, 'ibuki-legend');
+  assert.ok(plan.commands.some(c => c.includes('scripts/check-content-manifest.mjs')));
+  assert.notEqual(chooseReleaseScope([...edits, change('en/spots/ibuki.html')]).scope, plan.scope);
+  const page = fs.readFileSync('spots/ibuki.html', 'utf8');
+  assert.ok(page.includes('https://mystery.michikusa-travel.com/shuten-doji/'));
+  assert.ok(page.includes('../images/story-window/ibuki-shuten-doji.jpg'));
+  assert.ok(!fs.readFileSync('en/spots/ibuki.html', 'utf8').includes('ibuki-legend'));
+});

@@ -2131,9 +2131,28 @@ function amazonCardsScope(changes) {
   };
 }
 
+function ibukiLegendScope(changes) {
+  const asset = 'images/story-window/ibuki-shuten-doji.jpg';
+  const sources = ['scripts/generate-spot-pages.mjs', 'spots/ibuki.html', 'content-manifest.json'];
+  const allowed = [...sources, 'scripts/validate-spot-page-shared.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'];
+  if (!changes.some(c => c.path === asset && c.status === 'A') ||
+      !sources.every(file => changes.some(c => c.path === file)) ||
+      !changes.every(c => c.path === asset || (c.status === 'M' && allowed.includes(c.path)))) return null;
+  return {
+    scope: 'ibuki-legend', needsDependencies: true, pagesCandidate: true,
+    reason: 'Check the shared spot generator, all spot outputs, Japanese Ibuki story link and its distribution manifest.',
+    commands: [
+      node('scripts/generate-spot-pages.mjs', '--check'),
+      node('scripts/validate-spot-page-shared.mjs'),
+      node('scripts/check-content-manifest.mjs'),
+      node('--test', 'scripts/generate-spot-pages.test.mjs', 'scripts/release-scope.test.mjs'),
+    ],
+  };
+}
+
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = amazonCardsScope(inputs) || supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = ibukiLegendScope(inputs) || amazonCardsScope(inputs) || supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
