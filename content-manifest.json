@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "a7368a8e0ebd6166",
+  "contentVersion": "69db997f3e1768de",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -6693,6 +6693,12 @@
       "url": "https://www.michikusa-travel.com/images/story-window/hibiya-square-20250912.jpg",
       "bytes": 3524963,
       "sha256": "64a05dc7652b94d607162f47d4e16b4dd75e03ee838c6b46305cc085a8bcb4ac"
+    },
+    {
+      "path": "images/story-window/ibuki-shuten-doji.jpg",
+      "url": "https://www.michikusa-travel.com/images/story-window/ibuki-shuten-doji.jpg",
+      "bytes": 226137,
+      "sha256": "4d14941dac1911129cf2102241026255324ed94cff4172b47d825eaf5b2f75ec"
     },
     {
       "path": "images/story-window/maruko-michikusa.jpg",
