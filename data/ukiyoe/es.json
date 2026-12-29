@@ -1,7 +1,7 @@
 {
   "lang": "es",
-  "metaTitle": "El Shinkansen Tōkaidō en ukiyo-e: Hiroshige y Hokusai hoy",
-  "description": "Compara Las 53 estaciones de Tōkaidō de Hiroshige y las 36 vistas del monte Fuji de Hokusai con los paisajes reales desde la ventanilla del Shinkansen, además de museos donde ver grabados originales.",
+  "metaTitle": "Ukiyo-e y el Monte Fuji en Japón: Hokusai, Hiroshige y museos desde el Shinkansen",
+  "description": "Explora el grabado japonés ukiyo-e: las 36 vistas del monte Fuji de Hokusai y Las 53 estaciones de Tōkaidō de Hiroshige frente a los paisajes reales desde el Shinkansen, junto con museos en Tokio y Shizuoka para ver obras originales.",
   "skipLink": "Ir al contenido",
   "backToGuide": "Guía de vistas",
   "zoom": "Ampliar ↗",
@@ -32,12 +32,36 @@
   },
   "chaptersNavLabel": "Capítulos: ukiyo-e y Shinkansen Tōkaidō",
   "chapters": [
-    { "id": "route-overview", "num": "01", "label": "Edo y hoy" },
-    { "id": "odawara", "num": "02", "label": "Odawara" },
-    { "id": "fuji-area", "num": "03", "label": "Fuji y té" },
-    { "id": "yui-satta", "num": "04", "label": "Paso Satta" },
-    { "id": "oi-hamanako", "num": "05", "label": "Ōi y Hamana" },
-    { "id": "seta-kyoto", "num": "06", "label": "Kioto y museos" }
+    {
+      "id": "route-overview",
+      "num": "01",
+      "label": "Edo y hoy"
+    },
+    {
+      "id": "odawara",
+      "num": "02",
+      "label": "Odawara"
+    },
+    {
+      "id": "fuji-area",
+      "num": "03",
+      "label": "Fuji y té"
+    },
+    {
+      "id": "yui-satta",
+      "num": "04",
+      "label": "Paso Satta"
+    },
+    {
+      "id": "oi-hamanako",
+      "num": "05",
+      "label": "Ōi y Hamana"
+    },
+    {
+      "id": "seta-kyoto",
+      "num": "06",
+      "label": "Kioto y museos"
+    }
   ],
   "sec1": {
     "eyebrow": "01 / TWO JOURNEYS, ONE CORRIDOR",
@@ -148,7 +172,10 @@
     "title": "De los hombros de los porteadores al puente de acero",
     "lead": "Posta 9, Odawara: la ciudad castillo ante Hakone y el amplio lecho del río Sakawa.",
     "sectionPill": "Shin-Yokohama – Odawara",
-    "seatPills": ["Río Sakawa: Asiento E", "Castillo de Odawara: Asiento A"],
+    "seatPills": [
+      "Río Sakawa: Asiento E",
+      "Castillo de Odawara: Asiento A"
+    ],
     "caution": "El grabado y la foto del tren corresponden a distintos puntos y ángulos; muestran el contraste del cruce y el relieve.",
     "printTitle": "Hiroshige, Odawara: río Sakawa",
     "printSub": "c. 1833–34",
@@ -163,9 +190,21 @@
     "windowModalCaption": "Río Sakawa y presa de Iizumi desde el asiento E entre Shin-Yokohama y Odawara. Foto: Shinkansen Window",
     "windowCaption": "Bancos de grava y compuertas de Iizumi aguas arriba (Foto: Shinkansen Window).",
     "contrasts": [
-      { "label": "Cruce", "val": "Porteadores → Puente", "note": "En el periodo Edo no se permitían puentes aquí; los viajeros cruzaban a hombros." },
-      { "label": "Lo que sigue", "val": "Grava y montes de Hakone", "note": "La amplitud del cauce y el súbito muro montañoso siguen intactos." },
-      { "label": "Justo después", "val": "Castillo de Odawara (A)", "note": "Tras el puente, busca hacia el mar (Asiento A) la torre blanca del castillo." }
+      {
+        "label": "Cruce",
+        "val": "Porteadores → Puente",
+        "note": "En el periodo Edo no se permitían puentes aquí; los viajeros cruzaban a hombros."
+      },
+      {
+        "label": "Lo que sigue",
+        "val": "Grava y montes de Hakone",
+        "note": "La amplitud del cauce y el súbito muro montañoso siguen intactos."
+      },
+      {
+        "label": "Justo después",
+        "val": "Castillo de Odawara (A)",
+        "note": "Tras el puente, busca hacia el mar (Asiento A) la torre blanca del castillo."
+      }
     ],
     "body": "En el Odawara de Hiroshige, el ancho cauce del Sakawa llena casi todo el cuadro frente al castillo y las montañas de Hakone. A unos 30 minutos de Tokio, cruzar este río sigue marcando el paso brusco de la llanura a los túneles de Hakone.",
     "links": {
@@ -179,7 +218,10 @@
     "lead": "Yoshiwara-juku en Hiroshige y los campos de té de Katakura en Hokusai retratan la vida cotidiana ante el volcán.",
     "yoshiwara": {
       "sectionPill": "Mishima – Shin-Fuji – Shizuoka",
-      "seatPills": ["Fuji City: Asiento E", "Fuji a la izquierda: Asiento A"],
+      "seatPills": [
+        "Fuji City: Asiento E",
+        "Fuji a la izquierda: Asiento A"
+      ],
       "caution": "Se trata de la posta de Yoshiwara-juku (Fuji City), distinta del barrio homónimo de Edo. Grabado y foto pertenecen a ubicaciones diferentes.",
       "printTitle": "Hiroshige, Yoshiwara: Fuji a la izquierda",
       "printSub": "Posta 14 · Edición Hōeidō",
@@ -204,7 +246,9 @@
     },
     "katakura": {
       "sectionPill": "Hokusai · 36 vistas del monte Fuji",
-      "seatPills": ["Campos de té: Asientos A y E"],
+      "seatPills": [
+        "Campos de té: Asientos A y E"
+      ],
       "caution": "Los campos de Katakura pintados por Hokusai se situaban cerca de la actual Fuji City; la foto muestra laderas de té entre Shizuoka y Kakegawa.",
       "printTitle": "Hokusai, Campos de té de Katakura",
       "printSub": "c. 1830–32",
@@ -261,7 +305,9 @@
     "lead": "El río Ōi en Shimada y Kanaya, y el paso en barca del lago Hamana en Maisaka.",
     "shimada": {
       "sectionPill": "Shizuoka – Kakegawa",
-      "seatPills": ["Río Ōi: Ambos lados"],
+      "seatPills": [
+        "Río Ōi: Ambos lados"
+      ],
       "caution": "Los grabados muestran el vado de la época Edo; la foto muestra el cruce actual del Shinkansen sobre el río Ōi.",
       "printTitle": "Hiroshige, Shimada: río Ōi",
       "printSub": "Posta 23 · Edición Hōeidō",
@@ -287,7 +333,9 @@
     },
     "maisaka": {
       "sectionPill": "Hamamatsu – Toyohashi",
-      "seatPills": ["Lago Hamana: Asientos A y E"],
+      "seatPills": [
+        "Lago Hamana: Asientos A y E"
+      ],
       "caution": "El Maisaka de Hiroshige mira hacia el Fuji; la foto enfoca el torii rojo de Bentenjima desde el asiento A.",
       "printTitle": "Hiroshige, Maisaka: Imagiri",
       "printSub": "Posta 30 · Edición Hōeidō",
@@ -314,7 +362,9 @@
     "lead": "Llegada a Kioto por los ríos Seta y Kamo, y cuatro museos donde admirar ukiyo-e.",
     "seta": {
       "sectionPill": "Maibara – Kioto",
-      "seatPills": ["Seta no Karahashi: Asiento E"],
+      "seatPills": [
+        "Seta no Karahashi: Asiento E"
+      ],
       "caution": "Atardecer en Seta pertenece a las Ocho vistas de Ōmi de Hiroshige, no a las 53 estaciones de Tōkaidō.",
       "printTitle": "Hiroshige, Atardecer en Seta",
       "printSub": "c. 1834 · Ocho vistas de Ōmi",

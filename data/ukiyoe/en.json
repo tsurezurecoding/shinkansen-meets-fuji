@@ -1,7 +1,7 @@
 {
   "lang": "en",
-  "metaTitle": "Tokaido Shinkansen Through Ukiyo-e: Hiroshige & Hokusai Today",
-  "description": "Compare Utagawa Hiroshige's Fifty-Three Stations of the Tokaido and Katsushika Hokusai's Thirty-Six Views of Mount Fuji with real views from the Tokaido Shinkansen window, plus museums to see original prints.",
+  "metaTitle": "Ukiyo-e & Mount Fuji in Japan: Hokusai, Hiroshige Views & Tokyo Museums",
+  "description": "Explore Japanese woodblock prints—Hokusai's Thirty-Six Views of Mount Fuji and Hiroshige's Fifty-Three Stations of the Tokaido—side by side with real views from the Shinkansen window, plus where to see original prints at the Sumida Hokusai Museum and Tokaido Hiroshige Museum.",
   "skipLink": "Skip to the story",
   "backToGuide": "Window field guide",
   "zoom": "Enlarge ↗",
@@ -32,12 +32,36 @@
   },
   "chaptersNavLabel": "Chapters: Ukiyo-e and the Tokaido Shinkansen",
   "chapters": [
-    { "id": "route-overview", "num": "01", "label": "Edo & Now" },
-    { "id": "odawara", "num": "02", "label": "Odawara" },
-    { "id": "fuji-area", "num": "03", "label": "Fuji & Tea" },
-    { "id": "yui-satta", "num": "04", "label": "Satta Pass" },
-    { "id": "oi-hamanako", "num": "05", "label": "Oi & Hamana" },
-    { "id": "seta-kyoto", "num": "06", "label": "Kyoto & Art" }
+    {
+      "id": "route-overview",
+      "num": "01",
+      "label": "Edo & Now"
+    },
+    {
+      "id": "odawara",
+      "num": "02",
+      "label": "Odawara"
+    },
+    {
+      "id": "fuji-area",
+      "num": "03",
+      "label": "Fuji & Tea"
+    },
+    {
+      "id": "yui-satta",
+      "num": "04",
+      "label": "Satta Pass"
+    },
+    {
+      "id": "oi-hamanako",
+      "num": "05",
+      "label": "Oi & Hamana"
+    },
+    {
+      "id": "seta-kyoto",
+      "num": "06",
+      "label": "Kyoto & Art"
+    }
   ],
   "sec1": {
     "eyebrow": "01 / TWO JOURNEYS, ONE CORRIDOR",
@@ -148,7 +172,10 @@
     "title": "From Porters’ Shoulders to a Steel Bridge",
     "lead": "Station 9, Odawara — the castle town before Hakone, and the wide gravel bed of the Sakawa River.",
     "sectionPill": "Shin-Yokohama – Odawara",
-    "seatPills": ["Sakawa River: Seat E", "Odawara Castle: Seat A"],
+    "seatPills": [
+      "Sakawa River: Seat E",
+      "Odawara Castle: Seat A"
+    ],
     "caution": "The woodblock print and Shinkansen photo are from different vantage points and directions; compare the crossing experience and terrain.",
     "printTitle": "Hiroshige, Odawara: Sakawa River",
     "printSub": "c. 1833–34",
@@ -163,9 +190,21 @@
     "windowModalCaption": "Sakawa River and the Iizumi Intake Weir from Seat E between Shin-Yokohama and Odawara. Photo: Shinkansen Window",
     "windowCaption": "Gravel bars and the Iizumi Intake Weir upstream (Photo: Shinkansen Window).",
     "contrasts": [
-      { "label": "Crossing", "val": "Porters → Steel bridge", "note": "No bridges were permitted here in the Edo period; porters carried travelers through the shallows." },
-      { "label": "Still there", "val": "Gravel bars & Hakone hills", "note": "The wide riverbed and the sudden rise of the Hakone range remain unmistakable." },
-      { "label": "Just after", "val": "Odawara Castle on Seat A", "note": "Moments after the river, look toward the sea side (Seat A) for the white castle keep." }
+      {
+        "label": "Crossing",
+        "val": "Porters → Steel bridge",
+        "note": "No bridges were permitted here in the Edo period; porters carried travelers through the shallows."
+      },
+      {
+        "label": "Still there",
+        "val": "Gravel bars & Hakone hills",
+        "note": "The wide riverbed and the sudden rise of the Hakone range remain unmistakable."
+      },
+      {
+        "label": "Just after",
+        "val": "Odawara Castle on Seat A",
+        "note": "Moments after the river, look toward the sea side (Seat A) for the white castle keep."
+      }
     ],
     "body": "In Hiroshige’s Odawara, the wide gravel bed of the Sakawa River fills most of the frame, with Odawara Castle and the Hakone mountains rising behind it. About 30 minutes out of Tokyo, crossing this river still marks the moment flat coastal plains give way to the mountains and tunnels of Hakone.",
     "links": {
@@ -179,7 +218,10 @@
     "lead": "Hiroshige’s Yoshiwara-juku and Hokusai’s Katakura Tea Fields show everyday life framed against Mount Fuji.",
     "yoshiwara": {
       "sectionPill": "Mishima – Shin-Fuji – Shizuoka",
-      "seatPills": ["Fuji City: Seat E", "Shinkansen Left Fuji: Seat A"],
+      "seatPills": [
+        "Fuji City: Seat E",
+        "Shinkansen Left Fuji: Seat A"
+      ],
       "caution": "Hiroshige’s Yoshiwara-juku (Fuji City, not the Edo pleasure quarter) and the Shinkansen photo are at different locations and angles.",
       "printTitle": "Hiroshige, Yoshiwara: Left-Side Fuji",
       "printSub": "Station 14 · Hoeido edition",
@@ -204,7 +246,9 @@
     },
     "katakura": {
       "sectionPill": "Hokusai · 36 Views of Mt. Fuji",
-      "seatPills": ["Shizuoka Tea Fields: Seats A & E"],
+      "seatPills": [
+        "Shizuoka Tea Fields: Seats A & E"
+      ],
       "caution": "Hokusai’s Katakura tea plantation is believed to be near modern Fuji City, while the window photo shows tea slopes between Shizuoka and Kakegawa.",
       "printTitle": "Hokusai, Katakura Tea Fields",
       "printSub": "c. 1830–32",
@@ -261,7 +305,9 @@
     "lead": "The Oi River at Shimada and Kanaya, and the ferry inlet of Lake Hamana at Maisaka.",
     "shimada": {
       "sectionPill": "Shizuoka – Kakegawa",
-      "seatPills": ["Oi River: Both sides"],
+      "seatPills": [
+        "Oi River: Both sides"
+      ],
       "caution": "The prints show Edo-period river crossings; the window photo shows the modern Shinkansen crossing over the Oi River.",
       "printTitle": "Hiroshige, Shimada: Oi River",
       "printSub": "Station 23 · Hoeido edition",
@@ -287,7 +333,9 @@
     },
     "maisaka": {
       "sectionPill": "Hamamatsu – Toyohashi",
-      "seatPills": ["Lake Hamana: Seats A & E"],
+      "seatPills": [
+        "Lake Hamana: Seats A & E"
+      ],
       "caution": "Hiroshige’s Maisaka looks across the Imagiri inlet toward Mount Fuji; the photo looks toward the red torii gate at Bentenjima (Seat A).",
       "printTitle": "Hiroshige, Maisaka: Imagiri",
       "printSub": "Station 30 · Hoeido edition",
@@ -301,8 +349,7 @@
       "windowAlt": "A red torii gate standing in the blue waters of Lake Hamana near Bentenjima, seen from Seat A.",
       "windowModalCaption": "Lake Hamana and the red torii gate at Bentenjima from Seat A. Photo: Shinkansen Window",
       "windowCaption": "The red torii gate of Bentenjima in Lake Hamana (Photo: Shinkansen Window).",
-      "body": "Edo travelers boarded ferries at Maisaka to cross the Imagiri channel to the Arai checkpoint. Today the Shinkansen runs straight across the lake via Bentenjima, offering views of the red torii gate toward the ocean (Seat A) and wide lake water on Seat E — where Mount Fuji still appears on crisp winter mornings."
-      ,
+      "body": "Edo travelers boarded ferries at Maisaka to cross the Imagiri channel to the Arai checkpoint. Today the Shinkansen runs straight across the lake via Bentenjima, offering views of the red torii gate toward the ocean (Seat A) and wide lake water on Seat E — where Mount Fuji still appears on crisp winter mornings.",
       "links": {
         "hamanakoSpot": "Explore Lake Hamana from the window",
         "hamanakoFuji": "Spotting Mount Fuji across Lake Hamana"
@@ -315,7 +362,9 @@
     "lead": "Arriving in Kyoto along the Seta and Kamo rivers, plus four museums to view original ukiyo-e.",
     "seta": {
       "sectionPill": "Maibara – Kyoto",
-      "seatPills": ["Seta no Karahashi: Seat E"],
+      "seatPills": [
+        "Seta no Karahashi: Seat E"
+      ],
       "caution": "Hiroshige’s Sunset at Seta belongs to his Eight Views of Omi series rather than the Fifty-Three Stations of the Tokaido.",
       "printTitle": "Hiroshige, Sunset at Seta",
       "printSub": "c. 1834 · Eight Views of Omi",
