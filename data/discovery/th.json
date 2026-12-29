@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "kintsugi-guide",
+      "date": "2026-12-29",
+      "kind": "feature",
+      "title": "คินสึงิในญี่ปุ่น: รักแท้แบบดั้งเดิม 5 ขั้นตอน ข้อควรระวังชุดซ่อมสำเร็จรูป และเมืองเครื่องปั้นดินเผา",
+      "path": "/th/kintsugi.html"
+    },
+    {
       "id": "yakiniku-guide",
       "date": "2026-12-28",
       "kind": "feature",
@@ -316,6 +323,7 @@
     }
   ],
   "newsBaseline": [
+    "kintsugi-guide",
     "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",

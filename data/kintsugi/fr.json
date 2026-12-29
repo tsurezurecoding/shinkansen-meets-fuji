@@ -1,0 +1,374 @@
+{
+  "lang": "fr",
+  "metaTitle": "Kintsugi au Japon : laque urushi traditionnelle, kits modernes et ateliers | Shinkansen Window",
+  "description": "Découvrez le kintsugi, l’art japonais de réparer la céramique brisée à la laque urushi et à l’or. Les 5 étapes traditionnelles, la différence entre vraie laque et kits en résine, ainsi que les ateliers et villes de poterie.",
+  "skipLink": "Aller au guide du kintsugi",
+  "eyebrow": "EVERYDAY JAPAN · KINTSUGI",
+  "title": "Réparer la céramique brisée à l’or",
+  "definition": "Plutôt que de cacher une fissure, le kintsugi transforme la réparation en une ligne de caractère, à la croisée de l’artisanat japonais et de l’usage quotidien.",
+  "lead": "Lorsqu’un bol à thé ou une théière préférée s’ébrèche, les artisans japonais la réparent avec de la laque naturelle urushi puis saupoudrent la jointure d’or. Comprendre la différence entre la vraie laque urushi et les kits rapides en résine vous aide à choisir vos ateliers, kits souvenirs et céramiques en toute confiance.",
+  "cta": "Trouver votre approche du kintsugi",
+  "skipSafety": "Vraie laque urushi vs kits modernes",
+  "skipTravel": "Ateliers et villes de poterie",
+  "hubLabel": "Tous les récits Everyday Japan",
+  "entry": {
+    "label": "ARTISANAT JAPONAIS",
+    "title": "Kintsugi : réparer la céramique à l’or",
+    "note": "Les 5 étapes traditionnelles à l’urushi, la sécurité alimentaire des kits modernes et les ateliers à Kyoto, Tokyo et Kanazawa.",
+    "read": "Lire l’article",
+    "creditLabel": "Photo kintsugi"
+  },
+  "photoCreditLabel": "Photo",
+  "photoOriginal": "Photo originale",
+  "photoZoom": "Agrandir la photo",
+  "photoClose": "Fermer la photo",
+  "backTop": "Haut de page",
+  "chapters": [
+    {
+      "id": "about",
+      "label": "Qu’est-ce que c’est ?",
+      "kicker": "01 / QU’EST-CE QUE LE KINTSUGI",
+      "title": "Laisser la jointure visible comme part de l’histoire du récipient",
+      "intro": "Le kintsugi (ou kintsukuroi) accueille la cassure comme une nouvelle expression plutôt que comme un défaut à dissimuler."
+    },
+    {
+      "id": "picker",
+      "label": "Comment débuter",
+      "kicker": "02 / TROUVER VOTRE VOIE",
+      "title": "Choisissez l’expérience kintsugi adaptée à votre voyage",
+      "intro": "Réparer, essayer chez soi, suivre un atelier ou acquérir une pièce restaurée : sélectionnez l’objectif qui vous correspond le mieux."
+    },
+    {
+      "id": "steps",
+      "label": "5 étapes",
+      "kicker": "03 / LES 5 ÉTAPES DU KINTSUGI TRADITIONNEL",
+      "title": "Les 5 étapes du kintsugi traditionnel",
+      "intro": "Rendre des tessons brisés à un usage quotidien demande de patientes couches de laque, de séchage et de ponçage."
+    },
+    {
+      "id": "kit-safety",
+      "label": "Urushi vs kits",
+      "kicker": "04 / VRAIE LAQUE URUSHI VS KITS MODERNES",
+      "title": "Choisir un kit souvenir : vraie laque urushi ou résine moderne",
+      "intro": "Deux kits peuvent se ressembler en rayon tout en différant totalement par leurs matériaux et leur sécurité alimentaire."
+    },
+    {
+      "id": "travel",
+      "label": "Au Japon",
+      "kicker": "05 / LE KINTSUGI LORS DE VOTRE VOYAGE AU JAPON",
+      "title": "Rencontrer le kintsugi, les ateliers et les villes de poterie au Japon",
+      "intro": "Des cours d’atelier de deux heures aux ruelles de fours historiques et marchés aux puces, la céramique enrichit un voyage au Japon."
+    }
+  ],
+  "aboutParagraphs": [
+    "Le kintsugi (littéralement « jointure à l’or », aussi appelé kintsukuroi) est l’art traditionnel japonais consistant à réparer des céramiques fissurées ou ébréchées avec de l’urushi — une laque issue de la sève naturelle d’un arbre — puis à finir la ligne avec de la poudre d’or. La technique s’est épanouie aux XVe et XVIe siècles aux côtés de la cérémonie du thé, les maîtres de thé chérissant assez leurs bols pour les transmettre sur plusieurs générations.",
+    "Au lieu de masquer la cassure, le kintsugi met en valeur la cicatrice comme un keshiki (« paysage »), témoignage visuel du parcours de l’objet. Souvent cité à l’étranger comme une métaphore philosophique, il est avant tout né — et demeure au Japon — un savoir-faire pratique permettant de remettre durablement en service une tasse ou un plat aimé."
+  ],
+  "variantsLead": "L’or est la finition la plus célèbre, mais la réparation traditionnelle recourt aussi à l’argent, à la laque seule ou même à un tesson provenant d’un autre bol selon l’argile et l’émail.",
+  "variantsAriaLabel": "Quatre finitions traditionnelles du kintsugi",
+  "variants": [
+    {
+      "kanji": "金継ぎ",
+      "romaji": "KINTSUGI · OR",
+      "title": "Des lignes d’or chaleureuses, la finition classique",
+      "text": "De la poudre d’or pur saupoudrée sur la laque encore fraîche. Elle ressort en douceur sur les émaux sombres et le grès terreux avec une chaleur discrète."
+    },
+    {
+      "kanji": "銀継ぎ",
+      "romaji": "GINTSUGI · ARGENT",
+      "title": "Un argent net qui se patine avec le temps",
+      "text": "De la poudre d’argent appliquée à la place de l’or. Elle s’accorde naturellement avec la porcelaine blanche et les motifs bleu et blanc, prenant une teinte plus douce au fil des années."
+    },
+    {
+      "kanji": "漆継ぎ",
+      "romaji": "URUSHITSUGI · LAQUE SEULE",
+      "title": "Laque noire ou vermillon sans métal",
+      "text": "Une finition uniquement en laque urushi noire ou rouge cinabre polie. Souvent choisie pour une vaisselle quotidienne sobre ou une poterie rustique."
+    },
+    {
+      "kanji": "呼び継ぎ",
+      "romaji": "YOBITSUGI · PIÈCE RAPPORTÉE",
+      "title": "Accueillir un tesson venu d’un autre récipient",
+      "text": "Lorsqu’un morceau manque, un fragment de céramique contrastant issu d’une autre pièce est ajusté dans le vide, créant une composition unique."
+    }
+  ],
+  "pickerPrompt": "Sélectionnez l’objectif correspondant à votre voyage pour voir l’approche la plus adaptée, la durée habituelle et les précautions essentielles.",
+  "pickerGroupLabel": "Choisissez comment vous souhaitez découvrir le kintsugi",
+  "pickerResultLabel": "Approche kintsugi recommandée",
+  "pickerDurationLabel": "Durée habituelle",
+  "pickerCautionLabel": "Points à garder en tête",
+  "pickerChoices": [
+    {
+      "id": "traditional",
+      "label": "Réparer de la vaisselle quotidienne",
+      "sub": "Vraie laque urushi traditionnelle",
+      "kind": "PRATIQUE · ARTISANAT TRADITIONNEL",
+      "title": "Kintsugi traditionnel à la vraie laque urushi",
+      "description": "Si vous souhaitez continuer à boire dans un mug ou servir du thé chaud dans une théière réparée, la laque naturelle urushi est la référence. Vous pouvez confier la pièce à un artisan, suivre un cours sur plusieurs séances ou utiliser un kit d’initiation à l’urushi véritable.",
+      "duration": "Plusieurs semaines à quelques mois (chaque couche durcit lentement en chambre humide)",
+      "caution": "L’urushi liquide brut peut provoquer une forte réaction cutanée ; des gants en caoutchouc et des manches longues sont indispensables, ainsi qu’un contrôle de l’humidité durant le durcissement.",
+      "target": "#steps",
+      "linkLabel": "Voir les 5 étapes traditionnelles ↓"
+    },
+    {
+      "id": "kit",
+      "label": "Essayer un kit souvenir chez soi",
+      "sub": "Kintsugi moderne en résine",
+      "kind": "FACILE CHEZ SOI · KIT SOUVENIR",
+      "title": "Kit de kintsugi moderne (simplifié) en résine",
+      "description": "Apprécié des débutants qui veulent découvrir le rendu le temps d’un week-end sans risque d’allergie cutanée. Ces kits utilisent du mastic époxy et une laque synthétique avec de la poudre de laiton ou d’imitation d’or.",
+      "duration": "Quelques heures à deux jours (matériaux séchant à l’air libre)",
+      "caution": "Sauf certification alimentaire explicite, les résines synthétiques ne conviennent pas aux bords en contact avec la bouche ni aux boissons chaudes : beaucoup sont destinées aux objets décoratifs.",
+      "target": "#kit-safety",
+      "linkLabel": "Lire le guide vraie laque vs kit moderne ↓"
+    },
+    {
+      "id": "workshop",
+      "label": "Suivre un atelier de 1 à 2 h au Japon",
+      "sub": "Atelier pratique",
+      "kind": "PENDANT VOTRE VOYAGE · 1–2 HEURES",
+      "title": "Ateliers courts à Kyoto, Tokyo et Kanazawa",
+      "description": "De nombreux ateliers anglophones proposent des séances courtes où l’on trace la ligne finale et saupoudre l’or sur un plat déjà collé, ou l’on termine une pièce à emporter avec de la résine moderne.",
+      "duration": "Environ 1 à 2 heures (l’emport le jour même dépend de la technique utilisée)",
+      "caution": "Les ateliers de finition à la vraie laque nécessitent plusieurs jours de durcissement : vérifiez à la réservation si une boîte de transport est fournie ou si la pièce sera expédiée ensuite.",
+      "target": "#travel",
+      "linkLabel": "Voir les conseils de réservation d’atelier ↓"
+    },
+    {
+      "id": "buy",
+      "label": "Acquérir une pièce déjà restaurée",
+      "sub": "Boutiques de céramique et marchés anciens",
+      "kind": "PIÈCE UNIQUE · BALADE URBAINE",
+      "title": "Boutiques de céramique, galeries et marchés aux puces",
+      "description": "Plutôt que de réparer vous-même une assiette, parcourez les pièces déjà restaurées par des artisans ou explorez les villes potières historiques pour voir comment terre, émail et reprises vieillissent ensemble.",
+      "duration": "Demi-journée à journée entière (Kyoto, Kanazawa, Tokoname, Shigaraki)",
+      "caution": "Les céramiques restaurées et anciennes ne passent généralement ni au micro-ondes, ni au lave-vaisselle, ni à l’eau de Javel. Prévoyez un bon rembourrage en bagage cabine pour le vol retour.",
+      "target": "#travel-towns",
+      "linkLabel": "Explorer les villes de poterie et conseils d’emballage ↓"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Assembler les tessons à la laque",
+      "term": "Mugi-urushi (laque à la farine de blé)",
+      "text": "Après avoir nettoyé les bords cassés, on pétrit de la farine de blé, de l’eau et de l’urushi brut pour former une colle naturelle appelée mugi-urushi. Les morceaux sont fermement pressés ensemble et laissés à durcir une à deux semaines."
+    },
+    {
+      "title": "Combler les éclats et les creux",
+      "term": "Sabi-urushi (mastic de laque)",
+      "text": "Les petits éclats et fissures sont comblés avec du sabi-urushi, une pâte de poudre de pierre fine (tonoko), d’eau et de laque brute. Comme une couche trop épaisse ne durcirait pas à cœur, le mastic est appliqué en fines passes successives."
+    },
+    {
+      "title": "Poncer et poser les sous-couches",
+      "term": "Togi et Nakanuri",
+      "text": "Une fois durci, le mastic est poncé à l’eau au ras de la courbe du récipient avec du charbon ou du papier abrasif fin. De fines couches de laque noire ou transparente sont ensuite posées puis poncées pour obtenir un lit parfaitement lisse."
+    },
+    {
+      "title": "Tracer la ligne finale et saupoudrer l’or",
+      "term": "Jinuri et Funmaki",
+      "text": "Un pinceau fin dépose une laque brun-rouge bengara le long de la jointure. Au moment précis où elle devient légèrement collante, la poudre d’or pur est délicatement brossée ou tapotée sur le trait : l’instant où la ligne s’illumine."
+    },
+    {
+      "title": "Fixer et brunir l’or",
+      "term": "Fungatame et Migaki",
+      "text": "Après séchage, une fine couche protectrice de laque scelle la poudre d’or. Enfin, le tracé est doucement bruni à la pierre d’agate ou avec un polissoir en dent de poisson pour révéler un éclat métallique subtil."
+    }
+  ],
+  "muro": {
+    "eyebrow": "POURQUOI CELA PREND DES SEMAINES",
+    "title": "Pourquoi la vraie laque urushi a-t-elle besoin d’une chambre humide « muro » ?",
+    "text": "L’urushi naturelle ne sèche pas par évaporation comme une peinture ordinaire. Ses enzymes réagissent avec l’humidité de l’air pour polymériser en un revêtement remarquablement dur et résistant. Les artisans placent les pièces dans une armoire en bois appelée muro, maintenue autour de 20–28 °C et 70–80 % d’humidité pendant plusieurs jours ou semaines à chaque étape. Cette attente silencieuse fait toute la solidité de la réparation."
+  },
+  "kitLead": "Boutiques de cadeaux, librairies et aéroports du Japon proposent de nombreux « kits de kintsugi » pour débutants. Avant d’en acheter un en souvenir, sachez qu’un kit traditionnel à la vraie laque urushi et un kit simplifié en résine (« kintsugi moderne ») se comportent très différemment, surtout au contact des aliments.",
+  "compareTable": {
+    "ariaLabel": "Comparaison entre le kintsugi traditionnel à la vraie laque urushi et les kits modernes en résine",
+    "colItem": "Critère",
+    "colReal": "Kintsugi traditionnel à l’urushi",
+    "colRealSub": "LAQUE URUSHI NATURELLE",
+    "colModern": "Kits modernes / simplifiés",
+    "colModernSub": "RÉSINE SYNTHÉTIQUE / ÉPOXY",
+    "rows": [
+      {
+        "item": "Matériaux principaux",
+        "real": "Sève naturelle d’urushi, farine de blé, poudre de pierre (tonoko) et poudre d’or ou d’argent pur.",
+        "modern": "Colle ou mastic époxy, laque synthétique (souvent nommée « shin-urushi ») et poudre de laiton ou d’imitation d’or."
+      },
+      {
+        "item": "Temps nécessaire",
+        "real": "Plusieurs semaines à plusieurs mois, chaque couche fine durcissant dans une boîte humide (muro).",
+        "modern": "Quelques heures à deux jours à température ambiante : facile à réaliser en un week-end."
+      },
+      {
+        "item": "Précautions cutanées",
+        "real": "Peut causer une éruption semblable à celle du sumac vénéneux tant qu’elle est humide. Gants en caoutchouc et manches longues indispensables.",
+        "modern": "Aucun risque d’allergie à l’urushi (respectez tout de même les consignes d’aération et de contact cutané sur l’emballage)."
+      },
+      {
+        "item": "Sécurité alimentaire",
+        "real": "Fiable pour la vaisselle une fois totalement polymérisée : c’est la même laque naturelle utilisée depuis des siècles sur les bols japonais.",
+        "modern": "Vérifiez attentivement l’étiquette. Sauf certification alimentaire explicite, évitez les bords en contact avec la bouche et les liquides chauds ; beaucoup de kits sont prévus pour la décoration."
+      },
+      {
+        "item": "Solidité et chaleur",
+        "real": "Solide et résistante à l’eau lorsqu’elle est bien durcie (jamais au micro-ondes, au lave-vaisselle ni sur flamme directe).",
+        "modern": "La tenue à la chaleur et à l’eau varie selon les produits ; l’eau très chaude ou un trempage prolongé peuvent fragiliser la jointure."
+      }
+    ]
+  },
+  "cautionCard": {
+    "ariaLabel": "Note importante de sécurité alimentaire sur les kits de kintsugi simplifiés",
+    "eyebrow": "NOTE DE SÉCURITÉ IMPORTANTE",
+    "title": "Vérifiez l’étiquette avant d’utiliser un kit sur de la vaisselle",
+    "lead": "Les kits simplifiés permettent de découvrir le kintsugi sans risque d’allergie ni longs temps de séchage, mais tous ne conviennent pas aux aliments et boissons. La loi japonaise sur l’hygiène alimentaire impose des règles strictes aux matériaux en contact avec la nourriture.",
+    "items": [
+      {
+        "strong": "Le « shin-urushi » n’est pas de la laque naturelle :",
+        "text": "Malgré le mot urushi, il s’agit généralement d’une peinture à base de résine synthétique. Vérifiez toujours la boîte avant de l’appliquer sur le bord d’une tasse ou d’un bol à soupe chaude."
+      },
+      {
+        "strong": "Recherchez une mention explicite de contact alimentaire :",
+        "text": "Pour réparer de la vaisselle avec un kit moderne, assurez-vous que la colle, le mastic et la finition soient tous certifiés aptes au contact alimentaire. Sinon, réservez-le aux vases, vide-poches ou objets décoratifs."
+      },
+      {
+        "strong": "Entretien de toute céramique réparée :",
+        "text": "La poudre métallique pouvant produire des étincelles, ne mettez jamais une pièce kintsugi au micro-ondes. Évitez lave-vaisselle, four, éponges abrasives et javel : lavez délicatement à la main avec une éponge douce."
+      }
+    ]
+  },
+  "kitTips": {
+    "title": "4 points à vérifier avant d’acheter un kit au Japon",
+    "lead": "Un rapide coup d’œil au comptoir vous aide à rapporter votre kit sans encombre et à en profiter pleinement chez vous.",
+    "items": [
+      {
+        "strong": "Vraie laque urushi ou résine synthétique :",
+        "text": "Vérifiez si la boîte indique clairement de l’urushi naturelle (天然漆) ou de la résine moderne."
+      },
+      {
+        "strong": "Notice en anglais ou QR vidéo :",
+        "text": "De nombreux coffrets pensés pour les voyageurs incluent un livret en anglais ou des liens vers des vidéos étape par étape."
+      },
+      {
+        "strong": "Règles de bagages en avion :",
+        "text": "Les kits contenant des solvants inflammables comme l’essence de térébenthine ou un diluant peuvent être restreints en vol. Demandez au vendeur avant d’acheter."
+      },
+      {
+        "strong": "Commencez par un petit éclat :",
+        "text": "Réparer une minuscule ébréchure sur le bord d’une petite assiette est bien plus simple pour un premier essai que de reconstituer un bol en miettes."
+      }
+    ]
+  },
+  "workshopAriaLabel": "Trois conseils pour choisir un atelier de kintsugi au Japon",
+  "workshopTips": [
+    {
+      "kicker": "CONSEIL ATELIER 01",
+      "title": "L’emport le jour même dépend de la technique",
+      "text": "Des cours courts de 1 à 2 heures existent largement à Kyoto, Tokyo et Kanazawa. Les séances en résine moderne permettent généralement de repartir avec sa pièce le jour même, tandis que les cours à la vraie laque fournissent une boîte de transport adaptée ou expédient la pièce après durcissement."
+    },
+    {
+      "kicker": "CONSEIL ATELIER 02",
+      "title": "Vérifiez si l’atelier fournit la céramique",
+      "text": "La plupart des ateliers pour voyageurs fournissent des tessons d’exercice ou de petites assiettes. Si vous souhaitez apporter votre propre pièce cassée, précisez son matériau et son état lors de la réservation."
+    },
+    {
+      "kicker": "CONSEIL ATELIER 03",
+      "title": "Kyoto, Tokyo et Kanazawa ont chacune leur atmosphère",
+      "text": "Kyoto séduit par ses ateliers paisibles en maison machiya nourris de culture du thé ; Tokyo propose des cours flexibles en anglais à Asakusa, Yanaka et Shibuya ; Kanazawa brille par son héritage majeur dans la feuille d’or et la laque."
+    }
+  ],
+  "townsHeading": "Villes de poterie et boutiques de céramique sur votre route",
+  "townsLead": "Plusieurs cités potières historiques du Japon se trouvent près de l’axe du Shinkansen Tokaido. Marcher là où naissent les céramiques permet de comprendre pourquoi on les chérit au point de les réparer.",
+  "townCards": [
+    {
+      "kanji": "東海道の産地",
+      "romaji": "TOKONAME · SETO · SHIGARAKI",
+      "title": "Flâner dans les ruelles de fours de Tokoname, Seto et Shigaraki",
+      "photoId": "tokoname",
+      "summary": "Depuis Nagoya, des excursions faciles mènent à Tokoname (célèbre pour ses théières kyusu en argile rouge) et à Seto, tandis que Shigaraki se situe juste à l’est de Kyoto. Ces villes des Six Anciens Fours accueillent les visiteurs avec leurs ruelles à flanc de colline, ateliers et galeries locales.",
+      "pointTerm": "Chiner des pièces réparées aux marchés d’antiquités",
+      "pointText": "Au marché du temple To-ji de Kyoto (le 21 de chaque mois), à Kitano Tenmangu (le 25) ou aux puces de Tokyo, on déniche parfois d’anciennes coupes à saké et assiettes portant de vieilles réparations à la laque."
+    },
+    {
+      "kanji": "金沢・京都",
+      "romaji": "VILLES D’ARTISANAT · LAQUE ET FEUILLE D’OR",
+      "title": "Laque, feuille d’or et maisons de céramique historiques",
+      "photoId": "kanazawa-shop",
+      "summary": "Kanazawa produit la grande majorité de la feuille d’or du Japon, et Kyoto perpétue des siècles de céramique Kiyomizu-yaki et d’art de la laque. Les deux villes invitent à comparer créations contemporaines, antiquités et pièces en kintsugi.",
+      "pointTerm": "Une question utile à poser en boutique",
+      "pointText": "Si une pièce kintsugi vous plaît, demandez « Est-ce de la vraie laque urushi ? » (Hon-urushi desu ka?) et si elle convient au thé chaud : les commerçants se font généralement un plaisir d’expliquer son entretien."
+    }
+  ],
+  "packing": {
+    "eyebrow": "EMBALLER SES CÉRAMIQUES POUR L’AVION",
+    "title": "Comment rapporter vos poteries sans nouvelle fissure",
+    "lead": "Quelques habitudes simples protègent efficacement vos céramiques fraîchement achetées ou réalisées en atelier pendant le vol retour.",
+    "items": [
+      {
+        "title": "1. Gardez les céramiques en cabine si possible",
+        "text": "Les bagages en soute subissent de forts chocs. Envelopper vos bols préférés ou pièces restaurées et les placer dans votre bagage cabine reste le choix le plus sûr."
+      },
+      {
+        "title": "2. Ajoutez des vêtements ou un tissu tenugui",
+        "text": "Par-dessus le papier bulle de la boutique, intercalez des chaussettes, des tee-shirts ou un tenugui ou furoshiki japonais afin que les pièces ne s’entrechoquent jamais."
+      },
+      {
+        "title": "3. Rembourrez aussi l’intérieur creux",
+        "text": "Un bol vide résiste moins bien à la pression. Glissez doucement du papier froissé ou des chaussettes roulées à l’intérieur avant d’envelopper l’extérieur."
+      }
+    ]
+  },
+  "ending": {
+    "kicker": "LA PROCHAINE FOIS QU’UN BOL S’ÉBRÈCHE",
+    "title": "Le jour où un récipient se brise peut ouvrir son prochain chapitre.",
+    "text": "Les traditions artisanales japonaises trouvent de la beauté non seulement dans les surfaces intactes, mais aussi dans une réparation attentive. En parcourant les boutiques de céramique ou de laque durant votre voyage, guettez cette discrète ligne d’or.",
+    "link": "Refaire le choix d’approche kintsugi"
+  },
+  "sourcesTitle": "Sources et crédits photo",
+  "sourcesIntro": "Introduction générale destinée aux voyageurs découvrant le kintsugi traditionnel, les kits modernes et les villes de poterie au Japon. Vérifiez toujours l’étiquette de chaque produit pour la sécurité alimentaire et les conditions d’emport auprès de l’atelier lors de la réservation.",
+  "sourceLabels": {
+    "mhlw": "Ministère de la Santé, du Travail et des Affaires sociales : système de liste positive pour les ustensiles alimentaires (japonais)",
+    "kmtc": "Kyoto Museum of Crafts and Design",
+    "tnm": "Musée national de Tokyo",
+    "tokoname": "Association touristique de Tokoname : sentier de la poterie (japonais)",
+    "kanazawa": "Guide touristique officiel de la ville de Kanazawa (japonais)",
+    "shigaraki": "Association touristique de Shigaraki (japonais)"
+  },
+  "photoCredits": "Crédits photo",
+  "photos": {
+    "hero": {
+      "alt": "Un bol à thé Ko-Karatsu à émail clair parcouru à l’intérieur de lignes d’or ramifiées en kintsugi et de réparations de laque sombre sur le bord.",
+      "caption": "Lignes d’or et réparations à la laque sombre sur un bol à thé Ko-Karatsu.",
+      "fullCaption": "Réparations en kintsugi à l’or et à la laque sur un bol à thé Ko-Karatsu, intégrant fines fissures et reprises de bord au caractère de la pièce.",
+      "openLabel": "Agrandir la photo d’un bol à thé Ko-Karatsu réparé au kintsugi"
+    },
+    "mishima-chawan": {
+      "alt": "Un bol à thé en grès Mishima-hakeme du XVIe siècle parcouru de fines lignes d’or en kintsugi descendant du bord vers l’intérieur.",
+      "caption": "Fines jointures d’or sur un bol à thé à engobe brossé du XVIe siècle : les anciens bols à thé mettent souvent en valeur leurs réparations.",
+      "fullCaption": "Bol à thé Mishima-hakeme du XVIe siècle (dynastie Joseon) réparé à la laque d’or (Musée ethnologique de Berlin).",
+      "openLabel": "Agrandir la photo d’un bol à thé Mishima-hakeme au kintsugi"
+    },
+    "kyusu-lid": {
+      "alt": "Un couvercle de théière kyusu en céramique gris foncé réassemblé à partir de trois tessons par de nettes lignes d’or en kintsugi.",
+      "caption": "Un couvercle de théière du quotidien ramené à la vie : les lignes de cassure deviennent son motif signature.",
+      "fullCaption": "Couvercle brisé de théière kyusu à poignée latérale reconstitué à partir de trois fragments grâce à de nettes jointures d’or ressortant sur l’argile sombre.",
+      "openLabel": "Agrandir la photo d’un couvercle de théière kyusu réparé au kintsugi"
+    },
+    "chip-repair": {
+      "alt": "Une assiette en grès à émail vert profond dont un petit éclat en V sur le bord a été comblé et fini à l’or en kintsugi.",
+      "caption": "Le kintsugi ne sert pas qu’aux grandes cassures : réparer un petit éclat sur le bord d’une assiette quotidienne est tout aussi courant.",
+      "fullCaption": "Assiette quotidienne en grès vert profond aux petits éclats de bord réparés au kintsugi à la vraie laque urushi, photographiée après un an d’utilisation continue.",
+      "openLabel": "Agrandir la photo d’une assiette en grès vert réparée au kintsugi sur le bord"
+    },
+    "tokoname": {
+      "alt": "Le sentier de la poterie de Tokoname avec ses murs de briques, ateliers en bois sombre, galeries et sculpture de théière kyusu en argile rouge sous un ciel bleu.",
+      "caption": "Le sentier de la poterie de Tokoname (préfecture d’Aichi), une excursion facile depuis Nagoya.",
+      "fullCaption": "Le sentier de la poterie de Tokoname dans la préfecture d’Aichi, bordé de cheminées en briques, tuyaux en terre cuite, sculptures de théières rouges et galeries de fours.",
+      "openLabel": "Agrandir la photo du sentier de la poterie de Tokoname"
+    },
+    "kanazawa-shop": {
+      "alt": "La façade en bois d’une boutique historique de céramique Kutani à Nagamachi, Kanazawa, avec lanterne de pierre, rideau noren indigo et lanterne blanche.",
+      "caption": "Une boutique de céramique historique à Nagamachi, Kanazawa — une ville ancrée dans la feuille d’or, la porcelaine Kutani et la laque.",
+      "fullCaption": "Une boutique traditionnelle de céramique Kutani dans le quartier samouraï de Nagamachi à Kanazawa, préfecture d’Ishikawa.",
+      "openLabel": "Agrandir la photo d’une boutique de céramique historique à Kanazawa"
+    }
+  }
+}

@@ -4384,5 +4384,175 @@
     "imageEvidence": "Michikusa AI-generated illustration, 2026-12-26, OpenAI ImageGen, WebP conversion",
     "imageAlt": "桌上烤網的牛肉和白飯",
     "imageCredit": ""
+  },
+  "kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "白い釉薬の古唐津の茶碗。内側のひびに沿って金の線が走り、縁の一部は濃い漆で繕われている。",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "en/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "A pale glazed Ko-Karatsu tea bowl with branching gold kintsugi lines inside and dark lacquer repairs along the rim.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hant/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "一只淺色釉面的古唐津茶碗，內側有如樹枝般延伸的金色金繼線條，碗緣部分則以深色漆修補。",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "fr/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "Un bol à thé Ko-Karatsu à émail clair parcouru à l’intérieur de lignes d’or ramifiées en kintsugi et de réparations de laque sombre sur le bord.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "de/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "Eine hell glasierte Ko-Karatsu-Teeschale mit verzweigten goldenen Kintsugi-Linien im Inneren und dunklen Lackreparaturen am Rand.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "es/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "Un cuenco de té Ko-Karatsu de esmalte claro con líneas doradas ramificadas de kintsugi en el interior y reparaciones de laca oscura en el borde.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "zh-Hans/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "一只浅色釉面的古唐津茶碗，内侧有如树枝般延展的金色金继线条，碗沿部分以深色漆修补。",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "ko/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "옅은 유약을 입힌 고카라츠 찻잔. 안쪽에는 나뭇가지처럼 뻗은 금빛 킨츠기 선이 흐르고, 가장자리 일부는 짙은 옻칠로 수선되어 있다.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "it/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "Una tazza da tè Ko-Karatsu smaltata chiara con linee d’oro ramificate in kintsugi all’interno e riparazioni di lacca scura lungo il bordo.",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
+  },
+  "th/kintsugi.html": {
+    "kind": "editorial article",
+    "article": true,
+    "modified": "2026-12-29",
+    "modifiedEvidence": "2026-12-29: owner-approved 10-language Everyday Japan kintsugi guide release",
+    "image": "images/kintsugi/hero.webp",
+    "imageRights": "permission",
+    "imageEvidence": "data/kintsugi-photo-sources.json hero / Wikimedia Commons CC BY 2.0",
+    "imageAlt": "ถ้วยชาโคคาราสึเคลือบสีอ่อน มีเส้นคินสึงิสีทองแตกกิ่งอยู่ด้านใน และรอยซ่อมยางรักสีเข้มตามขอบถ้วย",
+    "imageCredit": "Jean-Pierre Dalbéra / CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_%C3%A0_th%C3%A9_(Maison_de_la_Culture_du_Japon,_Paris)_-_Flickr_-_dalbera.png",
+    "imagePermissionEvidence": "https://creativecommons.org/licenses/by/2.0/",
+    "imagePermissions": [
+      "og",
+      "article"
+    ]
   }
 }

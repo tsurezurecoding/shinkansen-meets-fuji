@@ -1,0 +1,374 @@
+{
+  "lang": "es",
+  "metaTitle": "Kintsugi en Japón: laca urushi tradicional, kits modernos y talleres | Shinkansen Window",
+  "description": "Descubre el kintsugi, el arte japonés de reparar cerámica rota con laca urushi y oro. Conoce los 5 pasos tradicionales, la diferencia entre urushi real y kits de resina, y dónde hacer talleres o visitar pueblos alfareros.",
+  "skipLink": "Ir a la guía de kintsugi",
+  "eyebrow": "EVERYDAY JAPAN · KINTSUGI",
+  "title": "Reparar cerámica rota con oro",
+  "definition": "En lugar de ocultar una grieta, el kintsugi convierte la reparación en una línea llena de carácter donde la artesanía japonesa se une al uso diario.",
+  "lead": "Cuando un cuenco de té o una tetera favorita se desportilla, los artesanos japoneses la reparan con laca natural urushi y espolvorean oro sobre la unión. Entender la diferencia entre el urushi auténtico y los kits rápidos de resina te ayuda a elegir talleres, kits de recuerdo y cerámica con seguridad.",
+  "cta": "Encuentra tu manera de vivir el kintsugi",
+  "skipSafety": "Urushi real vs. kits modernos",
+  "skipTravel": "Talleres y pueblos de cerámica",
+  "hubLabel": "Todos los artículos de Everyday Japan",
+  "entry": {
+    "label": "ARTESANÍA JAPONESA",
+    "title": "Kintsugi: reparar cerámica con oro",
+    "note": "Los 5 pasos tradicionales con urushi, la seguridad alimentaria frente a los kits modernos y talleres en Kioto, Tokio y Kanazawa.",
+    "read": "Leer el artículo",
+    "creditLabel": "Foto de kintsugi"
+  },
+  "photoCreditLabel": "Foto",
+  "photoOriginal": "Foto original",
+  "photoZoom": "Ampliar foto",
+  "photoClose": "Cerrar foto",
+  "backTop": "Volver arriba",
+  "chapters": [
+    {
+      "id": "about",
+      "label": "¿Qué es el kintsugi?",
+      "kicker": "01 / QUÉ ES EL KINTSUGI",
+      "title": "Dejar visible la unión como parte de la historia de la pieza",
+      "intro": "El kintsugi (kintsukuroi) acoge la rotura como una nueva expresión en lugar de algo que esconder."
+    },
+    {
+      "id": "picker",
+      "label": "Cómo empezar",
+      "kicker": "02 / ENCUENTRA TU CAMINO",
+      "title": "Elige la experiencia de kintsugi que encaja con tu viaje",
+      "intro": "Reparar, probar en casa, apuntarte a un taller o comprar una pieza ya restaurada: escoge el objetivo más cercano al tuyo."
+    },
+    {
+      "id": "steps",
+      "label": "5 pasos",
+      "kicker": "03 / LOS 5 PASOS DEL KINTSUGI TRADICIONAL",
+      "title": "Los 5 pasos del kintsugi tradicional",
+      "intro": "Devolver unos fragmentos rotos al uso cotidiano exige capas pacientes de laca, curado y lijado."
+    },
+    {
+      "id": "kit-safety",
+      "label": "Urushi vs. kits",
+      "kicker": "04 / URUSHI REAL VS. KITS MODERNOS",
+      "title": "Elegir un kit de recuerdo: urushi real frente a resina moderna",
+      "intro": "Dos kits pueden parecer iguales en la estantería y diferir por completo en materiales y seguridad alimentaria."
+    },
+    {
+      "id": "travel",
+      "label": "En Japón",
+      "kicker": "05 / KINTSUGI EN TU VIAJE A JAPÓN",
+      "title": "Descubrir el kintsugi, talleres y pueblos alfareros en Japón",
+      "intro": "Desde clases de dos horas en talleres hasta callejones históricos de hornos y mercadillos de antigüedades, la cerámica enriquece cualquier viaje por Japón."
+    }
+  ],
+  "aboutParagraphs": [
+    "El kintsugi (literalmente «unir con oro», también llamado kintsukuroi) es la técnica artesanal japonesa de reparar cerámica agrietada o desportillada con urushi —una laca natural de savia de árbol— y rematar la unión con polvo de oro. La técnica floreció en los siglos XV y XVI junto a la ceremonia del té, cuando los maestros apreciaban tanto sus cuencos que buscaban seguir usándolos durante generaciones.",
+    "En vez de disimular la fractura, el kintsugi realza la línea reparada como keshiki («paisaje»), un registro visual de la vida de la pieza. Aunque fuera de Japón suele citarse como metáfora filosófica, en la vida diaria japonesa nació —y sigue siendo— un oficio práctico para devolver a una taza o un plato querido su resistencia."
+  ],
+  "variantsLead": "El oro es el acabado más conocido, pero la reparación tradicional también emplea plata, laca sola o incluso un fragmento de otro cuenco según la arcilla y el esmalte.",
+  "variantsAriaLabel": "Cuatro acabados tradicionales del kintsugi",
+  "variants": [
+    {
+      "kanji": "金継ぎ",
+      "romaji": "KINTSUGI · ORO",
+      "title": "Cálidas líneas doradas, el acabado clásico",
+      "text": "Polvo de oro puro espolvoreado sobre laca húmeda. Destaca con suavidad y calidez discreta sobre esmaltes oscuros y gres de tonos tierra."
+    },
+    {
+      "kanji": "銀継ぎ",
+      "romaji": "GINTSUGI · PLATA",
+      "title": "Plata nítida que se matiza con el tiempo",
+      "text": "Polvo de plata aplicado en lugar de oro. Combina de forma natural con porcelana blanca y loza azul y blanca, adquiriendo un tono más sereno con los años."
+    },
+    {
+      "kanji": "漆継ぎ",
+      "romaji": "URUSHITSUGI · SOLO LACA",
+      "title": "Laca negra o bermellón sin metal",
+      "text": "Acabado únicamente con laca urushi negra o rojo cinabrio pulida. Suele elegirse para vajilla cotidiana sobria o cerámica rústica."
+    },
+    {
+      "kanji": "呼び継ぎ",
+      "romaji": "YOBITSUGI · FRAGMENTO AJENO",
+      "title": "Acoger un trozo de otra vasija",
+      "text": "Cuando falta un fragmento, se encaja en el hueco un trozo de cerámica contrastante procedente de otra pieza, creando una composición irrepetible."
+    }
+  ],
+  "pickerPrompt": "Selecciona el objetivo que mejor encaje con tu viaje para ver el enfoque recomendado, el tiempo habitual y las precauciones clave.",
+  "pickerGroupLabel": "Elige cómo quieres experimentar el kintsugi",
+  "pickerResultLabel": "Enfoque de kintsugi recomendado",
+  "pickerDurationLabel": "Tiempo habitual necesario",
+  "pickerCautionLabel": "Qué tener en cuenta",
+  "pickerChoices": [
+    {
+      "id": "traditional",
+      "label": "Reparar vajilla de uso diario",
+      "sub": "Urushi real tradicional",
+      "kind": "PRÁCTICO · ARTESANÍA TRADICIONAL",
+      "title": "Kintsugi tradicional con urushi auténtico",
+      "description": "Si quieres seguir bebiendo de una taza o sirviendo té caliente de una tetera reparada, la laca natural urushi es el estándar. Puedes encargarlo a un artesano, apuntarte a un curso de varias sesiones o trabajar con un kit de iniciación de urushi real.",
+      "duration": "De varias semanas a unos meses (cada capa de laca cura lentamente en cámara húmeda)",
+      "caution": "El urushi líquido crudo puede provocar una fuerte irritación cutánea; son imprescindibles guantes de goma y manga larga, además de controlar la humedad durante el curado.",
+      "target": "#steps",
+      "linkLabel": "Ver los 5 pasos tradicionales ↓"
+    },
+    {
+      "id": "kit",
+      "label": "Probar un kit de recuerdo en casa",
+      "sub": "Kintsugi moderno con resina",
+      "kind": "FÁCIL EN CASA · KIT DE RECUERDO",
+      "title": "Kit moderno (simplificado) de kintsugi con resina",
+      "description": "Muy popular entre principiantes que desean probar el efecto en un fin de semana sin riesgo de alergia cutánea. Estos kits utilizan masilla epoxi y laca sintética con polvo de latón o imitación de oro.",
+      "duration": "De unas horas a un par de días (materiales de secado al aire)",
+      "caution": "Salvo certificación explícita de uso alimentario, las resinas sintéticas no son adecuadas para bordes en contacto con la boca ni bebidas calientes; muchos kits están pensados para piezas decorativas.",
+      "target": "#kit-safety",
+      "linkLabel": "Leer la guía de urushi real vs. kits modernos ↓"
+    },
+    {
+      "id": "workshop",
+      "label": "Hacer un taller de 1–2 horas en Japón",
+      "sub": "Taller práctico",
+      "kind": "DURANTE TU VIAJE · 1–2 HORAS",
+      "title": "Talleres breves en Kioto, Tokio y Kanazawa",
+      "description": "Muchos estudios con atención en inglés ofrecen sesiones cortas en las que pintas la línea final y aplicas el polvo de oro sobre una pieza ya pegada, o completas una pieza para llevar con resina moderna.",
+      "duration": "Alrededor de 1–2 horas (llevártela el mismo día depende de la técnica usada)",
+      "caution": "Los talleres con urushi real todavía necesitan días de curado: confirma al reservar si incluyen caja de transporte o si envían la pieza más adelante.",
+      "target": "#travel",
+      "linkLabel": "Ver consejos para reservar taller ↓"
+    },
+    {
+      "id": "buy",
+      "label": "Coleccionar una pieza terminada",
+      "sub": "Tiendas de cerámica y mercadillos",
+      "kind": "PIEZA ÚNICA · PASEO URBANO",
+      "title": "Tiendas de cerámica, galerías y mercadillos de antigüedades",
+      "description": "En lugar de reparar una pieza tú mismo, recorre tiendas con vasijas ya restauradas por artesanos o visita pueblos alfareros históricos para ver cómo envejecen juntos arcilla, esmalte y reparaciones.",
+      "duration": "Paseo de medio día o día completo (Kioto, Kanazawa, Tokoname, Shigaraki)",
+      "caution": "La cerámica restaurada y antigua no suele admitir microondas, lavavajillas ni lejía. Prepara un buen acolchado en tu equipaje de mano para el vuelo de vuelta.",
+      "target": "#travel-towns",
+      "linkLabel": "Explorar pueblos alfareros y consejos de embalaje ↓"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Unir los fragmentos con laca",
+      "term": "Mugi-urushi (laca de trigo)",
+      "text": "Tras limpiar los bordes rotos, se amasan harina de trigo, agua y urushi crudo para crear un adhesivo natural llamado mugi-urushi. Las piezas se presionan firmemente entre sí y se dejan curar una o dos semanas."
+    },
+    {
+      "title": "Rellenar desconchones y huecos",
+      "term": "Sabi-urushi (masilla de laca)",
+      "text": "Los pequeños desconchones y juntas se rellenan con sabi-urushi, una pasta de polvo fino de piedra (tonoko), agua y laca cruda. Como las capas gruesas no curan por dentro, la masilla se aplica fina en varias pasadas."
+    },
+    {
+      "title": "Lijar y aplicar capas base",
+      "term": "Togi y Nakanuri",
+      "text": "Una vez curado, el relleno se lija al agua a ras de la curva de la vasija usando carbón o lija fina. Se aplican finas capas de laca negra o transparente y se vuelve a lijar para crear una base suave para el oro."
+    },
+    {
+      "title": "Pintar la línea final y espolvorear oro",
+      "term": "Jinuri y Funmaki",
+      "text": "Con un pincel fino se traza laca bengara rojiza a lo largo de la junta. Justo cuando adquiere un punto ligeramente pegajoso, se aplica suavemente el polvo de oro puro: el instante en que la línea cobra vida."
+    },
+    {
+      "title": "Sellar y bruñir el oro",
+      "term": "Fungatame y Migaki",
+      "text": "Tras el curado, una fina capa protectora de laca fija el polvo de oro. Por último, la línea se bruñe suavemente con una piedra de ágata o un pulidor de diente de pez para sacar un brillo metálico sereno."
+    }
+  ],
+  "muro": {
+    "eyebrow": "POR QUÉ TARDA SEMANAS",
+    "title": "¿Por qué necesita el urushi real una cámara húmeda «muro»?",
+    "text": "El urushi natural no se seca por evaporación como una pintura corriente. Sus enzimas reaccionan con la humedad del aire y polimerizan formando un recubrimiento extraordinariamente duro y resistente. Los artesanos colocan las piezas en un armario de madera llamado muro, mantenido en torno a 20–28 °C y 70–80 % de humedad durante días o semanas en cada fase. Esa espera pausada es lo que da fuerza a la reparación."
+  },
+  "kitLead": "Tiendas de regalos, librerías y aeropuertos de todo Japón venden «kits de kintsugi» para principiantes. Antes de comprar uno como recuerdo, conviene saber que un kit tradicional de urushi real y un kit simplificado de resina («kintsugi moderno») se comportan de forma muy distinta, sobre todo con alimentos.",
+  "compareTable": {
+    "ariaLabel": "Comparación entre el kintsugi tradicional con urushi real y los kits modernos de resina",
+    "colItem": "Aspecto",
+    "colReal": "Urushi real tradicional",
+    "colRealSub": "URUSHI NATURAL",
+    "colModern": "Kits modernos / simplificados",
+    "colModernSub": "RESINA SINTÉTICA / EPOXI",
+    "rows": [
+      {
+        "item": "Materiales principales",
+        "real": "Savia natural de urushi, harina de trigo, polvo de piedra (tonoko) y polvo de oro o plata puros.",
+        "modern": "Adhesivo o masilla epoxi, laca sintética (a menudo llamada «shin-urushi») y polvo de latón o imitación de oro."
+      },
+      {
+        "item": "Tiempo necesario",
+        "real": "De varias semanas a meses, curando cada capa fina dentro de una caja húmeda (muro).",
+        "modern": "De unas horas a un par de días a temperatura ambiente: fácil de terminar en un fin de semana."
+      },
+      {
+        "item": "Precauciones para la piel",
+        "real": "Puede provocar una erupción similar a la de la hiedra venenosa mientras está húmedo. Guantes de goma y manga larga son imprescindibles.",
+        "modern": "Sin riesgo de alergia al urushi (sigue igualmente las indicaciones de ventilación y contacto cutáneo del envase)."
+      },
+      {
+        "item": "Seguridad alimentaria",
+        "real": "Fiable para vajilla una vez curado por completo: es la misma laca natural usada durante siglos en cuencos japoneses.",
+        "modern": "Revisa bien la etiqueta. Salvo certificación expresa de uso alimentario, evita bordes en contacto con la boca o líquidos calientes; muchos kits son decorativos."
+      },
+      {
+        "item": "Durabilidad y calor",
+        "real": "Resistente y estable al agua cuando está bien curado (nunca en microondas, lavavajillas ni fuego directo).",
+        "modern": "La resistencia al calor y al agua varía según el producto; el agua muy caliente o el remojo prolongado pueden debilitar la unión."
+      }
+    ]
+  },
+  "cautionCard": {
+    "ariaLabel": "Nota importante de seguridad alimentaria sobre los kits simplificados de kintsugi",
+    "eyebrow": "NOTA DE SEGURIDAD IMPORTANTE",
+    "title": "Revisa la etiqueta antes de usar un kit en vajilla",
+    "lead": "Los kits simplificados son una forma accesible de probar el kintsugi sin riesgo de alergias ni largas esperas, pero no todos sirven para comer y beber. La Ley de Higiene Alimentaria de Japón establece normas estrictas para los materiales en contacto con alimentos.",
+    "items": [
+      {
+        "strong": "El «shin-urushi» no es urushi natural:",
+        "text": "Aunque incluya la palabra urushi, suele ser una pintura de resina sintética. Comprueba siempre la caja antes de aplicarlo en bordes de tazas o cuencos para sopa caliente."
+      },
+      {
+        "strong": "Busca aprobación explícita para contacto alimentario:",
+        "text": "Si quieres reparar vajilla con un kit moderno, asegúrate de que el adhesivo, la masilla y el acabado estén certificados para uso alimentario. Si no, disfrútalo en jarrones, bandejas o piezas decorativas."
+      },
+      {
+        "strong": "Cuidados para cualquier cerámica reparada:",
+        "text": "Como el polvo metálico puede producir chispas, nunca metas una pieza de kintsugi en el microondas. Evita lavavajillas, horno, estropajos abrasivos y lejía: lava suavemente a mano con una esponja blanda."
+      }
+    ]
+  },
+  "kitTips": {
+    "title": "4 cosas que comprobar antes de comprar un kit en Japón",
+    "lead": "Una comprobación rápida en el mostrador te ayudará a llevarte el kit a casa sin problemas y disfrutarlo al máximo.",
+    "items": [
+      {
+        "strong": "Urushi real o resina sintética:",
+        "text": "Comprueba si la caja indica claramente urushi natural (天然漆) o resina moderna."
+      },
+      {
+        "strong": "Instrucciones en inglés o QR de vídeo:",
+        "text": "Muchos sets pensados para viajeros incluyen folletos en inglés o enlaces a vídeos paso a paso."
+      },
+      {
+        "strong": "Restricciones de equipaje aéreo:",
+        "text": "Los kits con disolventes inflamables como aguarrás o diluyentes pueden estar restringidos en vuelos. Pregunta al personal antes de comprar."
+      },
+      {
+        "strong": "Empieza con un pequeño desconchón:",
+        "text": "Reparar una pequeña muesca en el borde de un platito resulta mucho más fácil para un primer intento que reconstruir un cuenco hecho añicos."
+      }
+    ]
+  },
+  "workshopAriaLabel": "Tres consejos para elegir un taller de kintsugi en Japón",
+  "workshopTips": [
+    {
+      "kicker": "CONSEJO DE TALLER 01",
+      "title": "Llevártelo el mismo día depende de la técnica",
+      "text": "Hay numerosas clases cortas de 1–2 horas en Kioto, Tokio y Kanazawa. Los cursos de resina moderna suelen permitirte llevar la pieza el mismo día, mientras que los de urushi real ofrecen una caja protectora o envían la pieza tras el curado."
+    },
+    {
+      "kicker": "CONSEJO DE TALLER 02",
+      "title": "Comprueba si el estudio aporta la cerámica",
+      "text": "La mayoría de los talleres para viajeros proporcionan fragmentos de práctica o platitos. Si planeas llevar tu propia pieza rota, indica su material y estado al reservar."
+    },
+    {
+      "kicker": "CONSEJO DE TALLER 03",
+      "title": "Kioto, Tokio y Kanazawa tienen cada una su propio ambiente",
+      "text": "Kioto destaca por sus tranquilos talleres en casas tradicionales impregnadas de cultura del té; Tokio ofrece clases flexibles en inglés en Asakusa, Yanaka y Shibuya; Kanazawa sobresale por su profunda herencia en pan de oro y laca."
+    }
+  ],
+  "townsHeading": "Pueblos alfareros y tiendas de cerámica en tu ruta",
+  "townsLead": "Varios pueblos históricos de hornos de Japón se encuentran cerca del corredor del Shinkansen Tokaido. Pasear donde nace la cerámica permite entender por qué se aprecian tanto las piezas como para repararlas.",
+  "townCards": [
+    {
+      "kanji": "東海道の産地",
+      "romaji": "TOKONAME · SETO · SHIGARAKI",
+      "title": "Recorre los callejones de hornos de Tokoname, Seto y Shigaraki",
+      "photoId": "tokoname",
+      "summary": "Desde Nagoya es fácil acercarse a Tokoname (famosa por sus teteras kyusu de arcilla roja) y Seto, mientras que Shigaraki queda justo al este de Kioto. Estas localidades de los Seis Hornos Antiguos reciben al visitante con callejones en cuesta, talleres y galerías locales.",
+      "pointTerm": "Buscar piezas reparadas en mercadillos de antigüedades",
+      "pointText": "En el mercado del templo To-ji de Kioto (el día 21 de cada mes), en Kitano Tenmangu (el 25) o en mercadillos de Tokio, a veces aparecen antiguas copas de sake y platitos con reparaciones de laca de otra época."
+    },
+    {
+      "kanji": "金沢・京都",
+      "romaji": "CIUDADES ARTESANALES · LACA Y PAN DE ORO",
+      "title": "Laca, pan de oro y tiendas históricas de cerámica",
+      "photoId": "kanazawa-shop",
+      "summary": "Kanazawa produce la gran mayoría del pan de oro de Japón, y Kioto conserva siglos de cerámica Kiyomizu-yaki y arte de la laca. Ambas ciudades permiten comparar obra contemporánea, antigüedades y piezas de kintsugi.",
+      "pointTerm": "Una pregunta útil en la tienda",
+      "pointText": "Si encuentras una pieza de kintsugi que te encante, pregunta «¿Es urushi real?» (Hon-urushi desu ka?) y si sirve para té caliente: los comerciantes suelen explicar encantados cómo cuidarla."
+    }
+  ],
+  "packing": {
+    "eyebrow": "EMBALAR CERÁMICA PARA EL VUELO",
+    "title": "Cómo llevar tus cerámicas a casa sin nuevas grietas",
+    "lead": "Unos pocos hábitos sencillos protegen tus cerámicas recién compradas o las piezas de taller durante el vuelo de regreso.",
+    "items": [
+      {
+        "title": "1. Lleva la cerámica en cabina si puedes",
+        "text": "El equipaje facturado sufre fuertes golpes. Envolver tus cuencos favoritos o piezas reparadas y guardarlos en el equipaje de mano es la opción más segura."
+      },
+      {
+        "title": "2. Intercala ropa o una tela tenugui",
+        "text": "Sobre el plástico de burbujas de la tienda, añade calcetines, camisetas o un tenugui o furoshiki japonés para que las piezas nunca choquen entre sí."
+      },
+      {
+        "title": "3. Acolcha también el hueco interior",
+        "text": "Un cuenco vacío es más vulnerable a la presión. Rellena suavemente el interior con papel blando o calcetines enrollados antes de envolver el exterior."
+      }
+    ]
+  },
+  "ending": {
+    "kicker": "LA PRÓXIMA VEZ QUE SE DESPORTILLE UN CUENCO",
+    "title": "El día en que una pieza se rompe puede empezar su próximo capítulo.",
+    "text": "Las tradiciones artesanales japonesas hallan belleza no solo en las superficies intactas, sino también en una reparación cuidadosa. Al recorrer tiendas de cerámica o laca durante tu viaje, fíjate en esa discreta línea de oro.",
+    "link": "Probar de nuevo el selector de kintsugi"
+  },
+  "sourcesTitle": "Fuentes y créditos fotográficos",
+  "sourcesIntro": "Introducción general para viajeros que descubren el kintsugi tradicional, los kits modernos y los pueblos alfareros de Japón. Revisa siempre las etiquetas de cada producto en materia de seguridad alimentaria y confirma las condiciones de entrega al reservar un taller.",
+  "sourceLabels": {
+    "mhlw": "Ministerio de Salud, Trabajo y Bienestar: Sistema de Lista Positiva para utensilios alimentarios (japonés)",
+    "kmtc": "Kyoto Museum of Crafts and Design",
+    "tnm": "Museo Nacional de Tokio",
+    "tokoname": "Asociación de Turismo de Tokoname: Sendero de la Cerámica (japonés)",
+    "kanazawa": "Guía turística oficial de la ciudad de Kanazawa (japonés)",
+    "shigaraki": "Asociación de Turismo de Shigaraki (japonés)"
+  },
+  "photoCredits": "Créditos fotográficos",
+  "photos": {
+    "hero": {
+      "alt": "Un cuenco de té Ko-Karatsu de esmalte claro con líneas doradas ramificadas de kintsugi en el interior y reparaciones de laca oscura en el borde.",
+      "caption": "Uniones de oro y reparaciones de laca oscura en un cuenco de té Ko-Karatsu.",
+      "fullCaption": "Reparaciones de kintsugi con oro y laca en un cuenco de té Ko-Karatsu, integrando finas grietas y arreglos del borde en el carácter de la pieza.",
+      "openLabel": "Ampliar foto de un cuenco de té Ko-Karatsu reparado con kintsugi"
+    },
+    "mishima-chawan": {
+      "alt": "Un cuenco de té de gres Mishima-hakeme del siglo XVI con delicadas líneas doradas de kintsugi desde el borde hacia el interior.",
+      "caption": "Finas uniones doradas sobre un cuenco de té del siglo XVI con engobe cepillado: las piezas antiguas de té suelen celebrar sus reparaciones.",
+      "fullCaption": "Cuenco de té Mishima-hakeme del siglo XVI (dinastía Joseon) reparado con laca de oro (Museo Etnológico de Berlín).",
+      "openLabel": "Ampliar foto de un cuenco de té Mishima-hakeme con kintsugi"
+    },
+    "kyusu-lid": {
+      "alt": "Tapa de cerámica gris oscuro de una tetera kyusu recompuesta a partir de tres fragmentos con nítidas líneas doradas de kintsugi.",
+      "caption": "Una tapa de tetera cotidiana devuelta a la vida: las líneas de rotura se convierten en su sello distintivo.",
+      "fullCaption": "Tapa rota de una tetera kyusu de asa lateral reparada a partir de tres piezas con nítidas juntas doradas que destacan sobre la arcilla oscura.",
+      "openLabel": "Ampliar foto de una tapa de tetera kyusu reparada con kintsugi"
+    },
+    "chip-repair": {
+      "alt": "Un plato de gres con esmalte verde profundo que muestra un pequeño desconchón en V en el borde rellenado y acabado en oro con kintsugi.",
+      "caption": "El kintsugi no es solo para grandes roturas: reparar un pequeño desconchón en el borde de un plato diario es igual de habitual.",
+      "fullCaption": "Plato cotidiano de gres verde profundo con pequeños desconchones en el borde reparados con kintsugi de urushi real, fotografiado tras un año de uso continuado.",
+      "openLabel": "Ampliar foto de un plato de gres verde con reparación de kintsugi en el borde"
+    },
+    "tokoname": {
+      "alt": "El Sendero de la Cerámica de Tokoname con muros de ladrillo, talleres de madera oscura, galerías y una escultura de tetera kyusu de arcilla roja bajo el cielo azul.",
+      "caption": "El Sendero de la Cerámica de Tokoname (prefectura de Aichi), una excursión fácil desde Nagoya.",
+      "fullCaption": "El Sendero de la Cerámica de Tokoname en la prefectura de Aichi, flanqueado por chimeneas de ladrillo, tuberías de barro, esculturas de teteras rojas y galerías de hornos.",
+      "openLabel": "Ampliar foto del Sendero de la Cerámica de Tokoname"
+    },
+    "kanazawa-shop": {
+      "alt": "La fachada de madera de una tienda histórica de cerámica Kutani en Nagamachi, Kanazawa, con linterna de piedra, cortina noren índigo y farol blanco.",
+      "caption": "Una tienda histórica de cerámica en Nagamachi, Kanazawa, ciudad arraigada en el pan de oro, la cerámica Kutani y la laca.",
+      "fullCaption": "Una tienda tradicional de cerámica Kutani en el barrio samurái de Nagamachi en Kanazawa, prefectura de Ishikawa.",
+      "openLabel": "Ampliar foto de una tienda histórica de cerámica en Kanazawa"
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "lang": "en",
+  "metaTitle": "Kintsugi in Japan: Traditional Urushi, Modern Kits & Workshops | Shinkansen Window",
+  "description": "Discover kintsugi, Japan’s craft of repairing broken pottery with urushi lacquer and gold. Learn the 5 traditional steps, real urushi vs. modern resin kits, and where to try workshops or browse pottery towns.",
+  "skipLink": "Skip to the kintsugi guide",
+  "eyebrow": "EVERYDAY JAPAN · KINTSUGI",
+  "title": "Mending Broken Pottery with Gold",
+  "definition": "Rather than hiding a crack, kintsugi turns repair into a line of quiet character—where Japanese craft meets everyday use.",
+  "lead": "When a favorite tea bowl or teapot chips, Japanese craftspeople mend it with natural urushi lacquer and dust the seam with gold. Understanding the difference between real urushi and quick resin kits helps you choose workshops, souvenir kits, and ceramics with confidence.",
+  "cta": "Find your way into kintsugi",
+  "skipSafety": "Real urushi vs. modern kits",
+  "skipTravel": "Workshops & pottery towns",
+  "hubLabel": "All Everyday Japan stories",
+  "entry": {
+    "label": "JAPANESE CRAFT",
+    "title": "Kintsugi: Mending Pottery with Gold",
+    "note": "The 5 traditional urushi steps, food-safety differences with modern kits, and workshops in Kyoto, Tokyo & Kanazawa.",
+    "read": "Read the story",
+    "creditLabel": "Kintsugi photo"
+  },
+  "photoCreditLabel": "Photo",
+  "photoOriginal": "Original photo",
+  "photoZoom": "View larger",
+  "photoClose": "Close photo",
+  "backTop": "Back to top",
+  "chapters": [
+    {
+      "id": "about",
+      "label": "What is kintsugi?",
+      "kicker": "01 / WHAT IS KINTSUGI",
+      "title": "Leaving the seam visible as part of the vessel’s story",
+      "intro": "Kintsugi (kintsukuroi) welcomes a break as a new expression rather than something to hide."
+    },
+    {
+      "id": "picker",
+      "label": "How to start",
+      "kicker": "02 / FIND YOUR WAY",
+      "title": "Choose the kintsugi experience that fits your trip",
+      "intro": "Repair, try at home, join a workshop, or collect a finished piece—pick the goal closest to yours."
+    },
+    {
+      "id": "steps",
+      "label": "5 steps",
+      "kicker": "03 / THE 5 STEPS OF TRADITIONAL KINTSUGI",
+      "title": "The 5 steps of traditional kintsugi",
+      "intro": "Bringing broken shards back into daily use relies on patient layers of lacquer, curing, and sanding."
+    },
+    {
+      "id": "kit-safety",
+      "label": "Urushi vs. kits",
+      "kicker": "04 / REAL URUSHI VS. MODERN KITS",
+      "title": "Choosing a souvenir kit: real urushi vs. modern resin",
+      "intro": "Two kits can look similar on the shelf while differing completely in materials and food safety."
+    },
+    {
+      "id": "travel",
+      "label": "In Japan",
+      "kicker": "05 / KINTSUGI ON YOUR JAPAN TRIP",
+      "title": "Meeting kintsugi, workshops, and pottery towns in Japan",
+      "intro": "From two-hour studio classes to historic kiln lanes and antique markets, ceramics enrich a journey through Japan."
+    }
+  ],
+  "aboutParagraphs": [
+    "Kintsugi (literally “joining with gold,” also called kintsukuroi) is the traditional Japanese craft of repairing cracked or chipped ceramics with urushi—natural tree sap lacquer—and finishing the seam with powdered gold. The technique flourished during the 15th and 16th centuries alongside the Japanese tea ceremony, as tea masters prized well-loved bowls enough to keep using them for generations.",
+    "Instead of disguising the break, kintsugi highlights the repaired seam as keshiki (“landscape”), a visual record of the vessel’s history. While often quoted abroad as a philosophical metaphor, in Japanese daily life it began—and remains—a practical way to return a cherished cup or dish to durable use."
+  ],
+  "variantsLead": "Gold is the best-known finish, yet traditional repair also uses silver, plain lacquer, or even a fragment from a different bowl depending on the clay and glaze.",
+  "variantsAriaLabel": "Four traditional kintsugi finishes",
+  "variants": [
+    {
+      "kanji": "金継ぎ",
+      "romaji": "KINTSUGI · GOLD",
+      "title": "Warm gold lines, the classic finish",
+      "text": "Pure gold powder dusted over wet lacquer. It stands out softly against dark glazes and earthy stoneware with understated warmth."
+    },
+    {
+      "kanji": "銀継ぎ",
+      "romaji": "GINTSUGI · SILVER",
+      "title": "Crisp silver that deepens with age",
+      "text": "Silver powder dusted in place of gold. It pairs naturally with white porcelain and blue-and-white ware, mellowing into a muted tone over time."
+    },
+    {
+      "kanji": "漆継ぎ",
+      "romaji": "URUSHITSUGI · LACQUER ONLY",
+      "title": "Black or vermilion lacquer with no metal",
+      "text": "Finished purely in polished black or cinnabar-red urushi. Often chosen for understated everyday tableware or rustic pottery."
+    },
+    {
+      "kanji": "呼び継ぎ",
+      "romaji": "YOBITSUGI · PATCHWORK PIECE",
+      "title": "Welcoming a shard from another vessel",
+      "text": "When a piece is missing, a contrasting ceramic fragment from another vessel is fitted into the gap, creating a one-of-a-kind composition."
+    }
+  ],
+  "pickerPrompt": "Select the goal that matches your trip to see the best approach, typical time required, and key precautions.",
+  "pickerGroupLabel": "Choose how you want to experience kintsugi",
+  "pickerResultLabel": "Recommended kintsugi approach",
+  "pickerDurationLabel": "Typical time needed",
+  "pickerCautionLabel": "What to keep in mind",
+  "pickerChoices": [
+    {
+      "id": "traditional",
+      "label": "Repair daily tableware",
+      "sub": "Traditional real urushi",
+      "kind": "PRACTICAL · TRADITIONAL CRAFT",
+      "title": "Traditional real-urushi kintsugi",
+      "description": "If you want to keep drinking from a mug or pouring hot tea from a repaired teapot, natural urushi lacquer is the standard. You can commission a craftsperson, join a multi-session class, or work with a real-urushi starter kit.",
+      "duration": "Several weeks to a few months (each lacquer layer cures slowly in a humid chamber)",
+      "caution": "Raw liquid urushi can trigger a strong skin rash; rubber gloves and long sleeves are essential, along with humidity control during curing.",
+      "target": "#steps",
+      "linkLabel": "See the 5 traditional steps ↓"
+    },
+    {
+      "id": "kit",
+      "label": "Try a souvenir kit at home",
+      "sub": "Modern resin kintsugi",
+      "kind": "EASY AT HOME · SOUVENIR KIT",
+      "title": "Modern (simplified) resin kintsugi kit",
+      "description": "Popular with beginners who want to learn the look over a weekend without skin-allergy worries. These kits use epoxy putty and synthetic lacquer with brass or imitation gold powder.",
+      "duration": "A few hours to a couple of days (air-drying materials)",
+      "caution": "Unless explicitly certified as food-safe, synthetic resin materials are not meant for rims that touch the mouth or hot drinks—many are best for decorative pieces.",
+      "target": "#kit-safety",
+      "linkLabel": "Read the real urushi vs. modern kit guide ↓"
+    },
+    {
+      "id": "workshop",
+      "label": "Join a 1–2 hour class in Japan",
+      "sub": "Hands-on workshop",
+      "kind": "DURING YOUR TRIP · 1–2 HOURS",
+      "title": "Short workshops in Kyoto, Tokyo & Kanazawa",
+      "description": "Many English-friendly studios offer short sessions where you paint the final seam and dust gold onto a pre-glued dish, or complete a take-home piece with modern resin.",
+      "duration": "About 1–2 hours (same-day carry-out depends on the technique used)",
+      "caution": "Real-urushi finishing classes still need days to cure—check when booking whether a carry box is provided or if the piece will be shipped later.",
+      "target": "#travel",
+      "linkLabel": "See workshop booking tips ↓"
+    },
+    {
+      "id": "buy",
+      "label": "Collect a finished piece",
+      "sub": "Ceramic shops & antique markets",
+      "kind": "ONE-OF-A-KIND · CITY WALK",
+      "title": "Ceramic shops, galleries & antique markets",
+      "description": "Instead of repairing a dish yourself, browse vessels already mended by artisans or explore historic pottery towns to see how clay, glaze, and repair marks age together.",
+      "duration": "Half-day to full-day stroll (Kyoto, Kanazawa, Tokoname, Shigaraki)",
+      "caution": "Mended and antique ceramics generally cannot go in microwaves, dishwashers, or bleach. Plan careful carry-on padding for your flight home.",
+      "target": "#travel-towns",
+      "linkLabel": "Explore pottery towns & packing tips ↓"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Join the shards with lacquer",
+      "term": "Mugi-urushi (wheat lacquer)",
+      "text": "After cleaning the broken edges, wheat flour, water, and raw urushi are kneaded into a natural adhesive called mugi-urushi. The pieces are pressed tightly together and left to cure for one to two weeks."
+    },
+    {
+      "title": "Fill chips and uneven gaps",
+      "term": "Sabi-urushi (lacquer putty)",
+      "text": "Small chips and seams are filled with sabi-urushi, a paste of fine stone powder (tonoko), water, and raw lacquer. Because thick layers will not cure inside, the putty is built up thinly across several rounds."
+    },
+    {
+      "title": "Sand smooth and apply base coats",
+      "term": "Togi & Nakanuri",
+      "text": "Once cured, the filler is wet-sanded flush with the curve of the vessel using charcoal or fine sandpaper. Thin coats of black or clear lacquer are painted and sanded again to create a smooth bed for the gold."
+    },
+    {
+      "title": "Paint the final line and dust gold",
+      "term": "Jinuri & Funmaki",
+      "text": "A fine brush lays down red-brown bengara lacquer along the seam. Just as it turns slightly tacky, pure gold powder is gently brushed or tapped onto the line—the moment the seam comes alive."
+    },
+    {
+      "title": "Seal and burnish the gold",
+      "term": "Fungatame & Migaki",
+      "text": "After curing, a thin protective coat of lacquer locks the gold powder in place. Finally, the line is gently burnished with an agate stone or fish-tooth tool to bring out a soft metallic glow."
+    }
+  ],
+  "muro": {
+    "eyebrow": "WHY IT TAKES WEEKS",
+    "title": "Why does real urushi need a humid “muro” chamber?",
+    "text": "Natural urushi does not dry by evaporation like ordinary paint. Its enzymes react with moisture in the air to polymerize into a remarkably hard, resilient coat. Craftspeople place vessels inside a wooden chamber called a muro kept around 20–28°C and 70–80% humidity for days or weeks at each stage. That quiet waiting time is what makes the repair strong."
+  },
+  "kitLead": "Gift shops, bookstores, and airports across Japan carry beginner “kintsugi kits.” Before buying one as a souvenir, it helps to know that a traditional real-urushi kit and a simplified resin (“modern kintsugi”) kit behave very differently—especially around food.",
+  "compareTable": {
+    "ariaLabel": "Comparison between traditional real-urushi kintsugi and modern resin kits",
+    "colItem": "Feature",
+    "colReal": "Traditional Real Urushi",
+    "colRealSub": "NATURAL URUSHI",
+    "colModern": "Modern / Simplified Kits",
+    "colModernSub": "SYNTHETIC RESIN / EPOXY",
+    "rows": [
+      {
+        "item": "Main materials",
+        "real": "Natural urushi tree sap, wheat flour, stone powder (tonoko), and pure gold or silver powder.",
+        "modern": "Epoxy glue or putty, synthetic lacquer (often labeled “shin-urushi”), and brass or imitation gold powder."
+      },
+      {
+        "item": "Time required",
+        "real": "Several weeks to months, curing each thin layer inside a humid box (muro).",
+        "modern": "A few hours to a couple of days at room temperature—easy to finish in a weekend."
+      },
+      {
+        "item": "Skin precautions",
+        "real": "Can cause a poison-ivy-like rash when wet. Rubber gloves and long sleeves are essential.",
+        "modern": "No urushi allergy risk (still follow ventilation and skin-contact warnings on the package)."
+      },
+      {
+        "item": "Food safety",
+        "real": "Trusted for tableware once fully cured—the same natural lacquer used on Japanese soup bowls for centuries.",
+        "modern": "Check the label carefully. Unless explicitly certified food-safe, avoid rims that touch the mouth or hot liquids; many kits are meant for decorative pieces."
+      },
+      {
+        "item": "Durability & heat",
+        "real": "Strong and water-resistant when properly cured (never use in microwaves, dishwashers, or over direct flame).",
+        "modern": "Heat and water resistance vary by product; hot water or long soaking can weaken the seam."
+      }
+    ]
+  },
+  "cautionCard": {
+    "ariaLabel": "Important food-safety note on simplified kintsugi kits",
+    "eyebrow": "IMPORTANT SAFETY NOTE",
+    "title": "Check the label before using a kit on tableware",
+    "lead": "Simplified kits are a welcoming way to try kintsugi without rash worries or long curing times, but not every kit is safe for eating and drinking. Japan’s Food Sanitation Act sets strict rules for materials that contact food.",
+    "items": [
+      {
+        "strong": "“Shin-urushi” is not natural urushi:",
+        "text": "Despite carrying the word urushi, it is usually a synthetic resin paint. Always check the box before applying it to cup rims or hot-soup bowls."
+      },
+      {
+        "strong": "Look for explicit food-contact approval:",
+        "text": "If you want to repair tableware with a modern kit, make sure the adhesive, putty, and topcoat are all certified food-safe. Otherwise, enjoy it on vases, trinket trays, or display pieces."
+      },
+      {
+        "strong": "Care rules for all mended ceramics:",
+        "text": "Because metal powder can spark, never place a kintsugi piece in a microwave. Avoid dishwashers, ovens, abrasive scrubbers, and bleach—wash gently by hand with a soft sponge."
+      }
+    ]
+  },
+  "kitTips": {
+    "title": "4 things to check before buying a kit in Japan",
+    "lead": "A quick check at the shop counter helps ensure you can bring your kit home smoothly and enjoy using it.",
+    "items": [
+      {
+        "strong": "Real urushi or synthetic resin:",
+        "text": "Check whether the box clearly states natural urushi (天然漆) or modern resin."
+      },
+      {
+        "strong": "English instructions or video QR:",
+        "text": "Many traveler-oriented sets include English booklets or step-by-step video links."
+      },
+      {
+        "strong": "Airline baggage restrictions:",
+        "text": "Kits containing flammable solvents such as turpentine or paint thinner may be restricted on flights. Ask the staff before buying."
+      },
+      {
+        "strong": "Start with a small chip:",
+        "text": "Fixing a tiny rim chip on a small plate is much easier for a first project than rebuilding a shattered bowl."
+      }
+    ]
+  },
+  "workshopAriaLabel": "Three tips for choosing a kintsugi workshop in Japan",
+  "workshopTips": [
+    {
+      "kicker": "WORKSHOP TIP 01",
+      "title": "Same-day take-home depends on the technique",
+      "text": "Short 1–2 hour classes are widely available in Kyoto, Tokyo, and Kanazawa. Modern-resin courses usually let you carry your dish home the same day, while real-urushi classes often provide a protective carry box or ship the piece after curing."
+    },
+    {
+      "kicker": "WORKSHOP TIP 02",
+      "title": "Check whether the studio provides the pottery",
+      "text": "Most traveler workshops supply practice shards or small plates. If you plan to bring your own broken piece, tell the studio its material and condition when booking."
+    },
+    {
+      "kicker": "WORKSHOP TIP 03",
+      "title": "Kyoto, Tokyo & Kanazawa each offer a distinct feel",
+      "text": "Kyoto shines for quiet townhouse studios steeped in tea culture; Tokyo offers flexible English classes in Asakusa, Yanaka, and Shibuya; Kanazawa stands out for its deep heritage in gold leaf and lacquerware."
+    }
+  ],
+  "townsHeading": "Pottery towns and ceramic shops along the journey",
+  "townsLead": "Several of Japan’s historic kiln towns lie close to the Tokaido Shinkansen corridor. Walking where pottery is made shows why people treasure vessels enough to mend them.",
+  "townCards": [
+    {
+      "kanji": "東海道の産地",
+      "romaji": "TOKONAME · SETO · SHIGARAKI",
+      "title": "Walk the kiln lanes of Tokoname, Seto & Shigaraki",
+      "photoId": "tokoname",
+      "summary": "Easy side trips from Nagoya lead to Tokoname (famous for red-clay kyusu teapots) and Seto, while Shigaraki lies just east of Kyoto. These historic Six Ancient Kilns towns welcome visitors with hillside lanes, studios, and local galleries.",
+      "pointTerm": "Browsing antique markets for mended pieces",
+      "pointText": "At Kyoto’s To-ji Temple market (21st of each month), Kitano Tenmangu (25th), or Tokyo flea markets, you can occasionally spot old sake cups and small plates carrying earlier lacquer repairs."
+    },
+    {
+      "kanji": "金沢・京都",
+      "romaji": "CRAFT TOWNS · LACQUER & GOLD LEAF",
+      "title": "Lacquer, gold leaf & long-established ceramic shops",
+      "photoId": "kanazawa-shop",
+      "summary": "Kanazawa produces the vast majority of Japan’s gold leaf, and Kyoto carries centuries of Kiyomizu-yaki pottery and lacquercraft. Both cities make it rewarding to compare contemporary studio work, antiques, and kintsugi pieces.",
+      "pointTerm": "A helpful question to ask in a shop",
+      "pointText": "If you find a kintsugi piece you love, ask “Is this real urushi?” (Hon-urushi desu ka?) and whether it is suitable for hot tea—shopkeepers are usually happy to explain how to care for it."
+    }
+  ],
+  "packing": {
+    "eyebrow": "PACKING CERAMICS FOR THE FLIGHT",
+    "title": "How to bring pottery home without new cracks",
+    "lead": "A few simple packing habits help protect newly purchased ceramics or workshop pieces on the flight home.",
+    "items": [
+      {
+        "title": "1. Carry ceramics onboard if you can",
+        "text": "Checked luggage faces heavy bumps. Wrapping favorite bowls or mended dishes and placing them in your carry-on bag is the safest choice."
+      },
+      {
+        "title": "2. Layer clothes or a tenugui cloth",
+        "text": "Over the shop’s bubble wrap, add socks, T-shirts, or a Japanese tenugui or furoshiki cloth so pieces never knock against each other."
+      },
+      {
+        "title": "3. Cushion the hollow inside too",
+        "text": "An empty bowl is more vulnerable to pressure. Stuff soft paper or rolled socks gently inside the cup before wrapping the outside."
+      }
+    ]
+  },
+  "ending": {
+    "kicker": "NEXT TIME A BOWL CHIPS",
+    "title": "The day a vessel breaks can begin its next chapter.",
+    "text": "Japan’s craft traditions find beauty not only in pristine surfaces, but in thoughtful repair. When you browse ceramic shops or lacquerware on your trip, look closely for that quiet line of gold.",
+    "link": "Try the kintsugi finder again"
+  },
+  "sourcesTitle": "Sources & photo credits",
+  "sourcesIntro": "A general introduction for travelers discovering traditional kintsugi, modern kits, and ceramic towns in Japan. Always check individual product labels for food-contact safety and confirm workshop carry-home terms when booking.",
+  "sourceLabels": {
+    "mhlw": "Ministry of Health, Labour and Welfare: Positive List System for Food Utensils (Japanese)",
+    "kmtc": "Kyoto Museum of Crafts and Design",
+    "tnm": "Tokyo National Museum",
+    "tokoname": "Tokoname Tourism Association: Pottery Footpath (Japanese)",
+    "kanazawa": "Kanazawa City Official Tourism Guide (Japanese)",
+    "shigaraki": "Shigaraki Tourism Association (Japanese)"
+  },
+  "photoCredits": "Photo credits",
+  "photos": {
+    "hero": {
+      "alt": "A pale glazed Ko-Karatsu tea bowl with branching gold kintsugi lines inside and dark lacquer repairs along the rim.",
+      "caption": "Gold seams and dark lacquer repairs on a Ko-Karatsu tea bowl.",
+      "fullCaption": "Kintsugi gold and lacquer repairs on a Ko-Karatsu tea bowl, turning fine cracks and rim mends into part of the vessel’s character.",
+      "openLabel": "View larger photo of a Ko-Karatsu tea bowl repaired with kintsugi"
+    },
+    "mishima-chawan": {
+      "alt": "A 16th-century Mishima-hakeme stoneware tea bowl with delicate gold kintsugi lines running from the rim into the bowl.",
+      "caption": "Fine gold seams across a 16th-century brushed-slip tea bowl—older tea vessels often celebrate their repair lines.",
+      "fullCaption": "A 16th-century Joseon-dynasty Mishima-hakeme tea bowl repaired with gold lacquer (Ethnological Museum, Berlin).",
+      "openLabel": "View larger photo of a Mishima-hakeme tea bowl with kintsugi"
+    },
+    "kyusu-lid": {
+      "alt": "A dark grey ceramic kyusu teapot lid pieced back together from three shards with crisp gold kintsugi seams.",
+      "caption": "An everyday teapot lid brought back to life—the break lines become its signature pattern.",
+      "fullCaption": "A broken side-handle kyusu teapot lid mended from three pieces with crisp gold kintsugi seams standing out against dark clay.",
+      "openLabel": "View larger photo of a kyusu teapot lid repaired with kintsugi"
+    },
+    "chip-repair": {
+      "alt": "A deep green glazed stoneware plate with a neat V-shaped rim chip filled and finished in gold kintsugi.",
+      "caption": "Kintsugi is not only for dramatic breaks—mending a small rim chip on a daily plate is just as common.",
+      "fullCaption": "A deep green everyday stoneware plate with small rim chips repaired using real-urushi kintsugi, photographed after a year of continued use.",
+      "openLabel": "View larger photo of a green stoneware plate with a kintsugi rim repair"
+    },
+    "tokoname": {
+      "alt": "Tokoname’s Pottery Footpath with brick walls, dark wooden workshops, galleries, and a red clay kyusu teapot sculpture under a blue sky.",
+      "caption": "Tokoname’s Pottery Footpath in Aichi Prefecture, an easy side trip from Nagoya.",
+      "fullCaption": "Tokoname’s Pottery Footpath in Aichi Prefecture, lined with brick chimneys, earthen pipes, red-clay teapot sculptures, and kiln galleries.",
+      "openLabel": "View larger photo of Tokoname’s Pottery Footpath"
+    },
+    "kanazawa-shop": {
+      "alt": "The wooden facade of a historic Kutani pottery shop in Nagamachi, Kanazawa, with a stone lantern, indigo noren curtain, and white lantern.",
+      "caption": "A historic pottery shop in Nagamachi, Kanazawa—a city rooted in gold leaf, Kutani ceramics, and lacquercraft.",
+      "fullCaption": "A long-established Kutani pottery shop in the Nagamachi samurai district of Kanazawa, Ishikawa Prefecture.",
+      "openLabel": "View larger photo of a historic pottery shop in Kanazawa"
+    }
+  }
+}

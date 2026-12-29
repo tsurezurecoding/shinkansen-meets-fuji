@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "kintsugi-guide",
+      "date": "2026-12-29",
+      "kind": "feature",
+      "title": "일본 킨츠기 가이드: 천연 옻칠 5단계, 간편 키트 식기 안전성과 교토·가나자와 공방 여행",
+      "path": "/ko/kintsugi.html"
+    },
+    {
       "id": "yakiniku-guide",
       "date": "2026-12-28",
       "kind": "feature",
@@ -316,6 +323,7 @@
     }
   ],
   "newsBaseline": [
+    "kintsugi-guide",
     "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",
