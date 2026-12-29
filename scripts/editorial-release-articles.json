@@ -348,5 +348,36 @@
     "photos": [
       "grill"
     ]
+  },
+  "kintsugi": {
+    "sitemapDate": "2026-12-29",
+    "previousLocaleRoutes": [
+      "guide",
+      "omamori",
+      "donburi",
+      "ramen",
+      "factories",
+      "iga-ueno",
+      "konamono",
+      "anko",
+      "yokai",
+      "udon-soba",
+      "kanto-kansai",
+      "tonkatsu",
+      "oden",
+      "yakitori",
+      "tenugui-furoshiki",
+      "yakiniku"
+    ],
+    "photos": [
+      "hero",
+      "mishima-chawan",
+      "kyusu-lid",
+      "chip-repair",
+      "tokoname",
+      "kanazawa-shop"
+    ],
+    "companionArticles": [],
+    "clientScript": true
   }
 }

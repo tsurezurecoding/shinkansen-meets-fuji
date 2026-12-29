@@ -1,0 +1,374 @@
+{
+  "lang": "de",
+  "metaTitle": "Kintsugi in Japan: Traditionelles Urushi, moderne Kits & Workshops | Shinkansen Window",
+  "description": "Entdecken Sie Kintsugi, die japanische Kunst, zerbrochene Keramik mit Urushi-Lack und Gold zu reparieren. Erfahren Sie die 5 traditionellen Schritte, Unterschiede zwischen echtem Urushi und Kunstharz-Kits sowie Workshops und Töpferstädte.",
+  "skipLink": "Zum Kintsugi-Guide springen",
+  "eyebrow": "EVERYDAY JAPAN · KINTSUGI",
+  "title": "Zerbrochene Keramik mit Gold reparieren",
+  "definition": "Statt einen Riss zu verbergen, verwandelt Kintsugi die Reparatur in eine charaktervolle Linie – dort, wo japanisches Handwerk auf den Alltag trifft.",
+  "lead": "Wenn eine geliebte Teeschale oder Teekanne abplatzt, reparieren japanische Handwerker sie mit natürlichem Urushi-Lack und bestäuben die Naht mit Gold. Wer den Unterschied zwischen echtem Urushi und schnellen Kunstharz-Kits kennt, wählt Workshops, Souvenir-Kits und Keramik sicher aus.",
+  "cta": "Ihren Einstieg ins Kintsugi finden",
+  "skipSafety": "Echtes Urushi vs. moderne Kits",
+  "skipTravel": "Workshops & Töpferstädte",
+  "hubLabel": "Alle Everyday-Japan-Artikel",
+  "entry": {
+    "label": "JAPANISCHES HANDWERK",
+    "title": "Kintsugi: Keramik mit Gold reparieren",
+    "note": "Die 5 traditionellen Urushi-Schritte, Lebensmittelsicherheit moderner Kits sowie Workshops in Kyoto, Tokio und Kanazawa.",
+    "read": "Artikel lesen",
+    "creditLabel": "Kintsugi-Foto"
+  },
+  "photoCreditLabel": "Foto",
+  "photoOriginal": "Originalfoto",
+  "photoZoom": "Foto vergrößern",
+  "photoClose": "Foto schließen",
+  "backTop": "Nach oben",
+  "chapters": [
+    {
+      "id": "about",
+      "label": "Was ist Kintsugi?",
+      "kicker": "01 / WAS IST KINTSUGI",
+      "title": "Die Naht als Teil der Geschichte des Gefäßes sichtbar lassen",
+      "intro": "Kintsugi (Kintsukuroi) begreift einen Bruch als neuen Ausdruck statt als Makel, den man verstecken müsste."
+    },
+    {
+      "id": "picker",
+      "label": "Einstieg wählen",
+      "kicker": "02 / IHR WEG ZUM KINTSUGI",
+      "title": "Wählen Sie das Kintsugi-Erlebnis, das zu Ihrer Reise passt",
+      "intro": "Reparieren, zu Hause testen, einen Workshop besuchen oder ein fertiges Stück sammeln – wählen Sie das Ziel, das am besten passt."
+    },
+    {
+      "id": "steps",
+      "label": "5 Schritte",
+      "kicker": "03 / DIE 5 SCHRITTE DES TRADITIONELLEN KINTSUGI",
+      "title": "Die 5 Schritte des traditionellen Kintsugi",
+      "intro": "Zerbrochene Scherben wieder alltagstauglich zu machen, erfordert geduldiges Lackieren, Aushärten und Schleifen."
+    },
+    {
+      "id": "kit-safety",
+      "label": "Urushi vs. Kits",
+      "kicker": "04 / ECHTES URUSHI VS. MODERNE KITS",
+      "title": "Souvenir-Kit auswählen: echtes Urushi vs. modernes Kunstharz",
+      "intro": "Zwei Kits können im Regal ähnlich aussehen und sich bei Material und Lebensmittelsicherheit dennoch grundlegend unterscheiden."
+    },
+    {
+      "id": "travel",
+      "label": "In Japan",
+      "kicker": "05 / KINTSUGI AUF IHRER JAPANREISE",
+      "title": "Kintsugi, Workshops und Töpferstädte in Japan erleben",
+      "intro": "Von zweistündigen Atelierkursen bis zu historischen Brennofengassen und Antiquitätenmärkten bereichert Keramik jede Japanreise."
+    }
+  ],
+  "aboutParagraphs": [
+    "Kintsugi (wörtlich „mit Gold verbinden“, auch Kintsukuroi genannt) ist das traditionelle japanische Handwerk, gesprungene oder angeschlagene Keramik mit Urushi – natürlichem Baumsaftlack – zu reparieren und die Fuge mit Goldpulver zu vollenden. Die Technik erblühte im 15. und 16. Jahrhundert gemeinsam mit der japanischen Teezeremonie, als Teemeister geliebte Schalen so sehr schätzten, dass sie sie über Generationen weiter nutzten.",
+    "Statt den Bruch zu kaschieren, betont Kintsugi die reparierte Naht als Keshiki („Landschaft“), als sichtbare Spur der Geschichte des Gefäßes. Im Ausland oft als philosophische Metapher zitiert, begann es im japanischen Alltag – und bleibt bis heute – ein praktisches Handwerk, um einer geschätzten Tasse oder Schale ein langes zweites Leben zu schenken."
+  ],
+  "variantsLead": "Gold ist die bekannteste Ausführung, doch traditionelle Reparaturen nutzen je nach Ton und Glasur auch Silber, reinen Lack oder sogar eine Scherbe aus einem anderen Gefäß.",
+  "variantsAriaLabel": "Vier traditionelle Kintsugi-Ausführungen",
+  "variants": [
+    {
+      "kanji": "金継ぎ",
+      "romaji": "KINTSUGI · GOLD",
+      "title": "Warme Goldlinien, die klassische Ausführung",
+      "text": "Reines Goldpulver wird auf feuchten Lack gestäubt. Es hebt sich sanft und mit zurückhaltender Wärme von dunklen Glasuren und erdigem Steinzeug ab."
+    },
+    {
+      "kanji": "銀継ぎ",
+      "romaji": "GINTSUGI · SILBER",
+      "title": "Klares Silber, das mit der Zeit nachdunkelt",
+      "text": "Silberpulver anstelle von Gold. Es harmoniert natürlich mit weißem Porzellan und blau-weißer Keramik und entwickelt mit den Jahren einen ruhigeren Ton."
+    },
+    {
+      "kanji": "漆継ぎ",
+      "romaji": "URUSHITSUGI · NUR LACK",
+      "title": "Schwarzer oder zinnoberroter Lack ohne Metall",
+      "text": "Rein in poliertem schwarzem oder zinnoberrotem Urushi ausgeführt. Häufig gewählt für schlichtes Alltagsgeschirr oder rustikale Tonware."
+    },
+    {
+      "kanji": "呼び継ぎ",
+      "romaji": "YOBITSUGI · FREMDSCHERBE",
+      "title": "Eine Scherbe aus einem anderen Gefäß einfügen",
+      "text": "Fehlt ein Stück, wird ein kontrastierendes Keramikfragment eines anderen Gefäßes in die Lücke eingepasst – so entsteht ein unverwechselbares Unikat."
+    }
+  ],
+  "pickerPrompt": "Wählen Sie das Ziel, das zu Ihrer Reise passt, um die beste Methode, den typischen Zeitaufwand und wichtige Hinweise zu sehen.",
+  "pickerGroupLabel": "Wählen Sie, wie Sie Kintsugi erleben möchten",
+  "pickerResultLabel": "Empfohlener Kintsugi-Ansatz",
+  "pickerDurationLabel": "Typischer Zeitaufwand",
+  "pickerCautionLabel": "Wichtige Hinweise",
+  "pickerChoices": [
+    {
+      "id": "traditional",
+      "label": "Alltagsgeschirr reparieren",
+      "sub": "Traditionelles echtes Urushi",
+      "kind": "PRAKTISCH · TRADITIONELLES HANDWERK",
+      "title": "Traditionelles Kintsugi mit echtem Urushi",
+      "description": "Wenn Sie weiterhin aus einer Tasse trinken oder heißen Tee aus einer reparierten Kanne gießen möchten, ist natürlicher Urushi-Lack der Standard. Sie können eine Werkstatt beauftragen, einen mehrteiligen Kurs besuchen oder mit einem Starter-Kit aus echtem Urushi arbeiten.",
+      "duration": "Mehrere Wochen bis einige Monate (jede Lackschicht härtet langsam in einer Feuchtkammer aus)",
+      "caution": "Rohes flüssiges Urushi kann starken Hautausschlag auslösen; Gummihandschuhe und lange Ärmel sind ebenso unverzichtbar wie eine kontrollierte Luftfeuchtigkeit beim Aushärten.",
+      "target": "#steps",
+      "linkLabel": "Die 5 traditionellen Schritte ansehen ↓"
+    },
+    {
+      "id": "kit",
+      "label": "Ein Souvenir-Kit zu Hause testen",
+      "sub": "Modernes Kunstharz-Kintsugi",
+      "kind": "EINFACH ZU HAUSE · SOUVENIR-KIT",
+      "title": "Modernes (vereinfachtes) Kunstharz-Kintsugi-Kit",
+      "description": "Beliebt bei Einsteigern, die die Optik an einem Wochenende ohne Allergierisiko ausprobieren möchten. Diese Kits verwenden Epoxidspachtel und synthetischen Lack mit Messing- oder Goldimitatpulver.",
+      "duration": "Wenige Stunden bis ein paar Tage (lufttrocknende Materialien)",
+      "caution": "Ohne ausdrückliche Zertifizierung für Lebensmittelkontakt sind Kunstharz-Materialien nicht für Trinkränder oder heiße Getränke geeignet – viele Kits sind für Dekorationsstücke gedacht.",
+      "target": "#kit-safety",
+      "linkLabel": "Ratgeber echtes Urushi vs. moderne Kits lesen ↓"
+    },
+    {
+      "id": "workshop",
+      "label": "1–2-stündigen Kurs in Japan besuchen",
+      "sub": "Praxis-Workshop",
+      "kind": "WÄHREND DER REISE · 1–2 STUNDEN",
+      "title": "Kurz-Workshops in Kyoto, Tokio & Kanazawa",
+      "description": "Viele englischsprachige Ateliers bieten kurze Kurse an, bei denen Sie die letzte Linie malen und Gold auf ein vorgeklebtes Schälchen stäuben oder mit modernem Harz ein Stück zum Mitnehmen vollenden.",
+      "duration": "Etwa 1–2 Stunden (Mitnahme am selben Tag hängt von der Technik ab)",
+      "caution": "Kurse mit echtem Urushi benötigen noch Tage zum Aushärten – fragen Sie bei der Buchung nach, ob eine Transportbox gestellt oder das Stück später versendet wird.",
+      "target": "#travel",
+      "linkLabel": "Tipps zur Workshop-Buchung ansehen ↓"
+    },
+    {
+      "id": "buy",
+      "label": "Ein fertiges Stück sammeln",
+      "sub": "Keramikläden & Antiquitätenmärkte",
+      "kind": "UNIKAT · STADTSPAZIERGANG",
+      "title": "Keramikläden, Galerien & Antiquitätenmärkte",
+      "description": "Statt selbst zu reparieren, können Sie nach bereits von Kunsthandwerkern instand gesetzten Gefäßen stöbern oder historische Töpferstädte besuchen, um zu sehen, wie Ton, Glasur und Reparaturspuren gemeinsam altern.",
+      "duration": "Halb- bis Ganztagesausflug (Kyoto, Kanazawa, Tokoname, Shigaraki)",
+      "caution": "Reparierte und antike Keramik gehört in der Regel nicht in Mikrowelle, Spülmaschine oder Bleichmittel. Planen Sie eine sorgfältige Polsterung im Handgepäck für den Rückflug ein.",
+      "target": "#travel-towns",
+      "linkLabel": "Töpferstädte & Verpackungstipps entdecken ↓"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Scherben mit Lack zusammenfügen",
+      "term": "Mugi-urushi (Weizenlack)",
+      "text": "Nach dem Reinigen der Bruchkanten werden Weizenmehl, Wasser und rohes Urushi zu einem Naturkleber namens Mugi-urushi verknetet. Die Teile werden fest zusammengepresst und ein bis zwei Wochen zum Aushärten ruhen gelassen."
+    },
+    {
+      "title": "Abplatzer und Lücken füllen",
+      "term": "Sabi-urushi (Lackspachtel)",
+      "text": "Kleine Ausbrüche und Fugen werden mit Sabi-urushi gefüllt, einer Paste aus feinem Steinpulver (Tonoko), Wasser und Rohlack. Da dicke Schichten innen nicht aushärten, wird die Masse dünn in mehreren Durchgängen aufgebaut."
+    },
+    {
+      "title": "Glattschleifen und Grundierungen auftragen",
+      "term": "Togi & Nakanuri",
+      "text": "Nach dem Aushärten wird die Spachtelmasse mit Schleifkohle oder feinem Nassschleifpapier bündig zur Gefäßkurve geschliffen. Dünne Schichten schwarzen oder klaren Lacks werden aufgetragen und erneut geschliffen, um ein glattes Bett für das Gold zu schaffen."
+    },
+    {
+      "title": "Schlusslinie ziehen und Gold aufstäuben",
+      "term": "Jinuri & Funmaki",
+      "text": "Ein feiner Pinsel legt rotbraunen Bengara-Lack entlang der Naht. Sobald er leicht klebrig wird, wird reines Goldpulver sanft aufgepinselt oder aufgestäubt – der Moment, in dem die Linie lebendig wird."
+    },
+    {
+      "title": "Gold versiegeln und polieren",
+      "term": "Fungatame & Migaki",
+      "text": "Nach dem Aushärten fixiert eine dünne Schutzschicht Lack das Goldpulver. Zum Schluss wird die Linie vorsichtig mit einem Achatstein oder einem Fischzahn-Polierwerkzeug geglättet, bis ein sanfter metallischer Glanz entsteht."
+    }
+  ],
+  "muro": {
+    "eyebrow": "WARUM ES WOCHEN DAUERT",
+    "title": "Warum braucht echtes Urushi eine feuchte „Muro“-Kammer?",
+    "text": "Natürliches Urushi trocknet nicht wie gewöhnliche Farbe durch Verdunstung. Seine Enzyme reagieren mit der Luftfeuchtigkeit und polymerisieren zu einer außergewöhnlich harten, widerstandsfähigen Schicht. Kunsthandwerker stellen die Gefäße in einen Holzschrank namens Muro bei etwa 20–28 °C und 70–80 % Luftfeuchtigkeit – für Tage oder Wochen nach jedem Arbeitsschritt. Genau diese ruhige Wartezeit macht die Reparatur so haltbar."
+  },
+  "kitLead": "Geschenkläden, Buchhandlungen und Flughäfen in ganz Japan bieten „Kintsugi-Kits“ für Einsteiger an. Vor dem Kauf als Souvenir lohnt es sich zu wissen, dass sich ein traditionelles Echt-Urushi-Kit und ein vereinfachtes Kunstharz-Kit („Modernes Kintsugi“) sehr unterschiedlich verhalten – besonders im Umgang mit Lebensmitteln.",
+  "compareTable": {
+    "ariaLabel": "Vergleich zwischen traditionellem Echt-Urushi-Kintsugi und modernen Kunstharz-Kits",
+    "colItem": "Merkmal",
+    "colReal": "Traditionelles echtes Urushi",
+    "colRealSub": "NATÜRLICHES URUSHI",
+    "colModern": "Moderne / vereinfachte Kits",
+    "colModernSub": "KUNSTHARZ / EPOXID",
+    "rows": [
+      {
+        "item": "Hauptmaterialien",
+        "real": "Natürlicher Urushi-Baumsaft, Weizenmehl, Steinpulver (Tonoko) sowie reines Gold- oder Silberpulver.",
+        "modern": "Epoxidkleber oder -spachtel, Kunstlack (oft als „Shin-urushi“ bezeichnet) sowie Messing- oder Goldimitatpulver."
+      },
+      {
+        "item": "Zeitaufwand",
+        "real": "Mehrere Wochen bis Monate; jede dünne Schicht härtet in einer Feuchtkammer (Muro) aus.",
+        "modern": "Wenige Stunden bis ein paar Tage bei Raumtemperatur – leicht an einem Wochenende zu schaffen."
+      },
+      {
+        "item": "Hautschutz",
+        "real": "Kann im feuchten Zustand einen Ausschlag ähnlich wie Giftefeu auslösen. Gummihandschuhe und lange Ärmel sind Pflicht.",
+        "modern": "Kein Urushi-Allergierisiko (beachten Sie dennoch Hinweise zu Belüftung und Hautkontakt auf der Packung)."
+      },
+      {
+        "item": "Lebensmittelsicherheit",
+        "real": "Nach vollständiger Aushärtung für Geschirr bewährt – derselbe Naturlack, der seit Jahrhunderten für japanische Suppenschalen genutzt wird.",
+        "modern": "Etikett sorgfältig prüfen. Ohne ausdrückliche Lebensmittelechtheit keine Trinkränder oder heißen Flüssigkeiten damit ausbessern; viele Kits sind für Dekorationsstücke bestimmt."
+      },
+      {
+        "item": "Haltbarkeit & Hitze",
+        "real": "Nach sauberer Aushärtung robust und wasserfest (niemals in Mikrowelle, Spülmaschine oder über offener Flamme verwenden).",
+        "modern": "Hitze- und Wasserbeständigkeit variieren je nach Produkt; heißes Wasser oder langes Einweichen können die Naht schwächen."
+      }
+    ]
+  },
+  "cautionCard": {
+    "ariaLabel": "Wichtiger Hinweis zur Lebensmittelsicherheit vereinfachter Kintsugi-Kits",
+    "eyebrow": "WICHTIGER SICHERHEITSHINWEIS",
+    "title": "Prüfen Sie das Etikett, bevor Sie ein Kit für Geschirr nutzen",
+    "lead": "Vereinfachte Kits bieten einen unkomplizierten Einstieg ohne Allergierisiko und lange Trocknungszeiten, aber nicht jedes Kit eignet sich für Essen und Trinken. Japans Lebensmittelhygienegesetz stellt strenge Anforderungen an Materialien mit Lebensmittelkontakt.",
+    "items": [
+      {
+        "strong": "„Shin-urushi“ ist kein echtes Urushi:",
+        "text": "Auch wenn das Wort Urushi im Namen steht, handelt es sich meist um einen Kunstharzlack. Prüfen Sie immer die Packung, bevor Sie ihn an Tassenrändern oder Suppenschalen verwenden."
+      },
+      {
+        "strong": "Auf ausdrückliche Lebensmittelzulassung achten:",
+        "text": "Wenn Sie Geschirr mit einem modernen Kit reparieren möchten, sollten Kleber, Spachtel und Decklack vollständig als lebensmittelecht ausgewiesen sein. Andernfalls nutzen Sie es für Vasen, Schalen für Kleinteile oder Dekostücke."
+      },
+      {
+        "strong": "Pflege für alle reparierten Keramiken:",
+        "text": "Da Metallpulver Funken schlagen kann, darf Kintsugi-Keramik niemals in die Mikrowelle. Meiden Sie Spülmaschine, Backofen, Scheuerschwämme und Bleichmittel – spülen Sie sanft von Hand mit einem weichen Schwamm."
+      }
+    ]
+  },
+  "kitTips": {
+    "title": "4 Dinge, die Sie vor dem Kauf eines Kits in Japan prüfen sollten",
+    "lead": "Ein kurzer Blick an der Ladentheke sorgt dafür, dass Sie Ihr Kit problemlos mit nach Hause nehmen und gut anwenden können.",
+    "items": [
+      {
+        "strong": "Echtes Urushi oder Kunstharz:",
+        "text": "Prüfen Sie, ob auf der Packung klar natürliches Urushi (天然漆) oder modernes Kunstharz angegeben ist."
+      },
+      {
+        "strong": "Englische Anleitung oder Video-QR:",
+        "text": "Viele Sets für Reisende enthalten englische Anleitungen oder Links zu Schritt-für-Schritt-Videos."
+      },
+      {
+        "strong": "Gepäckbestimmungen im Flugzeug:",
+        "text": "Kits mit brennbaren Lösungsmitteln wie Terpentin oder Verdünner können im Fluggepäck eingeschränkt sein. Fragen Sie vor dem Kauf das Personal."
+      },
+      {
+        "strong": "Mit einem kleinen Abplatzer beginnen:",
+        "text": "Eine winzige Randmacke an einem kleinen Teller zu reparieren gelingt beim ersten Mal deutlich leichter als eine zertrümmerte Schale."
+      }
+    ]
+  },
+  "workshopAriaLabel": "Drei Tipps zur Auswahl eines Kintsugi-Workshops in Japan",
+  "workshopTips": [
+    {
+      "kicker": "WORKSHOP-TIPP 01",
+      "title": "Ob Sie Ihr Stück direkt mitnehmen können, hängt von der Technik ab",
+      "text": "Kurze Kurse von 1 bis 2 Stunden gibt es zahlreich in Kyoto, Tokio und Kanazawa. Bei Kursen mit modernem Harz nehmen Sie Ihr Stück meist noch am selben Tag mit; Echt-Urushi-Kurse bieten oft eine schützende Transportbox oder senden das Stück nach dem Aushärten zu."
+    },
+    {
+      "kicker": "WORKSHOP-TIPP 02",
+      "title": "Prüfen, ob das Atelier die Keramik stellt",
+      "text": "Die meisten Workshops für Reisende stellen Übungsscherben oder kleine Teller bereit. Wenn Sie ein eigenes zerbrochenes Stück mitbringen möchten, teilen Sie Material und Zustand bei der Buchung mit."
+    },
+    {
+      "kicker": "WORKSHOP-TIPP 03",
+      "title": "Kyoto, Tokio & Kanazawa bieten jeweils ein eigenes Flair",
+      "text": "Kyoto glänzt mit ruhigen Stadthaus-Ateliers in der Tradition der Teekultur; Tokio bietet flexible englischsprachige Kurse in Asakusa, Yanaka und Shibuya; Kanazawa besticht durch sein tiefes Erbe in Blattgold- und Lackkunst."
+    }
+  ],
+  "townsHeading": "Töpferstädte und Keramikläden entlang Ihrer Route",
+  "townsLead": "Mehrere historische Töpferstädte Japans liegen nahe der Tokaido-Shinkansen-Strecke. Wer dort spaziert, wo Keramik entsteht, versteht schnell, warum Menschen Gefäße so schätzen, dass sie sie reparieren.",
+  "townCards": [
+    {
+      "kanji": "東海道の産地",
+      "romaji": "TOKONAME · SETO · SHIGARAKI",
+      "title": "Durch die Brennofengassen von Tokoname, Seto & Shigaraki schlendern",
+      "photoId": "tokoname",
+      "summary": "Von Nagoya aus sind Tokoname (berühmt für rote Ton-Kyusu-Teekannen) und Seto leichte Tagesausflüge, während Shigaraki direkt östlich von Kyoto liegt. Diese Städte der Sechs Alten Öfen empfangen Besucher mit Hanggassen, Ateliers und lokalen Galerien.",
+      "pointTerm": "Auf Antiquitätenmärkten nach reparierten Stücken suchen",
+      "pointText": "Auf dem Markt am To-ji-Tempel in Kyoto (jeden 21. des Monats), am Kitano Tenmangu (25.) oder auf Flohmärkten in Tokio entdeckt man mitunter alte Sake-Becher und Tellerchen mit früheren Lackreparaturen."
+    },
+    {
+      "kanji": "金沢・京都",
+      "romaji": "HANDWERKSSTÄDTE · LACK & BLATTGOLD",
+      "title": "Lackkunst, Blattgold & traditionsreiche Keramikläden",
+      "photoId": "kanazawa-shop",
+      "summary": "Kanazawa produziert den größten Teil des japanischen Blattgolds, und Kyoto pflegt jahrhundertealte Kiyomizu-yaki-Keramik und Lackkunst. Beide Städte laden dazu ein, zeitgenössische Werkstücke, Antiquitäten und Kintsugi-Gefäße zu vergleichen.",
+      "pointTerm": "Eine hilfreiche Frage im Laden",
+      "pointText": "Wenn Ihnen ein Kintsugi-Stück gefällt, fragen Sie „Ist das echtes Urushi?“ (Hon-urushi desu ka?) und ob es für heißen Tee geeignet ist – die Ladenbesitzer erklären die Pflege meist gerne."
+    }
+  ],
+  "packing": {
+    "eyebrow": "KERAMIK FÜR DEN FLUG VERPACKEN",
+    "title": "So bringen Sie Keramik ohne neue Risse nach Hause",
+    "lead": "Ein paar einfache Packgewohnheiten schützen neu gekaufte Keramik oder Workshop-Stücke sicher auf dem Heimflug.",
+    "items": [
+      {
+        "title": "1. Keramik möglichst im Handgepäck mitnehmen",
+        "text": "Aufgegebenes Gepäck bekommt starke Stöße ab. Ihre Lieblingsschalen oder reparierten Stücke gut gepolstert ins Handgepäck zu legen, ist am sichersten."
+      },
+      {
+        "title": "2. Kleidung oder ein Tenugui-Tuch dazwischenlegen",
+        "text": "Wickeln Sie über die Luftpolsterfolie des Ladens noch Socken, T-Shirts oder ein japanisches Tenugui- bzw. Furoshiki-Tuch, damit die Stücke nie aneinanderschlagen."
+      },
+      {
+        "title": "3. Auch den Hohlraum innen auspolstern",
+        "text": "Eine leere Schale ist anfälliger für Druck. Stopfen Sie weiches Papier oder zusammengerollte Socken locker in das Gefäß, bevor Sie die Außenseite einwickeln."
+      }
+    ]
+  },
+  "ending": {
+    "kicker": "WENN DAS NÄCHSTE MAL EINE SCHALE ABPLATZT",
+    "title": "Der Tag, an dem ein Gefäß bricht, kann sein nächstes Kapitel beginnen.",
+    "text": "Japans Handwerkstraditionen finden Schönheit nicht nur in makellosen Oberflächen, sondern auch in sorgfältiger Reparatur. Achten Sie beim Bummeln durch Keramik- oder Lackläden auf Ihrer Reise auf diese stille goldene Linie.",
+    "link": "Kintsugi-Auswahl noch einmal testen"
+  },
+  "sourcesTitle": "Quellen & Bildnachweise",
+  "sourcesIntro": "Eine allgemeine Einführung für Reisende, die traditionelles Kintsugi, moderne Kits und Töpferstädte in Japan entdecken. Prüfen Sie bei Produkten stets das Etikett zur Lebensmittelsicherheit und klären Sie bei der Buchung die Mitnahmebedingungen des Workshops.",
+  "sourceLabels": {
+    "mhlw": "Ministerium für Gesundheit, Arbeit und Soziales: Positivlistensystem für Lebensmittelutensilien (Japanisch)",
+    "kmtc": "Kyoto Museum of Crafts and Design",
+    "tnm": "Nationalmuseum Tokio",
+    "tokoname": "Tourismusverband Tokoname: Töpfereipfad (Japanisch)",
+    "kanazawa": "Offizieller Reiseführer der Stadt Kanazawa (Japanisch)",
+    "shigaraki": "Tourismusverband Shigaraki (Japanisch)"
+  },
+  "photoCredits": "Bildnachweise",
+  "photos": {
+    "hero": {
+      "alt": "Eine hell glasierte Ko-Karatsu-Teeschale mit verzweigten goldenen Kintsugi-Linien im Inneren und dunklen Lackreparaturen am Rand.",
+      "caption": "Goldnähte und dunkle Lackreparaturen an einer Ko-Karatsu-Teeschale.",
+      "fullCaption": "Kintsugi-Reparaturen aus Gold und Lack an einer Ko-Karatsu-Teeschale, die feine Risse und Randausbesserungen zum Teil ihres Charakters machen.",
+      "openLabel": "Größeres Foto einer mit Kintsugi reparierten Ko-Karatsu-Teeschale ansehen"
+    },
+    "mishima-chawan": {
+      "alt": "Eine Steinzeug-Teeschale im Mishima-hakeme-Stil aus dem 16. Jahrhundert mit feinen goldenen Kintsugi-Linien vom Rand ins Innere.",
+      "caption": "Feine Goldnähte auf einer Teeschale des 16. Jahrhunderts mit gebürstetem Schlicker – ältere Teeschalen zeigen ihre Reparaturen oft stolz.",
+      "fullCaption": "Eine Mishima-hakeme-Teeschale der Joseon-Dynastie aus dem 16. Jahrhundert mit Goldlack-Reparatur (Ethnologisches Museum, Berlin).",
+      "openLabel": "Größeres Foto einer Mishima-hakeme-Teeschale mit Kintsugi ansehen"
+    },
+    "kyusu-lid": {
+      "alt": "Ein dunkelgrauer Keramikdeckel einer Kyusu-Teekanne, aus drei Scherben mit klaren goldenen Kintsugi-Nähten wieder zusammengesetzt.",
+      "caption": "Ein Alltags-Teekannendeckel zu neuem Leben erweckt – die Bruchlinien werden zu seinem unverwechselbaren Muster.",
+      "fullCaption": "Ein zerbrochener Deckel einer Kyusu-Seitengriff-Teekanne, aus drei Stücken mit klaren goldenen Kintsugi-Linien auf dunklem Ton repariert.",
+      "openLabel": "Größeres Foto eines mit Kintsugi reparierten Kyusu-Teekannendeckels ansehen"
+    },
+    "chip-repair": {
+      "alt": "Ein tiefgrün glasierter Steinzeugteller mit einem sauberen V-förmigen Randabplatzer, der mit goldenem Kintsugi gefüllt und vollendet wurde.",
+      "caption": "Kintsugi ist nicht nur für große Brüche da – auch ein kleiner Randabplatzer an einem Alltagsteller wird häufig so ausgebessert.",
+      "fullCaption": "Ein tiefgrüner Alltagsteller aus Steinzeug mit kleinen Randabplatzern, repariert mit echtem Urushi-Kintsugi, fotografiert nach einem Jahr weiterer Nutzung.",
+      "openLabel": "Größeres Foto eines grünen Steinzeugtellers mit Kintsugi-Randreparatur ansehen"
+    },
+    "tokoname": {
+      "alt": "Der Töpfereipfad von Tokoname mit Backsteinmauern, dunklen Holzwerkstätten, Galerien und einer roten Ton-Kyusu-Skulptur unter blauem Himmel.",
+      "caption": "Der Töpfereipfad von Tokoname in der Präfektur Aichi, ein bequemer Ausflug ab Nagoya.",
+      "fullCaption": "Der Töpfereipfad von Tokoname in der Präfektur Aichi, gesäumt von Backsteinschornsteinen, Tonrohren, roten Teekannen-Skulpturen und Brennofengalerien.",
+      "openLabel": "Größeres Foto des Töpfereipfads von Tokoname ansehen"
+    },
+    "kanazawa-shop": {
+      "alt": "Die Holzfassade eines traditionsreichen Kutani-Keramikladens in Nagamachi, Kanazawa, mit Steinlaterne, indigoblauem Noren-Vorhang und weißer Laterne.",
+      "caption": "Ein historischer Keramikladen in Nagamachi, Kanazawa – einer Stadt, die von Blattgold, Kutani-Keramik und Lackkunst geprägt ist.",
+      "fullCaption": "Ein alteingesessener Kutani-Keramikladen im Samurai-Viertel Nagamachi in Kanazawa, Präfektur Ishikawa.",
+      "openLabel": "Größeres Foto eines historischen Keramikladens in Kanazawa ansehen"
+    }
+  }
+}

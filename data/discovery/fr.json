@@ -133,6 +133,13 @@
   ],
   "news": [
     {
+      "id": "kintsugi-guide",
+      "date": "2026-12-29",
+      "kind": "feature",
+      "title": "Kintsugi au Japon : laque urushi traditionnelle, kits modernes et ateliers de céramique",
+      "path": "/fr/kintsugi.html"
+    },
+    {
       "id": "yakiniku-guide",
       "date": "2026-12-28",
       "kind": "feature",
@@ -316,6 +323,7 @@
     }
   ],
   "newsBaseline": [
+    "kintsugi-guide",
     "yakiniku-guide",
     "solar-ark-dismantling-1226",
     "holiday-trains-1227",
