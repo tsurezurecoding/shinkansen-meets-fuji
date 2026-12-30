@@ -1160,6 +1160,50 @@ document.addEventListener("mado:shared-ui-ready", function () {
 </script>`;
 }
 
+export function windowNoteHTML(spot, lang) {
+  if (lang !== "ja") return "";
+  let note, sources;
+  if (spot.id === "maruko-bridge") {
+    note = `<h2>ゴルフ練習場のネット、柱ごと外せます</h2>
+<figure class="spot-page-explainer-figure">
+  <img loading="lazy" decoding="async" src="../images/thumbs/20260924_maruko-bridge_cp0162_michikusa.webp" width="960" height="540" alt="丸子橋と川崎側の河川敷に並ぶ緑の防球ネット">
+  <figcaption>丸子橋の手前に広がるのは、川崎側のゴルフ練習場。　撮影 © michikusa</figcaption>
+</figure>
+<p>青いアーチの手前に、緑のネットが二列に並んでいます。写真に写っているのは川崎側のゴルフ練習場。実は対岸の東京側にも、もう一つ練習場があります。</p>
+<p>東京側の「東京多摩川ゴルフ練習場」では、ボールが外へ飛び出すのを防ぐネットを、木の柱で支えています。しかも、いざというときにはネットを下ろすだけでなく、柱ごと取り外せるつくりです。</p>`;
+    sources = `<li><a href="https://www.marukobashi.com/access/" target="_blank" rel="noopener noreferrer">丸子橋ゴルフ練習場｜川崎側の所在地</a></li>
+<li><a href="https://www.t-gol.com/access" target="_blank" rel="noopener noreferrer">東京多摩川ゴルフ練習場｜東京側の所在地</a></li>
+<li><a href="https://www.gew.co.jp/golf_range/g_78828" target="_blank" rel="noopener noreferrer">ゴルフ産業専門誌 GEW｜東京多摩川ゴルフ練習場の取材記事</a></li>`;
+  } else if (spot.id === "omi-fuji") {
+    note = `<h2>新幹線の工事で土を掘ったら、弥生時代の銅鐸が10個</h2>
+<p>東海道新幹線の開業を２年後に控えた1962年。三上山と同じ野洲市にある大岩山（おおいわやま）で、新幹線の工事に使う土を掘っていたところ、弥生時代の青銅の鐘「銅鐸（どうたく）」が10個も見つかりました。</p>
+<p>実は、大岩山で銅鐸が出てきたのは、これが二度目。最初の14個が見つかったのは1881年です。それから81年後、次の10個を掘り当てるきっかけになったのが、いま乗っている新幹線だったのです。</p>`;
+    sources = `<li><a href="https://www.city.yasu.lg.jp/material/files/group/65/22775.pdf#page=21" target="_blank" rel="noopener noreferrer">野洲市｜広報やす 2015年8月号・大岩山の銅鐸（PDF）</a></li>
+<li><a href="https://www.city.yasu.lg.jp/material/files/group/6/202310.pdf" target="_blank" rel="noopener noreferrer">野洲市｜広報やす 2023年10月号（PDF）</a></li>`;
+  } else return "";
+  return `
+<template id="window-note-template">
+<section id="trivia" class="spot-page-section" style="scroll-margin-top:105px">
+<p class="eyebrow spot-reading-eyebrow" lang="en">WINDOW NOTES</p>
+${note}
+</section>
+<ul>${sources}</ul>
+</template>
+<script>
+document.addEventListener("mado:shared-ui-ready", function () {
+  const template = document.getElementById("window-note-template");
+  const map = document.querySelector(".spot-page-article .spot-static-map");
+  if (!template || !map) return;
+  const section = template.content.querySelector("section");
+  map.before(section);
+  const sources = document.querySelector("#references ul");
+  if (sources) sources.append(...template.content.querySelectorAll("li"));
+  template.remove();
+  if (location.hash === "#trivia") section.scrollIntoView();
+}, { once: true });
+</script>`;
+}
+
 function thinSpotPageHTML(spot, lang) {
   const ui = UI[lang];
   const data = spot[lang] || spot.ja || {};
@@ -1219,7 +1263,7 @@ function thinSpotPageHTML(spot, lang) {
 </head>
 <body class="spot-page" data-spot-page-shared-lang="${escapeHTML(lang)}" data-spot-page-shared-id="${escapeHTML(spot.id)}" data-spot-page-shared-root="${escapeHTML(prefix)}" data-spot-page-shared-mode="page">
   <div data-spot-page-shared-module="topbar"></div>
-  <div data-spot-page-shared-module="page">${fallbackHTML}</div>${fujimiSightlineHTML(spot, lang, prefix)}${tokyoSightlineHTML(spot, lang, prefix)}${ibukiLegendHTML(spot, lang)}
+  <div data-spot-page-shared-module="page">${fallbackHTML}</div>${fujimiSightlineHTML(spot, lang, prefix)}${tokyoSightlineHTML(spot, lang, prefix)}${ibukiLegendHTML(spot, lang)}${windowNoteHTML(spot, lang)}
   ${lang === "en" && spot.id === "gamagori-greenhouses" ? everydayRelatedHTML("greenhouses", "../") + '\n  ' : ""}<div data-spot-page-shared-module="content-rail"></div>
   <script src="${prefix}${spotPagePayloadPath(spot.id, lang)}?v=${assetVersion(spotPagePayloadPath(spot.id, lang))}"></script>
   <script src="${prefix}site-runtime-loader.js?v=${assetVersion("site-runtime-loader.js")}"></script>

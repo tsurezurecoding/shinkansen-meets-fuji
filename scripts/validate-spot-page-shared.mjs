@@ -4,7 +4,7 @@ import vm from "node:vm";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
-import { SPOTS as GENERATED_SPOTS, finalPageOutput, planSpotPage, ibukiLegendHTML } from "./generate-spot-pages.mjs";
+import { SPOTS as GENERATED_SPOTS, finalPageOutput, planSpotPage, ibukiLegendHTML, windowNoteHTML } from "./generate-spot-pages.mjs";
 import { fujimiSightlineHTML } from './shared/fujimi-sightline.mjs';
 import { tokyoSightlineHTML } from './shared/tokyo-sightline.mjs';
 import { commonTargetFailures, renderSiteRuntimeForValidation } from './shared/site-runtime-validation.mjs';
@@ -471,7 +471,7 @@ async function runThinValidator() {
       const body = onDisk.slice(onDisk.indexOf("<body"));
       // Generated, opt-in supplements can have a static photo fallback. Exempt
       // only its exact generated block; the rest of the thin page stays checked.
-      const supplement = fujimiSightlineHTML(spot, lang, prefix) + tokyoSightlineHTML(spot, lang, prefix) + ibukiLegendHTML(spot, lang);
+      const supplement = fujimiSightlineHTML(spot, lang, prefix) + tokyoSightlineHTML(spot, lang, prefix) + ibukiLegendHTML(spot, lang) + windowNoteHTML(spot, lang);
       if (supplement && !body.includes(supplement)) fail(`${relativeFile} article supplement is missing or stale`);
       // The exact generated invitation is a separate shared component. The
       // on-disk/in-memory equality check above still rejects altered blocks.

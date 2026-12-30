@@ -1466,3 +1466,19 @@ test('Ibuki legend checks article generation and image distribution without abso
   assert.ok(page.includes('../images/story-window/ibuki-shuten-doji.jpg'));
   assert.ok(!fs.readFileSync('en/spots/ibuki.html', 'utf8').includes('ibuki-legend'));
 });
+
+test('Japanese window notes verify both pages and do not include foreign editions', () => {
+  const edits = ['scripts/generate-spot-pages.mjs', 'scripts/validate-spot-page-shared.mjs',
+    'spots/maruko-bridge.html', 'spots/omi-fuji.html',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);
+  const plan = chooseReleaseScope(edits);
+  assert.equal(plan.scope, 'window-notes');
+  assert.ok(plan.commands.some(c => c.includes('scripts/check-content-manifest.mjs')));
+  assert.notEqual(chooseReleaseScope([...edits, change('style.css')]).scope, plan.scope);
+  for (const id of ['maruko-bridge', 'omi-fuji']) {
+    const page = fs.readFileSync('spots/' + id + '.html', 'utf8');
+    assert.ok(page.includes('id="trivia"'));
+    assert.ok(page.includes(id === 'maruko-bridge' ? '東京多摩川ゴルフ練習場' : '大岩山'));
+    assert.ok(!fs.readFileSync('en/spots/' + id + '.html', 'utf8').includes('id="trivia"'));
+  }
+});
