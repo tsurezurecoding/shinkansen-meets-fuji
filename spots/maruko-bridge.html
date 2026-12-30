@@ -188,6 +188,34 @@
 <body class="spot-page" data-spot-page-shared-lang="ja" data-spot-page-shared-id="maruko-bridge" data-spot-page-shared-root="../" data-spot-page-shared-mode="page">
   <div data-spot-page-shared-module="topbar"></div>
   <div data-spot-page-shared-module="page"><main data-spot-page-fallback><h1>丸子橋</h1><p class="spot-page-lead">新幹線が多摩川を渡る前後、E席側に見える青いアーチ橋が丸子橋。中原街道の道路橋で、映画『シン・ゴジラ』のロケ地としても知られる橋の由来、アーチの構造、周辺の多摩川台古墳群まで紹介します。</p><nav aria-label="車窓案内"><a href="../start.html#journey">列車選択</a> · <a href="../live/">音声ガイド</a> · <a href="../zukan.html">車窓図鑑</a> · <a href="../spots/maruko-bridge.html?lang=ja" lang="ja">日本語</a> · <a href="../en/spots/maruko-bridge.html" lang="en">English</a></nav></main></div>
+<template id="window-note-template">
+<section id="trivia" class="spot-page-section" style="scroll-margin-top:105px">
+<p class="eyebrow spot-reading-eyebrow" lang="en">WINDOW NOTES</p>
+<h2>ゴルフ練習場のネット、柱ごと外せます</h2>
+<figure class="spot-page-explainer-figure">
+  <img loading="lazy" decoding="async" src="../images/thumbs/20260924_maruko-bridge_cp0162_michikusa.webp" width="960" height="540" alt="丸子橋と川崎側の河川敷に並ぶ緑の防球ネット">
+  <figcaption>丸子橋の手前に広がるのは、川崎側のゴルフ練習場。　撮影 © michikusa</figcaption>
+</figure>
+<p>青いアーチの手前に、緑のネットが二列に並んでいます。写真に写っているのは川崎側のゴルフ練習場。実は対岸の東京側にも、もう一つ練習場があります。</p>
+<p>東京側の「東京多摩川ゴルフ練習場」では、ボールが外へ飛び出すのを防ぐネットを、木の柱で支えています。しかも、いざというときにはネットを下ろすだけでなく、柱ごと取り外せるつくりです。</p>
+</section>
+<ul><li><a href="https://www.marukobashi.com/access/" target="_blank" rel="noopener noreferrer">丸子橋ゴルフ練習場｜川崎側の所在地</a></li>
+<li><a href="https://www.t-gol.com/access" target="_blank" rel="noopener noreferrer">東京多摩川ゴルフ練習場｜東京側の所在地</a></li>
+<li><a href="https://www.gew.co.jp/golf_range/g_78828" target="_blank" rel="noopener noreferrer">ゴルフ産業専門誌 GEW｜東京多摩川ゴルフ練習場の取材記事</a></li></ul>
+</template>
+<script>
+document.addEventListener("mado:shared-ui-ready", function () {
+  const template = document.getElementById("window-note-template");
+  const map = document.querySelector(".spot-page-article .spot-static-map");
+  if (!template || !map) return;
+  const section = template.content.querySelector("section");
+  map.before(section);
+  const sources = document.querySelector("#references ul");
+  if (sources) sources.append(...template.content.querySelectorAll("li"));
+  template.remove();
+  if (location.hash === "#trivia") section.scrollIntoView();
+}, { once: true });
+</script>
   <!-- STORY-WINDOW:START --><section class="spot-page-section story-window-connection" aria-label="車窓からつながる物語"><p class="eyebrow">車窓からつながる物語</p><h2>新宿のゴジラから、東京をたどる</h2><p>新宿と日比谷でゴジラに会い、多摩川で映画の風景を思い出す。</p><p><a class="btn btn-ghost" href="../stories/godzilla.html" data-cta-track="story_window_spot_click" data-cta-id="godzilla">ゴジラの物語を読む →</a></p></section><!-- STORY-WINDOW:END --><div data-spot-page-shared-module="content-rail"></div>
   <script src="../data/spot-pages/maruko-bridge.ja.js?v=37e38f93"></script>
 <!-- ANDROID_APP_INVITE_START -->
