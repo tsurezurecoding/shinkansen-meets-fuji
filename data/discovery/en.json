@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "tokaido-dash-video",
+      "date": "2026-12-31",
+      "kind": "artwork",
+      "title": "New animation: Tokyo to Shin-Osaka in 83 seconds, drawn like a ukiyo-e print",
+      "path": "/en/window-artworks.html#artworks"
+    },
+    {
       "id": "kintsugi-guide",
       "date": "2026-12-29",
       "kind": "feature",
@@ -366,6 +373,7 @@
     }
   ],
   "newsBaseline": [
+    "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",
     "solar-ark-dismantling-1226",

@@ -1401,6 +1401,22 @@ function guidePageScope(changes, { fileContents }) {
   };
 }
 
+// An artwork card and its announcement ship together: run the checks of both.
+function artworkNewsScope(changes, options) {
+  const cards = new Set(['data/window-artworks.json', 'window-artworks.html', 'en/window-artworks.html',
+    'scripts/generate-window-artworks-page.mjs', 'scripts/window-artworks-page.test.mjs']);
+  const collection = changes.filter(c => cards.has(c.path)), news = changes.filter(c => !cards.has(c.path));
+  if (!changes.some(c => c.path === 'data/window-artworks.json') || !changes.some(c => c.path === 'scripts/content-news.json')
+    || !collection.every(c => c.status === 'M')) return null;
+  const updates = discoveryScope(news, options);
+  if (!updates) return null;
+  return { ...updates, scope: 'artwork-news',
+    reason: 'Artwork collection cards with their localized announcement, Android discovery feeds and distribution.',
+    commands: [...collection.filter(c => c.path.endsWith('.mjs')).map(c => node('--check', c.path)),
+      node('--test', 'scripts/window-artworks-page.test.mjs'), node('scripts/generate-window-artworks-page.mjs', '--check'),
+      node('scripts/generate-discovery.mjs', '--check'), ...updates.commands] };
+}
+
 function supplementedTimetableScope(changes, options) {
   if (!changes.some(c => c.path === 'data/timetable.js')) return null;
   const news = [], timetable = [];
@@ -2170,7 +2186,7 @@ function ibukiLegendScope(changes) {
 
 export function chooseReleaseScope(changes, options = {}) {
   const select = inputs => {
-    const existing = windowNotesScope(inputs) || ibukiLegendScope(inputs) || amazonCardsScope(inputs) || supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
+    const existing = windowNotesScope(inputs) || ibukiLegendScope(inputs) || amazonCardsScope(inputs) || artworkNewsScope(inputs, options) || supplementedTimetableScope(inputs, options) || operatingDaysScope(inputs, options) || igaUenoScope(inputs, options) || solarArkArchiveScope(inputs, options) || morningRideMediaScope(inputs, options) || artworkNavigationScope(inputs, options) || yatsuyamaFollowupScope(inputs, options) || viewingWindowColorScope(inputs, options) || viewingWindowReleaseScope(inputs, options) || siteAdsenseScope(inputs, options) || spotNewsHeaderScope(inputs, options) || timelineScope(inputs, options) || discoveryScope(inputs, options) || featureMediaScope(inputs, options) || spotVideoLoadingScope(inputs, options) || solarArkSectionScope(inputs, options) || guidePageScope(inputs, options) || journalEkiStampScope(inputs, options) || timetableScope(inputs, options)
       || factoryPhotoScope(inputs, options) || selectExistingScope(inputs, options);
     return existing.scope === 'unmapped' ? runtimeScope(inputs, options) || existing : existing;
   };
