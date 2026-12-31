@@ -1,6 +1,43 @@
 {
   "works": [
     {
+      "id": "tokaido-dash",
+      "status": "published",
+      "webOnly": true,
+      "externalUrl": "https://www.youtube.com/watch?v=Heos2sl9OTg",
+      "image": "https://i.ytimg.com/vi/Heos2sl9OTg/maxresdefault.jpg",
+      "ja": {
+        "title": "東海道、一気に。",
+        "medium": "83秒のアニメーション",
+        "description": "東京から新大阪まで、浮世絵のような車窓を駆け抜ける。東京タワー、富士山、浜松の夕日、東寺の五重塔が次々と流れていきます。",
+        "open": "YouTubeで見る",
+        "online": "YouTubeで見る（通信が必要です）"
+      },
+      "en": {
+        "title": "Tokaido in a Rush",
+        "medium": "An 83-second animation",
+        "description": "Race from Tokyo to Shin-Osaka through scenery drawn like a ukiyo-e print. Tokyo Tower, Mt. Fuji, a Hamamatsu sunset and Toji’s five-story pagoda fly past. On-screen text is in Japanese.",
+        "open": "Watch on YouTube",
+        "online": "Watch on YouTube (internet connection required)"
+      }
+    },
+    {
+      "id": "window-film",
+      "status": "published",
+      "route": "artworks/window-film/index.html",
+      "image": "images/og-window-film.jpg",
+      "ja": {
+        "title": "車窓の映画『147分』",
+        "medium": "80秒の紹介映像",
+        "description": "車窓は、一時停止も巻き戻しもできない147分の映画。だから、ネタバレしよう。入場券から全59景のエンドロールまで、新幹線の窓を映画の文法で紹介します。"
+      },
+      "en": {
+        "title": "Film “147 Minutes”",
+        "medium": "An 80-second film",
+        "description": "The Shinkansen window is a 147-minute film you can’t pause or rewind. So let’s spoil it. From the ticket to end credits for 59 views, Shinkansen Window told as a film."
+      }
+    },
+    {
       "id": "727-hunt",
       "status": "published",
       "languages": ["ja"],
@@ -19,7 +56,6 @@
       "id": "folded-tokyo",
       "status": "published",
       "webOnly": true,
-      "position": 2,
       "externalUrl": "https://funapps-48l.pages.dev/folded-tokyo-live",
       "image": "artworks/folded-tokyo/poster.jpg",
       "ja": {
@@ -49,22 +85,6 @@
         "medium": "33秒の短編映像",
         "description": "流れる漢字が、富士山や茶畑の車窓へ。文字と実写でたどる東海道新幹線の旅。",
         "open": "映像を見る"
-      }
-    },
-    {
-      "id": "window-film",
-      "status": "published",
-      "route": "artworks/window-film/index.html",
-      "image": "images/og-window-film.jpg",
-      "ja": {
-        "title": "車窓の映画『147分』",
-        "medium": "80秒の紹介映像",
-        "description": "車窓は、一時停止も巻き戻しもできない147分の映画。だから、ネタバレしよう。入場券から全59景のエンドロールまで、新幹線の窓を映画の文法で紹介します。"
-      },
-      "en": {
-        "title": "Film “147 Minutes”",
-        "medium": "An 80-second film",
-        "description": "The Shinkansen window is a 147-minute film you can’t pause or rewind. So let’s spoil it. From the ticket to end credits for 59 views, Shinkansen Window told as a film."
       }
     },
     {

@@ -1,5 +1,18 @@
 [
   {
+    "id": "tokaido-dash-video",
+    "date": "2026-12-31",
+    "kind": "artwork",
+    "route": "window-artworks.html#artworks",
+    "titles": {
+      "ja": [
+        "83秒のアニメ",
+        "「東海道、一気に。」を公開"
+      ],
+      "en": "New animation: Tokyo to Shin-Osaka in 83 seconds, drawn like a ukiyo-e print"
+    }
+  },
+  {
     "id": "kintsugi-guide",
     "date": "2026-12-29",
     "kind": "feature",

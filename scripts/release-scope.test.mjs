@@ -83,6 +83,16 @@ test('spot news header scope accepts only loader dependencies and version-only H
   assert.equal(chooseReleaseScope([...files, change('data.js')], {assetVersionOnly: () => true}).scope, 'unmapped');
 });
 
+test('an artwork card announced in the news runs the collection and news checks', () => {
+  const files = ['data/window-artworks.json', 'window-artworks.html', 'en/window-artworks.html', 'scripts/generate-window-artworks-page.mjs',
+    'scripts/content-news.json', 'data/discovery/ja.json', 'data/discovery/local-news.js', 'index.html', 'content-manifest.json'].map(change);
+  const plan = chooseReleaseScope(files);
+  assert.equal(plan.scope, 'artwork-news');
+  for (const file of ['scripts/window-artworks-page.test.mjs', 'scripts/content-news.test.mjs', 'scripts/check-content-manifest.mjs'])
+    assert.ok(plan.commands.some(args => args.includes(file)), file);
+  assert.equal(chooseReleaseScope([...files, change('app.js')]).scope, 'unmapped');
+});
+
 test('news registrations check both client projections and embedded articles add bridge validation', () => {
   const files = ['scripts/content-news.json', 'data/discovery/ja.json', 'data/discovery/local-news.js', 'index.html', 'en/zukan.html', 'content-manifest.json'].map(change);
   const news = chooseReleaseScope(files);

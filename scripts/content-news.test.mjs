@@ -52,8 +52,9 @@ for (const language of languages) {
     latest.unshift('story-captain-tsubasa');
     if (visitorEdition) latest.unshift('tenugui-furoshiki-guide');
     latest.unshift('solar-ark-dismantling-1226', 'holiday-trains-1227');
-    const offset = visitorEdition ? 2 : 0;
+    const offset = (visitorEdition ? 2 : 0) + (billboardEdition ? 1 : 0);
     if (visitorEdition) latest.unshift('kintsugi-guide', 'yakiniku-guide');
+    if (billboardEdition) latest.unshift('tokaido-dash-video');
     assert.deepEqual(feed.news.slice(0, latest.length).map(item => item.id), latest);
     assert.equal(feed.news[offset + 0].path, '/' + prefix + 'spots/solar-ark.html');
     assert.equal(feed.news[offset + 1].path, '/' + prefix + 'start.html');
@@ -143,7 +144,7 @@ test('the header updates its dated inbox after reading one item or all updates',
     const prototype = window.HTMLDialogElement.prototype;
     prototype.showModal = function () { this.open = true; };
     prototype.close = function () { this.open = false; this.dispatchEvent(new window.Event('close')); };
-    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'kakegawa-city-hall-added' && id !== 'solar-ark-dismantling-1226')));
+    window.localStorage.setItem('mado-content-news.baseline.v1', JSON.stringify(feed.newsBaseline.filter(id => id !== 'kakegawa-city-hall-added' && id !== 'tokaido-dash-video')));
     window.eval(script);
     await new Promise(resolve => setTimeout(resolve, 0));
     const bell = document.querySelector('.news-bell');
@@ -153,8 +154,8 @@ test('the header updates its dated inbox after reading one item or all updates',
     const dialog = document.querySelector('#header-news-drawer');
     assert.ok(dialog.open);
     assert.equal(badge.textContent, '2');
-    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-27', '2026-12-23', '2026-12-19', '2026-12-15']);
-    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['スポット更新','機能','読み物','新スポット','特集']);
+    assert.deepEqual([...dialog.querySelectorAll('time')].map(date => date.dateTime), ['2026-12-31', '2026-12-27', '2026-12-23', '2026-12-19']);
+    assert.deepEqual([...dialog.querySelectorAll('.news-kind')].map(kind => kind.textContent), ['作品','スポット更新','機能','読み物','新スポット']);
     dialog.querySelector('.news-item').addEventListener('click', event => event.preventDefault());
     dialog.querySelector('.news-item').click();
     assert.equal(badge.textContent, '1');

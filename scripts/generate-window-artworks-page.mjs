@@ -19,22 +19,22 @@ if(requestedLanguage&&!['ja','en'].includes(requestedLanguage))throw Error('Unsu
 for(const lang of requestedLanguage?[requestedLanguage]:['ja','en']){
  const c=copy[lang],prefix=lang==='en'?'../':'',route=(lang==='en'?'en/':'')+'window-artworks.html',url=origin+route;
  const visibleWorks=works.filter(w=>!w.languages||w.languages.includes(lang));
- for(const work of visibleWorks.filter(w=>w.position!==undefined)){
-  visibleWorks.splice(visibleWorks.indexOf(work),1);
-  visibleWorks.splice(work.position-1,0,work);
- }
  const cards=visibleWorks.map(w=>{
  const external=w.externalUrl?new URL(w.externalUrl):null;
  if(external){
   if(external.protocol!=='https:'||external.username||external.password||!w.webOnly)throw Error('Invalid external artwork: '+w.id);
  }else if(!/^(?:[a-z0-9-]+\/)*[a-z0-9-]+\.html$/.test(w.route)||!fs.existsSync(path.join(root,w.route)))throw Error('Invalid published route: '+w.id);
  const t=w[lang];
+ // YouTube works use the official thumbnail; every other image is a local file.
+ const remoteImage=/^https:\/\/i\.ytimg\.com\/vi\/[\w-]{11}\/\w+\.jpg$/.test(w.image);
+ if(!remoteImage&&/^[a-z]+:/i.test(w.image))throw Error('Invalid artwork image: '+w.id);
+ const imageUrl=(remoteImage?'':prefix)+w.image;
  if(w.id==='window-film'||w.webOnly) {
  // The film is Web-only. A bundled catalog must never load its absent image or local route.
  const publicUrl=external?.href||origin+(lang==='en'?'en/':'')+w.route;
  const webUrl=external?.href||w.route;
  const online=t.online||(lang==='ja'?'オンラインで鑑賞（通信が必要です）':'Watch online (internet connection required)');
- return `<article class="artwork-card" data-artwork="${esc(w.id)}"><a hidden href="${publicUrl}" tabindex="-1" aria-hidden="true"><img data-film-image="${prefix}${esc(w.image)}" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">${esc(t.medium)}</p><h2>${esc(t.title)}</h2><p>${esc(t.description)}</p><a class="artwork-open" href="${publicUrl}">${online}<span class="sr-only"> — ${esc(t.title)}</span></a></div></article><script>
+ return `<article class="artwork-card" data-artwork="${esc(w.id)}"><a hidden href="${publicUrl}" tabindex="-1" aria-hidden="true"><img data-film-image="${esc(imageUrl)}" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">${esc(t.medium)}</p><h2>${esc(t.title)}</h2><p>${esc(t.description)}</p><a class="artwork-open" href="${publicUrl}">${online}<span class="sr-only"> — ${esc(t.title)}</span></a></div></article><script>
 (function () {
  var card=document.currentScript.previousElementSibling;
  var native=!!(window.Capacitor && ((typeof window.Capacitor.isNativePlatform==='function' && window.Capacitor.isNativePlatform()) || (typeof window.Capacitor.getPlatform==='function' && window.Capacitor.getPlatform()!=='web')));
@@ -48,7 +48,7 @@ for(const lang of requestedLanguage?[requestedLanguage]:['ja','en']){
  open.firstChild.textContent=${JSON.stringify((t.open||c.open)+' →')};
 })();
 </script>`;
-}return `<article class="artwork-card" data-artwork="${esc(w.id)}"><a href="${esc(w.route)}" tabindex="-1" aria-hidden="true"><img src="${prefix}${esc(w.image)}" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">${esc(t.medium)}</p><h2>${esc(t.title)}</h2><p>${esc(t.description)}</p><a class="artwork-open" href="${esc(w.route)}">${esc(c.open)} <span aria-hidden="true">→</span><span class="sr-only"> — ${esc(t.title)}</span></a></div></article>`;}).join('\n');
+}return `<article class="artwork-card" data-artwork="${esc(w.id)}"><a href="${esc(w.route)}" tabindex="-1" aria-hidden="true"><img src="${esc(imageUrl)}" alt="" width="1200" height="630" loading="lazy"></a><div class="artwork-copy"><p class="artwork-medium">${esc(t.medium)}</p><h2>${esc(t.title)}</h2><p>${esc(t.description)}</p><a class="artwork-open" href="${esc(w.route)}">${esc(c.open)} <span aria-hidden="true">→</span><span class="sr-only"> — ${esc(t.title)}</span></a></div></article>`;}).join('\n');
  const sister=lang==='ja'?`<section class="artworks-sister" aria-labelledby="sister-heading">
   <p class="eyebrow">ANOTHER MICHIKUSA</p>
   <h2 id="sister-heading">今度は、歴史の道草へ。</h2>

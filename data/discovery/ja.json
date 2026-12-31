@@ -141,6 +141,13 @@
   ],
   "news": [
     {
+      "id": "tokaido-dash-video",
+      "date": "2026-12-31",
+      "kind": "artwork",
+      "title": "83秒のアニメ「東海道、一気に。」を公開",
+      "path": "/window-artworks.html#artworks"
+    },
+    {
       "id": "solar-ark-dismantling-1226",
       "date": "2026-12-27",
       "kind": "spot-update",
@@ -282,6 +289,7 @@
     }
   ],
   "newsBaseline": [
+    "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",
     "solar-ark-dismantling-1226",

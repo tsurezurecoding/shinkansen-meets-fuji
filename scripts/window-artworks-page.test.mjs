@@ -27,16 +27,17 @@ for(const lang of ['ja','en'])test(`${lang}: artwork thumbnails and original cal
   for(const url of [new URL(relative,origin).href,new URL(relative,'http://localhost:4173/').href,new URL(relative,'http://127.0.0.1:4173/').href,pathToFileURL(path.join(root,relative)).href]){
     const dom=page(lang,url,{isNativePlatform:()=>false,getPlatform:()=>'web'});
     try{
-      assert.equal(dom.window.document.querySelectorAll('[data-artwork]')[1].dataset.artwork,'folded-tokyo');
+      const order=[...dom.window.document.querySelectorAll('[data-artwork]')].map(card=>card.dataset.artwork);
+      assert.deepEqual(order.slice(0,3),lang==='ja'?['tokaido-dash','window-film','727-hunt']:['tokaido-dash','window-film','folded-tokyo']);
       for(const work of catalog.works.filter(w=>w.status==='published'&&(!w.languages||w.languages.includes(lang)))){
       const card=dom.window.document.querySelector(`[data-artwork="${work.id}"]`),image=card.querySelector('img'),open=card.querySelector('.artwork-open');
       assert.ok(image,`${url}: ${work.id} thumbnail`);assert.equal(image.parentElement.hidden,false);
-      assert.equal(image.getAttribute('src'),(lang==='en'?'../':'')+work.image);
+      assert.equal(image.getAttribute('src'),(/^https:/.test(work.image)||lang!=='en'?'':'../')+work.image);
       assert.equal(image.width,1200);assert.equal(image.height,630);
       const href=work.externalUrl||work.route;
       assert.equal(image.parentElement.getAttribute('href'),href);assert.equal(open.getAttribute('href'),href);
       assert.ok(open.textContent.startsWith((work[lang].open||(lang==='ja'?'作品を見る':'Explore the work'))+' →'));
-      if(url.startsWith('file:'))assert.ok(fs.existsSync(fileURLToPath(image.src)),image.src);
+      if(url.startsWith('file:')&&image.src.startsWith('file:'))assert.ok(fs.existsSync(fileURLToPath(image.src)),image.src);
     }}finally{dom.window.close();}
   }
 });
@@ -102,7 +103,7 @@ test('Kanji Window is an on-demand Japanese artwork with local media and a sitem
   const japanese = page('ja', new URL('window-artworks.html', origin).href);
   try {
     const cards = [...japanese.window.document.querySelectorAll('[data-artwork]')];
-    assert.deepEqual(cards.slice(0, 3).map(card => card.dataset.artwork), ['727-hunt', 'folded-tokyo', 'kanji-window']);
+    assert.deepEqual(cards.slice(0, 5).map(card => card.dataset.artwork), ['tokaido-dash', 'window-film', '727-hunt', 'folded-tokyo', 'kanji-window']);
   } finally {
     japanese.window.close();
   }
