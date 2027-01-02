@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
 import { languages } from './shared/locales.mjs';
-import { withContentNews } from './shared/content-news.mjs';
+import { feedPath, feedTitle, withContentNews } from './shared/content-news.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => fs.readFileSync(new URL(file, root), 'utf8');
@@ -19,7 +19,7 @@ for (const language of languages) {
   test(language + ': discovery matches the live edition’s field guide, news links and ride entry', () => {
     const feed = JSON.parse(read('data/discovery/' + language + '.json'));
     const prefix = language === 'ja' ? '' : language + '/';
-    for (const asset of ['/data/discovery/' + language + '.json', '/' + prefix + 'index.html', '/' + prefix + 'zukan.html', '/content-news.js', '/content-news.css']) {
+    for (const asset of ['/data/discovery/' + language + '.json', '/' + feedPath(language), '/' + prefix + 'index.html', '/' + prefix + 'zukan.html', '/content-news.js', '/content-news.css']) {
       assert.ok(distributed.has(asset), asset);
     }
     for (const item of [...feed.features, ...feed.news]) {
@@ -103,9 +103,37 @@ for (const language of languages) {
           });
         } else {
           assert.ok(doc.querySelector('.home-purpose').compareDocumentPosition(section) & dom.window.Node.DOCUMENT_POSITION_FOLLOWING);
+          const atomLinks = [...doc.querySelectorAll('head link[rel="alternate"][type="application/atom+xml"]')];
+          assert.equal(atomLinks.length, 1);
+          assert.equal(atomLinks[0].href, origin + feedPath(language));
+          assert.equal(atomLinks[0].title, feedTitle(language));
         }
       } finally { dom.window.close(); }
     }
+    const atomDom = new JSDOM(read(feedPath(language)), {contentType: 'text/xml'});
+    try {
+      const atomDoc = atomDom.window.document;
+      const rootEl = atomDoc.documentElement;
+      assert.equal(rootEl.localName, 'feed');
+      assert.equal(rootEl.namespaceURI, 'http://www.w3.org/2005/Atom');
+      assert.equal(rootEl.getAttribute('xml:lang'), language);
+      assert.equal(atomDoc.querySelector('feed > id')?.textContent, origin + feedPath(language));
+      assert.equal(atomDoc.querySelector('feed > title')?.textContent, feedTitle(language));
+      assert.equal(atomDoc.querySelector('feed > link[rel="self"]')?.getAttribute('href'), origin + feedPath(language));
+      assert.equal(atomDoc.querySelector('feed > link[rel="alternate"]')?.getAttribute('href'), origin + prefix);
+      assert.equal(atomDoc.querySelector('feed > updated')?.textContent, feed.news[0].date + 'T00:00:00+09:00');
+      const entries = [...atomDoc.querySelectorAll('feed > entry')];
+      assert.equal(entries.length, feed.news.length);
+      for (const [i, entry] of entries.entries()) {
+        const item = feed.news[i];
+        assert.equal(entry.querySelector('id')?.textContent, origin + feedPath(language) + '#' + item.id);
+        assert.equal(entry.querySelector('title')?.textContent, item.title);
+        assert.equal(entry.querySelector('link[rel="alternate"]')?.getAttribute('href'), origin + item.path.slice(1));
+        assert.equal(entry.querySelector('published')?.textContent, item.date + 'T00:00:00+09:00');
+        assert.equal(entry.querySelector('updated')?.textContent, item.date + 'T00:00:00+09:00');
+        assert.equal(entry.querySelector('category')?.getAttribute('term'), item.kind);
+      }
+    } finally { atomDom.window.close(); }
   });
 }
 

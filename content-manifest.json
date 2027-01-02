@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "ec3f702c1a9582ee",
+  "contentVersion": "f24b1d176610d64d",
   "minShellVersion": "0.1.0",
   "siteBaseUrl": "https://www.michikusa-travel.com/",
   "files": [
@@ -1769,6 +1769,12 @@
       "sha256": "3ea0593044b9c1f5a4d8b1a28cf953765b04d96348bf76119682d7f726283007"
     },
     {
+      "path": "de/feed.xml",
+      "url": "https://www.michikusa-travel.com/de/feed.xml",
+      "bytes": 12314,
+      "sha256": "a86febb71389885eeca6e0570e80888e56bb93512280575c1e03bd1bc0d9465b"
+    },
+    {
       "path": "de/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/de/ferris-wheels.html",
       "bytes": 33865,
@@ -1801,8 +1807,8 @@
     {
       "path": "de/index.html",
       "url": "https://www.michikusa-travel.com/de/index.html",
-      "bytes": 68478,
-      "sha256": "d946c2cf85c498dd1304e40752fc9f5eb5ae937ca1374098ea7dcce207348109"
+      "bytes": 68631,
+      "sha256": "9db1763959c12313d3d61667837b9c770d3676c470bf7a267e1969f70551ab10"
     },
     {
       "path": "de/jomon-yayoi.html",
@@ -2399,6 +2405,12 @@
       "sha256": "aa608d4f95762131de50f270f5fc9fca75810b996bc3852da208c8dd8ccbf6d4"
     },
     {
+      "path": "en/feed.xml",
+      "url": "https://www.michikusa-travel.com/en/feed.xml",
+      "bytes": 14841,
+      "sha256": "f259ed072c8b164257eb028a8831ddeaef631affe9220c6d89fbd64a8af50513"
+    },
+    {
       "path": "en/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/en/ferris-wheels.html",
       "bytes": 31613,
@@ -2431,8 +2443,8 @@
     {
       "path": "en/index.html",
       "url": "https://www.michikusa-travel.com/en/index.html",
-      "bytes": 70097,
-      "sha256": "5e46e8aeb88d8352c480d38a0f9523f11063ad5ad6065b894e89d3ef20d7c66c"
+      "bytes": 70245,
+      "sha256": "9c08c52903e13e3f0702bf5bdc85aaabb18e2a16269e3cdd9a4e64e20d57fd50"
     },
     {
       "path": "en/jomon-yayoi.html",
@@ -2747,6 +2759,12 @@
       "sha256": "eed2411cd23142a96a8d69d010a5f45b41826c949ee25fa1a529680d0a3cdc9b"
     },
     {
+      "path": "es/feed.xml",
+      "url": "https://www.michikusa-travel.com/es/feed.xml",
+      "bytes": 12413,
+      "sha256": "7dcd801118bc1ba044626e517df6073bdeb48069237078a1f0dc6d90e3b46a64"
+    },
+    {
       "path": "es/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/es/ferris-wheels.html",
       "bytes": 33522,
@@ -2779,8 +2797,8 @@
     {
       "path": "es/index.html",
       "url": "https://www.michikusa-travel.com/es/index.html",
-      "bytes": 68375,
-      "sha256": "0d66198b0a66fb5544d55bc7c35ccd5ad9696f09d17bb76f714a1d71f9b2e293"
+      "bytes": 68520,
+      "sha256": "74017d543bec2962285f5f5849a3eb8c23fab84a2ba071e8d9cf4d637492948a"
     },
     {
       "path": "es/jomon-yayoi.html",
@@ -3305,6 +3323,12 @@
       "sha256": "3078ee743d3b1855b86f684be801e80551c23b51c2ec7d7f702d29f6c941417c"
     },
     {
+      "path": "feed.xml",
+      "url": "https://www.michikusa-travel.com/feed.xml",
+      "bytes": 9703,
+      "sha256": "4cf6b651d720c5dbec5a900062a38d921b80b2505296f45b3074931b8d556a53"
+    },
+    {
       "path": "ferris-wheels.css",
       "url": "https://www.michikusa-travel.com/ferris-wheels.css",
       "bytes": 5827,
@@ -3401,6 +3425,12 @@
       "sha256": "73d72793a5eadaee02f40ff27694daf45bfbf60549d1c3e502a849c6b6c32201"
     },
     {
+      "path": "fr/feed.xml",
+      "url": "https://www.michikusa-travel.com/fr/feed.xml",
+      "bytes": 12539,
+      "sha256": "169767052193338fd1fd9a4bedc87e96f643485ceec45872808a0f77af825841"
+    },
+    {
       "path": "fr/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/fr/ferris-wheels.html",
       "bytes": 34022,
@@ -3433,8 +3463,8 @@
     {
       "path": "fr/index.html",
       "url": "https://www.michikusa-travel.com/fr/index.html",
-      "bytes": 69021,
-      "sha256": "e3dc895a9a32a44641594890ff2d2a0a5ff918228ba7ab39886cd999a040f872"
+      "bytes": 69173,
+      "sha256": "e741fdf25efc24564229faa9ee18baf338602caa71e103600b685baefc9f9e32"
     },
     {
       "path": "fr/jomon-yayoi.html",
@@ -7381,8 +7411,8 @@
     {
       "path": "index.html",
       "url": "https://www.michikusa-travel.com/index.html",
-      "bytes": 69258,
-      "sha256": "8b4b91699d2da73d5bc78d59c2cabc3647464fc8073bf13f10c8cae8d2d7ca14"
+      "bytes": 69395,
+      "sha256": "cb2ec609908c936790ce2123ee494b5fe5d68e444b6684157cd178993c2ed299"
     },
     {
       "path": "it/727-collection.html",
@@ -7451,6 +7481,12 @@
       "sha256": "6ffd1c638ec5590fe94799f74502e0d7844f75a0122868cfe60d965fcf78c22a"
     },
     {
+      "path": "it/feed.xml",
+      "url": "https://www.michikusa-travel.com/it/feed.xml",
+      "bytes": 12417,
+      "sha256": "6df547df58f2ee9b23822eacda323750701209ddf500c8ce19ab55aa1dc26cd6"
+    },
+    {
       "path": "it/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/it/ferris-wheels.html",
       "bytes": 33659,
@@ -7483,8 +7519,8 @@
     {
       "path": "it/index.html",
       "url": "https://www.michikusa-travel.com/it/index.html",
-      "bytes": 68551,
-      "sha256": "92af6eedf22d2c9fabe097f7d16b2d6e14ab6e42074c6f9d99190b7dafa7407a"
+      "bytes": 68694,
+      "sha256": "9c6f2ec381e1c5c20e3fb048843931fc300678374767c42460940b29a6b29dcd"
     },
     {
       "path": "it/jomon-yayoi.html",
@@ -8111,6 +8147,12 @@
       "sha256": "447a995d669ce2680c87f3bf054f5671b568167b2d8bfda6ae4fcb6473867fae"
     },
     {
+      "path": "ko/feed.xml",
+      "url": "https://www.michikusa-travel.com/ko/feed.xml",
+      "bytes": 12539,
+      "sha256": "db26afb84a604a4d02bb3b7f3d18e244781e9c7c540cff35b16d62dd53927ddb"
+    },
+    {
       "path": "ko/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/ko/ferris-wheels.html",
       "bytes": 33559,
@@ -8143,8 +8185,8 @@
     {
       "path": "ko/index.html",
       "url": "https://www.michikusa-travel.com/ko/index.html",
-      "bytes": 69135,
-      "sha256": "8aa83a57d4b731b1e02f8ad231e3cebdba7b4f2830718d81d1a06b5520071ba3"
+      "bytes": 69281,
+      "sha256": "7f9ccc304108f1c956f6a140aca1b9f07981d62d59c274b13f59dbca85dbc1ff"
     },
     {
       "path": "ko/jomon-yayoi.html",
@@ -10367,6 +10409,12 @@
       "sha256": "b0a72b6326bc1409364b77ca58022e75af4ca4fad5321249b2148545cd3df8d7"
     },
     {
+      "path": "th/feed.xml",
+      "url": "https://www.michikusa-travel.com/th/feed.xml",
+      "bytes": 15371,
+      "sha256": "63394105e0ae2c8c00fd958a568f7048ae94abd2dd6d30583e11eaba7547f1df"
+    },
+    {
       "path": "th/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/th/ferris-wheels.html",
       "bytes": 41422,
@@ -10399,8 +10447,8 @@
     {
       "path": "th/index.html",
       "url": "https://www.michikusa-travel.com/th/index.html",
-      "bytes": 80088,
-      "sha256": "881edfa4a446c3d428fc2eeeedf9208ad0bec27d54a7bc072cb23b5d4e7404bf"
+      "bytes": 80279,
+      "sha256": "8972e822faa3c6f5eb4d20dbe994478419a8b9c5a2b59c48e2dc09ccc5e9f70b"
     },
     {
       "path": "th/jomon-yayoi.html",
@@ -11261,6 +11309,12 @@
       "sha256": "f11c94974d293b90150cea81bf814518d8b4406cfb7af6cb324f85666e6bc75c"
     },
     {
+      "path": "zh-Hans/feed.xml",
+      "url": "https://www.michikusa-travel.com/zh-Hans/feed.xml",
+      "bytes": 12534,
+      "sha256": "74aea7f8afaf29e29a1689a4ea021519f1a25b6898b2803d3cbf1b4e9dbce0cf"
+    },
+    {
       "path": "zh-Hans/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/ferris-wheels.html",
       "bytes": 32370,
@@ -11293,8 +11347,8 @@
     {
       "path": "zh-Hans/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hans/index.html",
-      "bytes": 67863,
-      "sha256": "4d4f80f14c465d579241a7663ecb8af9c6faea96db9ff092d027fc19e0d83a00"
+      "bytes": 68014,
+      "sha256": "511893eed4d37ab66d3b2d79f75c72c6ba29a0b9ca0993f1e03e701f5ca5e36f"
     },
     {
       "path": "zh-Hans/jomon-yayoi.html",
@@ -11843,6 +11897,12 @@
       "sha256": "43a2336616a7c4a74e96db32ed2e207bf127b5ee176c8dd6a573fb933fabc789"
     },
     {
+      "path": "zh-Hant/feed.xml",
+      "url": "https://www.michikusa-travel.com/zh-Hant/feed.xml",
+      "bytes": 12553,
+      "sha256": "716209e3381d886f0236e12cf805a7e434c05f754753240ec6cda602c6cfec2a"
+    },
+    {
       "path": "zh-Hant/ferris-wheels.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/ferris-wheels.html",
       "bytes": 32370,
@@ -11875,8 +11935,8 @@
     {
       "path": "zh-Hant/index.html",
       "url": "https://www.michikusa-travel.com/zh-Hant/index.html",
-      "bytes": 67873,
-      "sha256": "51c990d88dad8b15d85c0f11f8d3c8822e871bb4e5169e5be03304e55835265d"
+      "bytes": 68024,
+      "sha256": "b1a1baf4b064b193efb8154ef00228f43d59821e88c545eea72b80209bf91bbf"
     },
     {
       "path": "zh-Hant/jomon-yayoi.html",

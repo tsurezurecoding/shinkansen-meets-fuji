@@ -145,6 +145,7 @@ export function selectEditorialRelease(changes, options, syntax, special) {
     const routes = [id + '.html', ...companions.map(article => article + '.html'), ...relatedRoutes];
     const newsFiles = new Set(['scripts/content-news.json', 'scripts/content-news.test.mjs', 'data/discovery/local-news.js',
       ...editions.map(lang => 'data/discovery/' + lang + '.json'),
+      ...editions.map(lang => (lang === 'ja' ? '' : lang + '/') + 'feed.xml'),
       ...editions.map(lang => (lang === 'ja' ? '' : lang + '/') + 'index.html')]);
     const includeNews = changes.some(c => c.path === 'scripts/content-news.json');
     const files = new Set([...own, ...commonInputs, ...companions.map(ownTest), articleRegistryPath, 'package.json', ...(includeNews ? newsFiles : [])]);

@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { languages } from './shared/locales.mjs';
-import { newsBaseline, newsFor, withContentNews } from './shared/content-news.mjs';
+import { atomFeedXML, feedPath, newsBaseline, newsFor, withContentNews } from './shared/content-news.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://www.michikusa-travel.com';
@@ -46,6 +46,13 @@ function featuresFor(file) {
   } finally { dom.window.close(); }
 }
 
+function pageDescription(file) {
+  const dom = new JSDOM(read(file), {url:origin + '/' + file});
+  try {
+    return dom.window.document.querySelector('meta[name="description"]')?.getAttribute('content')?.trim() || '';
+  } finally { dom.window.close(); }
+}
+
 export function generateDiscovery({editions = languages, check = false} = {}) {
   const assets = new Set();
   const localNews = Object.fromEntries(languages.map(language => [language, newsFor(language)]));
@@ -54,6 +61,7 @@ export function generateDiscovery({editions = languages, check = false} = {}) {
   for (const language of editions) {
     if (!languages.includes(language)) throw Error('Unknown discovery edition: ' + language);
     const prefix = language === 'ja' ? '' : language + '/';
+    const home = prefix + 'index.html';
     const guide = prefix + 'zukan.html';
     const news = newsFor(language);
     for (const item of news) sitePath(origin + item.path, item.id);
@@ -61,10 +69,13 @@ export function generateDiscovery({editions = languages, check = false} = {}) {
     const feed = 'data/discovery/' + language + '.json';
     output(feed, JSON.stringify(payload, null, 2) + '\n', check);
     assets.add(feed);
+    const atomFile = feedPath(language);
+    output(atomFile, atomFeedXML(language, { subtitle: pageDescription(home) }), check);
+    assets.add(atomFile);
     for (const item of [...payload.features, ...news]) {
       for (const value of [item.path, item.image].filter(Boolean)) assets.add(decodeURIComponent(new URL(value, origin).pathname.slice(1)));
     }
-    for (const file of [prefix + 'index.html', guide]) {
+    for (const file of [home, guide]) {
       output(file, withContentNews(read(file), file), check);
       assets.add(file);
     }

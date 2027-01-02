@@ -8,8 +8,8 @@
   "publicRootExtensions": [".css", ".html", ".ico", ".js", ".png"],
   "publicRootFiles": [
     "CNAME", "a0c4d4d3dcca4bcbb5d2024dae7a953d.txt", "ads.txt",
-    "content-manifest.json", "manifest.json", "robots.txt", "site-runtime.json",
-    "sitemap.xml", "spot-page-runtime.json"
+    "content-manifest.json", "feed.xml", "manifest.json", "robots.txt",
+    "site-runtime.json", "sitemap.xml", "spot-page-runtime.json"
   ],
   "sourceDirectories": [".github", "docs", "reports", "scripts"],
   "sourceFiles": [".gitattributes", ".gitignore", "ARCHITECTURE.md", "package-lock.json", "package.json"],

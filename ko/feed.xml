@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
+  <id>https://www.michikusa-travel.com/ko/feed.xml</id>
+  <title>Shinkansen Window — 새 소식</title>
+  <subtitle>도카이도 신칸센에서 후지산과 성, 농경지, 호수, 교토의 풍경을 만나 보세요. 사진 안내를 살펴보고 내 열차의 관람 시간을 찾아보세요.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://www.michikusa-travel.com/ko/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/"/>
+  <updated>2027-01-02T00:00:00+09:00</updated>
+  <author>
+    <name>Shinkansen Window</name>
+  </author>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#jomon-yayoi-sites</id>
+    <title>신칸센 차창으로 만나는 조몬·야요이 유적 8곳</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/jomon-yayoi.html"/>
+    <published>2027-01-02T00:00:00+09:00</published>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#kintsugi-guide</id>
+    <title>일본 킨츠기 가이드: 천연 옻칠 5단계, 간편 키트 식기 안전성과 교토·가나자와 공방 여행</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/kintsugi.html"/>
+    <published>2026-12-29T00:00:00+09:00</published>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#yakiniku-guide</id>
+    <title>야키니쿠와 호르몬 — 처음 즐기는 일본식 고기구이. 식당 고르기부터 무한 리필과 아홉 가지 부위까지.</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/yakiniku.html"/>
+    <published>2026-12-28T00:00:00+09:00</published>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#solar-ark-dismantling-1226</id>
+    <title>솔라 아크의 12월 26일 사진과 영상 추가</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/spots/solar-ark.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#holiday-trains-1227</id>
+    <title>연말연시 임시열차 시간표 추가</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/start.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#tenugui-furoshiki-guide</id>
+    <title>데누구이와 후로시키, 일본의 일상을 담은 천 한 장</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/tenugui-furoshiki.html"/>
+    <published>2026-12-26T00:00:00+09:00</published>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#story-captain-tsubasa</id>
+    <title>신칸센으로 만나는 《캡틴 츠바사》의 무대, 츠바사가 자란 시즈오카</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/stories/captain-tsubasa.html"/>
+    <published>2026-12-23T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#yakitori-guide</id>
+    <title>일본 야키토리 주문법과 취향에 맞는 첫 세 꼬치 고르기</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/yakitori.html"/>
+    <published>2026-12-21T00:00:00+09:00</published>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#oden-guide</id>
+    <title>일본 오뎅 가이드: 9가지 재료·동서 육수·지역 오뎅과 식이 주의사항</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/oden.html"/>
+    <published>2026-12-20T00:00:00+09:00</published>
+    <updated>2026-12-20T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#tonkatsu-guide</id>
+    <title>일본 돈카츠 가이드: 부위·가츠동·나고야 미소카츠와 지역별 스타일</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/tonkatsu.html"/>
+    <published>2026-12-19T00:00:00+09:00</published>
+    <updated>2026-12-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#kanto-kansai-divide</id>
+    <title>신칸센으로 넘는 일본의 동서 경계: 간토 vs 간사이</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/kanto-kansai.html"/>
+    <published>2026-12-15T00:00:00+09:00</published>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#udon-soba-guide</id>
+    <title>일본 우동·소바 가이드: 종류·동서 다시·사누키와 체인점</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/udon-soba.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#yokai-guide</id>
+    <title>일본 거리에서 만나는 요괴: 타누키·키츠네·오니가와라·텐구·갓파</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/yokai.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#ukiyoe-tokaido</id>
+    <title>우키요에로 따라가는 도카이도 신칸센</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/ukiyoe.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#anko-guide</id>
+    <title>일본 팥소 간식 가이드: 만주·붕어빵·안미츠</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/anko.html"/>
+    <published>2026-12-05T00:00:00+09:00</published>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#konamono-guide</id>
+    <title>일본 고나모노 가이드: 오코노미야키·몬자야키·타코야키</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/konamono.html"/>
+    <published>2026-12-04T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#iga-ueno-ninja-train</id>
+    <title>이가 우에노 산책: 닌자 열차와 성곽 마을</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/iga-ueno.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#solar-ark-dismantling-1130</id>
+    <title>철거 중인 솔라 아크의 사진과 영상 추가</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/spots/solar-ark.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#train-viewing-windows</id>
+    <title>후지산과 하마나호 등 차창 풍경이 보이는 시간 구간을 표시</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/start.html"/>
+    <published>2026-11-29T00:00:00+09:00</published>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#eki-stamp-guide</id>
+    <title>역 스탬프 모으는 법과 실제 예시</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/journal.html#eki-stamp"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#nagoya-platform-kishimen</id>
+    <title>나고야역 승강장에서 맛보는 기시멘</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/ramen.html#kishimen"/>
+    <published>2026-11-25T00:00:00+09:00</published>
+    <updated>2026-11-25T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#omikuji-goshuin-guide</id>
+    <title>오미쿠지와 고슈인, 사진으로 보는 안내</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/omamori.html#omikuji"/>
+    <published>2026-11-24T00:00:00+09:00</published>
+    <updated>2026-11-24T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#fuji-hourly-forecast</id>
+    <title>후지산이 보일 가능성을 시간대별로 확인</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/mieru.html"/>
+    <published>2026-11-21T00:00:00+09:00</published>
+    <updated>2026-11-21T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#rivers-four-crossings</id>
+    <title>신칸센에서 만나는 강 네 곳 추가</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/rivers.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#factories-odawara-shiga</id>
+    <title>오다와라와 시가의 공장 세 곳 추가</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/factories.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#donburi-guide</id>
+    <title>일본 덮밥 돈부리 가이드</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/donburi.html"/>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-11-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#story-shinkalion</id>
+    <title>신카리온에 등장하는 실제 신칸센을 만나다</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/stories/shinkalion.html"/>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-11-08T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/ko/feed.xml#solar-ark-dismantling-media</id>
+    <title>철거 중인 솔라 아크의 새 사진과 영상</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/ko/spots/solar-ark.html"/>
+    <published>2026-11-07T00:00:00+09:00</published>
+    <updated>2026-11-07T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+</feed>

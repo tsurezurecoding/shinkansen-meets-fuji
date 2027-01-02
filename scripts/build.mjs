@@ -27,7 +27,7 @@ const MANIFEST_GENERATOR = 'scripts/generate-content-manifest.mjs';
 const REQUIRED_OUTPUTS = ['android-app-invite.js', 'spot-page-runtime.json', 'content-manifest.json'];
 const GENERATED_FILES = new Set([
   ...REQUIRED_OUTPUTS, 'site-runtime.json', 'data-runtime.js', 'spot-page-shared-data.js',
-  'sitemap.xml', 'train-window-geometry.js', 'artworks/window-trip/window-trip-data.js',
+  'sitemap.xml', 'feed.xml', 'train-window-geometry.js', 'artworks/window-trip/window-trip-data.js',
   'data/window-trip-photo-sources.json', 'sudoori/assets/route.js', 'en/start.html', 'en/index.html',
 ]);
 const ROOT_EXCLUSIONS = new Set(['.git', '.codex-local', '.claude', '.tmp_pydeps', '.secrets', 'node_modules', 'AGENTS.md']);
@@ -152,6 +152,7 @@ function fullBuildInputChanges(before, after) {
     // Only omit paths owned by generators, never all manifest entries.
     if (GENERATED_FILES.has(file) || /^data\/spot-pages\/[\w-]+\.(?:ja|en)\.js$/.test(file) ||
         /^shared-ui\/[\w.-]+\.js$/.test(file) || /^images\/thumbs\/(?:gallery|display)\/(?:index\.json|.+\.webp)$/.test(file) ||
+        /^(?:en|fr|de|es|ko|zh-Hant|zh-Hans|it|th)\/feed\.xml$/.test(file) ||
         /^(?:fr|de|es|ko|zh-Hant|zh-Hans|it|th|ar)\/(?:utility|sparkling)-data\.js$/.test(file)) return false;
     if (file.endsWith('.html')) {
       const template = `scripts/templates/site-source/${file}.tpl`;

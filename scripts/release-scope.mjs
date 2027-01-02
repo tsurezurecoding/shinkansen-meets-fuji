@@ -1689,7 +1689,7 @@ function timelineScope(changes, { assetVersionOnly }) {
   };
 }
 
-const discoveryFeed = /^data\/discovery\/(?:ja|en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json$/;
+const discoveryFeed = /^(?:data\/discovery\/(?:ja|en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json|(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?feed\.xml)$/;
 const discoveryPage = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:index|zukan)\.html$/;
 const discoveryArticle = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:rivers|factories)\.html$/;
 const everydayHubPage = /^(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/everyday-japan\.html$/;
@@ -1706,8 +1706,10 @@ function discoveryScope(changes, options) {
   const header = files.has('site-runtime-loader.js') || files.has('site-runtime.json');
   const everydayHub = files.has('scripts/templates/everyday-en.html.tpl') || files.has('scripts/generate-language-mirrors.mjs')
     || [...files].some(file => everydayHubPage.test(file) || omamoriCopyFile.test(file));
+  const atomFeeds = [...files].some(file => /(?:^|\/)feed\.xml$/.test(file));
   const owned = new Set([...sources, 'data/discovery/local-news.js', 'ARCHITECTURE.md', 'scripts/shared/utility-locales.mjs', 'scripts/shared/utility-localization.mjs',
     'scripts/generate-content-manifest.mjs', 'content-manifest.json', 'scripts/konamono-page.test.mjs', 'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs']);
+  if (atomFeeds) for (const file of ['scripts/pages-layout.json', 'scripts/build.mjs', 'scripts/shared/editorial-release.mjs']) owned.add(file);
   if (everydayHub) for (const file of ['scripts/templates/everyday-en.html.tpl', 'scripts/generate-language-mirrors.mjs']) owned.add(file);
   if (header) for (const file of ['site-runtime-loader.js', 'site-runtime.json', 'scripts/generate-site-runtime.mjs',
     'scripts/generate-site-runtime.test.mjs']) owned.add(file);
@@ -1732,8 +1734,10 @@ function discoveryScope(changes, options) {
       (bridge || header || everydayHub) && file.endsWith('.html') && options.assetVersionOnly?.(file))))) return null;
   const tests = ['scripts/content-news.test.mjs', 'scripts/zukan-adsense.test.mjs', 'scripts/release-scope.test.mjs'];
   if (files.has('scripts/konamono-page.test.mjs')) tests.push('scripts/konamono-page.test.mjs');
+  if (files.has('scripts/build.mjs')) tests.push('scripts/build.test.mjs');
   const routes = ['index.html', 'zukan.html'];
   const articles = [];
+  if (atomFeeds && !everydayHub) articles.push(node('scripts/generate-discovery.mjs', '--check'));
   if (everydayHub) {
     tests.push('scripts/yokai-page.test.mjs', 'scripts/udon-soba-page.test.mjs', 'scripts/tonkatsu-page.test.mjs', 'scripts/oden-page.test.mjs', 'scripts/omamori-page.test.mjs');
     routes.push('everyday-japan.html');

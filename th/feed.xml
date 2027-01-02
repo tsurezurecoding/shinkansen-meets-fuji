@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="th">
+  <id>https://www.michikusa-travel.com/th/feed.xml</id>
+  <title>หน้าต่างชินคันเซ็น — มาใหม่</title>
+  <subtitle>ค้นพบภูเขาไฟฟูจิ ปราสาท พื้นที่เกษตร ทะเลสาบ และภาพเกียวโตแวบหนึ่งจากโทไคโดชินคันเซ็น สำรวจคู่มือภาพถ่ายและหาเวลาชมวิวสำหรับขบวนรถของคุณ</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://www.michikusa-travel.com/th/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/"/>
+  <updated>2027-01-02T00:00:00+09:00</updated>
+  <author>
+    <name>หน้าต่างชินคันเซ็น</name>
+  </author>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#jomon-yayoi-sites</id>
+    <title>ญี่ปุ่นโบราณจากชินคันเซ็น: แหล่งโจมงและยาโยอิ 8 แห่งเทียบกับวิววันนี้</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/jomon-yayoi.html"/>
+    <published>2027-01-02T00:00:00+09:00</published>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#kintsugi-guide</id>
+    <title>คินสึงิในญี่ปุ่น: รักแท้แบบดั้งเดิม 5 ขั้นตอน ข้อควรระวังชุดซ่อมสำเร็จรูป และเมืองเครื่องปั้นดินเผา</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/kintsugi.html"/>
+    <published>2026-12-29T00:00:00+09:00</published>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#yakiniku-guide</id>
+    <title>ยากินิกุและโฮรุมง — กินปิ้งย่างญี่ปุ่นครั้งแรก เลือกร้าน สั่งบุฟเฟต์ และรู้จักเนื้อเก้าส่วน</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/yakiniku.html"/>
+    <published>2026-12-28T00:00:00+09:00</published>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#solar-ark-dismantling-1226</id>
+    <title>เพิ่มภาพถ่ายและวิดีโอล่าสุดของโซลาร์อาร์กเมื่อวันที่ 26 ธันวาคม</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/spots/solar-ark.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#holiday-trains-1227</id>
+    <title>เพิ่มตารางรถไฟขบวนพิเศษช่วงปีใหม่แล้ว</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/start.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#tenugui-furoshiki-guide</id>
+    <title>เทนุกุยและฟุโรชิกิในชีวิตญี่ปุ่น</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/tenugui-furoshiki.html"/>
+    <published>2026-12-26T00:00:00+09:00</published>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#story-captain-tsubasa</id>
+    <title>นั่งชินคันเซ็นผ่านชิซูโอกะ ดินแดนที่กัปตันซึบาสะเติบโต</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/stories/captain-tsubasa.html"/>
+    <published>2026-12-23T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#yakitori-guide</id>
+    <title>รู้จักยากิโทริ เลือกสามไม้แรกตามใจชอบ พร้อมวิธีสั่งเป็นภาษาญี่ปุ่น</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/yakitori.html"/>
+    <published>2026-12-21T00:00:00+09:00</published>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#oden-guide</id>
+    <title>คู่มือโอเด้งญี่ปุ่น: 9 วัตถุดิบ น้ำซุปท้องถิ่น และข้อควรระวังด้านอาหาร</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/oden.html"/>
+    <published>2026-12-20T00:00:00+09:00</published>
+    <updated>2026-12-20T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#tonkatsu-guide</id>
+    <title>คู่มือทงคัตสึญี่ปุ่น: การเลือกเนื้อ คัตสึด้ง มิโซะคัตสึ และสไตล์ท้องถิ่น</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/tonkatsu.html"/>
+    <published>2026-12-19T00:00:00+09:00</published>
+    <updated>2026-12-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#kanto-kansai-divide</id>
+    <title>คันโต vs คันไซ: เส้นแบ่งวัฒนธรรมที่ชินคันเซ็นแล่นผ่าน</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/kanto-kansai.html"/>
+    <published>2026-12-15T00:00:00+09:00</published>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#udon-soba-guide</id>
+    <title>คู่มืออุด้งและโซบะญี่ปุ่น: ประเภท น้ำซุปดาชิ ซานุกิ และร้านดัง</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/udon-soba.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#yokai-guide</id>
+    <title>พบโยไคตามท้องถนนญี่ปุ่น: ทานูกิ คิตสึเนะ โอนิกาวาระ เท็นงุ และกัปปะ</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/yokai.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#ukiyoe-tokaido</id>
+    <title>ตามรอยภาพพิมพ์อุกิโยะเอะ จากหน้าต่างชินคันเซ็นโทไคโด</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/ukiyoe.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#anko-guide</id>
+    <title>คู่มือขนมถั่วแดงกวนญี่ปุ่น: มันจู ไทยากิ และอันมิตสึ</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/anko.html"/>
+    <published>2026-12-05T00:00:00+09:00</published>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#konamono-guide</id>
+    <title>คู่มือโคนาโมโนะของญี่ปุ่น: โอโคโนมิยากิ มอนจายากิ และทาโกะยากิ</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/konamono.html"/>
+    <published>2026-12-04T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#iga-ueno-ninja-train</id>
+    <title>เดินเที่ยวอิงะอุเอโนะ: รถไฟนินจาและเมืองปราสาท</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/iga-ueno.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#solar-ark-dismantling-1130</id>
+    <title>เพิ่มภาพถ่ายและวิดีโอการรื้อถอนโซลาร์อาร์ก</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/spots/solar-ark.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#train-viewing-windows</id>
+    <title>ดูช่วงเวลาที่มองเห็นฟูจิ ทะเลสาบฮามานะ และวิวอื่น ๆ</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/start.html"/>
+    <published>2026-11-29T00:00:00+09:00</published>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#eki-stamp-guide</id>
+    <title>วิธีสะสมตราประทับสถานีพร้อมตัวอย่างจริง</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/journal.html#eki-stamp"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#nagoya-platform-kishimen</id>
+    <title>ลองชิมคิชิเม็งบนชานชาลาสถานีนาโกย่า</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/ramen.html#kishimen"/>
+    <published>2026-11-25T00:00:00+09:00</published>
+    <updated>2026-11-25T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#omikuji-goshuin-guide</id>
+    <title>คู่มือพร้อมภาพสำหรับใบเสี่ยงทายโอมิคุจิและตราโกชูอิน</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/omamori.html#omikuji"/>
+    <published>2026-11-24T00:00:00+09:00</published>
+    <updated>2026-11-24T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#fuji-hourly-forecast</id>
+    <title>ดูพยากรณ์การมองเห็นภูเขาไฟฟูจิรายชั่วโมง</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/mieru.html"/>
+    <published>2026-11-21T00:00:00+09:00</published>
+    <updated>2026-11-21T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#rivers-four-crossings</id>
+    <title>เพิ่มแม่น้ำอีกสี่สายที่มองเห็นจากชินคันเซ็น</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/rivers.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#factories-odawara-shiga</id>
+    <title>เพิ่มโรงงานสามแห่งในโอดาวาระและจังหวัดชิงะ</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/factories.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#donburi-guide</id>
+    <title>คู่มือดงบุริ ข้าวหน้าต่าง ๆ ของญี่ปุ่น</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/donburi.html"/>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-11-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#story-shinkalion</id>
+    <title>พบรถไฟของจริงที่เป็นต้นแบบของชินคาเลียน</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/stories/shinkalion.html"/>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-11-08T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/th/feed.xml#solar-ark-dismantling-media</id>
+    <title>ภาพถ่ายและวิดีโอใหม่ของโซลาร์อาร์กระหว่างรื้อถอน</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/th/spots/solar-ark.html"/>
+    <published>2026-11-07T00:00:00+09:00</published>
+    <updated>2026-11-07T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+</feed>

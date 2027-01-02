@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <id>https://www.michikusa-travel.com/es/feed.xml</id>
+  <title>Shinkansen Window — Novedades</title>
+  <subtitle>Descubre el monte Fuji, castillos, campos, lagos y destellos de Kyoto desde el Tokaido Shinkansen. Explora las guías fotográficas y consulta las horas de tu tren.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://www.michikusa-travel.com/es/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/"/>
+  <updated>2027-01-02T00:00:00+09:00</updated>
+  <author>
+    <name>Shinkansen Window</name>
+  </author>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#jomon-yayoi-sites</id>
+    <title>El Japón antiguo desde el Shinkansen: ocho yacimientos Jōmon y Yayoi junto a las vistas de hoy</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/jomon-yayoi.html"/>
+    <published>2027-01-02T00:00:00+09:00</published>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#kintsugi-guide</id>
+    <title>Kintsugi en Japón: laca urushi tradicional, kits modernos y pueblos de cerámica</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/kintsugi.html"/>
+    <published>2026-12-29T00:00:00+09:00</published>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#yakiniku-guide</id>
+    <title>Yakiniku y horumon — Tu primera barbacoa japonesa: dónde ir, menús ilimitados y nueve cortes para probar.</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/yakiniku.html"/>
+    <published>2026-12-28T00:00:00+09:00</published>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#solar-ark-dismantling-1226</id>
+    <title>Nueva foto y vídeo del Solar Ark del 26 de diciembre</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/spots/solar-ark.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#holiday-trains-1227</id>
+    <title>El horario ya incluye trenes adicionales de fin de año y Año Nuevo</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/start.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#tenugui-furoshiki-guide</id>
+    <title>Tenugui y furoshiki, telas del Japón cotidiano</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/tenugui-furoshiki.html"/>
+    <published>2026-12-26T00:00:00+09:00</published>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#story-captain-tsubasa</id>
+    <title>Tras los pasos de Oliver y Benji en Shinkansen por Shizuoka</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/stories/captain-tsubasa.html"/>
+    <published>2026-12-23T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#yakitori-guide</id>
+    <title>Yakitori en Japón: elige tus tres primeras brochetas y pídelas en japonés</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/yakitori.html"/>
+    <published>2026-12-21T00:00:00+09:00</published>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#oden-guide</id>
+    <title>Guía del oden japonés: 9 ingredientes, caldos regionales y notas dietéticas</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/oden.html"/>
+    <published>2026-12-20T00:00:00+09:00</published>
+    <updated>2026-12-20T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#tonkatsu-guide</id>
+    <title>Guía del tonkatsu en Japón: cortes, katsudon, miso katsu y estilos regionales</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/tonkatsu.html"/>
+    <published>2026-12-19T00:00:00+09:00</published>
+    <updated>2026-12-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#kanto-kansai-divide</id>
+    <title>Kanto frente a Kansai: fronteras culturales que cruza el Shinkansen</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/kanto-kansai.html"/>
+    <published>2026-12-15T00:00:00+09:00</published>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#udon-soba-guide</id>
+    <title>Guía de udon y soba: estilos, dashi, Sanuki y cadenas</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/udon-soba.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#yokai-guide</id>
+    <title>Yōkai en las calles de Japón: tanuki, kitsune, onigawara, tengu y kappa</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/yokai.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#ukiyoe-tokaido</id>
+    <title>El Tokaido Shinkansen en ukiyo-e: Hiroshige y Hokusai</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/ukiyoe.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#anko-guide</id>
+    <title>Guía de dulces de anko: manju, taiyaki y anmitsu</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/anko.html"/>
+    <published>2026-12-05T00:00:00+09:00</published>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#konamono-guide</id>
+    <title>Guía del konamono japonés: okonomiyaki, monjayaki y takoyaki</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/konamono.html"/>
+    <published>2026-12-04T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#iga-ueno-ninja-train</id>
+    <title>Un paseo por Iga Ueno: el tren ninja y la ciudad del castillo</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/iga-ueno.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#solar-ark-dismantling-1130</id>
+    <title>Nuevas fotos y un vídeo del desmantelamiento del Solar Ark</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/spots/solar-ark.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#train-viewing-windows</id>
+    <title>Monte Fuji, lago Hamana y más: de qué hora a qué hora se ven</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/start.html"/>
+    <published>2026-11-29T00:00:00+09:00</published>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#eki-stamp-guide</id>
+    <title>Cómo coleccionar sellos de estación, con ejemplos</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/journal.html#eki-stamp"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#nagoya-platform-kishimen</id>
+    <title>Prueba los fideos kishimen en el andén de la estación de Nagoya</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/ramen.html#kishimen"/>
+    <published>2026-11-25T00:00:00+09:00</published>
+    <updated>2026-11-25T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#omikuji-goshuin-guide</id>
+    <title>Guía con fotos de los omikuji y los sellos goshuin</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/omamori.html#omikuji"/>
+    <published>2026-11-24T00:00:00+09:00</published>
+    <updated>2026-11-24T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#fuji-hourly-forecast</id>
+    <title>Consulta por horas la previsión de visibilidad del monte Fuji</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/mieru.html"/>
+    <published>2026-11-21T00:00:00+09:00</published>
+    <updated>2026-11-21T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#rivers-four-crossings</id>
+    <title>Cuatro ríos más para ver desde el Shinkansen</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/rivers.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#factories-odawara-shiga</id>
+    <title>Tres fábricas más que puedes ver en Odawara y Shiga</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/factories.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#donburi-guide</id>
+    <title>Guía de los donburi, los cuencos de arroz japoneses</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/donburi.html"/>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-11-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#story-shinkalion</id>
+    <title>Los trenes reales que inspiraron Shinkalion</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/stories/shinkalion.html"/>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-11-08T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/es/feed.xml#solar-ark-dismantling-media</id>
+    <title>Nuevas fotos y un vídeo del desmantelamiento del Solar Ark</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/es/spots/solar-ark.html"/>
+    <published>2026-11-07T00:00:00+09:00</published>
+    <updated>2026-11-07T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+</feed>
