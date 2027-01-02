@@ -74,6 +74,7 @@ const pairs = [
   ["/727-collection.html", "/en/727-collection.html"],
   ["/rivers.html", "/en/rivers.html"],
   ["/ukiyoe.html", "/en/ukiyoe.html"],
+  ["/jomon-yayoi.html", "/en/jomon-yayoi.html"],
   ["/billboards.html", "/en/billboards.html"]
 ];
 
@@ -356,7 +357,7 @@ const sitemapHtml = fs.readFileSync(path.join(appDir, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemapHtml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const sitemapLastmods = new Map([...sitemapHtml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)]
   .map((match) => [match[1], match[2]]));
-for (const featureRoute of ["rivers.html", "ukiyoe.html"]) {
+for (const featureRoute of ["rivers.html", "ukiyoe.html", "jomon-yayoi.html"]) {
   for (const lang of supported(featureRoute)) {
     const route = lang === "ja" ? `/${featureRoute}` : `/${lang}/${featureRoute}`;
     const file = diskPath(route);

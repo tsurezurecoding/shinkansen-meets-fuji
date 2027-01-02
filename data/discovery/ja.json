@@ -67,6 +67,14 @@
       "label": "浮世絵×車窓"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "時速285kmで走る、縄文・弥生",
+      "description": "貝塚の丘、水田の村、土から出た銅鐸。見えない遺跡を、いまの車窓と見比べる。",
+      "path": "/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "遺跡×車窓"
+    },
+    {
       "id": "hanabi",
       "title": "車窓の花火",
       "description": "沿線8大会を、見える区間と時刻で。",
@@ -140,6 +148,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "新幹線の車窓で見比べる、縄文・弥生の遺跡特集",
+      "path": "/jomon-yayoi.html"
+    },
     {
       "id": "tokaido-dash-video",
       "date": "2026-12-31",
@@ -289,6 +304,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

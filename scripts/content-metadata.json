@@ -3385,6 +3385,106 @@
       "article"
     ]
   },
+  "jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "田んぼの奥にそびえる、三角形の近江富士"
+  },
+  "en/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "The triangular peak of Omi-Fuji rising behind rice fields"
+  },
+  "zh-Hant/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "聳立在稻田後方的三角形近江富士"
+  },
+  "fr/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "Le sommet triangulaire de l’Ōmi-Fuji derrière les rizières"
+  },
+  "de/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "Der dreieckige Gipfel des Ōmi-Fuji hinter Reisfeldern"
+  },
+  "es/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "La cima triangular del Ōmi-Fuji tras los arrozales"
+  },
+  "zh-Hans/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "耸立在稻田后方的三角形近江富士"
+  },
+  "ko/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "논 너머로 솟은 삼각형의 오미후지"
+  },
+  "it/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "La cima triangolare dell’Ōmi-Fuji dietro le risaie"
+  },
+  "th/jomon-yayoi.html": {
+    "kind": "collection",
+    "article": false,
+    "modified": "2027-01-02",
+    "modifiedEvidence": "2027-01-02: initial 10-language Jomon and Yayoi sites feature page with verified PD/CC artifact photographs and Shinkansen window photographs",
+    "image": "images/20260629_omi_fuji_michikusa.jpg",
+    "imageRights": "own",
+    "imageEvidence": "data.js omi-fuji.photos: credit michikusa; the mountain in the Oiwayama chapter",
+    "imageAlt": "ยอดเขาโอมิฟูจิรูปสามเหลี่ยมหลังทุ่งนา"
+  },
   "yokai.html": {
     "kind": "editorial article",
     "article": true,

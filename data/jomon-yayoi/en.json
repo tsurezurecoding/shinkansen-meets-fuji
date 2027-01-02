@@ -1,0 +1,138 @@
+{
+  "lang": "en",
+  "metaTitle": "Ancient Japan from the Shinkansen: Jomon & Yayoi Sites Between Tokyo and Osaka",
+  "description": "Eight Jomon and Yayoi sites along the Tokaido Shinkansen, from the Omori Shell Mound to the Toro rice village and the Oiwayama bronze bells. Compare the finds with today's window views, learn which side to sit on, and find museums to visit.",
+  "ui": {
+    "skip": "Skip to the story", "zoom": "Enlarge ↗", "zoomLabel": "Enlarge: {x}", "source": "source", "photoBy": "photo: Shinkansen Window", "back": "Window field guide", "navLabel": "Archaeological sites",
+    "kindThen": "Site & finds", "kindReference": "Reference photo", "kindNow": "Window view", "unseen": "Not visible from the train", "then": "Back then", "now": "On the Shinkansen today", "jump": "Read about {x} ↓",
+    "mapTitle": "Tokyo to Shin-Osaka: eight sites", "mapLead": "Choose a round photo to compare the site or its finds with the view from the train today.", "mapAria": "Choose a site",
+    "mapNote": "The line follows a recorded journey. Each site is marked at the closest point on the track.", "fuji": "Mt. Fuji",
+    "stations": {"Tokyo": "Tokyo", "Shin-Yokohama": "Shin-Yokohama", "Shizuoka": "Shizuoka", "Hamamatsu": "Hamamatsu", "Nagoya": "Nagoya", "Kyoto": "Kyoto", "Shin-Osaka": "Shin-Osaka"},
+    "officialSite": "Official website ↗", "visitorInfo": "Visitor information ↗", "sources": "Sources & image credits",
+    "windowCredit": "Window photographs: Shinkansen Window (michikusa). Photographs from Wikimedia Commons have been resized and, in some cases, cropped.",
+    "backTop": "Back to top ↑", "dialog": "Enlarged image", "close": "Close"
+  },
+  "hero": {
+    "title": "Through Jomon and Yayoi Japan at 285 km/h",
+    "lead": "Shells in a cliff. Bronze bells in the ground. Trains helped find them, and the places are still outside your window.",
+    "story": "When workers dug a hillside for earth to build the Shinkansen, 2,000-year-old bronze bells began to appear. Trains still run through that town today. You cannot see most of these sites from your seat, so let the hills and rice fields guide you to eight places where people lived long before the railway.",
+    "cta": "Travel from Tokyo to Shin-Osaka", "visit": "Where to see the sites and finds", "caption": "Bronze bells from Oiwayama (replicas)"
+  },
+  "overview": {
+    "title": "Shell mounds on the hills, villages in the rice fields",
+    "lead": "Two ages of ancient Japan share one railway line.",
+    "cards": [
+      {"label": "JOMON · SHELL MOUNDS", "title": "Meals that piled up on a hill", "body": "The Jomon people hunted, fished and gathered for more than 10,000 years. At Omori, Kikuna and Shijimizuka, close to the sea or an inlet, their meals survive as layers of shell."},
+      {"label": "YAYOI · RICE & BRONZE", "title": "Bringing water to the fields", "body": "In the Yayoi period, rice farming spread across Japan. Toro and Ama kept houses and paddies apart. At Oiwayama, people buried bronze bells thought to have been used in rituals."},
+      {"label": "SHINKANSEN WINDOW", "title": "Reading the landscape", "body": "Low ground, hills, rivers and rice fields. The reasons people chose these places can still be seen in the land."}
+    ]
+  },
+  "alts": {
+    "omori": "Jomon pots and clay objects from the Omori Shell Mound in a glass case", "toro": "Reconstructed thatched houses standing on grass", "shell": "A cut through the ground packed with white shells", "dotaku": "Replica bronze bells of different sizes displayed in a row",
+    "haigai": "Ribbed blood cockle shells in a white bowl", "asahi": "Yayoi jars, pots and pedestal bowls on two rows of museum shelves", "amaStone": "A stone marker carved with the name of the Ama Site beside a wooded path", "hozumi": "A dark, rounded clay jar with fine lines on its surface",
+    "kikunaWin": "Houses on low ground and a green hill beyond a noise barrier", "amaWin": "Rice fields under a blue sky with mountains in the distance", "shinagawa": "High-rise buildings beside the line after Shinagawa", "tea": "Rice fields in front and tea fields on the slope behind, near Kakegawa",
+    "hamanako": "Lake Hamana under a blue sky, seen from the bridge", "kiyosuNear": "The keep of Kiyosu Castle beyond the overhead wires", "omifuji": "The triangular peak of Omi-Fuji rising behind rice fields", "torikai": "White Shinkansen trains lined up at Torikai depot"
+  },
+  "chapters": {
+    "omori": {
+      "nav": "Omori", "name": "Omori Shell Mound", "title": "A passenger spotted ancient shells from the train", "lead": "In 1877, one man looked out at a cliff and saw something others had missed.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jomon"], "caution": "You cannot see the Omori Shell Mound from the Shinkansen, which runs on a line farther west.",
+      "then": {"head": "Pottery from the Omori Shell Mound", "tag": "Jomon", "caption": "Look at how different the shapes are, down to the small pieces in front."},
+      "now": {"head": "The view after Shinagawa", "tag": "Today", "caption": "Leaving Shinagawa today, you look out on high-rise buildings."},
+      "facts": [["Who found it", "Zoologist Edward S. Morse", "He had just arrived from the United States and was riding a steam train from Yokohama to Shimbashi."], ["What he saw", "Layers of shell in a cliff", "He started digging at Omori that same year."], ["Where", "Between Omori and Oimachi stations", "The site is beside the Tokaido Main Line, away from the Shinkansen tracks."]],
+      "body": ["This cliff never appears in the Shinkansen window. We still want to start here, because this is a story about a passenger who was simply looking outside.", "If you noticed a white line in a bank of earth, would you guess that it was what remained of someone's meals?"],
+      "thenLine": "From a train bound for Shimbashi, Morse noticed shells layered in a cliff.", "nowLine": "The Shinkansen runs farther west, past high-rise buildings."
+    },
+    "kikuna": {
+      "nav": "Kikuna", "name": "Kikuna Shell Mound", "title": "Picture an inlet between the buildings", "lead": "About 7,000 years ago, the sea reached what is now Kohoku Ward in Yokohama.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jomon", "Hills: Seat A"], "caution": "The shell mound is not visible from the train. Just before Shin-Yokohama, look for the low streets beside the line and the hills behind them.",
+      "then": {"head": "Blood cockle shells", "tag": "Modern shells", "caption": "The type of shellfish found in large numbers at Kikuna. These are not from the site."},
+      "now": {"head": "Hills before Shin-Yokohama", "tag": "Seat A", "caption": "Houses on the low ground, with a green hill above."},
+      "diagram": "A simple diagram of the valley and hills about 7,000 years ago. Not to scale.",
+      "facts": [["How far the sea came", "Well beyond Kohoku", "It reached into today's Tsuzuki and Midori wards, and the shoreline wound between the hills."], ["What was left", "Blood cockles from the sea", "The shell mound on the high ground at Kikuna contains many of these saltwater shellfish."], ["Today", "A residential area full of slopes", "The difference in height between the shore and the hills survives in the streets."]],
+      "body": ["Shortly before Shin-Yokohama, Seat A looks out on rows of houses and green hills. Take the buildings away one by one in your mind, then let seawater fill the low ground.", "People gathered shellfish at the water's edge and ate them on the hill. Perhaps they carried them up a climb that is now an ordinary residential street."],
+      "thenLine": "The sea filled the low ground, and people ate shellfish on the high ground to the east.", "nowLine": "Before Shin-Yokohama, Seat A faces low rows of houses and a green hill."
+    },
+    "toro": {
+      "nav": "Toro", "name": "Toro Site", "title": "Water for the fields, but not for the houses", "lead": "A village of about 2,000 years ago knew how to live with water.",
+      "pills": ["Shizuoka – Kakegawa", "Yayoi", "Direction of the site: Seat A"], "caution": "The Toro Site is about 3 km south of Shizuoka Station and cannot be seen from the train. The window photo was taken near Kakegawa, after Shizuoka.",
+      "then": {"head": "Reconstructed houses at Toro", "tag": "Yayoi", "caption": "Notice how close the roof edges come to the ground."},
+      "now": {"head": "Fields near Kakegawa", "tag": "Seat A", "caption": "Rice fields in front, tea fields on the slope behind."},
+      "facts": [["Houses", "Floors at ground level", "Water seeps out when you dig even a little here. People piled up earth around each house and dug a ditch outside to carry rain away."], ["Rice fields", "Wide banks and narrow banks", "Large plots were divided into small ones so that water reached every corner."], ["Choosing the spot", "Houses high, paddies low", "Homes stood on slightly higher ground, and the paddies spread across lower land to the southeast."]],
+      "body": ["The trouble with building a house at Toro was that water came up as soon as you dug. So people drained water away from their homes and led it into their fields. The same water was treated differently in different places.", "When rice fields appear outside, look at where the houses stand too."],
+      "thenLine": "Houses stood on slightly higher ground, with paddies on the lower land to the southeast.", "nowLine": "The site lies on the Seat A side, about 3 km south of the station. Compare the height of fields and houses."
+    },
+    "shijimizuka": {
+      "nav": "Shijimizuka", "name": "Shijimizuka Site", "title": "Thousands of meals gave this town its name", "lead": "More than 90 percent of the shells are shijimi, a tiny clam.",
+      "pills": ["Hamamatsu – Toyohashi", "Jomon", "Direction of the site: Seat E"], "caution": "The site is not visible from the train. The window photo shows Lake Hamana, which you cross a few minutes after Hamamatsu. It is a different lake from Lake Sanaru, beside the site.",
+      "then": {"head": "Shell Mound No. 1 at Shijimizuka", "tag": "About 4,000–3,000 years ago", "caption": "The white specks in the soil behind the glass are shells."},
+      "now": {"head": "Lake Hamana", "tag": "Seat E", "caption": "A much larger lake, west of Lake Sanaru."},
+      "facts": [["Shell mounds", "Four, large and small", "They formed in the later part of the Jomon period."], ["Shells", "Over 90 percent shijimi clams", "Shijimizuka means “shijimi mound”, and the name is accurate."], ["Lake Sanaru then", "An inlet open to the sea", "The lake is cut off from the sea today, but is thought to have been an inlet at the time."]],
+      "body": ["Shortly before you cross Lake Hamana, there is a smaller lake to the north of the line: Lake Sanaru. The town of Shijimizuka stands on the plateau along its eastern shore.", "Shijimi clams are still eaten in miso soup in Japan. Think of the few tiny shells left at the bottom of a bowl. How many bowls would it take to make a layer of earth?"],
+      "link": "See the Lake Hamana window view",
+      "thenLine": "Beside Lake Sanaru, then an inlet, shijimi shells piled up meal after meal.", "nowLine": "The site is toward Seat E. A few minutes later, Lake Hamana opens up on both sides."
+    },
+    "asahi": {
+      "nav": "Asahi", "name": "Asahi Site", "title": "An arrowhead still in the bone, near Kiyosu Castle", "lead": "Go back past the age of the samurai, to a much older Kiyosu.",
+      "pills": ["Nagoya – Gifu-Hashima", "Yayoi", "Kiyosu Castle: Seat E"], "caution": "You cannot see the site itself. Use nearby Kiyosu Castle as your landmark. It is in view for about 3 seconds.",
+      "then": {"head": "Finds from the Asahi Site", "tag": "Yayoi", "caption": "Jars, pots and bowls on stands, in many shapes and colors."},
+      "now": {"head": "Kiyosu Castle", "tag": "Seat E", "caption": "The castle keep beside the Gojo River, beyond the wires."},
+      "facts": [["Fish from the sea", "Horse mackerel, sea bass, sea bream, flounder", "Their bones were found at Asahi, a large Yayoi settlement."], ["Fish from rivers and ponds", "Eel and crucian carp", "People here ate fish from both salt and fresh water."], ["A deer bone", "With a stone arrowhead stuck in it", "The small point is still lodged in the animal's hip bone."]],
+      "body": ["The deer bone is hard to forget. We do not know who drew the bow or where the deer was running. But the instant the arrow struck is still there in the bone."],
+      "link": "See the Kiyosu Castle window view", "external": "See the arrowhead in the deer bone (PDF, Japanese) ↗",
+      "thenLine": "People in a large settlement ate fish from sea and river, and hunted deer.", "nowLine": "A few minutes after Nagoya, Kiyosu Castle appears on the Seat E side for about 3 seconds."
+    },
+    "oiwayama": {
+      "nav": "Oiwayama", "name": "Oiwayama Bronze Bells", "title": "Digging earth for the Shinkansen, they hit bronze bells", "lead": "Fourteen bells were found in 1881 and ten in 1962: twenty-four in all.",
+      "pills": ["Maibara – Kyoto", "Yayoi", "Omi-Fuji: Seat A"], "caution": "Your landmark is Omi-Fuji (Mt. Mikami). The bells came from Oiwayama, a different hill in the same city of Yasu.",
+      "then": {"head": "Bronze bells found in 1962", "tag": "Yayoi · replicas", "caption": "Replicas of the ten bells. The difference in size is easy to see."},
+      "now": {"head": "Omi-Fuji", "tag": "Seat A", "caption": "Mt. Mikami beyond the rice fields."},
+      "timeline": [["1881", "Children find three bells", "Playing on the hill, they saw something like a green leaf and dug with a bamboo stick. The next day, young men from the village dug up eleven more."], ["1962", "Shinkansen work uncovers nine", "Bulldozers were taking earth for the new line. Six bells appeared first, then three more the next day."], ["Later", "One more is added", "Another bell was found to have come from a separate spot, bringing the Oiwayama total to twenty-four."]],
+      "body": ["What makes you wonder is how they lay in the ground. The nine bells of 1962 are thought to have been placed on their sides in sets of three, with smaller bells nested inside larger ones. The three found by the children were nested too.", "Why in threes? Why on this hill? Some say bells were gathered from across the region for a ritual. Others say they were buried to guard a boundary. Nobody knows for sure. But you can almost see someone's hands, trying one bell inside another to find which ones fit."],
+      "link": "See the Omi-Fuji window view",
+      "thenLine": "People nested small bells inside large ones and buried them in the hill.", "nowLine": "Omi-Fuji is on the Seat A side. Oiwayama is in the same city."
+    },
+    "ama": {
+      "nav": "Ama", "name": "Ama Site", "title": "Someone combed their hair beside the rice fields", "lead": "This was the first village to grow rice in the Mishima area, between Kyoto and Osaka.",
+      "pills": ["Kyoto – Shin-Osaka", "Yayoi", "Rice fields: Seat E"], "caution": "Rather than searching for the site itself, look at the open plain and the mountains to the north as you pass Takatsuki.",
+      "then": {"head": "Stone marker at the Ama Site", "tag": "A Yayoi village", "caption": "The inscription reads “Yayoi culture, Ama Site”."},
+      "now": {"head": "Rice fields near Takatsuki", "tag": "Seat E", "caption": "Summer paddies and the mountains to the north."},
+      "diagram": "A simple plan of the village at Ama. It shows direction and order only.",
+      "facts": [["Houses", "A village inside a moat", "A ditch was dug all the way around the houses."], ["Rice fields", "Canals and paddies to the south", "There were cemeteries to the east and west."], ["Looking good", "Lacquered hairpins and combs", "They were found along with pottery, farm tools and curved beads called magatama."]],
+      "body": ["Following the plan of the village, you come to something no map can show: lacquered hairpins and a comb.", "Who combed their hair here, and for what kind of day? It is easy to imagine people working in the fields. Imagine the same person fixing their hair in the morning, and suddenly the face seems much closer."],
+      "thenLine": "South of the moated houses lay canals and rice paddies.", "nowLine": "Around Takatsuki, Seat E looks over paddies to the northern mountains."
+    },
+    "miyahara": {
+      "nav": "Miyahara", "name": "Miyahara Site", "title": "Before you step onto the platform", "lead": "The last site was excavated inside the station grounds.",
+      "pills": ["Shin-Osaka", "Inside the station grounds", "Train depot: Seat E"], "caution": "The window photo shows Torikai depot, a little before Shin-Osaka. It is not the location of the Miyahara Site.",
+      "then": {"head": "A Shonai-style clay jar", "tag": "Late Yayoi to early Kofun", "caption": "From the Hozumi Site, not from Miyahara."},
+      "now": {"head": "Trains resting at Torikai depot", "tag": "Seat E", "caption": "White Shinkansen trains lined up shortly before Shin-Osaka."},
+      "body": ["The Miyahara Site lies in the area around Shin-Osaka Station. When a viaduct was built for the sidings where trains wait their turn, archaeologists excavated inside the station grounds. Their report came out in 2010.", "Most of us get off and hurry to the ticket gates. Close to where we walk, people once scraped away the soil little by little, looking for traces of earlier lives."],
+      "link": "See the Torikai depot window view",
+      "thenLine": "Archaeologists excavated inside the station grounds before a viaduct was built.", "nowLine": "Trains now wait on the sidings built on that viaduct."
+    }
+  },
+  "diagrams": {
+    "inlet": {"aria": "Cross-section with the sea filling a low valley and a shell mound on the Kikuna high ground to the right", "inlet": "Inlet", "low": "Low ground today", "mound": "Shell mound", "hill": "Kikuna hill", "west": "Hill"},
+    "village": {"aria": "Plan of a village with moated houses in the center, cemeteries to the east and west, and a canal and rice paddies to the south", "mountains": "Northern mountains", "houses": "Houses and moat", "westGraves": "West graves", "eastGraves": "East graves", "canal": "Canal", "paddies": "Paddies", "river": "↓ Yodo River to the south"}
+  },
+  "visit": {
+    "title": "Where to see the sites and finds on your trip", "lead": "Opening days and access can change. Check each museum's own information before you go.",
+    "items": {
+      "toro": {"area": "Shizuoka", "name": "Shizuoka City Toro Museum", "body": "Walk among reconstructed houses, raised storehouses and rice paddies, and feel the difference in height between home and field for yourself."},
+      "asahi": {"area": "Kiyosu, Aichi", "name": "Aichi Asahi Site Museum", "body": "About 1 km from Kiyosu Castle, a little over 10 minutes on foot. Start from the castle you saw from the train and walk on to the Yayoi village."},
+      "yasu": {"area": "Yasu, Shiga", "name": "Yasu City Museum (Bronze Bell Museum)", "body": "A museum devoted to the shapes, uses and changes of bronze bells. Come here for the bells of Oiwayama."},
+      "shijimizuka": {"area": "Hamamatsu, Shizuoka", "name": "Shijimizuka Site (Shijimizuka Park)", "body": "Access to the park is expected to be restricted until November 2027 during renovation. Check the City of Hamamatsu's notice before you visit."}
+    }
+  },
+  "ending": {
+    "title": "Put one person in the view",
+    "body": ["Shells at Omori, noticed from a train window. Bells at Yasu, found in the earth dug for the Shinkansen. And the ground at Shin-Osaka, studied before tracks were laid for waiting trains.", "Next time an ordinary hill or rice field goes by, put one person from long ago in the scene. You pass at 285 km/h. They are on foot, in no hurry at all."],
+    "cta": "Build your train window guide"
+  },
+  "credits": {"haigai": "Blood cockle shells", "asahi": "Finds from the Asahi Site", "amaStone": "Stone marker at the Ama Site", "hozumi": "Shonai-style jar from the Hozumi Site", "omori": "Pottery and clay objects from the Omori Shell Mound", "toro": "Reconstructed houses at the Toro Site", "shell": "Shell Mound No. 1, Shijimizuka Site (detail)", "dotaku": "Oiwayama bronze bells (replicas)"},
+  "related": {
+    "title": "More window features to explore", "more": "Read feature →",
+    "items": {"ukiyoe": {"kicker": "UKIYO-E & VIEWS", "title": "The Tokaido Shinkansen in Ukiyo-e", "body": "Compare prints by Hiroshige and Hokusai with today's Shinkansen views."}, "castles": {"kicker": "CASTLES", "title": "Castles from the Shinkansen", "body": "Spot Odawara, Kakegawa, Kiyosu, Hikone and other historic castles from your seat."}}
+  }
+}

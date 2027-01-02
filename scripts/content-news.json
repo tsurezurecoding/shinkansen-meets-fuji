@@ -1,5 +1,26 @@
 [
   {
+    "id": "jomon-yayoi-sites",
+    "date": "2027-01-02",
+    "kind": "feature",
+    "route": "jomon-yayoi.html",
+    "titles": {
+      "ja": [
+        "新幹線の車窓で見比べる、",
+        "縄文・弥生の遺跡特集"
+      ],
+      "en": "Ancient Japan from the Shinkansen: eight Jomon and Yayoi sites beside today's window views",
+      "zh-Hant": "新幹線車窗旁的繩文、彌生遺跡：8處地點與今日風景對照",
+      "zh-Hans": "新干线车窗旁的绳文、弥生遗迹：8处地点与今日风景对照",
+      "fr": "Le Japon ancien vu du Shinkansen : huit sites Jōmon et Yayoi face aux vues d’aujourd’hui",
+      "de": "Japans Frühzeit am Shinkansen: acht Jōmon- und Yayoi-Stätten neben heutigen Ausblicken",
+      "es": "El Japón antiguo desde el Shinkansen: ocho yacimientos Jōmon y Yayoi junto a las vistas de hoy",
+      "ko": "신칸센 차창으로 만나는 조몬·야요이 유적 8곳",
+      "it": "Il Giappone antico dallo Shinkansen: otto siti Jōmon e Yayoi accanto alle vedute di oggi",
+      "th": "ญี่ปุ่นโบราณจากชินคันเซ็น: แหล่งโจมงและยาโยอิ 8 แห่งเทียบกับวิววันนี้"
+    }
+  },
+  {
     "id": "tokaido-dash-video",
     "date": "2026-12-31",
     "kind": "artwork",

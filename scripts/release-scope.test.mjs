@@ -1492,3 +1492,22 @@ test('Japanese window notes verify both pages and do not include foreign edition
     assert.ok(!fs.readFileSync('en/spots/' + id + '.html', 'utf8').includes('id="trivia"'));
   }
 });
+
+test('the Jomon and Yayoi feature verifies its editions, entries and distribution without unrelated pages', () => {
+  const edits = ['locales.js', 'language-router.js', 'scripts/generate-castle-locales.mjs', 'scripts/content-metadata.json',
+    'scripts/content-news.json', 'scripts/content-news.test.mjs', 'scripts/templates/site-source/zukan.html.tpl',
+    'zukan.html', 'de/zukan.html', 'index.html', 'fr/index.html', 'data/discovery/ko.json', 'content-manifest.json', 'sitemap.xml',
+    'scripts/release-scope.mjs', 'scripts/release-scope.test.mjs'].map(change);
+  edits.push(...['scripts/generate-jomon-yayoi-page.mjs', 'scripts/shared/jomon-yayoi-figures.mjs', 'scripts/jomon-yayoi-page.test.mjs',
+    'jomon-yayoi.css', 'jomon-yayoi.js', 'jomon-yayoi.html', 'zh-Hant/jomon-yayoi.html', 'data/jomon-yayoi/ja.json',
+    'images/jomon-yayoi/oiwayama-bells.webp'].map(file => ({path: file, status: 'A'})));
+  const plan = chooseReleaseScope(edits);
+  assert.equal(plan.scope, 'jomon-yayoi-feature');
+  assert.ok(needsPagesCandidate(plan));
+  for (const required of ['scripts/jomon-yayoi-page.test.mjs', 'scripts/generate-jomon-yayoi-page.mjs', 'scripts/check-content-manifest.mjs']) {
+    assert.ok(plan.commands.some(args => args.includes(required)), required);
+  }
+  assert.ok(!plan.commands.some(args => args.includes('scripts/generate-ukiyoe-page.mjs')));
+  assert.notEqual(chooseReleaseScope([...edits, change('style.css')]).scope, plan.scope);
+  assert.notEqual(chooseReleaseScope([...edits, {path: 'images/jomon-yayoi/thumb-toro.webp', status: 'D'}]).scope, plan.scope);
+});

@@ -67,6 +67,14 @@
       "label": "浮世绘与车窗"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "以时速285公里，穿越绳文与弥生",
+      "description": "贝冢的山丘、稻田的村庄、出土的铜铎，与今日的车窗并排对照。",
+      "path": "/zh-Hans/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "遗迹与车窗"
+    },
+    {
       "id": "window_moments",
       "title": "新干线上看到的天气",
       "description": "彩虹、雪、云与闪电：只出现一次的天空。",
@@ -132,6 +140,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "新干线车窗旁的绳文、弥生遗迹：8处地点与今日风景对照",
+      "path": "/zh-Hans/jomon-yayoi.html"
+    },
     {
       "id": "kintsugi-guide",
       "date": "2026-12-29",
@@ -323,6 +338,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

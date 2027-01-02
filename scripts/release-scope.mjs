@@ -381,6 +381,28 @@ function onlyUkiyoePackageChange(beforeValue, afterValue) {
   } catch { return false; }
 }
 
+function onlyJomonYayoiPackageChange(beforeValue, afterValue) {
+  if (!beforeValue || !afterValue) return false;
+  try {
+    const before = typeof beforeValue === 'string' ? JSON.parse(beforeValue) : structuredClone(beforeValue);
+    const after = typeof afterValue === 'string' ? JSON.parse(afterValue) : structuredClone(afterValue);
+    if (!before.scripts || !after.scripts) return false;
+    const expected = structuredClone(before);
+    expected.scripts['build:pages'] = expected.scripts['build:pages'].replace(
+      'node scripts/generate-ukiyoe-page.mjs',
+      'node scripts/generate-ukiyoe-page.mjs && node scripts/generate-jomon-yayoi-page.mjs'
+    );
+    expected.scripts['preflight:spots'] = expected.scripts['preflight:spots'].replace(
+      'node scripts/generate-ukiyoe-page.mjs --check',
+      'node scripts/generate-ukiyoe-page.mjs --check && node scripts/generate-jomon-yayoi-page.mjs --check'
+    );
+    expected.scripts['test:generator'] = expected.scripts['test:generator'].replace(
+      'scripts/kintsugi-page.test.mjs', 'scripts/kintsugi-page.test.mjs scripts/jomon-yayoi-page.test.mjs'
+    );
+    return isDeepStrictEqual(expected, after);
+  } catch { return false; }
+}
+
 export function onlyFactoryRegistrationChanged(file, before, after) {
   if (before === after) return false;
   if (file === 'scripts/content-metadata.json') {
@@ -923,6 +945,26 @@ function selectExistingScope(changes, options = {}) {
     commands:[...syntax,node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs','scripts/content-news.test.mjs'),
       node('scripts/generate-ukiyoe-page.mjs','--check'),node('scripts/generate-utility-locales.mjs','--route','zukan.html','--check'),
       node('scripts/validate-language-pages.mjs'),node('scripts/validate-site-navigation.mjs','--route','ukiyoe.html'),
+      node('scripts/validate-site-navigation.mjs','--route','zukan.html'),node('scripts/sync-asset-versions.mjs','--check'),
+      node('scripts/check-content-manifest.mjs')],
+  };
+  const jomonYayoiSources = new Set([...ukiyoeSources].filter(file => !file.includes('ukiyoe')).concat([
+    'scripts/generate-jomon-yayoi-page.mjs','scripts/shared/jomon-yayoi-figures.mjs','scripts/jomon-yayoi-page.test.mjs',
+    'jomon-yayoi.css','jomon-yayoi.js']));
+  const jomonYayoiOutput = /^(?:(?:en|de|es|fr|it|ko|th|zh-Hans|zh-Hant)\/)?jomon-yayoi\.html$/;
+  const jomonYayoiInput = file => file.startsWith('data/jomon-yayoi/') || /^images\/jomon-yayoi\/.+\.webp$/i.test(file);
+  const jomonYayoiChange = files.some(file => jomonYayoiSources.has(file) && file.includes('jomon-yayoi') || jomonYayoiInput(file));
+  const jomonYayoiPackage = !files.includes('package.json') || onlyJomonYayoiPackageChange(packageBefore, packageAfter);
+  if (jomonYayoiChange && jomonYayoiPackage && changes.every(({path:file,status}) => status !== 'D'
+    && (jomonYayoiSources.has(file) || jomonYayoiOutput.test(file) || jomonYayoiInput(file)
+      || riversZukanOutput.test(file) || ukiyoeIndexOutput.test(file) || ukiyoeDiscovery.test(file)
+      || riversLocaleDictionary.test(file) || riversLocalePayload.test(file)
+      || file.endsWith('.html') && status === 'M' && assetVersionOnly(file)))) return {
+    scope:'jomon-yayoi-feature', needsDependencies:true, pagesCandidate:true,
+    reason:'Jomon and Yayoi feature editions, the field-guide entry, news registration, route registration, sitemap and offline Web manifest; unrelated page families remain unchanged.',
+    commands:[...syntax,node('--test','scripts/release-scope.test.mjs','scripts/locales-contract.test.mjs','scripts/content-news.test.mjs','scripts/jomon-yayoi-page.test.mjs'),
+      node('scripts/generate-jomon-yayoi-page.mjs','--check'),node('scripts/generate-utility-locales.mjs','--route','zukan.html','--check'),
+      node('scripts/validate-language-pages.mjs'),node('scripts/validate-site-navigation.mjs','--route','jomon-yayoi.html'),
       node('scripts/validate-site-navigation.mjs','--route','zukan.html'),node('scripts/sync-asset-versions.mjs','--check'),
       node('scripts/check-content-manifest.mjs')],
   };

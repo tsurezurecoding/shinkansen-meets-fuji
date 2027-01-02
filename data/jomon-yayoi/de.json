@@ -1,0 +1,138 @@
+{
+  "lang": "de",
+  "metaTitle": "Jōmon und Yayoi vom Shinkansen aus: Archäologie zwischen Tokio und Osaka",
+  "description": "Acht Fundorte der Jōmon- und Yayoi-Zeit am Tōkaidō-Shinkansen, vom Muschelhaufen in Ōmori über das Reisdorf Toro bis zu den Bronzeglocken von Ōiwayama. Funde und heutige Fensterblicke im Vergleich, mit Sitzplatzseite und Museen zum Besuchen.",
+  "ui": {
+    "skip": "Zum Beitrag springen", "zoom": "Vergrößern ↗", "zoomLabel": "Vergrößern: {x}", "source": "Quelle", "photoBy": "Foto: Shinkansen Window", "back": "Ausblicks-Katalog", "navLabel": "Archäologische Fundorte",
+    "kindThen": "Fundort & Funde", "kindReference": "Vergleichsfoto", "kindNow": "Fensterblick", "unseen": "Vom Zug aus nicht zu sehen", "then": "Damals", "now": "Heute im Shinkansen", "jump": "Mehr lesen: {x} ↓",
+    "mapTitle": "Tokio bis Shin-Osaka: acht Fundorte", "mapLead": "Wähle ein rundes Foto und vergleiche den Fundort oder seine Funde mit dem heutigen Blick aus dem Zug.", "mapAria": "Fundort auswählen",
+    "mapNote": "Die Linie folgt einer aufgezeichneten Fahrt. Jeder Fundort ist am nächstgelegenen Punkt der Strecke markiert.", "fuji": "Fuji",
+    "stations": {"Tokyo": "Tokio", "Shin-Yokohama": "Shin-Yokohama", "Shizuoka": "Shizuoka", "Hamamatsu": "Hamamatsu", "Nagoya": "Nagoya", "Kyoto": "Kyoto", "Shin-Osaka": "Shin-Osaka"},
+    "officialSite": "Offizielle Website ↗", "visitorInfo": "Besucherinformationen ↗", "sources": "Quellen & Bildnachweise",
+    "windowCredit": "Fensterfotos: Shinkansen Window (michikusa). Fotos von Wikimedia Commons wurden in der Größe angepasst und teilweise zugeschnitten.",
+    "backTop": "Nach oben ↑", "dialog": "Vergrößertes Bild", "close": "Schließen"
+  },
+  "hero": {
+    "title": "Mit 285 km/h durch die Jōmon- und Yayoi-Zeit",
+    "lead": "Muscheln in einer Böschung, Bronzeglocken in der Erde: Züge halfen, sie zu entdecken. Und die Orte liegen noch immer vor deinem Fenster.",
+    "story": "Als Arbeiter an einem Hang Erde für den Bau des Shinkansen abtrugen, kamen rund 2.000 Jahre alte Bronzeglocken zum Vorschein. Durch diese Stadt fahren die Züge bis heute. Die meisten Fundorte sind vom Platz aus nicht zu sehen. Hügel und Reisfelder führen dich deshalb zu acht Orten, an denen lange vor der Eisenbahn Menschen lebten.",
+    "cta": "Von Tokio nach Shin-Osaka", "visit": "Wo man Fundorte und Funde sehen kann", "caption": "Bronzeglocken von Ōiwayama (Repliken)"
+  },
+  "overview": {
+    "title": "Muschelhaufen auf den Hügeln, Dörfer in den Reisfeldern",
+    "lead": "Zwei Zeitalter des alten Japan an einer einzigen Bahnstrecke.",
+    "cards": [
+      {"label": "JŌMON · MUSCHELHAUFEN", "title": "Mahlzeiten, die sich auf dem Hügel türmten", "body": "Mehr als 10.000 Jahre lang lebten die Menschen der Jōmon-Zeit vom Jagen, Fischen und Sammeln. In Ōmori, Kikuna und Shijimizuka, nahe am Meer oder an einer Bucht, blieben ihre Mahlzeiten als Muschelschichten erhalten."},
+      {"label": "YAYOI · REIS & BRONZE", "title": "Wasser auf die Felder leiten", "body": "In der Yayoi-Zeit verbreitete sich der Reisanbau in Japan. In Toro und Ama lagen Häuser und Reisfelder getrennt. In Ōiwayama vergrub man Bronzeglocken, die vermutlich für Rituale dienten."},
+      {"label": "BLICK AUS DEM SHINKANSEN", "title": "Die Landschaft lesen", "body": "Niederungen, Hügel, Flüsse und Reisfelder: Warum die Menschen gerade diese Orte wählten, lässt sich noch heute am Gelände ablesen."}
+    ]
+  },
+  "alts": {
+    "omori": "Jōmon-Gefäße und Tonobjekte aus dem Muschelhaufen Ōmori in einer Vitrine", "toro": "Rekonstruierte Häuser mit Strohdächern auf einer Wiese", "shell": "Erdprofil, dicht durchsetzt mit weißen Muschelschalen", "dotaku": "Repliken verschieden großer Bronzeglocken, in einer Reihe ausgestellt",
+    "haigai": "Gerippte Archenmuscheln in einer weißen Schale", "asahi": "Yayoi-Krüge, Töpfe und Fußschalen auf zwei Museumsregalen", "amaStone": "Gedenkstein mit dem Namen der Fundstätte Ama an einem Waldweg", "hozumi": "Dunkles, rundliches Tongefäß mit feinen Linien auf der Oberfläche",
+    "kikunaWin": "Häuser in der Niederung und ein grüner Hügel hinter der Lärmschutzwand", "amaWin": "Reisfelder unter blauem Himmel, in der Ferne Berge", "shinagawa": "Hochhäuser an der Strecke hinter Shinagawa", "tea": "Vorn Reisfelder, dahinter Teefelder am Hang bei Kakegawa",
+    "hamanako": "Der Hamana-See unter blauem Himmel, von der Brücke aus", "kiyosuNear": "Der Hauptturm der Burg Kiyosu hinter der Oberleitung", "omifuji": "Der dreieckige Gipfel des Ōmi-Fuji hinter Reisfeldern", "torikai": "Weiße Shinkansen-Züge nebeneinander im Depot Torikai"
+  },
+  "chapters": {
+    "omori": {
+      "nav": "Ōmori", "name": "Muschelhaufen Ōmori", "title": "Ein Fahrgast entdeckt uralte Muscheln vom Zug aus", "lead": "1877 blickte ein Mann auf eine Böschung und sah, was anderen entgangen war.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jōmon"], "caution": "Der Muschelhaufen ist vom Shinkansen aus nicht zu sehen. Dessen Strecke verläuft weiter westlich.",
+      "then": {"head": "Keramik aus dem Muschelhaufen Ōmori", "tag": "Jōmon", "caption": "Kein Stück gleicht dem anderen, bis zu den kleinen ganz vorn."},
+      "now": {"head": "Blick hinter Shinagawa", "tag": "Heute", "caption": "Wer heute Shinagawa verlässt, blickt auf Hochhäuser."},
+      "facts": [["Der Entdecker", "Der Zoologe Edward S. Morse", "Er war gerade aus den USA gekommen und fuhr mit der Dampfbahn von Yokohama nach Shimbashi."], ["Die Entdeckung", "Muschelschichten in der Böschung", "Noch im selben Jahr begann er in Ōmori zu graben."], ["Der Ort", "Zwischen den Bahnhöfen Ōmori und Ōimachi", "Die Stelle liegt an der Tōkaidō-Hauptlinie, abseits der Shinkansen-Gleise."]],
+      "body": ["Diese Böschung taucht im Shinkansen-Fenster nie auf. Trotzdem beginnt unsere Reise hier, denn die Geschichte handelt von einem Fahrgast, der einfach hinausschaute.", "Würdest du bei einem weißen Streifen in einem Erdhang vermuten, dass es die Reste von Mahlzeiten sind?"],
+      "thenLine": "Aus einem Zug nach Shimbashi bemerkte Morse Muschelschichten in einer Böschung.", "nowLine": "Der Shinkansen fährt weiter westlich, vorbei an Hochhäusern."
+    },
+    "kikuna": {
+      "nav": "Kikuna", "name": "Muschelhaufen Kikuna", "title": "Stell dir zwischen den Häusern eine Bucht vor", "lead": "Vor etwa 7.000 Jahren reichte das Meer bis in den heutigen Bezirk Kōhoku in Yokohama.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jōmon", "Hügel: Platz A"], "caution": "Der Muschelhaufen ist vom Zug aus nicht zu sehen. Achte kurz vor Shin-Yokohama auf die tief liegenden Straßen an der Strecke und die Hügel dahinter.",
+      "then": {"head": "Archenmuscheln", "tag": "Heutige Schalen", "caption": "Diese Muschelart fand man in Kikuna in großer Zahl. Die abgebildeten Schalen stammen nicht von dort."},
+      "now": {"head": "Hügel vor Shin-Yokohama", "tag": "Platz A", "caption": "Unten Häuser, darüber ein grüner Hügel."},
+      "diagram": "Vereinfachte Darstellung von Tal und Hügeln vor etwa 7.000 Jahren. Nicht maßstabsgetreu.",
+      "facts": [["So weit kam das Meer", "Weit über Kōhoku hinaus", "Es reichte bis in die heutigen Bezirke Tsuzuki und Midori. Die Küste schlängelte sich zwischen den Hügeln hindurch."], ["Was übrig blieb", "Archenmuscheln aus dem Meer", "Der Muschelhaufen auf der Anhöhe von Kikuna enthält viele dieser Meeresmuscheln."], ["Heute", "Ein Wohnviertel voller Hänge", "Der Höhenunterschied zwischen Ufer und Hügel lebt in den steilen Straßen fort."]],
+      "body": ["Kurz vor Shin-Yokohama blickt man von Platz A auf Häuserreihen und grüne Hügel. Nimm in Gedanken ein Gebäude nach dem anderen weg und lass das Meer in die Niederung strömen.", "Am Wasser sammelte man Muscheln, oben auf dem Hügel aß man sie. Vielleicht trug man sie dort hinauf, wo heute eine gewöhnliche Wohnstraße ansteigt."],
+      "thenLine": "Das Meer füllte die Niederung, auf der Anhöhe im Osten aßen Menschen Muscheln.", "nowLine": "Vor Shin-Yokohama zeigt Platz A niedrige Häuserreihen und einen grünen Hügel."
+    },
+    "toro": {
+      "nav": "Toro", "name": "Fundstätte Toro", "title": "Wasser für die Felder, aber nicht für die Häuser", "lead": "Schon vor rund 2.000 Jahren verstand man sich in diesem Dorf auf den Umgang mit Wasser.",
+      "pills": ["Shizuoka – Kakegawa", "Yayoi", "Richtung des Fundorts: Platz A"], "caution": "Toro liegt etwa 3 km südlich des Bahnhofs Shizuoka und ist vom Zug aus nicht zu sehen. Das Fensterfoto entstand hinter Shizuoka, bei Kakegawa.",
+      "then": {"head": "Rekonstruierte Häuser in Toro", "tag": "Yayoi", "caption": "Die Dachkanten reichen fast bis zum Boden."},
+      "now": {"head": "Felder bei Kakegawa", "tag": "Platz A", "caption": "Vorn Reisfelder, hinten am Hang Teefelder."},
+      "facts": [["Häuser", "Böden auf Geländehöhe", "Schon beim flachen Graben tritt hier Wasser aus. Deshalb schüttete man um das Haus Erde auf und zog außen einen Graben für den Regen."], ["Reisfelder", "Breite und schmale Dämme", "Große Felder wurden in kleine unterteilt, damit das Wasser jede Ecke erreichte."], ["Die Lage", "Häuser oben, Felder unten", "Man wohnte etwas höher, die Reisfelder lagen südöstlich davon im tieferen Gelände."]],
+      "body": ["Beim Hausbau in Toro gab es ein Problem: Kaum grub man, kam Wasser. Von den Häusern leitete man es weg, auf die Felder leitete man es hin. Dasselbe Wasser, je nach Ort anders behandelt.", "Wenn draußen Reisfelder auftauchen, achte auch darauf, wo die Häuser stehen."],
+      "thenLine": "Die Häuser standen etwas höher, die Reisfelder lagen tiefer im Südosten.", "nowLine": "Der Fundort liegt auf der Seite von Platz A, etwa 3 km südlich des Bahnhofs. Vergleiche die Höhe von Feldern und Häusern."
+    },
+    "shijimizuka": {
+      "nav": "Shijimizuka", "name": "Fundstätte Shijimizuka", "title": "Tausende Mahlzeiten gaben dem Ort seinen Namen", "lead": "Über 90 Prozent der Schalen stammen von Shijimi, einer winzigen Muschel.",
+      "pills": ["Hamamatsu – Toyohashi", "Jōmon", "Richtung des Fundorts: Platz E"], "caution": "Der Fundort ist vom Zug aus nicht zu sehen. Das Foto zeigt den Hamana-See, den man wenige Minuten nach Hamamatsu überquert. Er ist nicht der Sanaru-See neben dem Fundort.",
+      "then": {"head": "Muschelhaufen Nr. 1 in Shijimizuka", "tag": "Vor etwa 4.000–3.000 Jahren", "caption": "Die weißen Flecken in der Erde hinter dem Glas sind Muschelschalen."},
+      "now": {"head": "Hamana-See", "tag": "Platz E", "caption": "Ein viel größerer See, westlich des Sanaru-Sees."},
+      "facts": [["Muschelhaufen", "Vier, große und kleine", "Sie entstanden im späteren Abschnitt der Jōmon-Zeit."], ["Muschelart", "Über 90 Prozent Shijimi", "Shijimizuka bedeutet „Shijimi-Hügel“. Der Name passt genau."], ["Der Sanaru-See damals", "Eine Bucht mit Zugang zum Meer", "Heute ist der See vom Meer getrennt, damals war er vermutlich eine Bucht."]],
+      "body": ["Kurz vor dem Hamana-See liegt nördlich der Strecke ein kleinerer See, der Sanaru-See. Auf der Hochfläche an seinem Ostufer befindet sich das Viertel Shijimizuka.", "Shijimi isst man in Japan noch heute in Misosuppe. Denk an die paar winzigen Schalen, die am Boden der Schüssel liegen bleiben. Wie viele Schüsseln braucht es, bis daraus eine Erdschicht wird?"],
+      "link": "Fensterblick auf den Hamana-See",
+      "thenLine": "Am Sanaru-See, damals eine Bucht, häuften sich Mahlzeit für Mahlzeit die Shijimi-Schalen.", "nowLine": "Der Fundort liegt in Richtung Platz E. Wenige Minuten später öffnet sich auf beiden Seiten der Hamana-See."
+    },
+    "asahi": {
+      "nav": "Asahi", "name": "Fundstätte Asahi", "title": "Die Pfeilspitze steckt noch im Knochen, nahe der Burg Kiyosu", "lead": "Noch vor die Zeit der Samurai, in ein viel älteres Kiyosu.",
+      "pills": ["Nagoya – Gifu-Hashima", "Yayoi", "Burg Kiyosu: Platz E"], "caution": "Der Fundort selbst ist nicht zu sehen. Orientiere dich an der nahen Burg Kiyosu. Sie erscheint etwa 3 Sekunden lang.",
+      "then": {"head": "Funde aus Asahi", "tag": "Yayoi", "caption": "Krüge, Töpfe und Schalen mit Fuß in vielen Formen und Farben."},
+      "now": {"head": "Burg Kiyosu", "tag": "Platz E", "caption": "Der Hauptturm am Fluss Gojō, hinter den Leitungen."},
+      "facts": [["Fisch aus dem Meer", "Stöcker, Seebarsch, Seebrasse, Plattfisch", "Ihre Gräten fand man in Asahi, einer großen Siedlung der Yayoi-Zeit."], ["Fisch aus Flüssen und Teichen", "Aal und Karausche", "Auf den Tisch kamen Salz- und Süßwasserfische."], ["Ein Hirschknochen", "Mit steinerner Pfeilspitze darin", "Die kleine Spitze steckt noch im Hüftknochen."]],
+      "body": ["Der Hirschknochen bleibt im Gedächtnis. Wer den Bogen spannte und wo der Hirsch lief, wissen wir nicht. Doch der Augenblick des Treffers ist bis heute im Knochen festgehalten."],
+      "link": "Fensterblick auf die Burg Kiyosu", "external": "Foto der Pfeilspitze im Hirschknochen (PDF, Japanisch) ↗",
+      "thenLine": "In einer großen Siedlung aß man Fisch aus Meer und Fluss und jagte Hirsche.", "nowLine": "Wenige Minuten nach Nagoya erscheint auf der Seite von Platz E etwa 3 Sekunden lang die Burg Kiyosu."
+    },
+    "oiwayama": {
+      "nav": "Ōiwayama", "name": "Bronzeglocken von Ōiwayama", "title": "Man grub Erde für den Shinkansen und stieß auf Bronzeglocken", "lead": "14 Glocken fand man 1881, 10 im Jahr 1962: insgesamt 24.",
+      "pills": ["Maibara – Kyoto", "Yayoi", "Ōmi-Fuji: Platz A"], "caution": "Dein Orientierungspunkt ist der Ōmi-Fuji (Berg Mikami). Die Glocken stammen vom Ōiwayama, einem anderen Berg in derselben Stadt Yasu.",
+      "then": {"head": "1962 gefundene Bronzeglocken", "tag": "Yayoi · Repliken", "caption": "Repliken der zehn Glocken. Die Größenunterschiede sind gut zu erkennen."},
+      "now": {"head": "Ōmi-Fuji", "tag": "Platz A", "caption": "Der Berg Mikami hinter Reisfeldern."},
+      "timeline": [["1881", "Kinder finden drei Glocken", "Beim Spielen am Berg sahen sie etwas wie ein grünes Blatt und gruben mit einem Bambusstock. Am nächsten Tag holten junge Männer aus dem Dorf elf weitere heraus."], ["1962", "Beim Shinkansen-Bau kommen neun ans Licht", "Bulldozer trugen Erde für die neue Strecke ab. Zuerst kamen sechs Glocken zum Vorschein, am Tag darauf drei."], ["Später", "Eine weitere kommt hinzu", "Man stellte fest, dass noch eine Glocke von einer anderen Stelle stammte. Damit waren es 24."]],
+      "body": ["Rätselhaft ist, wie sie in der Erde lagen. Die neun Glocken von 1962 waren vermutlich zu dritt ineinandergesteckt, die kleineren in den größeren, und auf die Seite gelegt. Auch die drei Glocken, die die Kinder fanden, steckten ineinander.", "Warum zu dritt? Warum auf diesem Berg? Manche meinen, sie seien für ein Fest aus der ganzen Region zusammengetragen worden. Andere glauben, sie sollten eine Grenze schützen. Sicher weiß es niemand. Doch man sieht beinahe die Hände vor sich, die ausprobierten, welche Glocke in welche passt."],
+      "link": "Fensterblick auf den Ōmi-Fuji",
+      "thenLine": "Kleine Glocken wurden in große gesteckt und im Berg vergraben.", "nowLine": "Der Ōmi-Fuji steht auf der Seite von Platz A. Ōiwayama liegt in derselben Stadt."
+    },
+    "ama": {
+      "nav": "Ama", "name": "Fundstätte Ama", "title": "Neben den Reisfeldern kämmte sich jemand das Haar", "lead": "Dieses Dorf baute als erstes in der Region Mishima, zwischen Kyoto und Osaka, Reis an.",
+      "pills": ["Kyoto – Shin-Osaka", "Yayoi", "Reisfelder: Platz E"], "caution": "Such nicht nach dem Fundort selbst. Achte bei Takatsuki auf die weite Ebene und die Berge im Norden.",
+      "then": {"head": "Gedenkstein in Ama", "tag": "Ein Yayoi-Dorf", "caption": "Die Inschrift lautet „Yayoi-Kultur, Fundstätte Ama“."},
+      "now": {"head": "Reisfelder bei Takatsuki", "tag": "Platz E", "caption": "Sommerliche Reisfelder und die Berge im Norden."},
+      "diagram": "Vereinfachter Plan des Dorfes Ama. Er zeigt nur Richtung und Anordnung.",
+      "facts": [["Häuser", "Ein Dorf im Ringgraben", "Rings um die Häuser war ein Graben gezogen."], ["Reisfelder", "Kanäle und Felder im Süden", "Im Osten und Westen lagen Friedhöfe."], ["Schmuck", "Lackierte Haarnadeln und Kämme", "Man fand sie neben Keramik, Ackergerät und gebogenen Perlen, den Magatama."]],
+      "body": ["Wer dem Dorfplan folgt, stößt auf etwas, das keine Karte zeigt: lackierte Haarnadeln und einen Kamm.", "Wer hat sich hier das Haar gekämmt, und für welchen Tag? Menschen bei der Feldarbeit kann man sich leicht vorstellen. Denkt man aber daran, wie sich derselbe Mensch am Morgen frisiert, ist er plötzlich ganz nah."],
+      "thenLine": "Südlich der vom Graben umgebenen Häuser lagen Kanäle und Reisfelder.", "nowLine": "Bei Takatsuki sieht man von Platz E Reisfelder und die Berge im Norden."
+    },
+    "miyahara": {
+      "nav": "Miyahara", "name": "Fundstätte Miyahara", "title": "Bevor du auf den Bahnsteig trittst", "lead": "Der letzte Fundort wurde auf dem Bahnhofsgelände ausgegraben.",
+      "pills": ["Shin-Osaka", "Auf dem Bahnhofsgelände", "Zugdepot: Platz E"], "caution": "Das Fensterfoto zeigt das Depot Torikai kurz vor Shin-Osaka. Dort liegt die Fundstätte Miyahara nicht.",
+      "then": {"head": "Tongefäß im Shōnai-Stil", "tag": "Späte Yayoi- bis frühe Kofun-Zeit", "caption": "Aus der Fundstätte Hozumi, nicht aus Miyahara."},
+      "now": {"head": "Züge im Depot Torikai", "tag": "Platz E", "caption": "Weiße Shinkansen nebeneinander, kurz vor Shin-Osaka."},
+      "body": ["Im Gebiet um den Bahnhof Shin-Osaka liegt die Fundstätte Miyahara. Als für die Abstellgleise, auf denen Züge warten, ein Viadukt gebaut wurde, grub man auf dem Bahnhofsgelände. Der Bericht erschien 2010.", "Nach der Ankunft eilen die meisten zur Sperre. Ganz in der Nähe trugen Menschen die Erde Schicht für Schicht ab und suchten nach Spuren früheren Lebens."],
+      "link": "Fensterblick auf das Depot Torikai",
+      "thenLine": "Vor dem Bau eines Viadukts wurde auf dem Bahnhofsgelände gegraben.", "nowLine": "Auf dem damals gebauten Viadukt warten heute Züge."
+    }
+  },
+  "diagrams": {
+    "inlet": {"aria": "Querschnitt: Das Meer füllt ein flaches Tal, rechts liegt auf der Anhöhe von Kikuna ein Muschelhaufen", "inlet": "Bucht", "low": "Heutige Niederung", "mound": "Muschelhaufen", "hill": "Anhöhe Kikuna", "west": "Hügel"},
+    "village": {"aria": "Dorfplan: in der Mitte Häuser mit Graben, im Osten und Westen Friedhöfe, im Süden Kanal und Reisfelder", "mountains": "Berge im Norden", "houses": "Häuser, Graben", "westGraves": "Gräber West", "eastGraves": "Gräber Ost", "canal": "Kanal", "paddies": "Reisfelder", "river": "↓ Fluss Yodo im Süden"}
+  },
+  "visit": {
+    "title": "Fundorte und Funde unterwegs besuchen", "lead": "Öffnungstage und Zugang können sich ändern. Informiere dich vor dem Besuch bei der jeweiligen Einrichtung.",
+    "items": {
+      "toro": {"area": "Shizuoka", "name": "Toro-Museum der Stadt Shizuoka", "body": "Zwischen rekonstruierten Häusern, Pfahlspeichern und Reisfeldern spürst du selbst, wie viel höher die Häuser liegen."},
+      "asahi": {"area": "Kiyosu, Aichi", "name": "Aichi Asahi Site Museum", "body": "Etwa 1 km von der Burg Kiyosu, gut 10 Minuten zu Fuß. Von der Burg, die du aus dem Zug gesehen hast, geht es weiter zum Yayoi-Dorf."},
+      "yasu": {"area": "Yasu, Shiga", "name": "Stadtmuseum Yasu (Bronzeglocken-Museum)", "body": "Hier geht es um Formen, Gebrauch und Entwicklung der Bronzeglocken. Die Adresse für die Glocken von Ōiwayama."},
+      "shijimizuka": {"area": "Hamamatsu, Shizuoka", "name": "Fundstätte Shijimizuka (Shijimizuka-Park)", "body": "Wegen Umbauarbeiten ist der Park voraussichtlich bis November 2027 nur eingeschränkt zugänglich. Prüfe vorher die Hinweise der Stadt Hamamatsu."}
+    }
+  },
+  "ending": {
+    "title": "Stell einen Menschen in die Landschaft",
+    "body": ["Die Muscheln von Ōmori, vom Zugfenster aus bemerkt. Die Glocken von Yasu aus der Erde für den Shinkansen. Und der Boden von Shin-Osaka, untersucht, bevor man Gleise für wartende Züge baute.", "Wenn das nächste Mal ein ganz gewöhnlicher Hügel oder ein Reisfeld vorbeizieht, stell in Gedanken einen Menschen von damals hinein. Du fährst mit 285 km/h. Er geht zu Fuß und hat alle Zeit der Welt."],
+    "cta": "Zug-Ausblicksguide erstellen"
+  },
+  "credits": {"haigai": "Archenmuscheln", "asahi": "Funde aus Asahi", "amaStone": "Gedenkstein der Fundstätte Ama", "hozumi": "Gefäß im Shōnai-Stil aus Hozumi", "omori": "Keramik und Tonobjekte aus dem Muschelhaufen Ōmori", "toro": "Rekonstruierte Häuser in Toro", "shell": "Muschelhaufen Nr. 1, Shijimizuka (Ausschnitt)", "dotaku": "Bronzeglocken von Ōiwayama (Repliken)"},
+  "related": {
+    "title": "Weitere Fenster-Features entdecken", "more": "Beitrag lesen →",
+    "items": {"ukiyoe": {"kicker": "UKIYO-E & AUSBLICKE", "title": "Tōkaidō-Shinkansen im Ukiyo-e", "body": "Drucke von Hiroshige und Hokusai neben heutigen Ausblicken aus dem Shinkansen."}, "castles": {"kicker": "BURGEN", "title": "Burgen aus dem Shinkansen", "body": "Odawara, Kakegawa, Kiyosu und Hikone vom Zugfenster aus entdecken."}}
+  }
+}
