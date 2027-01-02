@@ -1689,7 +1689,7 @@ function timelineScope(changes, { assetVersionOnly }) {
   };
 }
 
-const discoveryFeed = /^data\/discovery\/(?:ja|en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json$/;
+const discoveryFeed = /^(?:data\/discovery\/(?:ja|en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\.json|(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?feed\.xml)$/;
 const discoveryPage = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:index|zukan)\.html$/;
 const discoveryArticle = /^(?:(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/)?(?:rivers|factories)\.html$/;
 const everydayHubPage = /^(?:en|zh-Hant|fr|de|es|zh-Hans|ko|it|th)\/everyday-japan\.html$/;

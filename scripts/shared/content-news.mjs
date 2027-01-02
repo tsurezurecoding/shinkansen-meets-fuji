@@ -31,7 +31,25 @@ const ui = {
   th: ['มาใหม่', 'ยังไม่ได้อ่าน', 'ดูเพิ่มเติม'],
 };
 
+const siteNames = {
+  ja: '新幹線の窓',
+  en: 'Shinkansen Window',
+  'zh-Hant': '新幹線之窗',
+  fr: 'Fenêtre du Shinkansen',
+  de: 'Shinkansen Window',
+  es: 'Shinkansen Window',
+  'zh-Hans': '新干线之窗',
+  ko: 'Shinkansen Window',
+  it: 'Shinkansen Window',
+  th: 'หน้าต่างชินคันเซ็น',
+};
+const origin = 'https://www.michikusa-travel.com';
+
 const edition = language => language === 'ja' ? '' : language + '/';
+export const feedPath = language => edition(language) + 'feed.xml';
+export const feedTitle = language => `${siteNames[language]} — ${ui[language][0]}`;
+const escapeXml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+
 export function newsFor(language) {
   return newestFirst.filter(record => record.titles[language]).map(({id, date, kind, route, titles, descriptions}) => {
     const text = titles[language];
@@ -41,10 +59,46 @@ export function newsFor(language) {
   });
 }
 
+export function atomFeedXML(language, { subtitle = '' } = {}) {
+  const news = newsFor(language);
+  const file = feedPath(language);
+  const selfUrl = `${origin}/${file}`;
+  const homeUrl = `${origin}/${edition(language)}`;
+  const updated = (news[0]?.date || '2026-01-01') + 'T00:00:00+09:00';
+  const entries = news.map(item => {
+    const stamp = `${item.date}T00:00:00+09:00`;
+    const summary = item.description ? `\n    <summary>${escapeXml(item.description)}</summary>` : '';
+    return `  <entry>
+    <id>${escapeXml(`${selfUrl}#${item.id}`)}</id>
+    <title>${escapeXml(item.title)}</title>
+    <link rel="alternate" type="text/html" href="${escapeXml(`${origin}${item.path}`)}"/>
+    <published>${stamp}</published>
+    <updated>${stamp}</updated>
+    <category term="${escapeXml(item.kind)}"/>${summary}
+  </entry>`;
+  }).join('\n');
+  const subtitleTag = subtitle ? `\n  <subtitle>${escapeXml(subtitle)}</subtitle>` : '';
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="${escapeXml(language)}">
+  <id>${escapeXml(selfUrl)}</id>
+  <title>${escapeXml(feedTitle(language))}</title>${subtitleTag}
+  <link rel="self" type="application/atom+xml" href="${escapeXml(selfUrl)}"/>
+  <link rel="alternate" type="text/html" href="${escapeXml(homeUrl)}"/>
+  <updated>${updated}</updated>
+  <author>
+    <name>${escapeXml(siteNames[language])}</name>
+  </author>
+${entries}
+</feed>
+`;
+}
+
 // The utility translator starts from the English page. Its separate dictionaries
 // should never need to contain headlines or UI from this section.
 export function stripContentNews(html) {
-  return html.replace(/<!-- CONTENT-NEWS:START -->[\s\S]*?<!-- CONTENT-NEWS:END -->/g, '');
+  return html
+    .replace(/<!-- CONTENT-NEWS:START -->[\s\S]*?<!-- CONTENT-NEWS:END -->/g, '')
+    .replace(/\n?[ \t]*<link\b[^>]*\btype="application\/atom\+xml"[^>]*>/gi, '');
 }
 
 export function withContentNews(html, file) {
@@ -53,8 +107,13 @@ export function withContentNews(html, file) {
   const language = match[1] || 'ja';
   const clean = stripContentNews(html);
   if (match[2] === 'zukan') return clean;
+  const feedLink = `  <link rel="alternate" type="application/atom+xml" title="${escapeHTML(feedTitle(language))}" href="${origin}/${feedPath(language)}">`;
+  const canonicalPattern = /(<link\b[^>]*\brel="canonical"[^>]*>)/i;
+  const withFeedLink = canonicalPattern.test(clean)
+    ? clean.replace(canonicalPattern, `$1\n${feedLink}`)
+    : clean.replace('</head>', `${feedLink}\n</head>`);
   const anchor = '<section class="scenery scenery-editorial"';
-  const at = clean.indexOf(anchor);
+  const at = withFeedLink.indexOf(anchor);
   if (at < 0) throw Error('Missing news position in ' + file);
   const prefix = /<base\b/.test(html) || language === 'ja' ? '' : '../';
   const [heading, unread, more] = ui[language];
@@ -72,5 +131,5 @@ export function withContentNews(html, file) {
     '<section id="content-news" class="content-news" aria-labelledby="content-news-title" data-news-baseline="' + newsBaseline.join(' ') + '">' +
     '<div class="content-news-inner"><div class="content-news-head"><h2 id="content-news-title">' + heading + '</h2></div>' +
     '<ul>' + rows.slice(0, 3).join('\n') + '</ul>' + remaining + '</div></section><script defer data-mado-news-asset="content-news.js" src="' + prefix + 'content-news.js?v=' + assetVersion('content-news.js') + '"></script><!-- CONTENT-NEWS:END -->';
-  return clean.slice(0, at) + block + clean.slice(at);
+  return withFeedLink.slice(0, at) + block + withFeedLink.slice(at);
 }

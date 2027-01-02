@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
+  <id>https://www.michikusa-travel.com/zh-Hant/feed.xml</id>
+  <title>新幹線之窗 — 最新內容</title>
+  <subtitle>從東海道新幹線欣賞富士山、城堡、田園、湖泊與京都的一瞥。瀏覽照片圖鑑，查詢你搭乘列車的觀景時間。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://www.michikusa-travel.com/zh-Hant/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/"/>
+  <updated>2027-01-02T00:00:00+09:00</updated>
+  <author>
+    <name>新幹線之窗</name>
+  </author>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#jomon-yayoi-sites</id>
+    <title>新幹線車窗旁的繩文、彌生遺跡：8處地點與今日風景對照</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/jomon-yayoi.html"/>
+    <published>2027-01-02T00:00:00+09:00</published>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#kintsugi-guide</id>
+    <title>日本金繼指南：傳統天然生漆5步驟、簡易修補組食安差異與京都金澤器皿之旅</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/kintsugi.html"/>
+    <published>2026-12-29T00:00:00+09:00</published>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#yakiniku-guide</id>
+    <title>日式燒肉與內臟 — 第一次吃日式燒肉，怎麼選店、點吃到飽、分辨九種牛肉與內臟？</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/yakiniku.html"/>
+    <published>2026-12-28T00:00:00+09:00</published>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#solar-ark-dismantling-1226</id>
+    <title>新增太陽方舟 12 月 26 日的最新照片與影片</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#holiday-trains-1227</id>
+    <title>時刻表已加入年末年初的加班列車</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/start.html"/>
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#tenugui-furoshiki-guide</id>
+    <title>手拭巾與風呂敷：日本日常生活中的一方布</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/tenugui-furoshiki.html"/>
+    <published>2026-12-26T00:00:00+09:00</published>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#story-captain-tsubasa</id>
+    <title>搭新幹線走進《足球小將翼》的世界，看看大空翼長大的靜岡</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/stories/captain-tsubasa.html"/>
+    <published>2026-12-23T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#yakitori-guide</id>
+    <title>日本燒鳥怎麼點？從九種串燒挑出喜歡的三串</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/yakitori.html"/>
+    <published>2026-12-21T00:00:00+09:00</published>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#oden-guide</id>
+    <title>日本關東煮指南：9種經典食材、東西湯頭、各地特色與飲食注意</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/oden.html"/>
+    <published>2026-12-20T00:00:00+09:00</published>
+    <updated>2026-12-20T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#tonkatsu-guide</id>
+    <title>日本炸豬排指南：部位選法、豬排丼、名古屋味噌豬排與各地特色</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/tonkatsu.html"/>
+    <published>2026-12-19T00:00:00+09:00</published>
+    <updated>2026-12-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#kanto-kansai-divide</id>
+    <title>搭新幹線跨越東西日本：關東與關西的文化邊界</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/kanto-kansai.html"/>
+    <published>2026-12-15T00:00:00+09:00</published>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#udon-soba-guide</id>
+    <title>日本烏龍麵與蕎麥麵指南：種類、東西高湯、讚岐與連鎖名店</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/udon-soba.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#yokai-guide</id>
+    <title>在日本街頭遇見妖怪：狸貓、狐狸、鬼瓦、天狗與河童</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/yokai.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#ukiyoe-tokaido</id>
+    <title>透過浮世繪，走讀東海道新幹線</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/ukiyoe.html"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#anko-guide</id>
+    <title>日本紅豆餡點心指南：饅頭、鯛魚燒與餡蜜</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/anko.html"/>
+    <published>2026-12-05T00:00:00+09:00</published>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#konamono-guide</id>
+    <title>日本粉物指南：大阪燒、文字燒與章魚燒</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/konamono.html"/>
+    <published>2026-12-04T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#iga-ueno-ninja-train</id>
+    <title>漫步伊賀上野：忍者列車與城下町</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/iga-ueno.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#solar-ark-dismantling-1130</id>
+    <title>新增太陽方舟拆除中的照片與影片</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html"/>
+    <published>2026-12-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#train-viewing-windows</id>
+    <title>查看富士山、濱名湖等景色的可見時段</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/start.html"/>
+    <published>2026-11-29T00:00:00+09:00</published>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#eki-stamp-guide</id>
+    <title>車站紀念章怎麼收集？來看實際範例</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/journal.html#eki-stamp"/>
+    <published>2026-11-26T00:00:00+09:00</published>
+    <updated>2026-11-26T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#nagoya-platform-kishimen</id>
+    <title>在名古屋站月台吃一碗扁麵</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/ramen.html#kishimen"/>
+    <published>2026-11-25T00:00:00+09:00</published>
+    <updated>2026-11-25T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#omikuji-goshuin-guide</id>
+    <title>御神籤與御朱印的圖文指南</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/omamori.html#omikuji"/>
+    <published>2026-11-24T00:00:00+09:00</published>
+    <updated>2026-11-24T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#fuji-hourly-forecast</id>
+    <title>查看富士山能見度的逐時預報</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/mieru.html"/>
+    <published>2026-11-21T00:00:00+09:00</published>
+    <updated>2026-11-21T00:00:00+09:00</updated>
+    <category term="function"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#rivers-four-crossings</id>
+    <title>新幹線沿線的河川與橋梁新增四處</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/rivers.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#factories-odawara-shiga</id>
+    <title>新增小田原與滋賀的三座工廠</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/factories.html"/>
+    <published>2026-11-19T00:00:00+09:00</published>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#donburi-guide</id>
+    <title>日本丼飯指南</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/donburi.html"/>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-11-15T00:00:00+09:00</updated>
+    <category term="feature"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#story-shinkalion</id>
+    <title>走訪《新幹線變形機器人》的真實列車</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/stories/shinkalion.html"/>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-11-08T00:00:00+09:00</updated>
+    <category term="story"/>
+  </entry>
+  <entry>
+    <id>https://www.michikusa-travel.com/zh-Hant/feed.xml#solar-ark-dismantling-media</id>
+    <title>太陽方舟拆除工程的新照片與影片</title>
+    <link rel="alternate" type="text/html" href="https://www.michikusa-travel.com/zh-Hant/spots/solar-ark.html"/>
+    <published>2026-11-07T00:00:00+09:00</published>
+    <updated>2026-11-07T00:00:00+09:00</updated>
+    <category term="spot-update"/>
+  </entry>
+</feed>
