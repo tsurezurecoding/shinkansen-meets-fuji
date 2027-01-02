@@ -67,6 +67,14 @@
       "label": "UKIYO-E & AUSBLICKE"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "Jōmon und Yayoi bei 285 km/h",
+      "description": "Muschelhaufen, Reisdörfer und vergrabene Bronzeglocken neben heutigen Ausblicken aus dem Zug.",
+      "path": "/de/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "ALTE STÄTTEN & AUSBLICKE"
+    },
+    {
       "id": "window_moments",
       "title": "Wetter vom Shinkansen aus",
       "description": "Regenbogen, Schnee, Wolken und Blitze: ein Himmel, den es nur einmal gibt.",
@@ -132,6 +140,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "Japans Frühzeit am Shinkansen: acht Jōmon- und Yayoi-Stätten neben heutigen Ausblicken",
+      "path": "/de/jomon-yayoi.html"
+    },
     {
       "id": "kintsugi-guide",
       "date": "2026-12-29",
@@ -323,6 +338,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

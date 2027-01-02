@@ -1,0 +1,450 @@
+{
+  "slug": "jomon-yayoi",
+  "hero": "dotaku",
+  "chapters": [
+    {
+      "id": "omori",
+      "en": "OMORI SHELL MOUND",
+      "kanji": "大森貝塚",
+      "site": [
+        35.5925,
+        139.7295
+      ],
+      "seats": [
+        "",
+        ""
+      ],
+      "then": {
+        "image": "omori",
+        "credit": "omori"
+      },
+      "now": {
+        "image": "shinagawa"
+      }
+    },
+    {
+      "id": "kikuna",
+      "en": "KIKUNA SHELL MOUND",
+      "kanji": "菊名貝塚",
+      "site": [
+        35.5136,
+        139.6253
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-a"
+      ],
+      "then": {
+        "image": "haigai",
+        "reference": true,
+        "credit": "haigai"
+      },
+      "now": {
+        "image": "kikunaWin"
+      },
+      "diagram": "inlet"
+    },
+    {
+      "id": "toro",
+      "en": "TORO SITE",
+      "kanji": "登呂遺跡",
+      "site": [
+        34.957,
+        138.407
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-a"
+      ],
+      "then": {
+        "image": "toro",
+        "credit": "toro"
+      },
+      "now": {
+        "image": "tea"
+      }
+    },
+    {
+      "id": "shijimizuka",
+      "en": "SHIJIMIZUKA SITE",
+      "kanji": "蜆塚遺跡",
+      "site": [
+        34.711,
+        137.7
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-e"
+      ],
+      "then": {
+        "image": "shell",
+        "credit": "shell"
+      },
+      "now": {
+        "image": "hamanako"
+      },
+      "route": "spots/hamanako.html"
+    },
+    {
+      "id": "asahi",
+      "en": "ASAHI SITE",
+      "kanji": "朝日遺跡",
+      "site": [
+        35.22,
+        136.853
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-e"
+      ],
+      "then": {
+        "image": "asahi",
+        "credit": "asahi"
+      },
+      "now": {
+        "image": "kiyosuNear"
+      },
+      "route": "spots/kiyosu.html",
+      "external": "https://aichi-asahi.jp/wp-content/themes/asahi/assets/download/kids_4.pdf#page=1"
+    },
+    {
+      "id": "oiwayama",
+      "en": "OIWAYAMA BRONZE BELLS",
+      "kanji": "大岩山銅鐸",
+      "site": [
+        35.08,
+        136.032
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-a"
+      ],
+      "then": {
+        "image": "dotaku",
+        "credit": "dotaku"
+      },
+      "now": {
+        "image": "omifuji"
+      },
+      "route": "spots/omi-fuji.html"
+    },
+    {
+      "id": "ama",
+      "en": "AMA SITE",
+      "kanji": "安満遺跡",
+      "site": [
+        34.851,
+        135.629
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-e"
+      ],
+      "then": {
+        "image": "amaStone",
+        "credit": "amaStone"
+      },
+      "now": {
+        "image": "amaWin"
+      },
+      "diagram": "village"
+    },
+    {
+      "id": "miyahara",
+      "en": "MIYAHARA SITE",
+      "kanji": "宮原遺跡",
+      "site": [
+        34.7335,
+        135.5003
+      ],
+      "seats": [
+        "",
+        "",
+        "is-seat-e"
+      ],
+      "then": {
+        "image": "hozumi",
+        "reference": true,
+        "credit": "hozumi"
+      },
+      "now": {
+        "image": "torikai"
+      },
+      "route": "spots/torikai-train-depot.html"
+    }
+  ],
+  "images": {
+    "omori": {
+      "src": "images/jomon-yayoi/omori-pottery.webp",
+      "width": 1000,
+      "height": 728
+    },
+    "toro": {
+      "src": "images/jomon-yayoi/toro-houses.webp",
+      "width": 1000,
+      "height": 750
+    },
+    "shell": {
+      "src": "images/jomon-yayoi/shijimizuka-shells.webp",
+      "width": 375,
+      "height": 250
+    },
+    "dotaku": {
+      "src": "images/jomon-yayoi/oiwayama-bells.webp",
+      "width": 1000,
+      "height": 663
+    },
+    "haigai": {
+      "src": "images/jomon-yayoi/blood-cockles.webp",
+      "width": 660,
+      "height": 440
+    },
+    "asahi": {
+      "src": "images/jomon-yayoi/asahi-pottery.webp",
+      "width": 960,
+      "height": 639
+    },
+    "amaStone": {
+      "src": "images/jomon-yayoi/ama-stone.webp",
+      "width": 600,
+      "height": 400
+    },
+    "hozumi": {
+      "src": "images/jomon-yayoi/hozumi-jar.webp",
+      "width": 960,
+      "height": 640
+    },
+    "kikunaWin": {
+      "src": "images/jomon-yayoi/window-kikuna.webp",
+      "width": 780,
+      "height": 520
+    },
+    "amaWin": {
+      "src": "images/jomon-yayoi/window-takatsuki.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "shinagawa": {
+      "src": "images/20260804_shinagawa-skyline_46614_michikusa.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "tea": {
+      "src": "images/20260904_shizuoka_tea_fields_a_michikusa.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "hamanako": {
+      "src": "images/20260530_hamanako.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "kiyosuNear": {
+      "src": "images/jomon-yayoi/window-kiyosu.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "omifuji": {
+      "src": "images/jomon-yayoi/window-omi-fuji.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "torikai": {
+      "src": "images/20260712_torikai_depot_michikusa.jpg",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "credits": [
+    {
+      "id": "haigai",
+      "author": "국립국어원（韓国・国立国語院）",
+      "license": "CC BY-SA 2.0 KR",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+      "url": "https://commons.wikimedia.org/wiki/File:Kkomak_(Tegillarca_granosa).jpg"
+    },
+    {
+      "id": "asahi",
+      "author": "Bariston",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Asahi_museum2.jpg"
+    },
+    {
+      "id": "amaStone",
+      "author": "Bittercup",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Ama-iseki_01.jpg"
+    },
+    {
+      "id": "hozumi",
+      "author": "Saigen Jiro",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%A9%82%E7%A9%8D%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%BA%84%E5%86%85%E5%BC%8F%E5%9C%9F%E5%99%A8_%E7%94%95.JPG"
+    },
+    {
+      "id": "omori",
+      "author": "Saigen Jiro",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%99%A8%E3%83%BB%E5%9C%9F%E8%A3%BD%E5%93%81.JPG"
+    },
+    {
+      "id": "toro",
+      "author": "あばさー",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "url": "https://commons.wikimedia.org/wiki/File:Toro_Site_02.JPG"
+    },
+    {
+      "id": "shell",
+      "author": "Lombroso",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "url": "https://commons.wikimedia.org/wiki/File:Shijimizuka_Ruins_(shell_mound_No.1).jpg"
+    },
+    {
+      "id": "dotaku",
+      "author": "Saigen Jiro",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B2%A9%E5%B1%B1%E9%81%BA%E8%B7%A1_%E6%98%AD%E5%92%8C37%E5%B9%B4%E5%87%BA%E5%9C%9F_1-10%E5%8F%B7%E9%8A%85%E9%90%B8_(%E8%A4%87%E8%A3%BD).JPG"
+    }
+  ],
+  "references": [
+    {
+      "chapter": "omori",
+      "links": [
+        {
+          "title": "文化遺産オンライン｜大森貝塚出土品",
+          "url": "https://online.bunka.go.jp/heritages/detail/202113"
+        }
+      ]
+    },
+    {
+      "chapter": "kikuna",
+      "links": [
+        {
+          "title": "横浜市｜海や川と暮らした人々（PDF）",
+          "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/bunkazai/bunkazai/bunkazai.files/0081_20240829.pdf#page=144"
+        },
+        {
+          "title": "日本歴史地名大系｜菊名貝塚",
+          "url": "https://kotobank.jp/word/%E8%8F%8A%E5%90%8D%E8%B2%9D%E5%A1%9A-3045902"
+        }
+      ]
+    },
+    {
+      "chapter": "toro",
+      "links": [
+        {
+          "title": "静岡市立登呂博物館｜住居と水田の復元",
+          "url": "https://www.shizuoka-toromuseum.jp/experience/stroll/"
+        },
+        {
+          "title": "静岡市立登呂博物館｜登呂遺跡とは",
+          "url": "https://www.shizuoka-toromuseum.jp/toro-site/about-torosite/"
+        },
+        {
+          "title": "日本交通公社｜登呂遺跡",
+          "url": "https://tabi.jtb.or.jp/res/220033-"
+        }
+      ]
+    },
+    {
+      "chapter": "shijimizuka",
+      "links": [
+        {
+          "title": "浜松市博物館｜蜆塚遺跡の貝塚",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/04smzkap/kaizuka.html"
+        }
+      ]
+    },
+    {
+      "chapter": "asahi",
+      "links": [
+        {
+          "title": "あいち朝日遺跡ミュージアム｜清洲城からの道",
+          "url": "https://aichi-asahi.jp/359/"
+        },
+        {
+          "title": "同館｜弥生時代の食べ物と狩り（PDF）",
+          "url": "https://aichi-asahi.jp/wp-content/themes/asahi/assets/download/kids_4.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "chapter": "oiwayama",
+      "links": [
+        {
+          "title": "滋賀県文化財保護協会｜大岩山銅鐸出土地",
+          "url": "https://www.shiga-bunkazai.jp/shigabun-shinbun/best-place-in-shiga/%E6%96%B0%E8%BF%91%E6%B1%9F%E5%90%8D%E6%89%80%E5%9C%96%E4%BC%9A%E3%80%80%E7%AC%AC21%E5%9B%9E/"
+        },
+        {
+          "title": "野洲市｜大岩山の銅鐸（PDF）",
+          "url": "https://www.city.yasu.lg.jp/material/files/group/65/22775.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "chapter": "ama",
+      "links": [
+        {
+          "title": "高槻市｜史跡安満遺跡",
+          "url": "https://www.city.takatsuki.osaka.jp/site/history/4574.html"
+        }
+      ]
+    },
+    {
+      "chapter": "miyahara",
+      "links": [
+        {
+          "title": "大阪文化財研究所｜宮原遺跡発掘調査報告（PDF）",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/67/67400/66260_1_%E5%AE%AE%E5%8E%9F%E9%81%BA%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A.pdf#page=9"
+        }
+      ]
+    }
+  ],
+  "visits": [
+    {
+      "id": "toro",
+      "url": "https://www.shizuoka-toromuseum.jp/",
+      "official": true
+    },
+    {
+      "id": "asahi",
+      "url": "https://aichi-asahi.jp/",
+      "official": true
+    },
+    {
+      "id": "yasu",
+      "url": "https://www.museum.or.jp/museum/5095",
+      "official": false
+    },
+    {
+      "id": "shijimizuka",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/01sogo/shijimizukakoennitsuite.html",
+      "official": false
+    }
+  ],
+  "related": [
+    {
+      "id": "ukiyoe",
+      "route": "ukiyoe.html",
+      "image": "images/ukiyoe/hiroshige-yoshiwara.jpg"
+    },
+    {
+      "id": "castles",
+      "route": "castles.html",
+      "image": "images/20260820_odawara_castle_michikusa.jpg"
+    }
+  ]
+}

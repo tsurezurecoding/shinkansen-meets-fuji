@@ -2055,6 +2055,8 @@ function sitemapXML() {
     { loc: `${siteRoot}/en/rivers.html`, priority: "0.7", changefreq: "monthly" },
     { loc: `${siteRoot}/ukiyoe.html`, priority: "0.7", changefreq: "monthly" },
     { loc: `${siteRoot}/en/ukiyoe.html`, priority: "0.7", changefreq: "monthly" },
+    { loc: `${siteRoot}/jomon-yayoi.html`, priority: "0.7", changefreq: "monthly" },
+    { loc: `${siteRoot}/en/jomon-yayoi.html`, priority: "0.7", changefreq: "monthly" },
     { loc: `${siteRoot}/billboards.html`, priority: "0.7", changefreq: "monthly" },
     { loc: `${siteRoot}/en/billboards.html`, priority: "0.7", changefreq: "monthly" },
     { loc: `${siteRoot}/en/jr-pass-fuji.html`, priority: "0.7", changefreq: "monthly", lastmod: "2026-08-22" },

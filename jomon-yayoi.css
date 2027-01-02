@@ -1,0 +1,104 @@
+/* 遺跡特集だけの追加分。部品の見た目は foods / omamori / ukiyoe の CSS をそのまま使う。 */
+.jomon-page .food-chapters{grid-template-columns:repeat(8,minmax(0,1fr))}
+.jomon-page .food-hero h1{font-size:clamp(33px,4.1vw,50px)}
+.jomon-page .chapter-heading .jy-name{font-family:var(--font-serif);font-size:19px;color:#9b5033;letter-spacing:.08em;line-height:1.5;margin:0 0 4px}
+.jomon-page .jy-hero-photo .om-photo-button img{aspect-ratio:3/2}
+.jomon-page .uk-diagram-card{margin:26px auto 4px;max-width:620px}
+.jomon-page .jy-timeline{list-style:none;margin:22px 0 16px;padding:18px 0 0;border-top:1px solid var(--line)}
+.jomon-page .jy-timeline li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:26px;position:relative;padding-bottom:20px}
+.jomon-page .jy-timeline li::before{content:'';position:absolute;left:83px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.jomon-page .jy-timeline li:not(:last-child)::after{content:'';position:absolute;left:87px;top:20px;bottom:-3px;width:1px;background:var(--accent-soft)}
+.jomon-page .jy-timeline li:last-child{padding-bottom:0}
+.jomon-page .jy-timeline b{font-family:var(--font-serif);font-size:17px;color:#9b5033;text-align:right;line-height:1.4}
+.jomon-page .jy-timeline strong{display:block;font-family:var(--font-serif);font-size:16px;line-height:1.5}
+.jomon-page .jy-timeline p{font-size:13px;line-height:1.8;color:var(--ink-soft);margin:3px 0 0}
+.jomon-page .om-ending .btn{color:#fff;font-size:15px;margin-top:8px}
+@media(max-width:760px){.jomon-page .food-chapters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.jomon-page .food-chapters a{min-height:42px;padding:4px 2px;gap:0}.jomon-page .food-section{scroll-margin-top:calc(var(--food-header-height,80px) + 96px)}
+.jomon-page .uk-route-box{padding:20px 14px}
+.jomon-page .uk-diagram-card{padding:8px}.jomon-page .jy-timeline li{grid-template-columns:58px minmax(0,1fr)}.jomon-page .jy-timeline li::before{left:67px}.jomon-page .jy-timeline li:not(:last-child)::after{left:71px}.jomon-page .jy-timeline b{font-size:15px}}
+@media(max-width:380px){.jomon-page .food-chapters{font-size:11px}}
+@media print{.jomon-page :is(.topbar,.food-chapters,.uk-route-box,.everyday-related,.footer,.back-top,.btn,.om-photo-button span,.skip-link){display:none!important}.jomon-page .uk-scene,.jomon-page figure{break-inside:avoid-page}.jomon-page .chapter-heading{break-after:avoid}}
+
+/* 共通CSSの body{overflow-x:hidden} は sticky を効かなくするため、このページでは clip にする */
+body.jomon-page{overflow-x:clip}
+.jomon-page p{text-wrap:pretty}
+@media (max-width:760px){
+  .jomon-page .food-chapters{position:static}
+  .jomon-page main section[id]{scroll-margin-top:calc(var(--food-header-height,80px) + 12px)}
+}
+@media (max-width:350px){.jomon-page main h2{font-size:1.42rem}}
+
+/* 写真の2枚組 */
+.jomon-page .uk-pair .uk-hero-tag{margin-bottom:8px}
+.jomon-page .uk-pair .om-photo-button img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
+/* 路線図 */
+.jomon-page .jy-map{position:relative;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,#eef3f4,#f8f3e9 62%);overflow:hidden}
+.jomon-page .jy-map-svg{display:block;width:100%;height:auto;font-family:inherit}
+.jy-map-svg text{font-size:12px;font-weight:600;fill:#1d2b3d;paint-order:stroke;stroke:#f6f3ec;stroke-width:4px}
+.jy-map-svg .jy-fuji{fill:#9fb4c4}.jy-map-svg .jy-snow{fill:#fff}.jy-map-svg .jy-fuji-label{font-size:11px;font-weight:400;fill:#5b6d7c}
+.jy-line-base,.jy-line-on{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.jy-line-base{stroke:#b9c3cc;stroke-width:6}.jy-line-on{stroke:var(--accent);stroke-width:6;transition:stroke-dasharray .6s ease}
+.jy-leads path{stroke:#b08a72;stroke-width:1.2;stroke-dasharray:3 4}.jy-leads .is-on{stroke:var(--accent);stroke-width:2;stroke-dasharray:none}
+.jy-dots circle{fill:#9b5033;stroke:#fff;stroke-width:2}.jy-dots .is-on{fill:var(--accent);r:8px}
+.jomon-page .jy-stops button{position:absolute;left:var(--x);top:var(--y);width:84px;margin:-33px 0 0 -42px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;text-align:center;font:inherit}
+.jy-thumb{position:relative;display:block;width:66px;height:66px;margin:0 auto}
+.jy-thumb img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(29,43,61,.28);transition:transform .2s ease}
+.jy-thumb i{position:absolute;left:-2px;top:-2px;width:22px;height:22px;border-radius:50%;background:#1d2b3d;color:#fff;font:700 11px/22px var(--font-sans,sans-serif);text-align:center}
+.jy-stops strong{display:inline-block;margin-top:3px;padding:1px 9px;border-radius:999px;background:#fffc;font-family:var(--font-serif);font-size:14px;line-height:1.5;white-space:nowrap}
+.jy-stops button:hover img{transform:scale(1.06)}
+.jy-stops button[aria-pressed=true] img{border-color:var(--accent);box-shadow:0 0 0 3px #e76f4a55,0 3px 10px rgba(29,43,61,.3)}
+.jy-stops button[aria-pressed=true] i{background:var(--accent)}.jy-stops button[aria-pressed=true] strong{background:var(--night);color:#fff}
+.jy-stops button:focus-visible{outline:3px solid #2a6f97;outline-offset:3px;border-radius:10px}
+.jomon-page .jy-map-note{font-size:11px;line-height:1.7;color:var(--ink-soft);margin:8px 2px 0}
+.jomon-page .uk-route-dual figure{margin:0 0 12px}.jomon-page .uk-route-dual figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#e9e1d3}
+.jomon-page .uk-route-dual figcaption{font-family:var(--font-serif);font-weight:600;font-size:14px;margin-top:7px}
+.jy-stations circle{fill:#fff;stroke:#1d2b3d}
+.jomon-page .jy-map-svg.is-sp{display:none}
+@media (min-width:761px) and (max-width:900px){.jomon-page .jy-thumb{width:48px;height:48px}.jomon-page .jy-stops button{margin-top:-24px}.jomon-page .jy-stops strong{font-size:12.5px}}
+@media (max-width:760px){
+/* 路線図：スマホ用の寸法に切り替える */
+.jomon-page .jy-map-svg.is-pc{display:none}
+.jomon-page .jy-map-svg.is-sp{display:block}
+.jomon-page .uk-route-box{padding:18px 10px}
+.jomon-page .uk-route-heading,.jomon-page .uk-route-lead{padding-inline:4px}
+.jy-map-svg.is-sp text{font-size:11.5px;stroke-width:3px}
+.is-sp .jy-line-base,.is-sp .jy-line-on{stroke-width:4.5}
+.is-sp .jy-dots circle{stroke-width:1.4}
+.is-sp .jy-dots .is-on{r:6px}
+.is-sp .jy-leads path{stroke-width:1}
+.is-sp .jy-leads .is-on{stroke-width:1.8}
+.jomon-page .jy-stops button{left:var(--mx);top:var(--my);width:58px;margin:-22px 0 0 -29px;min-height:64px}
+.jy-thumb{width:44px;height:44px}
+.jy-thumb img{border-width:2px}
+.jy-thumb i{width:18px;height:18px;font-size:10px;line-height:18px;left:-4px;top:-3px}
+.jy-stops strong{font-size:12.5px;padding:0 7px;margin-top:2px;white-space:nowrap}
+.jomon-page .uk-route-panel{padding:14px 10px;scroll-margin-top:12px}
+.jomon-page .uk-route-dual{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.jomon-page .uk-route-dual>div{padding:9px}
+.jomon-page .uk-route-dual dd{font-size:12px}
+/* 各章の写真：スマホでも左右に並べ、写真の上端をそろえる */
+.jomon-page .uk-scene{padding:18px 12px}
+.jomon-page .uk-pair{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;gap:0 10px}
+.jomon-page .uk-pair figure{display:grid;grid-template-rows:subgrid;grid-row:span 4;min-width:0}
+.jomon-page .uk-pair .uk-hero-tag{justify-self:start}
+.jomon-page .uk-pair .uk-pair-head{display:block;margin-bottom:7px;font-size:11px;line-height:1.5}
+.jomon-page .uk-pair .uk-pair-head strong{display:block;font-size:14px;line-height:1.45}
+.jomon-page .uk-pair .om-photo-button img{aspect-ratio:1/1}
+.jomon-page .uk-pair .om-photo-button span{right:6px;bottom:6px;padding:4px 8px;font-size:10px}
+.jomon-page .uk-pair figcaption{margin-top:6px}
+}
+/* 長い地名は字を小さくして、となりの丸と重ならないようにする */
+@media (max-width:760px){
+.jomon-page:not(:lang(ja),:lang(zh)) .jy-stops strong{font-size:10.5px;padding:0 4px}
+}
+@media (max-width:350px){
+.jy-thumb{width:34px;height:34px}
+.jy-thumb i{width:15px;height:15px;line-height:15px;font-size:9px}
+.jy-stops strong{font-size:11px;padding:0 5px;margin-top:0}
+.jomon-page .jy-stops button{margin-top:-17px;min-height:52px}
+.is-sp .jy-fuji,.is-sp .jy-snow{display:none}
+.jy-map-svg.is-sp text{font-size:13px}
+.jomon-page .uk-route-box{padding-inline:6px}
+}
+@media (max-width:350px){.jomon-page:not(:lang(ja),:lang(zh)) .jy-stops strong{font-size:9.5px;padding:0 3px}}

@@ -67,6 +67,14 @@
       "label": "우키요에와 차창"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "시속 285km로 만나는 조몬·야요이",
+      "description": "조개더미 언덕, 논마을, 땅속의 청동방울을 오늘의 차창과 나란히 비교합니다.",
+      "path": "/ko/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "유적과 차창"
+    },
+    {
       "id": "window_moments",
       "title": "신칸센에서 보는 날씨",
       "description": "무지개와 눈, 구름, 번개. 한 번뿐인 하늘입니다.",
@@ -132,6 +140,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "신칸센 차창으로 만나는 조몬·야요이 유적 8곳",
+      "path": "/ko/jomon-yayoi.html"
+    },
     {
       "id": "kintsugi-guide",
       "date": "2026-12-29",
@@ -323,6 +338,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

@@ -216,6 +216,13 @@
             <strong>浮世絵でたどる、東海道新幹線</strong>
             <span>広重の東海道五十三次と北斎の富士を、いまの車窓と見比べる。</span>
           </span>
+        </a><a class="journey-intent-card journey-intent-family" href="jomon-yayoi.html" data-cta-track="zukan_theme_click" data-cta-id="jomon_yayoi">
+          <img src="images/jomon-yayoi/oiwayama-bells.webp" alt="" loading="lazy" decoding="async">
+          <span class="journey-intent-copy">
+            <small>遺跡×車窓</small>
+            <strong>時速285kmで走る、縄文・弥生</strong>
+            <span>貝塚の丘、水田の村、土から出た銅鐸。見えない遺跡を、いまの車窓と見比べる。</span>
+          </span>
         </a><a class="journey-intent-card journey-intent-night" href="hanabi.html" data-cta-track="zukan_theme_click" data-cta-id="hanabi">
           <img src="images/thumbs/hanabi-hero-pd.webp" alt="" loading="lazy" decoding="async">
           <span class="journey-intent-copy">

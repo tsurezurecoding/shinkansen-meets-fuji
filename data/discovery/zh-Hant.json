@@ -67,6 +67,14 @@
       "label": "浮世繪與車窗"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "以時速285公里，穿越繩文與彌生",
+      "description": "貝塚的山丘、稻田的村莊、出土的銅鐸，與今日的車窗並排對照。",
+      "path": "/zh-Hant/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "遺跡與車窗"
+    },
+    {
       "id": "window_moments",
       "title": "新幹線上看到的天氣",
       "description": "彩虹、雪、雲與閃電：只出現一次的天空。",
@@ -132,6 +140,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "新幹線車窗旁的繩文、彌生遺跡：8處地點與今日風景對照",
+      "path": "/zh-Hant/jomon-yayoi.html"
+    },
     {
       "id": "kintsugi-guide",
       "date": "2026-12-29",
@@ -323,6 +338,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

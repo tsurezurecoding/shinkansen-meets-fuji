@@ -67,6 +67,14 @@
       "label": "UKIYO-E & VIEWS"
     },
     {
+      "id": "jomon_yayoi",
+      "title": "Ancient Japan at 285 km/h",
+      "description": "Shell mounds, rice villages and buried bronze bells, paired with today's window views.",
+      "path": "/en/jomon-yayoi.html",
+      "image": "/images/jomon-yayoi/oiwayama-bells.webp",
+      "label": "ANCIENT SITES & VIEWS"
+    },
+    {
       "id": "window_moments",
       "title": "Weather Seen from the Shinkansen",
       "description": "Rainbows, snow, clouds and lightning: skies that happen only once.",
@@ -140,6 +148,13 @@
     }
   ],
   "news": [
+    {
+      "id": "jomon-yayoi-sites",
+      "date": "2027-01-02",
+      "kind": "feature",
+      "title": "Ancient Japan from the Shinkansen: eight Jomon and Yayoi sites beside today's window views",
+      "path": "/en/jomon-yayoi.html"
+    },
     {
       "id": "tokaido-dash-video",
       "date": "2026-12-31",
@@ -373,6 +388,7 @@
     }
   ],
   "newsBaseline": [
+    "jomon-yayoi-sites",
     "tokaido-dash-video",
     "kintsugi-guide",
     "yakiniku-guide",

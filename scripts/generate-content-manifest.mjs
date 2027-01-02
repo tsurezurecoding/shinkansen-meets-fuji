@@ -193,6 +193,12 @@ const contentFiles = [
   "ukiyoe.css",
   "data/ukiyoe-print-sources.json",
   ...await walkFiles("images/ukiyoe", p => /\.jpg$/.test(p)),
+  // Jomon and Yayoi sites feature page: ten language editions and its shared runtime assets.
+  "jomon-yayoi.html",
+  "en/jomon-yayoi.html",
+  "jomon-yayoi.js",
+  "jomon-yayoi.css",
+  ...await walkFiles("images/jomon-yayoi", p => /\.webp$/.test(p)),
   "billboards.html", "en/billboards.html", "billboards.css",
   ...await walkFiles("images/billboards", p => /\.webp$/.test(p)),
   ...await walkFiles("images/rivers", p => /\.jpg$/.test(p)),

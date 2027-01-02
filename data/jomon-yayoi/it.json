@@ -1,0 +1,138 @@
+{
+  "lang": "it",
+  "metaTitle": "Jōmon e Yayoi dallo Shinkansen: siti archeologici tra Tokyo e Osaka",
+  "description": "Otto siti Jōmon e Yayoi lungo lo Shinkansen Tōkaidō, dal cumulo di conchiglie di Ōmori al villaggio del riso di Toro e alle campane di bronzo di Ōiwayama. Confronta i reperti con i panorami di oggi, con il lato del posto e i musei da visitare.",
+  "ui": {
+    "skip": "Vai al contenuto", "zoom": "Ingrandisci ↗", "zoomLabel": "Ingrandisci: {x}", "source": "fonte", "photoBy": "foto: Shinkansen Window", "back": "Guida dei panorami", "navLabel": "Siti archeologici",
+    "kindThen": "Sito e reperti", "kindReference": "Foto di riferimento", "kindNow": "Dal finestrino", "unseen": "Non visibile dal treno", "then": "Allora", "now": "Oggi, sullo Shinkansen", "jump": "Leggi: {x} ↓",
+    "mapTitle": "Da Tokyo a Shin-Osaka: otto siti", "mapLead": "Scegli una foto rotonda per confrontare il sito o i suoi reperti con la vista di oggi dal treno.", "mapAria": "Scegli un sito",
+    "mapNote": "Il tracciato segue un viaggio registrato. Ogni sito è segnato nel punto più vicino della linea.", "fuji": "Monte Fuji",
+    "stations": {"Tokyo": "Tokyo", "Shin-Yokohama": "Shin-Yokohama", "Shizuoka": "Shizuoka", "Hamamatsu": "Hamamatsu", "Nagoya": "Nagoya", "Kyoto": "Kyoto", "Shin-Osaka": "Shin-Osaka"},
+    "officialSite": "Sito ufficiale ↗", "visitorInfo": "Informazioni per la visita ↗", "sources": "Fonti e crediti delle immagini",
+    "windowCredit": "Fotografie dal finestrino: Shinkansen Window (michikusa). Le foto di Wikimedia Commons sono state ridimensionate e, in alcuni casi, ritagliate.",
+    "backTop": "Torna su ↑", "dialog": "Immagine ingrandita", "close": "Chiudi"
+  },
+  "hero": {
+    "title": "A 285 km/h nel Giappone Jōmon e Yayoi",
+    "lead": "Conchiglie in una scarpata, campane di bronzo sottoterra. Il treno ha aiutato a trovarle, e quei luoghi scorrono ancora fuori dal finestrino.",
+    "story": "Mentre scavavano una collina per ricavare la terra destinata allo Shinkansen, gli operai trovarono campane di bronzo di circa 2.000 anni fa. I treni attraversano ancora quella città. Quasi nessuno di questi siti si vede dal posto a sedere: lascia che colline e risaie ti guidino in otto luoghi abitati molto prima della ferrovia.",
+    "cta": "Da Tokyo a Shin-Osaka", "visit": "Dove vedere i siti e i reperti", "caption": "Campane di bronzo di Ōiwayama (repliche)"
+  },
+  "overview": {
+    "title": "Cumuli di conchiglie sulle colline, villaggi tra le risaie",
+    "lead": "Due epoche del Giappone antico lungo la stessa linea.",
+    "cards": [
+      {"label": "JŌMON · CUMULI DI CONCHIGLIE", "title": "Pasti accumulati su una collina", "body": "Per oltre 10.000 anni le genti Jōmon vissero di caccia, pesca e raccolta. A Ōmori, Kikuna e Shijimizuka, vicino al mare o a un’insenatura, i loro pasti sono rimasti in strati di conchiglie."},
+      {"label": "YAYOI · RISO E BRONZO", "title": "Portare l’acqua ai campi", "body": "Nel periodo Yayoi la coltivazione del riso si diffuse in Giappone. A Toro e Ama case e risaie erano separate. A Ōiwayama furono sepolte campane di bronzo, usate forse nei rituali."},
+      {"label": "VISTA DALLO SHINKANSEN", "title": "Leggere il paesaggio", "body": "Terre basse, colline, fiumi e risaie: il terreno mostra ancora perché furono scelti questi luoghi."}
+    ]
+  },
+  "alts": {
+    "omori": "Vasi e oggetti in argilla Jōmon del cumulo di Ōmori in una vetrina", "toro": "Case ricostruite con tetto di paglia su un prato", "shell": "Sezione di terreno piena di conchiglie bianche", "dotaku": "Repliche di campane di bronzo di varie dimensioni, esposte in fila",
+    "haigai": "Conchiglie di arca con profonde coste in una ciotola bianca", "asahi": "Giare, vasi e coppe su piede Yayoi su due ripiani di museo", "amaStone": "Cippo con il nome del sito di Ama accanto a un sentiero nel bosco", "hozumi": "Vaso di terracotta scuro e tondeggiante con sottili linee in superficie",
+    "kikunaWin": "Case in basso e una collina verde oltre la barriera antirumore", "amaWin": "Risaie sotto il cielo azzurro e montagne in lontananza", "shinagawa": "Grattacieli lungo la linea dopo Shinagawa", "tea": "Risaie in primo piano e campi di tè sul pendio vicino a Kakegawa",
+    "hamanako": "Il lago Hamana sotto un cielo azzurro, visto dal ponte", "kiyosuNear": "Il mastio del castello di Kiyosu dietro i cavi", "omifuji": "La cima triangolare dell’Ōmi-Fuji dietro le risaie", "torikai": "Shinkansen bianchi allineati nel deposito di Torikai"
+  },
+  "chapters": {
+    "omori": {
+      "nav": "Ōmori", "name": "Cumulo di conchiglie di Ōmori", "title": "Un passeggero notò antiche conchiglie dal treno", "lead": "Nel 1877 un uomo guardò una scarpata e vide ciò che ad altri era sfuggito.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jōmon"], "caution": "Il cumulo di Ōmori non si vede dallo Shinkansen, che corre più a ovest.",
+      "then": {"head": "Ceramiche dal cumulo di Ōmori", "tag": "Jōmon", "caption": "Le forme sono molto diverse, fino ai piccoli pezzi in primo piano."},
+      "now": {"head": "La vista dopo Shinagawa", "tag": "Oggi", "caption": "Lasciando Shinagawa, oggi il finestrino si riempie di grattacieli."},
+      "facts": [["Chi lo scoprì", "Lo zoologo Edward S. Morse", "Era appena arrivato dagli Stati Uniti e viaggiava su un treno a vapore da Yokohama a Shimbashi."], ["Che cosa vide", "Strati di conchiglie in una scarpata", "Nello stesso anno cominciò a scavare a Ōmori."], ["Dove", "Tra le stazioni di Ōmori e Ōimachi", "Il sito è accanto alla linea principale Tōkaidō, lontano dai binari dello Shinkansen."]],
+      "body": ["Questa scarpata non compare mai dal finestrino dello Shinkansen. Vogliamo comunque partire da qui, perché è la storia di un passeggero che stava semplicemente guardando fuori.", "Se vedessi una riga bianca in una scarpata, penseresti ai resti dei pasti di qualcuno?"],
+      "thenLine": "Da un treno per Shimbashi, Morse notò strati di conchiglie in una scarpata.", "nowLine": "Lo Shinkansen corre più a ovest, tra i grattacieli."
+    },
+    "kikuna": {
+      "nav": "Kikuna", "name": "Cumulo di conchiglie di Kikuna", "title": "Immagina un’insenatura tra i palazzi", "lead": "Circa 7.000 anni fa il mare arrivava nell’attuale quartiere di Kōhoku, a Yokohama.",
+      "pills": ["Shinagawa – Shin-Yokohama", "Jōmon", "Colline: Posto A"], "caution": "Il cumulo non si vede dal treno. Poco prima di Shin-Yokohama, osserva le strade basse lungo la linea e le colline alle spalle.",
+      "then": {"head": "Conchiglie di arca", "tag": "Conchiglie moderne", "caption": "Questo tipo di mollusco abbonda a Kikuna. Quelle in foto non provengono dal sito."},
+      "now": {"head": "Colline prima di Shin-Yokohama", "tag": "Posto A", "caption": "Case in basso e, sopra, una collina verde."},
+      "diagram": "Schema semplificato della valle e delle colline circa 7.000 anni fa. Non in scala.",
+      "facts": [["Fin dove arrivava il mare", "Ben oltre Kōhoku", "Raggiungeva gli attuali quartieri di Tsuzuki e Midori, e la costa serpeggiava tra le colline."], ["Che cosa è rimasto", "Arche di acqua salata", "Il cumulo sull’altura di Kikuna contiene molti di questi molluschi marini."], ["Oggi", "Un quartiere residenziale in salita", "Il dislivello tra la riva e la collina sopravvive nelle strade."]],
+      "body": ["Poco prima di Shin-Yokohama, dal posto A si vedono file di case e colline verdi. Togli con la mente gli edifici uno a uno, poi lascia che il mare riempia la parte bassa.", "I molluschi si raccoglievano sulla riva e si mangiavano sull’altura. Forse li portavano su per una salita che oggi è una normale strada di quartiere."],
+      "thenLine": "Il mare copriva la parte bassa; sull’altura a est si mangiavano molluschi.", "nowLine": "Prima di Shin-Yokohama, il posto A guarda su case basse e una collina verde."
+    },
+    "toro": {
+      "nav": "Toro", "name": "Sito di Toro", "title": "Acqua per le risaie, ma non per le case", "lead": "Circa 2.000 anni fa questo villaggio sapeva già convivere con l’acqua.",
+      "pills": ["Shizuoka – Kakegawa", "Yayoi", "Direzione del sito: Posto A"], "caution": "Toro è circa 3 km a sud della stazione di Shizuoka e non si vede dal treno. La foto è stata scattata dopo Shizuoka, vicino a Kakegawa.",
+      "then": {"head": "Case ricostruite di Toro", "tag": "Yayoi", "caption": "Il bordo del tetto arriva quasi a terra."},
+      "now": {"head": "Campi vicino a Kakegawa", "tag": "Posto A", "caption": "Risaie davanti, campi di tè sul pendio."},
+      "facts": [["Case", "Pavimenti a livello del suolo", "Qui basta scavare poco e l’acqua affiora. Perciò si ammucchiava terra intorno alla casa e si scavava un fossato esterno per la pioggia."], ["Risaie", "Argini larghi e argini stretti", "I campi grandi erano divisi in piccoli riquadri, così l’acqua arrivava in ogni angolo."], ["La posizione", "Case in alto, risaie in basso", "Si abitava su un terreno un po’ più alto; le risaie si stendevano a sud-est, più in basso."]],
+      "body": ["Costruire una casa a Toro aveva un problema: l’acqua saliva appena si scavava. La si allontanava dalle case e la si portava nei campi. La stessa acqua, trattata in modo diverso a seconda del luogo.", "Quando dal finestrino compaiono le risaie, guarda anche dove sono le case."],
+      "thenLine": "Le case stavano su un terreno un po’ più alto, le risaie più in basso a sud-est.", "nowLine": "Il sito è dalla parte del posto A, circa 3 km a sud della stazione. Confronta l’altezza di campi e case."
+    },
+    "shijimizuka": {
+      "nav": "Shijimizuka", "name": "Sito di Shijimizuka", "title": "Migliaia di pasti hanno dato il nome al quartiere", "lead": "Oltre il 90% delle conchiglie è di shijimi, una vongola minuscola.",
+      "pills": ["Hamamatsu – Toyohashi", "Jōmon", "Direzione del sito: Posto E"], "caution": "Il sito non si vede dal treno. La foto mostra il lago Hamana, che si attraversa pochi minuti dopo Hamamatsu. Non è il lago Sanaru, vicino al sito.",
+      "then": {"head": "Cumulo n. 1 di Shijimizuka", "tag": "Circa 4.000–3.000 anni fa", "caption": "I puntini bianchi nella terra, dietro il vetro, sono conchiglie."},
+      "now": {"head": "Lago Hamana", "tag": "Posto E", "caption": "Un lago molto più grande, a ovest del Sanaru."},
+      "facts": [["Cumuli", "Quattro, grandi e piccoli", "Si formarono nell’ultima parte del periodo Jōmon."], ["Conchiglie", "Oltre il 90% di shijimi", "Shijimizuka significa «cumulo di shijimi»: il nome è esatto."], ["Il lago Sanaru di allora", "Un’insenatura aperta sul mare", "Oggi il lago è separato dal mare, ma si ritiene che allora fosse un’insenatura."]],
+      "body": ["Poco prima del lago Hamana, a nord della linea c’è un lago più piccolo, il Sanaru. Il quartiere di Shijimizuka si trova sull’altopiano della riva orientale.", "In Giappone si mangiano ancora gli shijimi nella zuppa di miso. Pensa alle poche conchiglie minuscole che restano in fondo alla ciotola. Quante ciotole servirebbero per formare uno strato di terra?"],
+      "link": "Guarda il lago Hamana dal finestrino",
+      "thenLine": "Accanto al lago Sanaru, allora un’insenatura, le conchiglie di shijimi si accumulavano pasto dopo pasto.", "nowLine": "Il sito è verso il posto E. Pochi minuti dopo, il lago Hamana si apre su entrambi i lati."
+    },
+    "asahi": {
+      "nav": "Asahi", "name": "Sito di Asahi", "title": "La punta di freccia è ancora nell’osso, vicino al castello di Kiyosu", "lead": "Oltre l’epoca dei samurai, verso una Kiyosu molto più antica.",
+      "pills": ["Nagoya – Gifu-Hashima", "Yayoi", "Castello di Kiyosu: Posto E"], "caution": "Il sito non si vede. Usa come riferimento il vicino castello di Kiyosu, visibile per circa 3 secondi.",
+      "then": {"head": "Reperti dal sito di Asahi", "tag": "Yayoi", "caption": "Giare, vasi e coppe su piede, di tante forme e colori."},
+      "now": {"head": "Castello di Kiyosu", "tag": "Posto E", "caption": "Il mastio accanto al fiume Gojō, dietro i cavi."},
+      "facts": [["Pesci di mare", "Sugarello, spigola, pagro, pesce piatto", "Le loro lische sono state trovate ad Asahi, un grande insediamento Yayoi."], ["Pesci di fiume e di stagno", "Anguilla e carassio", "Qui si mangiava pesce di mare e d’acqua dolce."], ["Un osso di cervo", "Con una punta di freccia conficcata", "La piccola punta di pietra è ancora nell’osso dell’anca."]],
+      "body": ["Quell’osso è difficile da dimenticare. Non sappiamo chi tese l’arco né dove correva il cervo. Ma l’istante in cui la freccia lo colpì è ancora impresso nell’osso."],
+      "link": "Guarda il castello di Kiyosu dal finestrino", "external": "Foto della punta nell’osso di cervo (PDF, in giapponese) ↗",
+      "thenLine": "In un grande insediamento si mangiava pesce di mare e di fiume e si cacciavano cervi.", "nowLine": "Pochi minuti dopo Nagoya, il castello di Kiyosu appare per circa 3 secondi dal lato del posto E."
+    },
+    "oiwayama": {
+      "nav": "Ōiwayama", "name": "Campane di bronzo di Ōiwayama", "title": "Scavando per lo Shinkansen trovarono campane di bronzo", "lead": "Quattordici campane nel 1881 e dieci nel 1962: ventiquattro in tutto.",
+      "pills": ["Maibara – Kyoto", "Yayoi", "Ōmi-Fuji: Posto A"], "caution": "Il tuo riferimento è l’Ōmi-Fuji (monte Mikami). Le campane vengono da Ōiwayama, un altro monte della stessa città, Yasu.",
+      "then": {"head": "Campane trovate nel 1962", "tag": "Yayoi · repliche", "caption": "Repliche delle dieci campane. Le differenze di misura si vedono bene."},
+      "now": {"head": "Ōmi-Fuji", "tag": "Posto A", "caption": "Il monte Mikami dietro le risaie."},
+      "timeline": [["1881", "Dei bambini trovano tre campane", "Giocando sul monte videro qualcosa di simile a una foglia verde e scavarono con un bastone di bambù. Il giorno dopo i giovani del villaggio ne estrassero altre undici."], ["1962", "I lavori dello Shinkansen ne rivelano nove", "I bulldozer prelevavano terra per la linea. Comparvero prima sei campane e, il giorno dopo, altre tre."], ["In seguito", "Se ne aggiunge una", "Si scoprì che un’altra campana proveniva da un punto diverso, e il totale salì a ventiquattro."]],
+      "body": ["A incuriosire è come erano disposte. Si pensa che le nove del 1962 fossero coricate a gruppi di tre, con le piccole infilate dentro le grandi. Anche le tre trovate dai bambini erano una dentro l’altra.", "Perché a tre a tre? Perché su questo monte? C’è chi dice che furono raccolte da tutta la regione per un rito, chi che furono sepolte per proteggere un confine. Nessuno lo sa con certezza. Ma sembra quasi di vedere le mani che provavano quale campana entrasse nell’altra."],
+      "link": "Guarda l’Ōmi-Fuji dal finestrino",
+      "thenLine": "Le campane piccole furono infilate nelle grandi e sepolte nel monte.", "nowLine": "L’Ōmi-Fuji è dal lato del posto A. Ōiwayama si trova nella stessa città."
+    },
+    "ama": {
+      "nav": "Ama", "name": "Sito di Ama", "title": "Accanto alle risaie, qualcuno si pettinava", "lead": "Fu il primo villaggio a coltivare il riso nell’area di Mishima, tra Kyoto e Osaka.",
+      "pills": ["Kyoto – Shin-Osaka", "Yayoi", "Risaie: Posto E"], "caution": "Più che cercare il sito, guarda la pianura e le montagne a nord quando passi da Takatsuki.",
+      "then": {"head": "Cippo del sito di Ama", "tag": "Un villaggio Yayoi", "caption": "L’iscrizione dice «Cultura Yayoi, sito di Ama»."},
+      "now": {"head": "Risaie vicino a Takatsuki", "tag": "Posto E", "caption": "Risaie estive e montagne a nord."},
+      "diagram": "Pianta semplificata del villaggio di Ama. Mostra solo direzioni e disposizione.",
+      "facts": [["Case", "Un villaggio dentro un fossato", "Un fossato circondava tutte le abitazioni."], ["Risaie", "Canali e risaie a sud", "A est e a ovest c’erano i cimiteri."], ["Cura di sé", "Spilloni e pettini laccati", "Sono stati trovati con ceramiche, attrezzi agricoli e perle ricurve dette magatama."]],
+      "body": ["Seguendo la pianta del villaggio si arriva a qualcosa che nessuna mappa può mostrare: spilloni laccati e un pettine.", "Chi si pettinava qui, e per quale giorno? È facile immaginare la gente al lavoro nei campi. Ma pensa alla stessa persona che si sistema i capelli al mattino, e all’improvviso il suo volto sembra molto più vicino."],
+      "thenLine": "A sud delle case circondate dal fossato c’erano canali e risaie.", "nowLine": "Vicino a Takatsuki, il posto E guarda sulle risaie e sulle montagne a nord."
+    },
+    "miyahara": {
+      "nav": "Miyahara", "name": "Sito di Miyahara", "title": "Prima di scendere sul binario", "lead": "L’ultimo sito è stato scavato all’interno dell’area della stazione.",
+      "pills": ["Shin-Osaka", "Nell’area della stazione", "Deposito: Posto E"], "caution": "La foto mostra il deposito di Torikai, poco prima di Shin-Osaka. Non è il luogo del sito di Miyahara.",
+      "then": {"head": "Vaso in stile Shōnai", "tag": "Fine Yayoi – inizio Kofun", "caption": "Viene dal sito di Hozumi, non da Miyahara."},
+      "now": {"head": "Treni nel deposito di Torikai", "tag": "Posto E", "caption": "Shinkansen bianchi in fila, poco prima di Shin-Osaka."},
+      "body": ["Il sito di Miyahara si trova nella zona della stazione di Shin-Osaka. Quando si costruì un viadotto per i binari dove i treni attendono il loro turno, si scavò all’interno dell’area della stazione. La relazione uscì nel 2010.", "All’arrivo quasi tutti si affrettano verso i tornelli. Lì vicino, qualcuno ha tolto la terra poco a poco, cercando tracce di vite più antiche."],
+      "link": "Guarda il deposito di Torikai dal finestrino",
+      "thenLine": "Prima di costruire un viadotto, si scavò all’interno dell’area della stazione.", "nowLine": "Oggi i treni attendono sui binari di quel viadotto."
+    }
+  },
+  "diagrams": {
+    "inlet": {"aria": "Sezione: il mare riempie una valle bassa; a destra, sull’altura di Kikuna, c’è un cumulo di conchiglie", "inlet": "Insenatura", "low": "Zona bassa di oggi", "mound": "Cumulo di conchiglie", "hill": "Altura di Kikuna", "west": "Collina"},
+    "village": {"aria": "Pianta del villaggio: case con fossato al centro, cimiteri a est e a ovest, canale e risaie a sud", "mountains": "Montagne a nord", "houses": "Case e fossato", "westGraves": "Tombe ovest", "eastGraves": "Tombe est", "canal": "Canale", "paddies": "Risaie", "river": "↓ Fiume Yodo a sud"}
+  },
+  "visit": {
+    "title": "Dove vedere siti e reperti durante il viaggio", "lead": "Giorni di apertura e accessi possono cambiare. Controlla le informazioni di ogni luogo prima di partire.",
+    "items": {
+      "toro": {"area": "Shizuoka", "name": "Museo civico Toro di Shizuoka", "body": "Cammina tra case ricostruite, granai sopraelevati e risaie, e senti di persona il dislivello tra abitazioni e campi."},
+      "asahi": {"area": "Kiyosu, Aichi", "name": "Museo del sito di Asahi di Aichi", "body": "A circa 1 km dal castello di Kiyosu, poco più di 10 minuti a piedi. Parti dal castello visto dal treno e prosegui fino all’insediamento Yayoi."},
+      "yasu": {"area": "Yasu, Shiga", "name": "Museo civico di Yasu (Museo delle campane di bronzo)", "body": "Un museo dedicato a forme, usi ed evoluzione delle campane di bronzo. È il posto giusto per quelle di Ōiwayama."},
+      "shijimizuka": {"area": "Hamamatsu, Shizuoka", "name": "Sito di Shijimizuka (parco Shijimizuka)", "body": "Per lavori di riqualificazione, l’accesso al parco dovrebbe essere limitato fino a novembre 2027. Controlla l’avviso della città di Hamamatsu prima della visita."}
+    }
+  },
+  "ending": {
+    "title": "Metti una persona nel paesaggio",
+    "body": ["Le conchiglie di Ōmori, notate dal finestrino di un treno. Le campane di Yasu, uscite dalla terra scavata per lo Shinkansen. E il suolo di Shin-Osaka, studiato prima di posare i binari dove i treni attendono.", "La prossima volta che passa una collina o una risaia qualunque, metti lì una persona di tanto tempo fa. Tu corri a 285 km/h. Lei cammina, senza nessuna fretta."],
+    "cta": "Crea la tua guida di viaggio"
+  },
+  "credits": {"haigai": "Conchiglie di arca", "asahi": "Reperti dal sito di Asahi", "amaStone": "Cippo del sito di Ama", "hozumi": "Vaso in stile Shōnai dal sito di Hozumi", "omori": "Ceramiche e oggetti in argilla dal cumulo di Ōmori", "toro": "Case ricostruite del sito di Toro", "shell": "Cumulo n. 1, sito di Shijimizuka (particolare)", "dotaku": "Campane di bronzo di Ōiwayama (repliche)"},
+  "related": {
+    "title": "Altri speciali dal finestrino", "more": "Leggi lo speciale →",
+    "items": {"ukiyoe": {"kicker": "UKIYO-E E VEDUTE", "title": "Lo Shinkansen Tōkaidō nell’ukiyo-e", "body": "Confronta le stampe di Hiroshige e Hokusai con le vedute di oggi dallo Shinkansen."}, "castles": {"kicker": "CASTELLI", "title": "Castelli dallo Shinkansen", "body": "Avvista Odawara, Kakegawa, Kiyosu e Hikone dal tuo posto."}}
+  }
+}
